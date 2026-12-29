@@ -4,6 +4,8 @@ import (
 	base "github.com/rin2yh/fastapi-go/internal/guest/base"
 	_ "unsafe"
 )
+//go:linkname Fn44 github.com/rin2yh/fastapi-go/internal/guest/p120.Fn44
+func Fn44(*base.Module)
 //go:linkname Fn45 github.com/rin2yh/fastapi-go/internal/guest/p120.Fn45
 func Fn45(*base.Module, int32) int32
 //go:linkname Fn46 github.com/rin2yh/fastapi-go/internal/guest/p97.Fn46

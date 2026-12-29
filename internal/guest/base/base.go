@@ -91,7 +91,6 @@ type Module struct {
 	Host                   HostImports
 	MemMu                  *sync.Mutex
 	MemSize                *atomic.Uint64
-	DataSegs               [][]byte
 	DataEnd                uint32
 	MemShared              bool
 	Threads                *ThreadPool

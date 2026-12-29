@@ -14,23 +14,23 @@ var _ = unsafe.Pointer(nil)
 
 var _ = base.Module{}
 
-func Fn6046(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) (r0 int32)
+func Fn6045(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) (r0 int32)
 
 // Jump-table dispatch tables, filled at init by signature scan.
 
-func Fn6046_jtpc() unsafe.Pointer
+func Fn6045_jtpc() unsafe.Pointer
 
-var Fn6046_jt6288 [8]uint64
-var Fn6046_jt6588 [8]uint64
-var Fn6046_jt7632 [8]uint64
-var Fn6046_jt8412 [8]uint64
+var Fn6045_jt6288 [8]uint64
+var Fn6045_jt6588 [8]uint64
+var Fn6045_jt7632 [8]uint64
+var Fn6045_jt8412 [8]uint64
 
 func init() {
-	gcasmJTInit(Fn6046_jtpc(), []gcasmJTSpec{
-		{tab: Fn6046_jt6288[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7}, sigs: []uint64{0xa8eb28dfb3e5, 0xbeeb0c90ae47, 0xa0eb28ee1980, 0x32eb0c8b54b5, 0x2eeb0c9bf6f3, 0x9fd0f194b9c7, 0xc2eb0c96d3c1, 0xdc7cd413c4d}},
-		{tab: Fn6046_jt6588[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7}, sigs: []uint64{0x9c3ed5960010, 0xcb3edaf1172f, 0xa43ed598437f, 0xdf3edaeb1a7d, 0x5b3edafc963b, 0xd3ed1d733ea, 0xcf3edaf73ca9, 0x813ed1f0f695}},
-		{tab: Fn6046_jt7632[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7}, sigs: []uint64{0x1bc4dd28a231, 0xd6cd5fcbe961, 0xbc4dd20327c, 0xd2cd5fd20143, 0xdecd5feefc0d, 0x6aee9117fceb, 0x33cd5a93123a, 0x70e8301328d1}},
-		{tab: Fn6046_jt8412[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7}, sigs: []uint64{0xefd330d9f05b, 0x41d3399a3313, 0xffd330d3ecdd, 0xcdd3399f8ca5, 0xc9d339a5a487, 0x7fd330e56f67, 0xc5d339abbc69, 0x50d32b9b0152}},
+	gcasmJTInit(Fn6045_jtpc(), []gcasmJTSpec{
+		{tab: Fn6045_jt6288[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7}, sigs: []uint64{0x8bf6496fd7f8, 0x75f665bedd96, 0xbf6496cc8a1, 0xf1f665b9919c, 0xf5f665ca4172, 0xaccc9574fe32, 0x81f665c510a8, 0xb6d5b9a64280}},
+		{tab: Fn6045_jt6588[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7}, sigs: []uint64{0xd385133fd7c1, 0x2c850e40c69a, 0x5385133cc86a, 0x18850e3a85f0, 0x2c850e34893e, 0xaa84f1e86a2f, 0xa8850e2f3d44, 0x3684f1cea784}},
+		{tab: Fn6045_jt7632[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7}, sigs: []uint64{0xa1b52eac7368, 0xbeac5ecc7ab0, 0x21b52ea96411, 0xcaac5ed2adc2, 0x46ac5ec1246c, 0xc28b7ab199a2, 0x71ac62aaa03f, 0xcc949ee2ddf0}},
+		{tab: Fn6045_jt8412[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7}, sigs: []uint64{0xc3c9a88d21c6, 0xf9c99e09ea22, 0xbbc9a886f580, 0xf5c99e100204, 0x71c99e154066, 0x53c9a881d91a, 0xedc99decef58, 0xeac9ad7ab063}},
 	})
 }
 

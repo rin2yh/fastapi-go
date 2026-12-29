@@ -19,13 +19,13 @@ func gcasmBitsOnesCount32(x uint32) int { return bits.OnesCount32(x) }
 
 // Jump-table dispatch tables, filled at init by signature scan.
 
-func Fn8851_jtpc() unsafe.Pointer
+func Fn8844_jtpc() unsafe.Pointer
 
-var Fn8851_jt102 [11]uint64
+var Fn8844_jt102 [11]uint64
 
 func init() {
-	gcasmJTInit(Fn8851_jtpc(), []gcasmJTSpec{
-		{tab: Fn8851_jt102[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x9, 0xa}, sigs: []uint64{0x110f0b86, 0x2b93af7, 0x2b93278, 0x2bc2a05, 0x2bf3cc2, 0x2aa99e3, 0x2adae53, 0x2b0c98f, 0x2b31217, 0x2cda5c3, 0x2cfe0b3}},
+	gcasmJTInit(Fn8844_jtpc(), []gcasmJTSpec{
+		{tab: Fn8844_jt102[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x9, 0xa}, sigs: []uint64{0x4a1ea80c, 0x4f690889, 0x4f690da2, 0x4f60d0e7, 0x4f630358, 0x4f7179f1, 0x4f74952d, 0x4f6c23c5, 0x4f6f3169, 0x4f4f39f9, 0x4f5262cd}},
 	})
 }
 
