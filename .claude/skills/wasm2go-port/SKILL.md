@@ -95,7 +95,8 @@ wasm2go -dump -i app.wasm
 GOGC=30 GOMEMLIMIT=4500MiB wasm2go -i app.wasm -out-dir internal/guest -pkg guest -import <モジュール>/internal/guest
 ```
 
-- コードが1MiBを超えるときは `-out-dir` が必要。
+- 上は関数の本体が1MiBを超えるときの形。**1MiB以下のときは `-out-dir` の代わりに `-o internal/guest/guest.go` を使う。** 小さなモジュールに `-out-dir` を渡すと、コードは標準出力に出るだけでファイルは作られず、終了コードは0になる。
+- `-o` でも、同じディレクトリに `.s` や補助の `.go` が数十個できる。専用のディレクトリを用意する。
 - 出力先は空にしてから始める。古いファイルは自動では消えない。
 - 裏で実行してログへ書き、終了コードを確かめる。最後の集計が表示されてからファイルが書き出されるまでに間がある。**プロセスの終了を待ってから**次へ進む。
 - 強制終了(137)はメモリ不足。上の制限を下げ、可能ならスワップを足す。
@@ -108,7 +109,9 @@ GOGC=30 GOMEMLIMIT=4500MiB wasm2go -i app.wasm -out-dir internal/guest -pkg gues
 
 ## 7. 生成物を確かめる
 
-- 複数パッケージの出力では、`Module`、`HostImports`、WASIの設定は `base` パッケージにあり、エクスポートは `guest.FgExec(m, p)` のような関数になる。単一ファイルの出力ではメソッドになる。
+- 複数パッケージの出力では、`Module`、`HostImports`、WASIの設定は `base` パッケージにあり、エクスポートは `guest.FgExec(m, p)` のような関数になる。`-o` の出力では `m.FgExec(p)` のようなメソッドになる。
+- `_initialize` がエクスポートに残っているときは、`New` の直後に `Initialize` を1回呼ぶ。wizerで焼き込んだwasmでは、エクスポートから消えるので不要。有無は `-dump` で分かる。
+- wasmtimeで得た出力を期待値として保存し、Go版の出力と1バイト単位で比べる。
 - ホストのファイルを見せる必要がなければ、`base.NewMemFS()` にzipを置いて渡す。
 - 次を実行する。
   - `go vet`、`go test`、`go test -race`
