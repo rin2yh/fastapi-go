@@ -58,7 +58,10 @@ func check(t *testing.T, url string, cases []wantCase) {
 	t.Helper()
 	for _, c := range cases {
 		t.Run(strings.TrimPrefix(c.path, "/"), func(t *testing.T) {
-			if status, body, _ := do(t, "GET", url+c.path, ""); status != c.status || strings.TrimSpace(body) != c.body {
+			status, body, _ := do(t, "GET", url+c.path, "")
+			// encoding/json/v2 picks one of two wordings in each process.
+			body = strings.ReplaceAll(strings.TrimSpace(body), "unable to unmarshal", "cannot unmarshal")
+			if status != c.status || body != c.body {
 				t.Errorf("got %d %s\nwant %d %s", status, body, c.status, c.body)
 			}
 		})
