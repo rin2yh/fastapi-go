@@ -44,6 +44,10 @@ func failing(app *App, errs map[string]error) {
 	app.Get("/{kind}", fail)
 }
 
+type reason struct {
+	ID int64 `json:"id"`
+}
+
 type wantCase struct {
 	path   string
 	status int
@@ -66,6 +70,8 @@ func TestExceptionHandler(t *testing.T) {
 	app.CORS(map[string]any{"allow_origins": []string{"*"}})
 	failing(app, map[string]error{
 		"stock":        &outOfStock{"a1"},
+		"not-utf8":     &outOfStock{"\xff"},
+		"typed":        &HTTPError{Status: 403, Detail: reason{9007199254740993}},
 		"wrapped":      fmt.Errorf("order: %w", &outOfStock{"a2"}),
 		"http":         &HTTPError{Status: 403, Detail: "no", Header: map[string]string{"X-Why": "z"}},
 		"wrapped-http": fmt.Errorf("order: %w", &HTTPError{Status: 403, Detail: "no"}),
@@ -80,6 +86,9 @@ func TestExceptionHandler(t *testing.T) {
 		return JSONResponse(503, "any: "+err.Error())
 	})
 	app.ExceptionHandler(func(ctx context.Context, err *outOfStock) (Response, error) {
+		if err.SKU == "\xff" {
+			return Response{Status: 409}, nil
+		}
 		return JSONResponse(409, map[string]any{"sku": err.SKU, "path": Request(ctx).URL.Path})
 	})
 	app.ExceptionHandler(func(_ context.Context, err plainError) (Response, error) {
@@ -94,7 +103,10 @@ func TestExceptionHandler(t *testing.T) {
 		return Response{}, errors.New("failed")
 	})
 	app.ExceptionHandler(func(_ context.Context, err *HTTPError) (Response, error) {
-		return JSONResponse(err.Status, map[string]any{"message": err.Detail, "why": err.Header["x-why"] + err.Header["X-Why"]})
+		if r, ok := err.Detail.(reason); ok {
+			return JSONResponse(err.Status, r)
+		}
+		return JSONResponse(err.Status, map[string]any{"message": err.Detail, "why": err.Header["X-Why"]})
 	})
 	app.ExceptionHandler(func(_ context.Context, err *ValidationError) (Response, error) {
 		return JSONResponse(400, err.Errors)
@@ -103,6 +115,9 @@ func TestExceptionHandler(t *testing.T) {
 
 	check(t, url, []wantCase{
 		{"/stock", 409, `{"path":"/stock","sku":"a1"}`},
+		{"/not-utf8", 409, ""},
+		{"/typed", 403, `{"id":9007199254740993}`},
+		{"/int/99999999999999999999", 400, `[{"type":"value_error","loc":["path","n"],"msg":"json: cannot unmarshal JSON number 99999999999999999999 into Go int: value out of range","input":99999999999999999999}]`},
 		{"/wrapped", 409, `{"path":"/wrapped","sku":"a2"}`},
 		{"/dep/stock", 409, `{"path":"/dep/stock","sku":"a1"}`},
 		{"/http", 403, `{"message":"no","why":"z"}`},
@@ -129,6 +144,7 @@ func TestExceptionHandlerLeavesOthers(t *testing.T) {
 	check(t, serve(t, app), []wantCase{
 		{"/http", 403, `{"detail":"no"}`},
 		{"/other", 500, "Internal Server Error"},
+		{"/int/99999999999999999999", 422, `{"detail":"json: cannot unmarshal JSON number 99999999999999999999 into Go int: value out of range"}`},
 		{"/no/such/path", 404, `{"detail":"Not Found"}`},
 		{"/int/x", 422, `{"detail":[{"type":"int_parsing","loc":["path","n"],"msg":"Input should be a valid integer, unable to parse string as an integer","input":"x"}]}`},
 	})
@@ -144,4 +160,41 @@ func TestExceptionHandlerTwice(t *testing.T) {
 		}
 	}()
 	app.ExceptionHandler(h)
+}
+
+// The handler for *ValidationError runs whatever the rejected input holds.
+func TestValidationErrorInput(t *testing.T) {
+	app := New()
+	app.Post("/body", func(context.Context, struct {
+		V tItem `body:""`
+	}) (None, error) {
+		return None{}, nil
+	})
+	app.Post("/int", func(context.Context, struct {
+		V int `body:""`
+	}) (None, error) {
+		return None{}, nil
+	})
+	app.Post("/form", func(context.Context, struct {
+		N int `form:"n"`
+	}) (None, error) {
+		return None{}, nil
+	})
+	app.ExceptionHandler(func(_ context.Context, err *ValidationError) (Response, error) {
+		return JSONResponse(400, []any{err.Errors[0].Loc, err.Errors[0].Input})
+	})
+	url := serve(t, app)
+	const form = "application/x-www-form-urlencoded"
+	for _, c := range []struct{ path, contentType, body, want string }{
+		{"/body", "application/json", `{"name":"a","price":NaN,"tags":[]}`, `[["body","price"],"nan"]`},
+		{"/body", "application/json", `{"name":["\ud800"],"price":1,"tags":[]}`, `[["body","name"],["?"]]`},
+		{"/body", "text/plain", "\xff", `[["body"],"` + "\ufffd" + `"]`},
+		{"/int", "application/json", "99999999999999999999", `[["body"],99999999999999999999]`},
+		{"/form", form, "n=x", `[["body","n"],"x"]`},
+		{"/form", form, "n=99999999999999999999", `[["body","n"],99999999999999999999]`},
+	} {
+		if status, body, _ := do(t, "POST", url+c.path, c.body, "Content-Type", c.contentType); status != 400 || body != c.want {
+			t.Errorf("%s %q: got %d %s\nwant 400 %s", c.path, c.body, status, body, c.want)
+		}
+	}
 }

@@ -197,7 +197,7 @@ func register[In, Out any](a *App, h Handler[In, Out], label string) *function {
 	f.spec = funcSpec{Name: f.name, Params: params}
 	f.call = func(ctx context.Context, args []byte) (any, error) {
 		var in In
-		if err := decodeInput(reflect.ValueOf(&in).Elem(), fields, args); err != nil {
+		if err := decodeInput(reflect.ValueOf(&in).Elem(), params, fields, args); err != nil {
 			return nil, err
 		}
 		return h(ctx, in)

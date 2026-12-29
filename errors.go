@@ -49,6 +49,7 @@ type errorHandlers struct {
 	spec       map[string]string // what errors.py registers: a kind of exception and a function id
 	seen       map[reflect.Type]bool
 	concrete   []errorMatch
+	http       errorMatch
 	interfaces []errorMatch
 }
 
@@ -74,6 +75,7 @@ func (a *App) ExceptionHandler[E error](h func(ctx context.Context, err E) (Resp
 	}
 	hs.seen[t] = true
 	name := "exception handler for " + t.String()
+	// fromPython registers h for an exception FastAPI raises itself.
 	fromPython := func(kind string) {
 		f := &function{id: fmt.Sprintf("f%d", len(a.funcs)+1), name: name, spec: funcSpec{Name: kind, Params: []paramSpec{}}}
 		f.call = func(ctx context.Context, args []byte) (any, error) {
@@ -86,13 +88,6 @@ func (a *App) ExceptionHandler[E error](h func(ctx context.Context, err E) (Resp
 		a.funcs[f.id] = f
 		hs.spec[kind] = f.id
 	}
-	switch t {
-	case reflect.TypeFor[*HTTPError]():
-		fromPython("http")
-		return // a returned *HTTPError reaches it as an HTTPException
-	case reflect.TypeFor[*ValidationError]():
-		fromPython("validation") // and a Go function may return one too
-	}
 	hs.spec["go"] = goErrorFn
 	match := func(err error) *function {
 		e, ok := errors.AsType[E](err)
@@ -101,15 +96,37 @@ func (a *App) ExceptionHandler[E error](h func(ctx context.Context, err E) (Resp
 		}
 		return &function{name: name, call: func(ctx context.Context, _ []byte) (any, error) { return h(ctx, e) }}
 	}
-	if t.Kind() == reflect.Interface {
+	switch {
+	case t == reflect.TypeFor[*HTTPError]():
+		fromPython("http")
+		hs.http = match
+	case t.Kind() == reflect.Interface:
 		hs.interfaces = append(hs.interfaces, match)
-	} else {
+	default:
+		if t == reflect.TypeFor[*ValidationError]() {
+			fromPython("validation")
+		}
 		hs.concrete = append(hs.concrete, match)
 	}
 }
 
-func firstMatch(ms []errorMatch, err error) *function {
-	for _, m := range ms {
+// match finds the handler of an error a Go function returned, or nil if FastAPI's default answers it.
+func (hs *errorHandlers) match(err error) *function {
+	if hs == nil {
+		return nil
+	}
+	for _, m := range hs.concrete {
+		if f := m(err); f != nil {
+			return f
+		}
+	}
+	if _, ok := errors.AsType[*HTTPError](err); ok {
+		if hs.http == nil {
+			return nil
+		}
+		return hs.http(err)
+	}
+	for _, m := range hs.interfaces {
 		if f := m(err); f != nil {
 			return f
 		}

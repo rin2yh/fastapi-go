@@ -3,6 +3,7 @@ package fastapi
 import (
 	jsonv1 "encoding/json"
 	"encoding/json/v2"
+	"errors"
 	"fmt"
 	"net/http"
 	"reflect"
@@ -266,7 +267,7 @@ func (a *App) inputs(t reflect.Type) ([]paramSpec, [][]int, error) {
 	return params, fields, nil
 }
 
-func decodeInput(in reflect.Value, fields [][]int, args []byte) error {
+func decodeInput(in reflect.Value, params []paramSpec, fields [][]int, args []byte) error {
 	var raw map[string]jsonv1.RawMessage
 	if err := json.Unmarshal(args, &raw); err != nil {
 		return err
@@ -279,7 +280,20 @@ func decodeInput(in reflect.Value, fields [][]int, args []byte) error {
 		field := in.FieldByIndex(index)
 		if err := json.Unmarshal(v, field.Addr().Interface()); err != nil {
 			// pydantic accepted a value the Go type cannot hold, such as an int past 64 bits.
-			return &HTTPError{Status: http.StatusUnprocessableEntity, Detail: err.Error()}
+			answer := &HTTPError{Status: http.StatusUnprocessableEntity, Detail: err.Error()}
+			p := params[i]
+			loc := []any{p.In, p.Name}
+			switch p.In {
+			case "depends", "security":
+				return answer // the request itself holds no such value
+			case "form":
+				loc[0] = "body"
+			case "body":
+				loc = loc[:1] // FastAPI decides whether the name is part of the body
+			}
+			// A handler for *ValidationError takes the first; without one, the second is the answer.
+			return errors.Join(
+				&ValidationError{[]ValidationDetail{{Type: "value_error", Loc: loc, Msg: err.Error(), Input: v}}}, answer)
 		}
 	}
 	return nil

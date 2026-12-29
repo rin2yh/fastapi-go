@@ -248,22 +248,12 @@ func result(id uint32, fn *function, x *exchange, args []byte) (out frame) {
 	}()
 	v, err := fn.call(x.ctx, args)
 	if err != nil {
-		handled := func(f *function) frame {
+		if f := fn.errs.match(err); f != nil {
 			x.onError = f
-			return fail(map[string]any{"error": map[string]string{"message": err.Error()}}) // errors.py calls f
-		}
-		if fn.errs != nil {
-			if f := firstMatch(fn.errs.concrete, err); f != nil {
-				return handled(f)
-			}
+			return fail(map[string]any{"error": map[string]bool{"handled": true}}) // errors.py calls f
 		}
 		if he, ok := errors.AsType[*HTTPError](err); ok {
 			return fail(map[string]any{"http": he})
-		}
-		if fn.errs != nil {
-			if f := firstMatch(fn.errs.interfaces, err); f != nil {
-				return handled(f)
-			}
 		}
 		slog.Error("fastapi: handler error", "func", fn.name, "err", err)
 		return fail(map[string]any{"error": err.Error()})
