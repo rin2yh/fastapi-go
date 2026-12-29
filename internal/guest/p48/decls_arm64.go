@@ -7,68 +7,68 @@ package p48
 import (
 	"unsafe"
 
-	base "github.com/rin2yh/fastapi-go/internal/guest/base"
+	base "github.com/rin2yh/go-fastapi-wasm2go/internal/guest/base"
 )
 
 var _ = unsafe.Pointer(nil)
 
 var _ = base.Module{}
 
-//go:linkname Fn1104 github.com/rin2yh/fastapi-go/internal/guest/p119.Fn1104
+//go:linkname Fn1104 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p119.Fn1104
 func Fn1104(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn12678 github.com/rin2yh/fastapi-go/internal/guest/p103.Fn12678
+//go:linkname Fn12678 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p103.Fn12678
 func Fn12678(m *base.Module, l0 int32, l1 int32) (r0 int32)
 
-//go:linkname Fn12685 github.com/rin2yh/fastapi-go/internal/guest/p112.Fn12685
+//go:linkname Fn12685 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p112.Fn12685
 func Fn12685(m *base.Module, l0 int32) (r0 int32)
 
-//go:linkname Fn1653 github.com/rin2yh/fastapi-go/internal/guest/p105.Fn1653
+//go:linkname Fn1653 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p105.Fn1653
 func Fn1653(m *base.Module, l0 int32, l1 int32) (r0 int32)
 
-//go:linkname Fn2144 github.com/rin2yh/fastapi-go/internal/guest/p90.Fn2144
+//go:linkname Fn2144 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p90.Fn2144
 func Fn2144(m *base.Module, l0 int32)
 
-//go:linkname Fn2163 github.com/rin2yh/fastapi-go/internal/guest/p114.Fn2163
+//go:linkname Fn2163 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p114.Fn2163
 func Fn2163(m *base.Module, l0 int32) (r0 int32)
 
-//go:linkname Fn2167 github.com/rin2yh/fastapi-go/internal/guest/p108.Fn2167
+//go:linkname Fn2167 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p108.Fn2167
 func Fn2167(m *base.Module, l0 int32, l1 int32) (r0 int32)
 
-//go:linkname Fn2171 github.com/rin2yh/fastapi-go/internal/guest/p85.Fn2171
+//go:linkname Fn2171 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p85.Fn2171
 func Fn2171(m *base.Module, l0 int32, l1 int32, l2 int32) (r0 int32)
 
-//go:linkname Fn2627 github.com/rin2yh/fastapi-go/internal/guest/p117.Fn2627
+//go:linkname Fn2627 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p117.Fn2627
 func Fn2627(m *base.Module, l0 int32, l1 int32) (r0 int32)
 
-//go:linkname Fn3050 github.com/rin2yh/fastapi-go/internal/guest/p43.Fn3050
+//go:linkname Fn3050 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p43.Fn3050
 func Fn3050(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
 
-//go:linkname Fn3052 github.com/rin2yh/fastapi-go/internal/guest/p119.Fn3052
+//go:linkname Fn3052 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p119.Fn3052
 func Fn3052(m *base.Module, l0 int32) (r0 int32)
 
-//go:linkname Fn3114 github.com/rin2yh/fastapi-go/internal/guest/p80.Fn3114
+//go:linkname Fn3114 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p80.Fn3114
 func Fn3114(m *base.Module, l0 int32, l1 int32) (r0 int32)
 
-//go:linkname Fn3416 github.com/rin2yh/fastapi-go/internal/guest/p60.Fn3416
+//go:linkname Fn3416 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p60.Fn3416
 func Fn3416(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
 
-//go:linkname Fn4103 github.com/rin2yh/fastapi-go/internal/guest/p113.Fn4103
+//go:linkname Fn4103 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p113.Fn4103
 func Fn4103(m *base.Module, l0 int32, l1 int32, l2 int32) (r0 int32)
 
-//go:linkname Fn4116 github.com/rin2yh/fastapi-go/internal/guest/p119.Fn4116
+//go:linkname Fn4116 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p119.Fn4116
 func Fn4116(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn4244 github.com/rin2yh/fastapi-go/internal/guest/p53.Fn4244
+//go:linkname Fn4244 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p53.Fn4244
 func Fn4244(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) (r0 int32)
 
-//go:linkname Fn6806 github.com/rin2yh/fastapi-go/internal/guest/p95.Fn6806
+//go:linkname Fn6806 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p95.Fn6806
 func Fn6806(m *base.Module, l0 int32) (r0 int32)
 
-//go:linkname Fn868 github.com/rin2yh/fastapi-go/internal/guest/p85.Fn868
+//go:linkname Fn868 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p85.Fn868
 func Fn868(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) (r0 int32)
 
-//go:linkname Fn873 github.com/rin2yh/fastapi-go/internal/guest/p79.Fn873
+//go:linkname Fn873 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p79.Fn873
 func Fn873(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) (r0 int32)
 
 func Fn7265(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {

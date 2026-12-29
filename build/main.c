@@ -1,4 +1,4 @@
-/* fastapi-go guest: CPython as a WASI reactor whose event loop waits in the Go host. */
+/* go-fastapi-wasm2go guest: CPython as a WASI reactor whose event loop waits in the Go host. */
 #include <Python.h>
 #include <stdint.h>
 #include <stdlib.h>

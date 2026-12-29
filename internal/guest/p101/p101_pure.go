@@ -3,8 +3,8 @@
 package p101
 
 import (
-	base "github.com/rin2yh/fastapi-go/internal/guest/base"
-	_ "github.com/rin2yh/fastapi-go/internal/guest/p100"
+	base "github.com/rin2yh/go-fastapi-wasm2go/internal/guest/base"
+	_ "github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p100"
 	"unsafe"
 )
 

@@ -100,4 +100,4 @@ ls -l fastapi.wasm
 (cd wasm2go && go build -o "$W/wasm2go-bin" ./cmd/wasm2go)
 cp root/lib/python.zip "$ROOT/internal/pylib/python.zip"
 cd "$ROOT"; rm -rf internal/guest
-GOGC=30 GOMEMLIMIT=4500MiB "$W/wasm2go-bin" -i "$W/fastapi.wasm" -out-dir internal/guest -pkg guest -import github.com/rin2yh/fastapi-go/internal/guest
+GOGC=30 GOMEMLIMIT=4500MiB "$W/wasm2go-bin" -i "$W/fastapi.wasm" -out-dir internal/guest -pkg guest -import github.com/rin2yh/go-fastapi-wasm2go/internal/guest

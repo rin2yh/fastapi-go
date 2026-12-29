@@ -1,4 +1,4 @@
-# fastapi-go
+# go-fastapi-wasm2go
 
 本物のFastAPIをGoから使うためのライブラリです。FastAPI・pydantic・CPythonを1つのwasmに固め、
 [goccy/wasm2go](https://github.com/goccy/wasm2go) でGoのパッケージに変換しています。cgoもPythonもwasmランタイムも使いません。
@@ -30,7 +30,7 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 
 ## 対応表
 
-| FastAPI | fastapi-go |
+| FastAPI | go-fastapi-wasm2go |
 |---|---|
 | `Path` `Query` `Header` `Cookie` `Body` `Form` | 入力構造体のタグ `path` `query` `header` `cookie` `body` `form` |
 | `Depends` | `app.Depends(name, fn)` と、タグ `depends:"name"` または `fastapi.Require("name")` |
