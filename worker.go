@@ -7,6 +7,7 @@ import (
 	"errors"
 	"fmt"
 	"log/slog"
+	"maps"
 	"net/http"
 	"os"
 	"runtime/debug"
@@ -75,6 +76,69 @@ func (q *queue) pop() (frame, bool) {
 type exchange struct {
 	ctx context.Context
 	out *queue
+
+	mu     sync.Mutex
+	inner  map[uint32]*inner // by the call id of the middleware
+	failed map[uint32]error  // by the call id of the function
+}
+
+// inner is what runs inside a middleware that called next.
+type inner struct {
+	ctx   context.Context
+	reply chan frame
+}
+
+func (x *exchange) inside(middleware uint32) *inner {
+	x.mu.Lock()
+	defer x.mu.Unlock()
+	return x.inner[middleware]
+}
+
+// next asks the guest to run what is inside the middleware, and waits for its response.
+// raised tells that the error is an exception the guest holds.
+func (x *exchange) next(ctx context.Context, w *worker, middleware uint32) (res *Response, raised bool, err error) {
+	in := &inner{ctx, make(chan frame, 1)}
+	x.mu.Lock()
+	if x.inner[middleware] != nil {
+		x.mu.Unlock()
+		return nil, false, errors.New("fastapi: the middleware called next twice")
+	}
+	if x.inner == nil {
+		x.inner = map[uint32]*inner{}
+	}
+	x.inner[middleware] = in
+	x.mu.Unlock()
+	w.in.push(frame{kind: 'N', id: middleware})
+	var f frame
+	select {
+	case f = <-in.reply:
+	case <-ctx.Done():
+		return nil, false, ctx.Err()
+	case <-x.ctx.Done():
+		return nil, false, x.ctx.Err()
+	}
+	var r struct {
+		Status  int         `json:"status"`
+		Headers [][2]string `json:"headers"`
+		Error   *string     `json:"error"`
+		Call    uint32      `json:"call"`
+	}
+	if err := json.Unmarshal(f.meta, &r); err != nil {
+		return nil, false, err
+	}
+	if r.Error != nil {
+		x.mu.Lock()
+		defer x.mu.Unlock()
+		if err := x.failed[r.Call]; err != nil {
+			return nil, true, err
+		}
+		return nil, true, errors.New(*r.Error)
+	}
+	res = &Response{Status: r.Status, Header: http.Header{}}
+	for _, h := range r.Headers {
+		res.Header.Add(h[0], h[1])
+	}
+	return res, false, nil
 }
 
 // worker is one interpreter. Only its own goroutine touches the module.
@@ -198,6 +262,19 @@ func (w *worker) Send(m *base.Module, p, n int32) {
 		}
 	case 'C':
 		go w.call(f)
+	case 'N':
+		var n struct {
+			Middleware uint32 `json:"middleware"`
+		}
+		if err := json.Unmarshal(f.meta, &n); err != nil {
+			panic(err)
+		}
+		w.mu.Lock()
+		x := w.open[f.id]
+		w.mu.Unlock()
+		if x != nil {
+			x.inside(n.Middleware).reply <- f
+		}
 	default:
 		w.mu.Lock()
 		x := w.open[f.id]
@@ -210,8 +287,9 @@ func (w *worker) Send(m *base.Module, p, n int32) {
 
 func (w *worker) call(f frame) {
 	var c struct {
-		Fn  string `json:"fn"`
-		RID uint32 `json:"rid"`
+		Fn         string `json:"fn"`
+		RID        uint32 `json:"rid"`
+		Middleware uint32 `json:"middleware"` // the innermost one around the call, or 0
 	}
 	if err := json.Unmarshal(f.meta, &c); err != nil {
 		panic(err)
@@ -220,65 +298,130 @@ func (w *worker) call(f frame) {
 	x := w.open[c.RID]
 	w.mu.Unlock()
 	if x == nil {
+		// A middleware answered without waiting for next, or the client left: end what still runs.
+		w.in.push(reply(f.id, map[string]any{"error": "the request ended"}))
 		return
 	}
-	w.in.push(result(f.id, w.funcs[c.Fn], x.ctx, f.body))
+	ctx := x.ctx
+	if in := x.inside(c.Middleware); in != nil {
+		ctx = in.ctx
+	}
+	fn := w.funcs[c.Fn]
+	out, err := result(f.id, fn, func() (frame, error) {
+		if fn.wrap != nil {
+			return wrapped(f.id, fn, ctx, x, w)
+		}
+		return called(f.id, fn, ctx, f.body)
+	})
+	if err != nil {
+		x.mu.Lock()
+		if x.failed == nil {
+			x.failed = map[uint32]error{}
+		}
+		x.failed[f.id] = err
+		x.mu.Unlock()
+	}
+	w.in.push(out)
 }
 
-func result(id uint32, fn *function, ctx context.Context, args []byte) (out frame) {
-	fail := func(meta any) frame {
-		b, err := json.Marshal(meta)
-		if err != nil {
-			b = []byte(`{"error":"unencodable error"}`)
-		}
-		return frame{kind: 'V', id: id, meta: b}
+func reply(id uint32, meta any) frame {
+	b, err := json.Marshal(meta)
+	if err != nil {
+		b = []byte(`{"error":"unencodable error"}`)
 	}
+	return frame{kind: 'V', id: id, meta: b}
+}
+
+// result runs a Go function. The error is the one next returns to the middleware around it.
+func result(id uint32, fn *function, run func() (frame, error)) (out frame, err error) {
 	defer func() {
 		if r := recover(); r != nil {
 			slog.Error("fastapi: panic", "func", fn.name, "panic", r, "stack", string(debug.Stack()))
-			out = fail(map[string]any{"error": "panic"})
+			out, err = reply(id, map[string]any{"error": "panic"}), fmt.Errorf("panic: %v", r)
 		}
 	}()
+	return run()
+}
+
+func wrapped(id uint32, fn *function, ctx context.Context, x *exchange, w *worker) (frame, error) {
+	type outcome struct {
+		res    *Response
+		raised bool
+		err    error
+	}
+	var inside atomic.Pointer[outcome] // next may run in another goroutine
+	res, err := fn.wrap(ctx, func(ctx context.Context) (*Response, error) {
+		res, raised, err := x.next(ctx, w, id)
+		inside.CompareAndSwap(nil, &outcome{res, raised, err}) // a second call only fails
+		return res, err
+	})
+	got := inside.Load()
+	if got == nil {
+		got = &outcome{}
+	}
+	switch {
+	case err != nil:
+		if got.raised && errors.Is(err, got.err) && err.Error() == got.err.Error() {
+			return reply(id, map[string]any{"reraise": true}), err // reported where it happened
+		}
+		slog.Error("fastapi: middleware error", "func", fn.name, "err", err)
+		return reply(id, map[string]any{"error": err.Error()}), err
+	case res != nil && res == got.res && res.Body == nil:
+		return reply(id, map[string]any{"keep": map[string]any{"status": res.Status, "headers": pairs(res.Header)}}), nil
+	}
+	return respond(id, res)
+}
+
+func called(id uint32, fn *function, ctx context.Context, args []byte) (frame, error) {
 	v, err := fn.call(ctx, args)
 	if err != nil {
 		if he, ok := errors.AsType[*HTTPError](err); ok {
-			return fail(map[string]any{"http": he})
+			return reply(id, map[string]any{"http": he}), nil
 		}
 		slog.Error("fastapi: handler error", "func", fn.name, "err", err)
-		return fail(map[string]any{"error": err.Error()})
-	}
-	if r, ok := v.(Response); ok {
-		v = &r
+		return reply(id, map[string]any{"error": err.Error()}), err
 	}
 	switch v := v.(type) {
 	case None:
-		return frame{kind: 'V', id: id, meta: []byte("{}")}
+		return reply(id, map[string]any{}), nil
+	case Response:
+		return respond(id, &v)
 	case *Response:
-		if v == nil {
-			return fail(map[string]any{"error": "nil Response"})
-		}
-		headers := [][2]string{}
-		for k, vs := range v.Header {
-			if http.CanonicalHeaderKey(k) != "Content-Length" {
-				for _, s := range vs {
-					headers = append(headers, [2]string{k, s})
-				}
-			}
-		}
-		status := v.Status
-		if status == 0 {
-			status = http.StatusOK
-		}
-		f := fail(map[string]any{"raw": map[string]any{"status": status, "headers": headers}})
-		f.body = v.Body
-		return f
+		return respond(id, v)
 	}
 	body, err := json.Marshal(v, json.Deterministic(true))
 	if err != nil {
 		slog.Error("fastapi: encoding the result", "func", fn.name, "err", err)
-		return fail(map[string]any{"error": err.Error()})
+		return reply(id, map[string]any{"error": err.Error()}), err
 	}
-	return frame{kind: 'V', id: id, meta: []byte("{}"), body: body}
+	return frame{kind: 'V', id: id, meta: []byte("{}"), body: body}, nil
+}
+
+// respond sends r in place of what FastAPI would make. The length is the guest's to set.
+func respond(id uint32, r *Response) (frame, error) {
+	if r == nil {
+		err := errors.New("nil Response")
+		return reply(id, map[string]any{"error": err.Error()}), err
+	}
+	h := maps.Clone(r.Header)
+	maps.DeleteFunc(h, func(k string, _ []string) bool { return http.CanonicalHeaderKey(k) == "Content-Length" })
+	status := r.Status
+	if status == 0 {
+		status = http.StatusOK
+	}
+	f := reply(id, map[string]any{"raw": map[string]any{"status": status, "headers": pairs(h)}})
+	f.body = r.Body
+	return f, nil
+}
+
+func pairs(h http.Header) [][2]string {
+	out := [][2]string{}
+	for k, vs := range h {
+		for _, v := range vs {
+			out = append(out, [2]string{k, v})
+		}
+	}
+	return out
 }
 
 // pool spreads requests over workers. State lives in Go, so any worker can serve any request.

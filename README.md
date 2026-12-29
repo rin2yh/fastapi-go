@@ -42,9 +42,41 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 | `HTTPException` | `*fastapi.HTTPError` を返す |
 | `Response` | `fastapi.Response` を返す |
 | `FastAPI(...)` とルートのその他の引数 | `fastapi.Arg(name, value)`、`fastapi.RouteArg(name, value)` |
+| `@app.middleware("http")` | `app.Middleware(fn)` |
 | `CORSMiddleware` `GZipMiddleware` | `app.CORS(args)`、`app.GZip(args)` |
+| `TrustedHostMiddleware` `HTTPSRedirectMiddleware` | `app.TrustedHost(args)`、`app.HTTPSRedirect()` |
 
 `time.Time` はタイムゾーンつきの日時だけを受け付けます。
+
+## ミドルウェア
+
+```go
+app.Middleware(func(ctx context.Context, next fastapi.Next) (*fastapi.Response, error) {
+	if fastapi.Request(ctx).Header.Get("X-Api-Key") == "" {
+		return &fastapi.Response{Status: 401, Body: []byte("missing key")}, nil
+	}
+	start := time.Now()
+	res, err := next(ctx)
+	if err != nil {
+		return nil, err
+	}
+	res.Header.Set("X-Process-Time", time.Since(start).String())
+	return res, nil
+})
+```
+
+- 実行順はFastAPIと同じで、`app.CORS` なども含めて、後に登録したものほど外側で動きます。
+- `next` に渡した `ctx` は、内側のハンドラー、依存性、ミドルウェアに届きます。`next` を呼べるのは1回です。
+- `next` が返す応答の `Body` は `nil` です。本文はFastAPIが持ち、そのまま送ります。`Body` に値を入れると差し替わります。
+- エラーを返すと500になります。`*fastapi.HTTPError` も同じです（FastAPIでも、例外ハンドラーはミドルウェアの内側で動きます）。拒否するときは `Response` を返してください。
+
+Starletteに付属するその他のミドルウェアは、次のように扱います。
+
+| ミドルウェア | 扱い |
+|---|---|
+| `RequestBodyLimitMiddleware` | FastAPIの引数を使います: `fastapi.Arg("max_body_size", n)` |
+| `SessionMiddleware` `AuthenticationMiddleware` | 値を読むのがPythonのコードなので、対象外です。`app.Middleware` か `Depends` で書けます |
+| `WSGIMiddleware` `OpenTelemetryMiddleware` | Pythonのアプリや設定が前提なので、対象外です。`App` は `http.Handler` なので、Goのもので包めます |
 
 ## しくみ
 
@@ -55,7 +87,7 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 
 ## 未対応
 
-- WebSocket、ストリーミング応答、ファイルのアップロード（`UploadFile`）、独自のミドルウェア
+- WebSocket、ストリーミング応答、ファイルのアップロード（`UploadFile`）
 - 文字列のハッシュの種は、wasmを作ったときの値に固定されます。同じ種を共有するため、公開環境ではハッシュ衝突攻撃への耐性が通常のPythonより下がります。
 
 ## wasmの作り直し
