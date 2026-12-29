@@ -250,7 +250,7 @@ type Next func(ctx context.Context) (*Response, error)
 // Middleware is a function of FastAPI's @app.middleware("http"). Request(ctx) is the request.
 //
 // Returning the response of next sends it with its original body, and with the Status and Header it
-// now has. A non-nil Body replaces the original. Any other Response is sent as it is.
+// now has. A non-nil Body replaces the original, and the original's Content-Encoding goes with it. Any other Response is sent as it is.
 // An error is a 500, also an *HTTPError: as in FastAPI, exception handlers run inside middleware.
 type Middleware func(ctx context.Context, next Next) (*Response, error)
 

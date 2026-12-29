@@ -136,7 +136,7 @@ func (x *exchange) next(ctx context.Context, w *worker, middleware uint32) (res 
 	}
 	res = &Response{Status: r.Status, Header: http.Header{}}
 	for _, h := range r.Headers {
-		res.Header.Add(h[0], h[1])
+		res.Header.Add(h[0], fromLatin1(h[1]))
 	}
 	return res, false, nil
 }
@@ -345,14 +345,19 @@ func result(id uint32, fn *function, run func() (frame, error)) (out frame, err 
 
 func wrapped(id uint32, fn *function, ctx context.Context, x *exchange, w *worker) (frame, error) {
 	type outcome struct {
-		res    *Response
-		raised bool
-		err    error
+		res      *Response
+		encoding string // Content-Encoding of the original body
+		raised   bool
+		err      error
 	}
 	var inside atomic.Pointer[outcome] // next may run in another goroutine
 	res, err := fn.wrap(ctx, func(ctx context.Context) (*Response, error) {
 		res, raised, err := x.next(ctx, w, id)
-		inside.CompareAndSwap(nil, &outcome{res, raised, err}) // a second call only fails
+		o := &outcome{res: res, raised: raised, err: err}
+		if res != nil {
+			o.encoding = res.Header.Get("Content-Encoding")
+		}
+		inside.CompareAndSwap(nil, o) // a second call only fails
 		return res, err
 	})
 	got := inside.Load()
@@ -368,15 +373,26 @@ func wrapped(id uint32, fn *function, ctx context.Context, x *exchange, w *worke
 		return reply(id, map[string]any{"error": err.Error()}), err
 	case res != nil && res == got.res && res.Body == nil:
 		return reply(id, map[string]any{"keep": map[string]any{"status": res.Status, "headers": pairs(res.Header)}}), nil
+	case res != nil && res == got.res && got.encoding != "" && res.Header.Get("Content-Encoding") == got.encoding:
+		// It described the body that is replaced, such as one GZip compressed.
+		plain := *res
+		plain.Header = maps.Clone(res.Header)
+		plain.Header.Del("Content-Encoding")
+		return respond(id, fn, &plain)
 	}
-	return respond(id, res)
+	return respond(id, fn, res)
 }
 
 func called(id uint32, fn *function, ctx context.Context, args []byte) (frame, error) {
 	v, err := fn.call(ctx, args)
 	if err != nil {
 		if he, ok := errors.AsType[*HTTPError](err); ok {
-			return reply(id, map[string]any{"http": he}), nil
+			sent := *he
+			sent.Header = maps.Clone(he.Header)
+			for k, v := range sent.Header {
+				sent.Header[k] = latin1(v)
+			}
+			return reply(id, map[string]any{"http": sent}), nil
 		}
 		slog.Error("fastapi: handler error", "func", fn.name, "err", err)
 		return reply(id, map[string]any{"error": err.Error()}), err
@@ -385,9 +401,9 @@ func called(id uint32, fn *function, ctx context.Context, args []byte) (frame, e
 	case None:
 		return reply(id, map[string]any{}), nil
 	case Response:
-		return respond(id, &v)
+		return respond(id, fn, &v)
 	case *Response:
-		return respond(id, v)
+		return respond(id, fn, v)
 	}
 	body, err := json.Marshal(v, json.Deterministic(true))
 	if err != nil {
@@ -398,9 +414,10 @@ func called(id uint32, fn *function, ctx context.Context, args []byte) (frame, e
 }
 
 // respond sends r in place of what FastAPI would make. The length is the guest's to set.
-func respond(id uint32, r *Response) (frame, error) {
+func respond(id uint32, fn *function, r *Response) (frame, error) {
 	if r == nil {
 		err := errors.New("nil Response")
+		slog.Error("fastapi: no response", "func", fn.name, "err", err)
 		return reply(id, map[string]any{"error": err.Error()}), err
 	}
 	h := maps.Clone(r.Header)
@@ -418,7 +435,7 @@ func pairs(h http.Header) [][2]string {
 	out := [][2]string{}
 	for k, vs := range h {
 		for _, v := range vs {
-			out = append(out, [2]string{k, v})
+			out = append(out, [2]string{k, latin1(v)})
 		}
 	}
 	return out

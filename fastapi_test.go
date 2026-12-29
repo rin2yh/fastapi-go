@@ -6,6 +6,7 @@ import (
 	"errors"
 	"fmt"
 	"io"
+	"log/slog"
 	"net/http"
 	"net/http/httptest"
 	"strings"
@@ -359,6 +360,54 @@ func TestMiddleware(t *testing.T) {
 			t.Error(h)
 		}
 	})
+}
+
+func TestMiddlewareHeaders(t *testing.T) {
+	const text = "\u3042\u00e9"
+	app := New()
+	app.GZip(nil)
+	app.Get("/", func(context.Context, None) (Response, error) {
+		return Response{Header: http.Header{"X-Inner": {text}}, Body: bytes.Repeat([]byte("a"), 5000)}, nil
+	})
+	app.Get("/http", func(context.Context, None) (None, error) {
+		return None{}, &HTTPError{Status: 409, Header: map[string]string{"X-Inner": text}}
+	})
+	var inner atomic.Value
+	app.Middleware(func(ctx context.Context, next Next) (*Response, error) {
+		res, err := next(ctx)
+		if err != nil {
+			return nil, err
+		}
+		inner.Store(res.Header.Get("X-Inner"))
+		res.Header.Set("X-Echo", Request(ctx).Header.Get("X-Echo"))
+		if Request(ctx).URL.Query().Has("replace") {
+			res.Body = []byte("short")
+		}
+		return res, nil
+	})
+	url := serve(t, app)
+	for _, path := range []string{"/", "/http", "/?replace"} {
+		for _, echo := range []string{text, "\xe9"} {
+			_, body, h := do(t, "GET", url+path, "", "X-Echo", echo)
+			if h.Get("X-Echo") != echo || h.Get("X-Inner") != text || inner.Load() != text {
+				t.Errorf("%s %q: %q %q", path, echo, h, inner.Load())
+			}
+			if path == "/?replace" && body != "short" {
+				t.Errorf("%q", body)
+			}
+		}
+	}
+}
+
+func TestMiddlewareNilResponseIsLogged(t *testing.T) {
+	var buf bytes.Buffer
+	old := slog.Default()
+	slog.SetDefault(slog.New(slog.NewTextHandler(&buf, nil)))
+	defer slog.SetDefault(old)
+	out, err := respond(1, &function{name: "forgetful"}, nil)
+	if err == nil || out.kind != 'V' || !strings.Contains(buf.String(), "forgetful") {
+		t.Error(err, buf.String())
+	}
 }
 
 // The last middleware added is the outermost, as in FastAPI.

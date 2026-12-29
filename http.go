@@ -105,7 +105,7 @@ func (a *App) ServeHTTP(rw http.ResponseWriter, r *http.Request) {
 				return
 			}
 			for _, h := range s.Headers {
-				rw.Header().Add(h[0], h[1])
+				rw.Header().Add(h[0], fromLatin1(h[1]))
 			}
 			rw.WriteHeader(s.Status)
 			started = true
@@ -183,6 +183,15 @@ func latin1(s string) string {
 		}
 	}
 	return s
+}
+
+// fromLatin1 undoes latin1, for headers that come from the guest.
+func fromLatin1(s string) string {
+	b := make([]byte, 0, len(s))
+	for _, r := range s {
+		b = append(b, byte(r))
+	}
+	return string(b)
 }
 
 func address(s string) any {

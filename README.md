@@ -67,7 +67,7 @@ app.Middleware(func(ctx context.Context, next fastapi.Next) (*fastapi.Response, 
 
 - 実行順はFastAPIと同じで、`app.CORS` なども含めて、後に登録したものほど外側で動きます。
 - `next` に渡した `ctx` は、内側のハンドラー、依存性、ミドルウェアに届きます。`next` を呼べるのは1回です。
-- `next` が返す応答の `Body` は `nil` です。本文はFastAPIが持ち、そのまま送ります。`Body` に値を入れると差し替わります。
+- `next` が返す応答の `Body` は `nil` です。本文はFastAPIが持ち、そのまま送ります。`Body` に値を入れると差し替わり、元の本文の `Content-Encoding` は外れます。
 - エラーを返すと500になります。`*fastapi.HTTPError` も同じです（FastAPIでも、例外ハンドラーはミドルウェアの内側で動きます）。拒否するときは `Response` を返してください。
 
 Starletteに付属するその他のミドルウェアは、次のように扱います。
