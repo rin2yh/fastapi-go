@@ -29,9 +29,9 @@ jobs:
             internal/guest/guest.go
             internal/guest/data.bin
       - name: gofmt
-        run: test -z "$(gofmt -l ./*.go examples internal/pylib | tee /dev/stderr)"
+        run: test -z "$(gofmt -l ./*.go conformance/*.go examples internal/pylib | tee /dev/stderr)"
       - name: go vet
-        run: go vet . ./examples/... ./internal/pylib
+        run: go vet . ./conformance ./examples/... ./internal/pylib
       - name: test
         run: go test -count=1 .
       - name: test (race)

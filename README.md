@@ -65,6 +65,11 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 
 材料の版を変えたときは、`THIRD_PARTY_LICENSES.txt` も更新してください。
 
+## FastAPI公式テスト
+
+FastAPI自身のテストを、変換後のインタプリタの上で動かせます。手順は [conformance/README.md](conformance/README.md)、
+結果と通らない理由は [conformance/RESULTS.md](conformance/RESULTS.md) にあります。
+
 ## ライセンス
 
 このリポジトリのコードは[MIT License](LICENSE)です。
