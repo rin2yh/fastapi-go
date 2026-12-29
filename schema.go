@@ -59,6 +59,7 @@ type appSpec struct {
 	Functions  map[string]funcSpec   `json:"functions"`
 	Routes     []routeSpec           `json:"routes"`
 	Middleware []middlewareSpec      `json:"middleware"`
+	Errors     map[string]string     `json:"errors"`
 }
 
 type schema struct {

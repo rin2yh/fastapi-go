@@ -43,6 +43,7 @@ type function struct {
 	name string
 	call func(ctx context.Context, args []byte) (any, error)
 	spec funcSpec
+	errs *errorHandlers // answer the errors of call; nil for an exception handler itself
 }
 
 // App is a FastAPI application and an http.Handler.
@@ -56,6 +57,7 @@ type App struct {
 	routes  []routeSpec
 	middle  []middlewareSpec
 	types   schema
+	errors  *errorHandlers
 	start   sync.Once
 	err     error
 	pool    *pool
@@ -75,6 +77,7 @@ func New(opts ...Option) *App {
 	a := &App{
 		args: map[string]any{}, schemes: map[string]schemeSpec{}, deps: map[string]*function{},
 		funcs: map[string]*function{}, types: newSchema(),
+		errors: &errorHandlers{spec: map[string]string{}, seen: map[reflect.Type]bool{}},
 	}
 	a.Router = &Router{app: a}
 	for _, o := range opts {
@@ -190,7 +193,7 @@ func register[In, Out any](a *App, h Handler[In, Out], label string) *function {
 	if err != nil {
 		panic(fmt.Sprintf("fastapi: %s: %v", label, err))
 	}
-	f := &function{id: fmt.Sprintf("f%d", len(a.funcs)+1), name: funcName(h, label)}
+	f := &function{id: fmt.Sprintf("f%d", len(a.funcs)+1), name: funcName(h, label), errs: a.errors}
 	f.spec = funcSpec{Name: f.name, Params: params}
 	f.call = func(ctx context.Context, args []byte) (any, error) {
 		var in In
@@ -289,7 +292,7 @@ func (a *App) Start() error {
 		for id, f := range a.funcs {
 			funcs[id] = f.spec
 		}
-		spec, err := json.Marshal(appSpec{a.args, a.types.models, a.schemes, funcs, a.routes, a.middle})
+		spec, err := json.Marshal(appSpec{a.args, a.types.models, a.schemes, funcs, a.routes, a.middle, a.errors.spec})
 		if err != nil {
 			a.err = err
 			return

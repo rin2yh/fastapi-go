@@ -75,6 +75,9 @@ func (q *queue) pop() (frame, bool) {
 type exchange struct {
 	ctx context.Context
 	out *queue
+	// onError answers the error a Go function returned. FastAPI calls a request's functions one
+	// at a time, and the queues order the write before the read.
+	onError *function
 }
 
 // worker is one interpreter. Only its own goroutine touches the module.
@@ -137,7 +140,7 @@ func (w *worker) run(fsys base.FS) {
 		}
 	}()
 	mod = guest.NewWithWASI(wasi, w)
-	if exec(mod, "fastapigo_guest.build()") == 0 {
+	if exec(mod, errorsPy) == 0 && exec(mod, "fastapigo_guest.build()") == 0 {
 		exec(mod, "fastapigo_guest.serve()")
 	}
 }
@@ -222,10 +225,14 @@ func (w *worker) call(f frame) {
 	if x == nil {
 		return
 	}
-	w.in.push(result(f.id, w.funcs[c.Fn], x.ctx, f.body))
+	fn := w.funcs[c.Fn]
+	if c.Fn == goErrorFn {
+		fn = x.onError
+	}
+	w.in.push(result(f.id, fn, x, f.body))
 }
 
-func result(id uint32, fn *function, ctx context.Context, args []byte) (out frame) {
+func result(id uint32, fn *function, x *exchange, args []byte) (out frame) {
 	fail := func(meta any) frame {
 		b, err := json.Marshal(meta)
 		if err != nil {
@@ -239,10 +246,24 @@ func result(id uint32, fn *function, ctx context.Context, args []byte) (out fram
 			out = fail(map[string]any{"error": "panic"})
 		}
 	}()
-	v, err := fn.call(ctx, args)
+	v, err := fn.call(x.ctx, args)
 	if err != nil {
+		handled := func(f *function) frame {
+			x.onError = f
+			return fail(map[string]any{"error": map[string]string{"message": err.Error()}}) // errors.py calls f
+		}
+		if fn.errs != nil {
+			if f := firstMatch(fn.errs.concrete, err); f != nil {
+				return handled(f)
+			}
+		}
 		if he, ok := errors.AsType[*HTTPError](err); ok {
 			return fail(map[string]any{"http": he})
+		}
+		if fn.errs != nil {
+			if f := firstMatch(fn.errs.interfaces, err); f != nil {
+				return handled(f)
+			}
 		}
 		slog.Error("fastapi: handler error", "func", fn.name, "err", err)
 		return fail(map[string]any{"error": err.Error()})

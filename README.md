@@ -40,11 +40,31 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 | 省略できる項目 | ポインタ、`default`、`omitempty` / `omitzero` |
 | `APIRouter` | `app.Group(prefix, opts...)` |
 | `HTTPException` | `*fastapi.HTTPError` を返す |
-| `Response` | `fastapi.Response` を返す |
+| `@app.exception_handler(...)` | `app.ExceptionHandler(fn)`。`fn` の引数のエラー型で対象が決まる |
+| `Response` `JSONResponse` | `fastapi.Response`、`fastapi.JSONResponse(status, v)` を返す |
 | `FastAPI(...)` とルートのその他の引数 | `fastapi.Arg(name, value)`、`fastapi.RouteArg(name, value)` |
 | `CORSMiddleware` `GZipMiddleware` | `app.CORS(args)`、`app.GZip(args)` |
 
 `time.Time` はタイムゾーンつきの日時だけを受け付けます。
+
+## 例外ハンドラー
+
+エラーの型ごとに、応答を決める関数を登録できます。
+
+```go
+app.ExceptionHandler(func(ctx context.Context, err *OutOfStock) (fastapi.Response, error) {
+	return fastapi.JSONResponse(409, map[string]any{"sku": err.SKU})
+})
+```
+
+| 引数の型 | 対象 |
+|---|---|
+| `*fastapi.ValidationError` | 422の検証エラー（`RequestValidationError`） |
+| `*fastapi.HTTPError` | すべての `HTTPException`。存在しないパスの404なども含む |
+| その他のエラー型 | ハンドラーと依存性が返したエラー。`errors.As` と同じ規則で、包まれたエラーにも一致する |
+
+具体的な型、`*HTTPError`、インターフェース型（`error` など）の順に調べます。関数が `*HTTPError` を返すと
+FastAPIの標準の応答になり、それ以外のエラーを返すと500になります。
 
 ## しくみ
 
@@ -59,6 +79,8 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 - 文字列のハッシュの種は、wasmを作ったときの値に固定されます。同じ種を共有するため、公開環境ではハッシュ衝突攻撃への耐性が通常のPythonより下がります。
 
 ## wasmの作り直し
+
+例外ハンドラーの登録（`errors.py`）は起動時に読み込むので、変更しても作り直しは不要です。
 
 `build/build.sh` が、固定した版の材料から `fastapi.wasm` を作り、`internal/guest` へ変換します。wasm2goには、
 未対応の形のジャンプテーブルを含む関数をGoの本体のまま残す3行の修正（`build/wasm2go-jumptable.patch`）を当てています。
