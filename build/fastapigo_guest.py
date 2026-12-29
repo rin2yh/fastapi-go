@@ -2,10 +2,9 @@
 whose select() waits in the Go host. Handlers and dependencies are Go functions.
 
 Frames: kind (1 byte), request id (u32 LE), JSON length (u32 LE), JSON, raw body.
-Host -> guest: A application, R request, B body chunk, X client disconnected, V function result,
-N a middleware calls next.
+Host -> guest: A application, R request, B body chunk, X client disconnected, V function result.
 Guest -> host: U startup done, S response start, D response data, E response end, F failure,
-C call of a Go function, N what next gave a middleware.
+C call of a Go function.
 """
 
 import asyncio
@@ -26,8 +25,6 @@ import fastapi
 import fastapi.security
 import fastapi.middleware.cors
 import fastapi.middleware.gzip
-import fastapi.middleware.httpsredirect
-import fastapi.middleware.trustedhost
 import pydantic
 import pydantic_core
 import starlette.middleware.errors
@@ -128,9 +125,6 @@ class Server:
             future = _calls.pop(rid, None)
             if future is not None and not future.done():
                 future.set_result((meta, body))
-        elif kind == b"N":
-            if (call_next := _nexts.get(rid)) is not None:
-                call_next()
         elif (req := self.requests.get(rid)) is not None:
             if kind == b"B":
                 req.queue.put_nowait({"type": "http.request", "body": body, "more_body": meta["more"]})
@@ -157,7 +151,8 @@ class Server:
             nonlocal started, done
             if message["type"] == "http.response.start":
                 started = True
-                _emit(b"S", rid, {"status": message["status"], "headers": _to_text(message.get("headers", ()))})
+                headers = [[k.decode("latin-1"), v.decode("latin-1")] for k, v in message.get("headers", ())]
+                _emit(b"S", rid, {"status": message["status"], "headers": headers})
             elif message["type"] == "http.response.body":
                 if body := message.get("body", b""):
                     _emit(b"D", rid, None, body)
@@ -243,99 +238,31 @@ class Server:
 
 
 _rid = contextvars.ContextVar("rid")
-_middleware = contextvars.ContextVar("middleware", default=0)  # the call id of the innermost one
 _ids = itertools.count(1)
 _calls = {}
-_nexts = {}
-
-
-def _to_text(headers):
-    return [[k.decode("latin-1"), v.decode("latin-1")] for k, v in headers]
-
-
-def _to_bytes(headers):
-    return [(k.lower().encode("latin-1"), v.encode("latin-1")) for k, v in headers]
 
 
 class GoError(Exception):
     """An error a Go function returned."""
 
-    def __init__(self, message, call):
-        super().__init__(message)
-        self.call = call
-
 
 async def _call_go(fn, kwargs):
     call = next(_ids) & 0xFFFFFFFF
-    meta, body = await _exchange(call, fn, pydantic_core.to_json(kwargs, by_alias=True))
-    if (http := meta.get("http")) is not None:
-        raise fastapi.HTTPException(http["status"], http.get("detail"), http.get("headers"))
-    if (raw := _result(call, meta, body)) is not None:
-        return raw
-    return pydantic_core.from_json(body) if body else None
-
-
-async def _exchange(call, fn, args=b""):
     _calls[call] = future = asyncio.get_running_loop().create_future()
-    _emit(b"C", call, {"fn": fn, "rid": _rid.get(), "middleware": _middleware.get()}, args)
+    _emit(b"C", call, {"fn": fn, "rid": _rid.get()}, pydantic_core.to_json(kwargs, by_alias=True))
     try:
-        return await future
+        meta, body = await future
     finally:
         _calls.pop(call, None)
-
-
-def _result(call, meta, body):
+    if (http := meta.get("http")) is not None:
+        raise fastapi.HTTPException(http["status"], http.get("detail"), http.get("headers"))
     if (error := meta.get("error")) is not None:
-        raise GoError(error, call)
+        raise GoError(error)
     if (raw := meta.get("raw")) is not None:
         response = fastapi.Response(body, raw["status"])
-        response.raw_headers.extend(_to_bytes(raw["headers"]))
+        response.raw_headers.extend((k.lower().encode("latin-1"), v.encode("latin-1")) for k, v in raw["headers"])
         return response
-    return None
-
-
-def _dispatch(fn):
-    """The function of @app.middleware("http") that runs one Go middleware."""
-
-    async def dispatch(request, call_next):
-        call = next(_ids) & 0xFFFFFFFF
-        context = contextvars.copy_context()
-        response = error = task = None
-
-        async def run_next():
-            nonlocal response, error
-            _middleware.set(call)
-            try:
-                response = await call_next(request)
-            except Exception as exc:
-                error = exc
-                go = isinstance(exc, GoError)
-                message = str(exc) if go else f"{type(exc).__name__}: {exc}"
-                _emit(b"N", _rid.get(), {"middleware": call, "error": message, "call": exc.call if go else 0})
-            else:
-                meta = {"status": response.status_code, "headers": _to_text(response.raw_headers)}
-                _emit(b"N", _rid.get(), {"middleware": call, **meta})
-
-        def start_next():
-            nonlocal task
-            task = asyncio.get_running_loop().create_task(run_next(), context=context)
-
-        _nexts[call] = start_next
-        try:
-            meta, body = await _exchange(call, fn)
-        finally:
-            del _nexts[call]
-            if task is not None:
-                task.cancel()  # the middleware may answer without waiting for next
-        if meta.get("reraise"):
-            raise error
-        if (kept := meta.get("keep")) is not None:
-            response.status_code = kept["status"]
-            response.raw_headers = _to_bytes(kept["headers"])
-            return response
-        return _result(call, meta, body)
-
-    return dispatch
+    return pydantic_core.from_json(body) if body else None
 
 
 _SCALARS = {
@@ -429,14 +356,9 @@ class _Builder:
             deps = [fastapi.Depends(self.function(d)) for d in r["dependencies"]]
             app.add_api_route(r["path"], self.function(r["fn"]), methods=[r["method"]], dependencies=deps, **opts)
         for m in self.spec["middleware"]:
-            if m["name"] == "http":
-                app.middleware("http")(_dispatch(m["fn"]))
-                continue
             cls = {
                 "cors": fastapi.middleware.cors.CORSMiddleware,
                 "gzip": fastapi.middleware.gzip.GZipMiddleware,
-                "trustedhost": fastapi.middleware.trustedhost.TrustedHostMiddleware,
-                "httpsredirect": fastapi.middleware.httpsredirect.HTTPSRedirectMiddleware,
             }[m["name"]]
             app.add_middleware(cls, **m["args"])
         return app

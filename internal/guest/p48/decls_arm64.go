@@ -121,7 +121,7 @@ O:
 	}
 w:
 	af = 0
-	bU = Fn4244(m, l1, l2, af, l3, 20483476, 1, 8, af, af, b+112)
+	bU = Fn4244(m, l1, l2, af, l3, 20482388, 1, 8, af, af, b+112)
 	a = m.M
 	if bU == af {
 		c = af
@@ -130,7 +130,7 @@ w:
 	p = bU
 P:
 	r = *(*int32)(unsafe.Add(a, uint32(p)))
-	bV = 20199724
+	bV = 20198636
 	av = 1
 	a3 = -1
 	bW = bT + l2
@@ -139,7 +139,7 @@ P:
 		goto Q
 	}
 	a9 = a3
-	ba = 16874216
+	ba = 16873088
 x:
 	cf = 0
 	S = bV
@@ -172,7 +172,7 @@ f:
 		B = aM
 		goto e
 	}
-	if bt == 20159324 {
+	if bt == 20158236 {
 		B = aM
 		goto e
 	}
@@ -181,7 +181,7 @@ f:
 		B = aM
 		goto e
 	}
-	fw = Fn2627(m, bt, 20159324)
+	fw = Fn2627(m, bt, 20158236)
 	a = m.M
 	B = base.B2i32(fw != 0)
 e:
@@ -310,7 +310,7 @@ ag:
 		goto A
 	}
 	cu = 0
-	if O == 20199724 {
+	if O == 20198636 {
 		bk = cu
 		goto B
 	}
@@ -340,7 +340,7 @@ ak:
 		goto B
 	}
 	e8 = *(*int32)(unsafe.Add(a, _consts[75]))
-	Fn4116(m, e8, 16868168)
+	Fn4116(m, e8, 16867040)
 	a = m.M
 ai:
 	c = 0
@@ -351,7 +351,7 @@ Q:
 		goto al
 	}
 	a7 = bX
-	u = 16874216
+	u = 16873088
 am:
 	cb = *(*int32)(unsafe.Add(a, uint32(p+8)))
 	if cb != 0 {
@@ -370,16 +370,16 @@ al:
 	t = eu - 16
 	m.G0 = t
 	ev = *(*int32)(unsafe.Add(a, _consts[73]))
-	if ag != 20199724 {
+	if ag != 20198636 {
 		goto ap
 	}
-	bY = 16921161
+	bY = 16920033
 aq:
 	*(*int32)(unsafe.Add(a, uint32(t)+12)) = bY
-	*(*int32)(unsafe.Add(a, uint32(t)+8)) = 16860959
-	*(*int32)(unsafe.Add(a, uint32(t)+4)) = 17049740
-	*(*int32)(unsafe.Add(a, uint32(t))) = 16891101
-	ey = Fn4103(m, ev, 16849109, t)
+	*(*int32)(unsafe.Add(a, uint32(t)+8)) = 16859831
+	*(*int32)(unsafe.Add(a, uint32(t)+4)) = 17048612
+	*(*int32)(unsafe.Add(a, uint32(t))) = 16889973
+	ey = Fn4103(m, ev, 16847981, t)
 	a = m.M
 	m.G0 = t + 16
 	c = 0
@@ -405,7 +405,7 @@ at:
 		goto au
 	}
 	eF = *(*int32)(unsafe.Add(a, _consts[75]))
-	Fn4116(m, eF, 16868168)
+	Fn4116(m, eF, 16867040)
 	a = m.M
 ar:
 	c = 0
@@ -540,7 +540,7 @@ ay:
 	goto x
 af:
 	cg = 0
-	if L == 20199724 {
+	if L == 20198636 {
 		bf = cg
 		goto C
 	}
@@ -570,7 +570,7 @@ aD:
 		goto C
 	}
 	eU = *(*int32)(unsafe.Add(a, _consts[75]))
-	Fn4116(m, eU, 16868168)
+	Fn4116(m, eU, 16867040)
 	a = m.M
 aB:
 	c = 0
@@ -582,7 +582,7 @@ C:
 		aj = bf
 		goto ag
 	}
-	S = 20199724
+	S = 20198636
 	T = av
 	y = bf
 	o = K
@@ -595,16 +595,16 @@ aA:
 	v = eV - 16
 	m.G0 = v
 	eW = *(*int32)(unsafe.Add(a, _consts[73]))
-	if L != 20199724 {
+	if L != 20198636 {
 		goto aE
 	}
-	cs = 16921161
+	cs = 16920033
 aF:
 	*(*int32)(unsafe.Add(a, uint32(v)+12)) = cs
-	*(*int32)(unsafe.Add(a, uint32(v)+8)) = 16920405
-	*(*int32)(unsafe.Add(a, uint32(v)+4)) = 17049177
-	*(*int32)(unsafe.Add(a, uint32(v))) = 16891101
-	eZ = Fn4103(m, eW, 16849109, v)
+	*(*int32)(unsafe.Add(a, uint32(v)+8)) = 16919277
+	*(*int32)(unsafe.Add(a, uint32(v)+4)) = 17048049
+	*(*int32)(unsafe.Add(a, uint32(v))) = 16889973
+	eZ = Fn4103(m, eW, 16847981, v)
 	a = m.M
 	m.G0 = v + 16
 	c = 0
@@ -713,7 +713,7 @@ B:
 		aH = bk
 		goto A
 	}
-	S = 20199724
+	S = 20198636
 	T = av
 	y = aj
 	o = K
@@ -726,16 +726,16 @@ ah:
 	w = e9 - 16
 	m.G0 = w
 	fa = *(*int32)(unsafe.Add(a, _consts[73]))
-	if O != 20199724 {
+	if O != 20198636 {
 		goto aM
 	}
-	cG = 16921161
+	cG = 16920033
 aN:
 	*(*int32)(unsafe.Add(a, uint32(w)+12)) = cG
-	*(*int32)(unsafe.Add(a, uint32(w)+8)) = 16920405
-	*(*int32)(unsafe.Add(a, uint32(w)+4)) = 17043851
-	*(*int32)(unsafe.Add(a, uint32(w))) = 16891101
-	fd = Fn4103(m, fa, 16849109, w)
+	*(*int32)(unsafe.Add(a, uint32(w)+8)) = 16919277
+	*(*int32)(unsafe.Add(a, uint32(w)+4)) = 17042723
+	*(*int32)(unsafe.Add(a, uint32(w))) = 16889973
+	fd = Fn4103(m, fa, 16847981, w)
 	a = m.M
 	m.G0 = w + 16
 	c = 0
@@ -815,7 +815,7 @@ aM:
 	cG = fc
 	goto aN
 aI:
-	if Q != 20199724 {
+	if Q != 20198636 {
 		goto aQ
 	}
 	bp = 0
@@ -826,7 +826,7 @@ aR:
 		bq = bp
 		goto aJ
 	}
-	S = 20199724
+	S = 20198636
 	T = av
 	y = aj
 	o = K
@@ -861,7 +861,7 @@ aV:
 		goto aR
 	}
 	fm = *(*int32)(unsafe.Add(a, _consts[75]))
-	Fn4116(m, fm, 16868168)
+	Fn4116(m, fm, 16867040)
 	a = m.M
 aT:
 	c = 0
@@ -871,16 +871,16 @@ aS:
 	x = fn - 16
 	m.G0 = x
 	fo = *(*int32)(unsafe.Add(a, _consts[73]))
-	if Q != 20199724 {
+	if Q != 20198636 {
 		goto aW
 	}
-	cT = 16921161
+	cT = 16920033
 aX:
 	*(*int32)(unsafe.Add(a, uint32(x)+12)) = cT
-	*(*int32)(unsafe.Add(a, uint32(x)+8)) = 16920405
-	*(*int32)(unsafe.Add(a, uint32(x)+4)) = 17049378
-	*(*int32)(unsafe.Add(a, uint32(x))) = 16891101
-	fr = Fn4103(m, fo, 16849109, x)
+	*(*int32)(unsafe.Add(a, uint32(x)+8)) = 16919277
+	*(*int32)(unsafe.Add(a, uint32(x)+4)) = 17048250
+	*(*int32)(unsafe.Add(a, uint32(x))) = 16889973
+	fr = Fn4103(m, fo, 16847981, x)
 	a = m.M
 	m.G0 = x + 16
 	c = 0
@@ -992,7 +992,7 @@ b:
 	*(*int32)(unsafe.Add(a, uint32(eb))) = gg
 	*(*int32)(unsafe.Add(a, uint32(b)+156)) = i
 	ec = 0
-	a1 = Fn873(m, 20287296, b+156, -2147483647, ec)
+	a1 = Fn873(m, 20286208, b+156, -2147483647, ec)
 	a = m.M
 	if a0 == ec {
 		goto d
@@ -1078,7 +1078,7 @@ a1:
 	m.G0 = bO
 	*(*int32)(unsafe.Add(a, uint32(bO)+12)) = dZ
 	f9 = *(*int32)(unsafe.Add(a, _consts[70]))
-	q = Fn868(m, f9, f7, 16899246, dZ)
+	q = Fn868(m, f9, f7, 16898118, dZ)
 	a = m.M
 	m.G0 = bO + d0
 	if q == 0 {
@@ -1116,7 +1116,7 @@ c:
 a8:
 	*(*int32)(unsafe.Add(a, uint32(b))) = r
 	f5 = *(*int32)(unsafe.Add(a, _consts[73]))
-	f6 = Fn4103(m, f5, 16984851, b)
+	f6 = Fn4103(m, f5, 16983723, b)
 	a = m.M
 	n = aN
 	goto c
@@ -1139,7 +1139,7 @@ u:
 		goto a9
 	}
 	fO = *(*int32)(unsafe.Add(a, _consts[75]))
-	Fn4116(m, fO, 16934977)
+	Fn4116(m, fO, 16933849)
 	a = m.M
 	n = g
 	goto c
@@ -1278,7 +1278,7 @@ bg:
 s:
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = d
 	fF = *(*int32)(unsafe.Add(a, _consts[75]))
-	fG = Fn4103(m, fF, 17048565, b+96)
+	fG = Fn4103(m, fF, 17047437, b+96)
 	a = m.M
 	n = g
 	goto c
@@ -1332,7 +1332,7 @@ bc:
 	goto bd
 H:
 	fN = *(*int32)(unsafe.Add(a, _consts[75]))
-	Fn4116(m, fN, 16936077)
+	Fn4116(m, fN, 16934949)
 	a = m.M
 	n = g
 	goto c
@@ -1378,7 +1378,7 @@ a9:
 		goto bi
 	}
 	dm = *(*int32)(unsafe.Add(a, _consts[82]))
-	aq = Fn3052(m, 16951747)
+	aq = Fn3052(m, 16950619)
 	a = m.M
 	if aq != 0 {
 		goto bj
@@ -1396,7 +1396,7 @@ bi:
 	if T != 0 {
 		goto bl
 	}
-	du = 20151720
+	du = 20150632
 bm:
 	*(*int32)(unsafe.Add(a, uint32(b)+88)) = du
 	*(*int32)(unsafe.Add(a, uint32(b)+80)) = g
@@ -1408,7 +1408,7 @@ bm:
 	m.G0 = bL
 	*(*int32)(unsafe.Add(a, uint32(bL)+12)) = dv
 	fV = *(*int32)(unsafe.Add(a, _consts[70]))
-	e = Fn868(m, fV, fT, 16985810, dv)
+	e = Fn868(m, fV, fT, 16984682, dv)
 	a = m.M
 	m.G0 = bL + dw
 	if e == 0 {
@@ -1434,7 +1434,7 @@ I:
 	}
 	fW = 0
 	fX = *(*int32)(unsafe.Add(a, _consts[72]))
-	Fn4116(m, fX, 16901456)
+	Fn4116(m, fX, 16900328)
 	a = m.M
 	f = fW
 bo:
@@ -1447,7 +1447,7 @@ bo:
 	}
 	*(*int32)(unsafe.Add(a, uint32(b)+156)) = e
 	dB = 0
-	ar = Fn873(m, 20284204, b+156, -2147483647, dB)
+	ar = Fn873(m, 20283116, b+156, -2147483647, dB)
 	a = m.M
 	if ar == dB {
 		i = e
@@ -1474,11 +1474,11 @@ J:
 	if dC != 0 {
 		goto bq
 	}
-	dF = 20151720
+	dF = 20150632
 br:
 	dG = dF
 bs:
-	as = Fn2167(m, e, 20283532)
+	as = Fn2167(m, e, 20282444)
 	a = m.M
 	if as == 0 {
 		i = e
@@ -1494,7 +1494,7 @@ bs:
 		goto bt
 	}
 	f1 = *(*int32)(unsafe.Add(a, _consts[72]))
-	Fn4116(m, f1, 16901975)
+	Fn4116(m, f1, 16900847)
 	a = m.M
 bt:
 	m.G0 = aZ + 16
@@ -1593,7 +1593,7 @@ bA:
 	dn = dm
 	goto bB
 bl:
-	du = 20151704
+	du = 20150616
 	goto bm
 bn:
 	dA = 0
@@ -1603,7 +1603,7 @@ bn:
 	goto bo
 bD:
 	if o != 0 {
-		dU = 20151720
+		dU = 20150632
 		dV = o
 		goto F
 	}
@@ -1611,7 +1611,7 @@ bD:
 		goto bE
 	}
 	f4 = *(*int32)(unsafe.Add(a, _consts[75]))
-	Fn4116(m, f4, 16986113)
+	Fn4116(m, f4, 16984985)
 	a = m.M
 	i = e
 	goto b
@@ -1619,10 +1619,10 @@ bp:
 	if o != 1 {
 		goto bD
 	}
-	dG = 20151704
+	dG = 20150616
 	goto bs
 bq:
-	dF = 20151704
+	dF = 20150616
 	goto br
 bw:
 	bN = bM
@@ -1659,7 +1659,7 @@ a7:
 a2:
 	*(*int32)(unsafe.Add(a, uint32(b)+16)) = d
 	ge = *(*int32)(unsafe.Add(a, _consts[75]))
-	gf = Fn4103(m, ge, 17048546, b+16)
+	gf = Fn4103(m, ge, 17047418, b+16)
 	a = m.M
 	i = e
 	goto b
@@ -1680,7 +1680,7 @@ a5:
 	m.G0 = bP
 	*(*int32)(unsafe.Add(a, uint32(bP)+12)) = d5
 	gc = *(*int32)(unsafe.Add(a, _consts[70]))
-	ae = Fn868(m, gc, ga, 16985720, d5)
+	ae = Fn868(m, gc, ga, 16984592, d5)
 	a = m.M
 	m.G0 = bP + d6
 	if ae != 0 {
@@ -1711,7 +1711,7 @@ bF:
 	Fn2144(m, q)
 	a = m.M
 M:
-	gd = Fn2171(m, ae, 20295628, f)
+	gd = Fn2171(m, ae, 20294540, f)
 	a = m.M
 	if gd < 0 {
 		i = ae
@@ -1779,13 +1779,13 @@ bG:
 
 // Jump-table dispatch tables, filled at init by signature scan.
 
-func Fn9805_jtpc() unsafe.Pointer
+func Fn9808_jtpc() unsafe.Pointer
 
-var Fn9805_jt104 [64]uint64
+var Fn9808_jt104 [64]uint64
 
 func init() {
-	gcasmJTInit(Fn9805_jtpc(), []gcasmJTSpec{
-		{tab: Fn9805_jt104[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x9, 0xa, 0xb, 0xc, 0xd, 0xe, 0xf, 0x10, 0x11, 0x12, 0x13, 0x14, 0x15, 0x16, 0x17, 0x18, 0x19, 0x1a, 0x1b, 0x1c, 0x1d, 0x1e, 0x1f, 0x20, 0x21, 0x22, 0x23, 0x24, 0x25, 0x26, 0x27, 0x28, 0x29, 0x2a, 0x2b, 0x2c, 0x2d, 0x2e, 0x2f, 0x30, 0x31, 0x32, 0x33, 0x34, 0x35, 0x36, 0x37, 0x38, 0x39, 0x3a, 0x3b, 0x3c, 0x3d, 0x3e, 0x3f}, sigs: []uint64{0xc35eb8e5fa2c, 0x435eb8da9650, 0xa85eb3a40298, 0x1c5eb3ad1c39, 0x7d5eafd76d2b, 0x7d5eafe5e05e, 0x1e5ed173fdcd, 0x1e5ed1658a9a, 0x775ecc2ee27e, 0x7b5ecc3d5c7d, 0x405ec85c19ff, 0xc05ec850b623, 0x4c5ec870c044, 0x915ec30c66bc, 0x995ec331af3f, 0x2a5e9757ea55, 0xaa5e9735bec1, 0xb5e920542eb, 0x8b5e921f19fa, 0x63f437dcb6db, 0x5bf437c81762, 0x8af43d294d2f, 0x8ef43d1ae0c8, 0x5f42ece0112, 0x91f42ec4e771, 0xc4f4340707cd, 0x30f433fb81f5, 0xc7f4249e81ad, 0x3bf4248ab4e8, 0xe2f42983a761, 0xeaf4298c097e, 0xedf41b846ed4, 0xe5f41b92d46f, 0x4f41f5700f3, 0x98f41f6286cb, 0x8cf41f3d377c, 0xbf411072d16, 0x9bf41112ac22, 0x36f41643212c, 0xbef41656e725, 0x63eb44af8dd3, 0x5feb44b7db8c, 0x34eb3fbbd2f0, 0x44eb3fb3999b, 0x9deb3bec5028, 0x91eb3bf49049, 0xf2eb36ad4cbb, 0xf2eb36bbbfee, 0x93eb5849dd5d, 0x8feb583b635e, 0x70eb547736da, 0xe0eb54827f86, 0x6ceb54629e2d, 0x41eb4f26aa17, 0xbdeb4f469908, 0x2eb49e23f80, 0x12eb4a055fc4, 0xa7eb1e2582f8, 0x1beb1e0b9785, 0x84eb18db2947, 0xfceb18f4f2be, 0x77e4c5d58022, 0x7be4c5e3fa21, 0x26e4cb0e6bad}},
+	gcasmJTInit(Fn9808_jtpc(), []gcasmJTSpec{
+		{tab: Fn9808_jt104[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x9, 0xa, 0xb, 0xc, 0xd, 0xe, 0xf, 0x10, 0x11, 0x12, 0x13, 0x14, 0x15, 0x16, 0x17, 0x18, 0x19, 0x1a, 0x1b, 0x1c, 0x1d, 0x1e, 0x1f, 0x20, 0x21, 0x22, 0x23, 0x24, 0x25, 0x26, 0x27, 0x28, 0x29, 0x2a, 0x2b, 0x2c, 0x2d, 0x2e, 0x2f, 0x30, 0x31, 0x32, 0x33, 0x34, 0x35, 0x36, 0x37, 0x38, 0x39, 0x3a, 0x3b, 0x3c, 0x3d, 0x3e, 0x3f}, sigs: []uint64{0x5591470fc0cb, 0x5591471bfe27, 0x6091379cbde7, 0x609137ab311a, 0x8b913cdae7d4, 0xff913ce40175, 0x52915565ba22, 0x569155743421, 0x71915aa9ee59, 0x79915a9b88be, 0x4914c4ecb04, 0x74914c434bf8, 0x74914c6886e3, 0xab9150161477, 0x279150360368, 0x5e911b32def2, 0x5e911b55e406, 0x91911f1413d8, 0x5911efa2865, 0x7adbb6a4a496, 0xfadbb6c49a53, 0x63dbb16ef12a, 0x57dbb17d4ff9, 0xd0dbbfca147f, 0x5cdbbfd356e8, 0x39dbbbec1e84, 0xa5dbbbe098ac, 0x2edbca4a5ec8, 0x32dbca3bf261, 0x83dbc5092584, 0xbdbc5000517, 0x88dbd47a0dc1, 0x70dbd46b71c6, 0x51dbcf35b0c2, 0xcddbcf410dd2, 0xc9dbcf4f7a39, 0x5adbdd9c6787, 0xcadbdd7a20c3, 0x9fdbd854f465, 0x97dbd835ca90, 0xcac17a125952, 0xcec17a20d351, 0x79c17f4b44dd, 0x69c17f537e32, 0xa0c1832646b1, 0x1cc183128784, 0xb3c1880928f6, 0x3bc1881ceeef, 0xeac18d4fbbcc, 0xdec18d4752e3, 0x8dc19294d04f, 0x8dc1928892f3, 0x19c192a89d14, 0x44c197e4912a, 0xc0c197c494a1, 0x6bc19ba076c1, 0x6bc19b943965, 0x6c153318dad, 0x2c1533ffa14, 0x19c156f36ff6, 0x19c157128c33, 0x36ca6cebbc83, 0x32ca6cf40a3c, 0x7ca67f801a0}},
 	})
 }
 

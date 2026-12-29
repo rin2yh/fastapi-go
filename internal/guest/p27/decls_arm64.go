@@ -101,9 +101,9 @@ func Fn3540(m *base.Module, l0 int32, l1 int32) int32 {
 	var gw, bW int32
 	_, _ = gC, gG
 	if l1 == 0 {
-		return 20199724
+		return 20198636
 	}
-	cT = 16880848
+	cT = 16879720
 	cU = 0
 	gx = m.G0
 	k = gx - 112
@@ -133,7 +133,7 @@ func Fn3540(m *base.Module, l0 int32, l1 int32) int32 {
 	gA = base.I32_div_s(gz-k, int32(1024))
 	*(*int32)(unsafe.Add(a, uint32(k)+16)) = gA
 	gB = *(*int32)(unsafe.Add(a, _consts[5]))
-	gC = Fn4108(m, am, gB, 16858320, k+16)
+	gC = Fn4108(m, am, gB, 16857192, k+16)
 	a = m.M
 	gD = *(*int32)(unsafe.Add(a, uint32(bf)))
 	*(*int32)(unsafe.Add(a, uint32(bf))) = gD + -1
@@ -325,9 +325,9 @@ as:
 	gF = base.I32_div_s(gE-k, int32(1024))
 	*(*int32)(unsafe.Add(a, uint32(k))) = gF
 	cX = k + 32
-	gG = Fn12657(m, cX, 80, 16858276, k)
+	gG = Fn12657(m, cX, 80, 16857148, k)
 	a = m.M
-	Fn4734(m, 16894445, cX)
+	Fn4734(m, 16893317, cX)
 	a = m.M
 	base.Wasm_trap_unreachable()
 	for {
@@ -733,7 +733,7 @@ aT:
 	if fE != 0 {
 		goto a5
 	}
-	aa = 20199724
+	aa = 20198636
 a6:
 	fF = *(*int32)(unsafe.Add(a, uint32(aa)))
 	if 1073741823 < fF {
@@ -1029,7 +1029,7 @@ O:
 	if ff != 0 {
 		goto be
 	}
-	Z = 20199724
+	Z = 20198636
 bf:
 	fg = *(*int32)(unsafe.Add(a, uint32(Z)))
 	if 1073741823 < fg {
@@ -1113,7 +1113,7 @@ aP:
 	if e5 != 0 {
 		goto bj
 	}
-	X = 20199724
+	X = 20198636
 bk:
 	e6 = *(*int32)(unsafe.Add(a, uint32(X)))
 	if 1073741823 < e6 {
@@ -1145,7 +1145,7 @@ Q:
 	if e9 != 0 {
 		goto bm
 	}
-	Y = 20199724
+	Y = 20198636
 bn:
 	fa = *(*int32)(unsafe.Add(a, uint32(Y)))
 	if 1073741823 < fa {
@@ -1291,7 +1291,7 @@ R:
 	if eT != 0 {
 		goto bp
 	}
-	V = 20199724
+	V = 20198636
 bq:
 	eU = *(*int32)(unsafe.Add(a, uint32(V)))
 	if 1073741823 < eU {
@@ -1603,7 +1603,7 @@ Y:
 	if -1 < ag {
 		goto bs
 	}
-	Fn4147(m, 16961709, 265)
+	Fn4147(m, 16960581, 265)
 	a = m.M
 	aO = 0
 Z:
@@ -2878,7 +2878,7 @@ aq:
 	aO = em
 	goto Z
 bT:
-	ei = Fn4220(m, 20188752)
+	ei = Fn4220(m, 20187664)
 	a = m.M
 	if ei == 0 {
 		em = eh
@@ -3166,7 +3166,7 @@ bX:
 	cS = f8
 	goto a0
 aY:
-	f9 = Fn4220(m, 20188752)
+	f9 = Fn4220(m, 20187664)
 	a = m.M
 	if f9 == 0 {
 		goto bX

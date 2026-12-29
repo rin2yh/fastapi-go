@@ -42,7 +42,6 @@ type function struct {
 	id   string
 	name string
 	call func(ctx context.Context, args []byte) (any, error)
-	wrap Middleware // set instead of call
 	spec funcSpec
 }
 
@@ -240,44 +239,14 @@ func Request(ctx context.Context) *http.Request {
 	return r
 }
 
-// Next runs the rest of the application and returns its response. Handlers, dependencies and inner
-// middleware get ctx, so it can carry values to them. A middleware can call it once.
-//
-// The response's body stays with FastAPI, so Body is nil. The error is the one a handler returned,
-// unless it was an *HTTPError, which is already a response.
-type Next func(ctx context.Context) (*Response, error)
-
-// Middleware is a function of FastAPI's @app.middleware("http"). Request(ctx) is the request.
-//
-// Returning the response of next sends it with its original body, and with the Status and Header it
-// now has. A non-nil Body replaces the original, and the original's Content-Encoding goes with it. Any other Response is sent as it is.
-// An error is a 500, also an *HTTPError: as in FastAPI, exception handlers run inside middleware.
-type Middleware func(ctx context.Context, next Next) (*Response, error)
-
-// Middleware adds m around the application. As in FastAPI, the last one added, CORS and the others
-// included, is the outermost.
-func (a *App) Middleware(m Middleware) {
-	f := &function{id: fmt.Sprintf("f%d", len(a.funcs)+1), name: funcName(m, "middleware"), wrap: m}
-	f.spec = funcSpec{Name: f.name, Params: []paramSpec{}}
-	a.funcs[f.id] = f
-	a.middle = append(a.middle, middlewareSpec{Name: "http", Args: map[string]any{}, Fn: f.id})
-}
-
 // CORS adds Starlette's CORSMiddleware; args are its keyword arguments.
 func (a *App) CORS(args map[string]any) { a.use("cors", args) }
 
 // GZip adds Starlette's GZipMiddleware; args are its keyword arguments.
 func (a *App) GZip(args map[string]any) { a.use("gzip", args) }
 
-// TrustedHost adds Starlette's TrustedHostMiddleware; args are its keyword arguments.
-func (a *App) TrustedHost(args map[string]any) { a.use("trustedhost", args) }
-
-// HTTPSRedirect adds Starlette's HTTPSRedirectMiddleware. It redirects every request that reached
-// this server without TLS, so leave the redirect to the proxy if one terminates TLS.
-func (a *App) HTTPSRedirect() { a.use("httpsredirect", nil) }
-
 func (a *App) use(name string, args map[string]any) {
-	a.middle = append(a.middle, middlewareSpec{Name: name, Args: maps.Clone(orEmpty(args))})
+	a.middle = append(a.middle, middlewareSpec{name, maps.Clone(orEmpty(args))})
 }
 
 func orEmpty(m map[string]any) map[string]any {
