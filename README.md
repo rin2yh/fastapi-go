@@ -3,6 +3,8 @@
 本物のFastAPIをGoから使うためのライブラリです。FastAPI・pydantic・CPythonを1つのwasmに固め、
 [goccy/wasm2go](https://github.com/goccy/wasm2go) でGoのパッケージに変換しています。cgoもPythonもwasmランタイムも使いません。
 
+非公式のプロジェクトです。FastAPIの開発者とは関係ありません。
+
 ルーティング、検証、依存性の解決、OpenAPI、`/docs` はFastAPI自身が行います。ハンドラー、依存性、モデルはGoで書きます。
 
 ```go
@@ -61,4 +63,11 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 `build/build.sh` が、固定した版の材料から `fastapi.wasm` を作り、`internal/guest` へ変換します。wasm2goには、
 未対応の形のジャンプテーブルを含む関数をGoの本体のまま残す3行の修正（`build/wasm2go-jumptable.patch`）を当てています。
 
-変換後のコードと `python.zip` には、CPython（PSF License）、pydantic-core・pydantic・FastAPI（MIT）などが含まれます。
+材料の版を変えたときは、`THIRD_PARTY_LICENSES.txt` も更新してください。
+
+## ライセンス
+
+このリポジトリのコードは[MIT License](LICENSE)です。
+
+変換後のコードと `python.zip` には、CPython、pydantic-core、pydantic、FastAPIなどが含まれます。
+それぞれのライセンスは [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt) にまとめています。
