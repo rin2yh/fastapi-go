@@ -5,7 +5,14 @@
 対象外	anyioのtrioバックエンドを使う。trioは `_ctypes` とソケットを必要とする	tests/test_dependency_concurrency.py::test_app_can_be_reused_across_event_loops
 対象外	anyioのtrioバックエンドを使う。trioは `_ctypes` とソケットを必要とする	*[trio*
 対象外	anyioのtrioバックエンドを使う。trioは `_ctypes` とソケットを必要とする	*-trio*
-対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[asyncio-False-True-False-function]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[asyncio-False-True-False-request]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[asyncio-False-True-True-function]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[asyncio-False-True-True-request]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[asyncio-True-True-False-function]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[asyncio-True-True-False-request]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[asyncio-True-True-True-function]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[asyncio-True-True-True-request]
 対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_concurrency.py::test_asyncio_cancellation_in_body_runs_cleanup[*
 対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_concurrency.py::test_cancellation_waits_for_worker_and_cleanup[*
 対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_concurrency.py::test_cancelled_body_exits_in_worker[*
@@ -18,14 +25,17 @@
 対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_concurrency.py::test_exit_receives_body_exception[*
 対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_cancellation_holds_capacity_until_sync_cleanup_finishes[*
 対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_cancellation_waiting_for_entry_worker_releases_ownership[*
-対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_declaration_survives_parameterless_and_inferred_dependencies[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_declaration_survives_parameterless_and_inferred_dependencies[asyncio-inferred]
 対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_resource_limit_allows_sync_endpoint_and_response_validation[*
-対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_shared_declaration_limits_both_routes_before_worker_entry[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_shared_declaration_limits_both_routes_before_worker_entry[asyncio-False-sync]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_shared_declaration_limits_both_routes_before_worker_entry[asyncio-False-sync_yield]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_shared_declaration_limits_both_routes_before_worker_entry[asyncio-True-sync]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_shared_declaration_limits_both_routes_before_worker_entry[asyncio-True-sync_yield]
 対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_frontend.py::test_auto_fallback_uses_index_when_404_is_missing
 対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_router_include_context.py::test_included_router_candidate_cache_is_thread_safe
 対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_sse.py::test_keepalive_ping_sync
 対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_telemetry/test_background.py::test_background_task_spans[True-asyncio]
-対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_telemetry/test_operations.py::test_native_operations_and_worker_context[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_telemetry/test_operations.py::test_native_operations_and_worker_context[True]
 対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_telemetry/test_runtime.py::test_concurrent_provider_owner_wins[*
 対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_telemetry/test_runtime.py::test_failed_registration_closes_new_exporter[*
 対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_telemetry/test_runtime.py::test_lifespan_flush_runs_off_event_loop[*

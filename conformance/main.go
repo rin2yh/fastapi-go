@@ -153,6 +153,17 @@ func run(dir string, jobs int, limit time.Duration, only []string) error {
 			}
 		}
 	}
+	// A pattern that also covers passing tests would hide it when they break.
+	for _, t := range tests {
+		if t.outcome != passed {
+			continue
+		}
+		for _, k := range known {
+			if match(k.pattern, t.id) {
+				errs = append(errs, fmt.Errorf("known.tsv: %s covers %s, which passes", k.pattern, t.id))
+			}
+		}
+	}
 	for _, t := range r.unknown {
 		errs = append(errs, fmt.Errorf("no reason in known.tsv: %s", t.id))
 	}
@@ -273,15 +284,19 @@ func runFile(fsys base.FS, source, file string, limit time.Duration) ([]test, er
 				done[e.ID] = &test{e.ID, e.Outcome, e.Text}
 			case "start":
 				timer.Reset(limit)
-				current = &test{id: e.ID, outcome: passed}
+				current = &test{id: e.ID}
 				done[e.ID] = current
 			case "report":
 				// Setup, call and teardown each report: the first that did not pass counts.
-				if e.Outcome != passed && current.outcome == passed {
+				// Without a report of its teardown a test did not pass.
+				if current.outcome == "" && (e.Outcome != passed || e.When == "teardown") {
 					current.outcome, current.text = e.Outcome, e.Text
 				}
 			case "end":
 				ended = true
+				if current != nil && current.outcome == "" {
+					current.outcome, current.text = failed, fmt.Sprintf("pytest ended with %d during the test", e.Code)
+				}
 				// 0: passed, 1: some failed, 2: a collection error, 5: nothing to run
 				if !slices.Contains([]int{0, 1, 2, 5}, e.Code) {
 					done[file] = &test{file, failed, fmt.Sprintf("pytest ended with %d\n%s", e.Code, out.String())}
