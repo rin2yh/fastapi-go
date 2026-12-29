@@ -7,6 +7,7 @@ import (
 	"errors"
 	"fmt"
 	"log/slog"
+	"math"
 	"net/http"
 	"os"
 	"runtime/debug"
@@ -121,8 +122,8 @@ func startWorker(spec []byte, funcs map[string]*function) (*worker, error) {
 }
 
 func (w *worker) run(fsys base.FS) {
-	wasi := base.NewWASI(base.WASIConfig{Stdout: os.Stdout, Stderr: os.Stderr, FS: fsys})
-	var mod *base.Module
+	wasi := newWASI(fsys)
+	release := func() {}
 	defer func() {
 		if r := recover(); r != nil {
 			slog.Error("fastapi: the interpreter failed", "panic", r, "stack", string(debug.Stack()))
@@ -132,17 +133,73 @@ func (w *worker) run(fsys base.FS) {
 		w.mu.Unlock()
 		close(w.dead)
 		_ = wasi.CloseAll()
-		if mod != nil {
-			guest.ReleaseMemory(mod)
-		}
+		release()
 	}()
-	mod = guest.NewWithWASI(wasi, w)
-	if exec(mod, "fastapigo_guest.build()") == 0 {
-		exec(mod, "fastapigo_guest.serve()")
+	mod, free, err := newInterpreter(wasi, w)
+	release = free
+	if err != nil {
+		slog.Error("fastapi: starting the interpreter", "err", err)
+		return
+	}
+	if runPython(mod, "fastapigo_guest.build()") == 0 {
+		runPython(mod, "fastapigo_guest.serve()")
 	}
 }
 
-func exec(m *base.Module, source string) int32 {
+func newWASI(fsys base.FS) *base.WasiStubs {
+	return base.NewWASI(base.WASIConfig{Stdout: os.Stdout, Stderr: os.Stderr, FS: fsys})
+}
+
+// boot starts Python and imports FastAPI. Python picks its hash seed here, so this must run in every process
+// and never at build time: a seed known in advance invites hash-flooding attacks.
+func boot(m *base.Module) error {
+	guest.Initialize(m)
+	if guest.FgInit(m) != 0 || runPython(m, "import fastapigo_guest, gc; gc.collect(); gc.freeze()") != 0 {
+		return errors.New("fastapi: Python did not start")
+	}
+	return nil
+}
+
+// started is a booted interpreter's memory, made once per process. Workers run on copy-on-write mappings of it.
+var started = sync.OnceValue(func() *base.SharedImage {
+	var m *base.Module
+	var wasi *base.WasiStubs
+	defer func() {
+		if m != nil {
+			_ = wasi.CloseAll()
+			guest.ReleaseMemory(m)
+		}
+	}()
+	return base.NewSharedSnapshot(func() (*base.Module, error) {
+		fsys, err := guestFS()
+		if err != nil {
+			return nil, err
+		}
+		wasi = newWASI(fsys)
+		m = guest.NewWithWASI(wasi, &worker{})
+		return m, boot(m)
+	})
+})
+
+// memoryCeiling is how far a worker's memory may grow: all of wasm32's 4 GiB where int holds it.
+const memoryCeiling = math.MaxInt & (1<<32 - 1)
+
+// newInterpreter returns a booted interpreter and the function that frees its memory.
+func newInterpreter(wasi *base.WasiStubs, host base.HostImports) (*base.Module, func(), error) {
+	image := started()
+	memory, err := image.Memory(memoryCeiling)
+	if err != nil { // no mmap, or nowhere to put the image: boot one here, which only costs time and memory
+		m := guest.NewWithWASI(wasi, host)
+		return m, func() { guest.ReleaseMemory(m) }, boot(m)
+	}
+	m := guest.NewFromSnapshot(wasi, host, memory, image.Size(), image.Globals())
+	return m, func() {
+		guest.ReleaseMemory(m)
+		_ = base.UnmapMemory(memory)
+	}, nil
+}
+
+func runPython(m *base.Module, source string) int32 {
 	p := guest.FgAlloc(m, int32(len(source)+1))
 	copy(guest.Memory(m)[uint32(p):], source+"\x00")
 	return guest.FgExec(m, p)

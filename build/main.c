@@ -35,6 +35,7 @@ extern PyObject *PyInit__pydantic_core(void);
 
 EXPORT("fg_alloc") void *fg_alloc(int32_t n) { return malloc(n > 0 ? n : 1); }
 
+/* Called once per process, never at build time: Python draws its hash seed here. */
 EXPORT("fg_init") int32_t fg_init(void) {
     PyImport_AppendInittab("_fastapigo", init_mod);
     PyImport_AppendInittab("pydantic_core._pydantic_core", PyInit__pydantic_core);
@@ -58,9 +59,4 @@ EXPORT("fg_exec") int32_t fg_exec(char *src) {
     int r = PyRun_SimpleString(src);
     free(src); fflush(stdout); fflush(stderr);
     return r;
-}
-/* Run once at build time by wizer: the interpreter, with FastAPI imported, becomes the module's initial memory. */
-EXPORT("fg_wizer") void fg_wizer(void) {
-    if (fg_init() || PyRun_SimpleString("import fastapigo_guest, gc; gc.collect(); gc.freeze()")) abort();
-    fflush(stdout); fflush(stderr);
 }

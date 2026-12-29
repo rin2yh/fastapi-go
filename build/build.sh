@@ -1,5 +1,5 @@
 #!/bin/bash
-# Builds fastapi.wasm (CPython, pydantic-core and FastAPI, already imported) and translates it to internal/guest.
+# Builds fastapi.wasm (CPython and pydantic-core) and the Python library with FastAPI, and translates it to internal/guest.
 # Needs git, curl, make, a C compiler, Go 1.27, and rustc 1.100.1. Linux x86-64. About 20 minutes on two cores.
 #   build/build.sh          everything
 #   build/build.sh wasm     only fastapi.wasm
@@ -76,8 +76,9 @@ rm -rf obj; mkdir obj; (cd obj && $AR x "$RLIB" && rm -f ./*compiler_builtins*)
 cd "$X"; rm -f python.wasm
 LINK=$(make -n python.wasm | grep -- '-o python.wasm' | tail -1)
 $CC -I. -I../../Include -c "$HERE/main.c" -o "$W/main.o"
-eval "${LINK/-o python.wasm Programs\/python.o/-mexec-model=reactor -o $W/guest.wasm $W/main.o} $(ls "$W"/obj/*.o | tr '\n' ' ')"
-cd "$W"; sdk/bin/llvm-strip --strip-debug guest.wasm
+eval "${LINK/-o python.wasm Programs\/python.o/-mexec-model=reactor -o $W/fastapi.wasm $W/main.o} $(ls "$W"/obj/*.o | tr '\n' ' ')"
+cd "$W"; sdk/bin/llvm-strip --strip-debug fastapi.wasm
+ls -l fastapi.wasm
 
 # The Python library
 rm -rf site root; mkdir -p site root/lib root/app
@@ -89,10 +90,6 @@ mkdir site/pydantic_core-$PYDANTIC_CORE.dist-info; cp rs/pydantic_core-$PYDANTIC
 cp "$HERE/fastapigo_guest.py" "$HERE/ssl.py" "$X"/build/lib.wasi-wasm32-3.15/_sysconfigdata*.py site/
 python3 "$HERE/mkzip.py" root/lib/python.zip cpython/Lib site
 
-# Start Python, import FastAPI, and keep that memory as the module's own.
-wasmtime wizer -W unknown-imports-trap=y -S cli=y,inherit-stdin=n,inherit-stdout=y,inherit-stderr=y \
-  --init-func fg_wizer --dir root::/ -o fastapi.wasm guest.wasm
-ls -l fastapi.wasm
 [ "$MODE" != wasm ] || exit 0
 
 # Translate. The limits keep it within 8 GB.
