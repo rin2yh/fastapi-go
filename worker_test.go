@@ -16,7 +16,7 @@ func startApp(t testing.TB, app *App) *httptest.Server {
 		t.Fatal(err)
 	}
 	srv := httptest.NewServer(app)
-	t.Cleanup(func() { app.Close(); srv.Close() }) // in this order, or requests in flight block srv.Close
+	t.Cleanup(func() { app.Close(); srv.Close() })
 	return srv
 }
 
@@ -29,7 +29,6 @@ func await(t testing.TB, what string, c <-chan struct{}) {
 	}
 }
 
-// crash makes w panic inside the interpreter: the answer to a request without a queue has nowhere to go.
 func crash(t testing.TB, w *worker) {
 	t.Helper()
 	id := requestIDs.Add(1)
@@ -43,7 +42,6 @@ func crash(t testing.TB, w *worker) {
 	w.in.push(frame{kind: 'R', id: id, meta: meta})
 }
 
-// waitApp has one worker and a handler that reports its start and then waits for its context.
 func waitApp() (app *App, started, cancelled chan struct{}) {
 	started, cancelled = make(chan struct{}), make(chan struct{})
 	app = New()
@@ -58,7 +56,7 @@ func waitApp() (app *App, started, cancelled chan struct{}) {
 	return app, started, cancelled
 }
 
-func TestWorkerRestart(t *testing.T) {
+func Test_pool_keep(t *testing.T) {
 	app, started, cancelled := waitApp()
 	srv := startApp(t, app)
 	first := app.pool.workers[0].Load()
@@ -89,61 +87,61 @@ func TestWorkerRestart(t *testing.T) {
 	}
 }
 
-func TestCloseInFlight(t *testing.T) {
-	app, started, cancelled := waitApp()
-	srv := startApp(t, app)
-	status := make(chan int, 1)
-	go func() {
-		code, _, _ := do(t, "GET", srv.URL+"/wait", "")
-		status <- code
-	}()
-	await(t, "the handler's start", started)
+func Test_pool_close(t *testing.T) {
+	t.Run("a request is in flight", func(t *testing.T) {
+		app, started, cancelled := waitApp()
+		srv := startApp(t, app)
+		status := make(chan int, 1)
+		go func() {
+			code, _, _ := do(t, "GET", srv.URL+"/wait", "")
+			status <- code
+		}()
+		await(t, "the handler's start", started)
 
-	closed := make(chan struct{})
-	go func() { app.Close(); close(closed) }()
-	await(t, "Close", closed)
-	await(t, "the handler's cancellation", cancelled)
-	if code := <-status; code != 500 {
-		t.Errorf("the request in flight got %d", code)
-	}
-	if code, _, _ := do(t, "GET", srv.URL+"/ok", ""); code != 503 {
-		t.Errorf("after Close: %d", code)
-	}
-	if err := app.Close(); err != nil {
-		t.Errorf("second Close: %v", err)
-	}
-}
-
-// Close must end the workers that are being replaced while it runs, each of them once.
-func TestCloseDuringRestart(t *testing.T) {
-	for range 20 {
-		app, _, _ := waitApp()
-		app.Workers = 4
-		if err := app.Start(); err != nil {
-			t.Fatal(err)
+		closed := make(chan struct{})
+		go func() { app.Close(); close(closed) }()
+		await(t, "Close", closed)
+		await(t, "the handler's cancellation", cancelled)
+		if code := <-status; code != 500 {
+			t.Errorf("the request in flight got %d", code)
 		}
-		var first []*worker
-		for i := range app.pool.workers {
-			first = append(first, app.pool.workers[i].Load())
+		if code, _, _ := do(t, "GET", srv.URL+"/ok", ""); code != 503 {
+			t.Errorf("after Close: %d", code)
 		}
-		for _, w := range first {
-			crash(t, w)
+		if err := app.Close(); err != nil {
+			t.Errorf("second Close: %v", err)
 		}
-		for i, w := range first {
-			await(t, "the worker's end", w.dead)
-			for i == 0 && (app.pool.workers[0].Load() == nil || app.pool.workers[0].Load() == w) {
-				time.Sleep(10 * time.Microsecond)
+	})
+	t.Run("workers are restarting", func(t *testing.T) {
+		for range 20 {
+			app, _, _ := waitApp()
+			app.Workers = 4
+			if err := app.Start(); err != nil {
+				t.Fatal(err)
 			}
-		}
-		app.Close()
-		for i := range app.pool.workers {
-			if w := app.pool.workers[i].Load(); w != nil {
-				select {
-				case <-w.dead:
-				default:
-					t.Fatal("a worker outlived Close")
+			var first []*worker
+			for i := range app.pool.workers {
+				first = append(first, app.pool.workers[i].Load())
+			}
+			for _, w := range first {
+				crash(t, w)
+			}
+			for i, w := range first {
+				await(t, "the worker's end", w.dead)
+				for i == 0 && (app.pool.workers[0].Load() == nil || app.pool.workers[0].Load() == w) {
+					time.Sleep(10 * time.Microsecond)
+				}
+			}
+			app.Close()
+			for i := range app.pool.workers {
+				if w := app.pool.workers[i].Load(); w != nil {
+					select {
+					case <-w.dead:
+					default:
+						t.Fatal("a worker outlived Close")
+					}
 				}
 			}
 		}
-	}
+	})
 }

@@ -316,8 +316,7 @@ func newPool(n int, spec []byte, funcs map[string]*function) (*pool, error) {
 	return p, nil
 }
 
-// keep replaces a worker whose interpreter failed, and ends the last one when the pool closes. Nothing else
-// stops a running worker.
+// keep replaces a worker whose interpreter failed.
 func (p *pool) keep(i int, w *worker) {
 	for {
 		select {
@@ -353,7 +352,6 @@ func (p *pool) pick() *worker {
 	return best
 }
 
-// close returns when every worker has ended.
 func (p *pool) close() {
 	p.once.Do(func() { close(p.done) })
 	p.keepers.Wait()
