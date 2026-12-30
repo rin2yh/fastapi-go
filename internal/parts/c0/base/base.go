@@ -200,43 +200,38 @@ type EnvImports interface {
 	PyObject_DelItem(m *Module, l0 int32, l1 int32) int32
 	PyList_Sort(m *Module, l0 int32) int32
 	PySet_Contains(m *Module, l0 int32, l1 int32) int32
+	X_Py_NewReference(m *Module, l0 int32)
+	PyArg_UnpackTuple(m *Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+	X_PyType_Lookup(m *Module, l0 int32, l1 int32) int32
+	PyList_Extend(m *Module, l0 int32, l1 int32) int32
+	PyGen_GetCode(m *Module, l0 int32) int32
+	PyErr_GetRaisedException(m *Module) int32
+	PyObject_HasAttr(m *Module, l0 int32, l1 int32) int32
+	PyErr_SetRaisedException(m *Module, l0 int32)
+	PyException_SetContext(m *Module, l0 int32, l1 int32)
+	PyNumber_TrueDivide(m *Module, l0 int32, l1 int32) int32
+	PyList_Insert(m *Module, l0 int32, l1 int32, l2 int32) int32
+	PyObject_Dir(m *Module, l0 int32) int32
+	PyUnstable_Object_IsUniquelyReferenced(m *Module, l0 int32) int32
+	PyNumber_Invert(m *Module, l0 int32) int32
+	PyNumber_InPlaceAnd(m *Module, l0 int32, l1 int32) int32
+	PyErr_Restore(m *Module, l0 int32, l1 int32, l2 int32)
 	PyMapping_Keys(m *Module, l0 int32) int32
 	PySequence_GetItem(m *Module, l0 int32, l1 int32) int32
 	PyDict_Items(m *Module, l0 int32) int32
 	PyUnicode_FromObject(m *Module, l0 int32) int32
 	PyUnicode_GetLength(m *Module, l0 int32) int32
 	PyNumber_InPlaceOr(m *Module, l0 int32, l1 int32) int32
-	PyUnstable_Object_IsUniquelyReferenced(m *Module, l0 int32) int32
 	PyNumber_Positive(m *Module, l0 int32) int32
-	PyList_Extend(m *Module, l0 int32, l1 int32) int32
 	PyUnicode_Tailmatch(m *Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 	PyObject_DelAttr(m *Module, l0 int32, l1 int32) int32
-	X_PyType_Lookup(m *Module, l0 int32, l1 int32) int32
-	PyGen_GetCode(m *Module, l0 int32) int32
-	PyErr_GetRaisedException(m *Module) int32
-	PyObject_HasAttr(m *Module, l0 int32, l1 int32) int32
-	PyErr_SetRaisedException(m *Module, l0 int32)
-	PyException_SetContext(m *Module, l0 int32, l1 int32)
 	PyMemoryView_FromObject(m *Module, l0 int32) int32
 	PySequence_GetSlice(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyLong_AsLong(m *Module, l0 int32) int32
-	PyNumber_TrueDivide(m *Module, l0 int32, l1 int32) int32
 	PyList_Reverse(m *Module, l0 int32) int32
-	PyNumber_InPlaceAnd(m *Module, l0 int32, l1 int32) int32
-	PyNumber_Invert(m *Module, l0 int32) int32
 	PyBytes_Join(m *Module, l0 int32, l1 int32) int32
 	PyObject_ASCII(m *Module, l0 int32) int32
 	PyDict_GetItemWithError(m *Module, l0 int32, l1 int32) int32
-	X_Py_NewReference(m *Module, l0 int32)
-	PyArg_UnpackTuple(m *Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-	PyNumber_ToBase(m *Module, l0 int32, l1 int32) int32
-	PyNumber_InPlaceXor(m *Module, l0 int32, l1 int32) int32
-	PyNumber_InPlaceLshift(m *Module, l0 int32, l1 int32) int32
-	PyUnicode_Replace(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-	PyUnicode_Split(m *Module, l0 int32, l1 int32, l2 int32) int32
-	PyList_Insert(m *Module, l0 int32, l1 int32, l2 int32) int32
-	Memchr(m *Module, l0 int32, l1 int32, l2 int32) int32
-	PyDict_DelItem(m *Module, l0 int32, l1 int32) int32
 }
 type GOT_x2ememImports interface {
 }
@@ -336,7 +331,6 @@ type Module struct {
 	G86         int32
 	G87         int32
 	G88         int32
-	G89         int32
 	Env         EnvImports
 	GOT_x2emem  GOT_x2ememImports
 	GOT_x2efunc GOT_x2efuncImports
@@ -427,13 +421,6 @@ func I64_div_s(x, y int64) int64 {
 	if y == -1 && x == math.MinInt64 {
 		Wasm_trap_int_overflow()
 	}
-	if y == 0 {
-		Wasm_trap_div_zero()
-	}
-	return x / y
-}
-
-func I32_div_u(x, y uint32) uint32 {
 	if y == 0 {
 		Wasm_trap_div_zero()
 	}
@@ -720,8 +707,6 @@ func AccessMemory(m *Module, f func(mem []byte)) {
 	defer m.MemMu.Unlock()
 	f(m.Memory)
 }
-
-func I32_div_u_s(x, y int32) int32 { return int32(I32_div_u(uint32(x), uint32(y))) }
 
 func F64_add(x, y float64) float64 { return float64(x + y) }
 func F64_sub(x, y float64) float64 { return float64(x - y) }

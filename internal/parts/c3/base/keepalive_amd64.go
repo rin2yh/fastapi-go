@@ -205,6 +205,7 @@ func init() {
 	(EnvImports)(nil).PyType_IsSubtype(nil, 0, 0)
 	(EnvImports)(nil).PyType_Ready(nil, 0)
 	(EnvImports)(nil).PyUnicode_AsEncodedString(nil, 0, 0, 0)
+	(EnvImports)(nil).PyUnicode_AsLatin1String(nil, 0)
 	(EnvImports)(nil).PyUnicode_AsUTF8AndSize(nil, 0, 0)
 	(EnvImports)(nil).PyUnicode_AsUTF8String(nil, 0)
 	(EnvImports)(nil).PyUnicode_Compare(nil, 0, 0)

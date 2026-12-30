@@ -2351,6 +2351,70 @@ func (v c0Env) PySet_Contains(m *c0b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PySet_Contains(v.hm, a0, a1)
 }
+func (v c0Env) X_Py_NewReference(m *c0b.Module, a0 int32) {
+	v.hm.G0 = m.G0
+	h.X__Py_NewReference(v.hm, a0)
+}
+func (v c0Env) PyArg_UnpackTuple(m *c0b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyArg_UnpackTuple(v.hm, a0, a1, a2, a3, a4)
+}
+func (v c0Env) X_PyType_Lookup(m *c0b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X__PyType_Lookup(v.hm, a0, a1)
+}
+func (v c0Env) PyList_Extend(m *c0b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_Extend(v.hm, a0, a1)
+}
+func (v c0Env) PyGen_GetCode(m *c0b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyGen_GetCode(v.hm, a0)
+}
+func (v c0Env) PyErr_GetRaisedException(m *c0b.Module) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyErr_GetRaisedException(v.hm)
+}
+func (v c0Env) PyObject_HasAttr(m *c0b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_HasAttr(v.hm, a0, a1)
+}
+func (v c0Env) PyErr_SetRaisedException(m *c0b.Module, a0 int32) {
+	v.hm.G0 = m.G0
+	h.X_PyErr_SetRaisedException(v.hm, a0)
+}
+func (v c0Env) PyException_SetContext(m *c0b.Module, a0 int32, a1 int32) {
+	v.hm.G0 = m.G0
+	h.X_PyException_SetContext(v.hm, a0, a1)
+}
+func (v c0Env) PyNumber_TrueDivide(m *c0b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_TrueDivide(v.hm, a0, a1)
+}
+func (v c0Env) PyList_Insert(m *c0b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_Insert(v.hm, a0, a1, a2)
+}
+func (v c0Env) PyObject_Dir(m *c0b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_Dir(v.hm, a0)
+}
+func (v c0Env) PyUnstable_Object_IsUniquelyReferenced(m *c0b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnstable_Object_IsUniquelyReferenced(v.hm, a0)
+}
+func (v c0Env) PyNumber_Invert(m *c0b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Invert(v.hm, a0)
+}
+func (v c0Env) PyNumber_InPlaceAnd(m *c0b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceAnd(v.hm, a0, a1)
+}
+func (v c0Env) PyErr_Restore(m *c0b.Module, a0 int32, a1 int32, a2 int32) {
+	v.hm.G0 = m.G0
+	h.X_PyErr_Restore(v.hm, a0, a1, a2)
+}
 func (v c0Env) PyMapping_Keys(m *c0b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyMapping_Keys(v.hm, a0)
@@ -2375,17 +2439,9 @@ func (v c0Env) PyNumber_InPlaceOr(m *c0b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_InPlaceOr(v.hm, a0, a1)
 }
-func (v c0Env) PyUnstable_Object_IsUniquelyReferenced(m *c0b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnstable_Object_IsUniquelyReferenced(v.hm, a0)
-}
 func (v c0Env) PyNumber_Positive(m *c0b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_Positive(v.hm, a0)
-}
-func (v c0Env) PyList_Extend(m *c0b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_Extend(v.hm, a0, a1)
 }
 func (v c0Env) PyUnicode_Tailmatch(m *c0b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
 	v.hm.G0 = m.G0
@@ -2394,30 +2450,6 @@ func (v c0Env) PyUnicode_Tailmatch(m *c0b.Module, a0 int32, a1 int32, a2 int32, 
 func (v c0Env) PyObject_DelAttr(m *c0b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyObject_DelAttr(v.hm, a0, a1)
-}
-func (v c0Env) X_PyType_Lookup(m *c0b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X__PyType_Lookup(v.hm, a0, a1)
-}
-func (v c0Env) PyGen_GetCode(m *c0b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyGen_GetCode(v.hm, a0)
-}
-func (v c0Env) PyErr_GetRaisedException(m *c0b.Module) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyErr_GetRaisedException(v.hm)
-}
-func (v c0Env) PyObject_HasAttr(m *c0b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_HasAttr(v.hm, a0, a1)
-}
-func (v c0Env) PyErr_SetRaisedException(m *c0b.Module, a0 int32) {
-	v.hm.G0 = m.G0
-	h.X_PyErr_SetRaisedException(v.hm, a0)
-}
-func (v c0Env) PyException_SetContext(m *c0b.Module, a0 int32, a1 int32) {
-	v.hm.G0 = m.G0
-	h.X_PyException_SetContext(v.hm, a0, a1)
 }
 func (v c0Env) PyMemoryView_FromObject(m *c0b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
@@ -2431,21 +2463,9 @@ func (v c0Env) PyLong_AsLong(m *c0b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyLong_AsLong(v.hm, a0)
 }
-func (v c0Env) PyNumber_TrueDivide(m *c0b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_TrueDivide(v.hm, a0, a1)
-}
 func (v c0Env) PyList_Reverse(m *c0b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyList_Reverse(v.hm, a0)
-}
-func (v c0Env) PyNumber_InPlaceAnd(m *c0b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceAnd(v.hm, a0, a1)
-}
-func (v c0Env) PyNumber_Invert(m *c0b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Invert(v.hm, a0)
 }
 func (v c0Env) PyBytes_Join(m *c0b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
@@ -2458,46 +2478,6 @@ func (v c0Env) PyObject_ASCII(m *c0b.Module, a0 int32) int32 {
 func (v c0Env) PyDict_GetItemWithError(m *c0b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyDict_GetItemWithError(v.hm, a0, a1)
-}
-func (v c0Env) X_Py_NewReference(m *c0b.Module, a0 int32) {
-	v.hm.G0 = m.G0
-	h.X__Py_NewReference(v.hm, a0)
-}
-func (v c0Env) PyArg_UnpackTuple(m *c0b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyArg_UnpackTuple(v.hm, a0, a1, a2, a3, a4)
-}
-func (v c0Env) PyNumber_ToBase(m *c0b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_ToBase(v.hm, a0, a1)
-}
-func (v c0Env) PyNumber_InPlaceXor(m *c0b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceXor(v.hm, a0, a1)
-}
-func (v c0Env) PyNumber_InPlaceLshift(m *c0b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceLshift(v.hm, a0, a1)
-}
-func (v c0Env) PyUnicode_Replace(m *c0b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Replace(v.hm, a0, a1, a2, a3)
-}
-func (v c0Env) PyUnicode_Split(m *c0b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Split(v.hm, a0, a1, a2)
-}
-func (v c0Env) PyList_Insert(m *c0b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_Insert(v.hm, a0, a1, a2)
-}
-func (v c0Env) Memchr(m *c0b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_memchr(v.hm, a0, a1, a2)
-}
-func (v c0Env) PyDict_DelItem(m *c0b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyDict_DelItem(v.hm, a0, a1)
 }
 
 func wrapH_c0(o *hb.Module, f any) any {
@@ -3328,18 +3308,6 @@ func (v c1Env) PyObject_Hash(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyObject_Hash(v.hm, a0)
 }
-func (v c1Env) PyLong_FromLong(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyLong_FromLong(v.hm, a0)
-}
-func (v c1Env) PyTuple_Pack(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyTuple_Pack(v.hm, a0, a1)
-}
-func (v c1Env) PyErr_Occurred(m *c1b.Module) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyErr_Occurred(v.hm)
-}
 func (v c1Env) PyObject_SetAttr(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyObject_SetAttr(v.hm, a0, a1, a2)
@@ -3352,65 +3320,13 @@ func (v c1Env) PyDict_GetItemString(m *c1b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyDict_GetItemString(v.hm, a0, a1)
 }
-func (v c1Env) PyDict_SetItem(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyDict_SetItem(v.hm, a0, a1, a2)
-}
-func (v c1Env) PyUnstable_Object_EnableDeferredRefcount(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnstable_Object_EnableDeferredRefcount(v.hm, a0)
-}
-func (v c1Env) PyObject_CallObject(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_CallObject(v.hm, a0, a1)
-}
-func (v c1Env) PyObject_SetItem(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_SetItem(v.hm, a0, a1, a2)
-}
 func (v c1Env) PyTuple_FromArray(m *c1b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyTuple_FromArray(v.hm, a0, a1)
 }
-func (v c1Env) PyDict_New(m *c1b.Module) int32 {
+func (v c1Env) PyDict_SetItem(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyDict_New(v.hm)
-}
-func (v c1Env) PyType_Ready(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyType_Ready(v.hm, a0)
-}
-func (v c1Env) PyErr_Format(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyErr_Format(v.hm, a0, a1, a2)
-}
-func (v c1Env) PyGC_Disable(m *c1b.Module) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyGC_Disable(v.hm)
-}
-func (v c1Env) PyGC_Enable(m *c1b.Module) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyGC_Enable(v.hm)
-}
-func (v c1Env) PyList_New(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_New(v.hm, a0)
-}
-func (v c1Env) PyImport_GetModule(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyImport_GetModule(v.hm, a0)
-}
-func (v c1Env) PyObject_HasAttrWithError(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_HasAttrWithError(v.hm, a0, a1)
-}
-func (v c1Env) PyFrozenDict_New(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyFrozenDict_New(v.hm, a0)
-}
-func (v c1Env) PyImport_ImportModuleLevelObject(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyImport_ImportModuleLevelObject(v.hm, a0, a1, a2, a3, a4)
+	return h.X_PyDict_SetItem(v.hm, a0, a1, a2)
 }
 func (v c1Env) PyObject_GetAttr(m *c1b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
@@ -3428,49 +3344,29 @@ func (v c1Env) PyUnicode_Concat(m *c1b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyUnicode_Concat(v.hm, a0, a1)
 }
-func (v c1Env) PyObject_GetOptionalAttr(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
+func (v c1Env) PyImport_GetModule(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyObject_GetOptionalAttr(v.hm, a0, a1, a2)
+	return h.X_PyImport_GetModule(v.hm, a0)
 }
-func (v c1Env) PyObject_VectorcallDict(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+func (v c1Env) PyErr_Format(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyObject_VectorcallDict(v.hm, a0, a1, a2, a3)
+	return h.X_PyErr_Format(v.hm, a0, a1, a2)
 }
-func (v c1Env) X_PyObject_GC_New(m *c1b.Module, a0 int32) int32 {
+func (v c1Env) PyObject_VectorcallMethod(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X__PyObject_GC_New(v.hm, a0)
+	return h.X_PyObject_VectorcallMethod(v.hm, a0, a1, a2, a3)
 }
-func (v c1Env) PyObject_GC_Track(m *c1b.Module, a0 int32) {
+func (v c1Env) PyDict_New(m *c1b.Module) int32 {
 	v.hm.G0 = m.G0
-	h.X_PyObject_GC_Track(v.hm, a0)
-}
-func (v c1Env) X_PyDict_GetItem_KnownHash(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X__PyDict_GetItem_KnownHash(v.hm, a0, a1, a2)
-}
-func (v c1Env) PyErr_GivenExceptionMatches(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyErr_GivenExceptionMatches(v.hm, a0, a1)
-}
-func (v c1Env) PyList_Append(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_Append(v.hm, a0, a1)
-}
-func (v c1Env) PyList_SetSlice(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_SetSlice(v.hm, a0, a1, a2, a3)
-}
-func (v c1Env) PyList_AsTuple(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_AsTuple(v.hm, a0)
-}
-func (v c1Env) PyType_IsSubtype(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyType_IsSubtype(v.hm, a0, a1)
+	return h.X_PyDict_New(v.hm)
 }
 func (v c1Env) PyThreadState_GetUnchecked(m *c1b.Module) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyThreadState_GetUnchecked(v.hm)
+}
+func (v c1Env) PyErr_Occurred(m *c1b.Module) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyErr_Occurred(v.hm)
 }
 func (v c1Env) PyCode_NewEmpty(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
@@ -3495,6 +3391,114 @@ func (v c1Env) PyFrame_New(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32
 func (v c1Env) PyTraceBack_Here(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyTraceBack_Here(v.hm, a0)
+}
+func (v c1Env) PyObject_HasAttrWithError(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_HasAttrWithError(v.hm, a0, a1)
+}
+func (v c1Env) PyUnicode_FindChar(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_FindChar(v.hm, a0, a1, a2, a3, a4)
+}
+func (v c1Env) PyUnicode_Substring(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_Substring(v.hm, a0, a1, a2)
+}
+func (v c1Env) PyFrozenDict_New(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyFrozenDict_New(v.hm, a0)
+}
+func (v c1Env) PyList_New(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_New(v.hm, a0)
+}
+func (v c1Env) PyImport_ImportModuleLevelObject(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyImport_ImportModuleLevelObject(v.hm, a0, a1, a2, a3, a4)
+}
+func (v c1Env) X_PyDict_GetItem_KnownHash(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X__PyDict_GetItem_KnownHash(v.hm, a0, a1, a2)
+}
+func (v c1Env) PyErr_GivenExceptionMatches(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyErr_GivenExceptionMatches(v.hm, a0, a1)
+}
+func (v c1Env) PyObject_GetOptionalAttr(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_GetOptionalAttr(v.hm, a0, a1, a2)
+}
+func (v c1Env) PyLong_FromLong(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyLong_FromLong(v.hm, a0)
+}
+func (v c1Env) PyTuple_Pack(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyTuple_Pack(v.hm, a0, a1)
+}
+func (v c1Env) PyUnstable_Object_EnableDeferredRefcount(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnstable_Object_EnableDeferredRefcount(v.hm, a0)
+}
+func (v c1Env) PySet_New(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySet_New(v.hm, a0)
+}
+func (v c1Env) PySet_Add(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySet_Add(v.hm, a0, a1)
+}
+func (v c1Env) PyFrozenSet_New(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyFrozenSet_New(v.hm, a0)
+}
+func (v c1Env) PyObject_CallObject(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_CallObject(v.hm, a0, a1)
+}
+func (v c1Env) PyObject_SetItem(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_SetItem(v.hm, a0, a1, a2)
+}
+func (v c1Env) PyType_Ready(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyType_Ready(v.hm, a0)
+}
+func (v c1Env) PyGC_Disable(m *c1b.Module) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyGC_Disable(v.hm)
+}
+func (v c1Env) PyGC_Enable(m *c1b.Module) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyGC_Enable(v.hm)
+}
+func (v c1Env) PyList_Append(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_Append(v.hm, a0, a1)
+}
+func (v c1Env) PyList_SetSlice(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_SetSlice(v.hm, a0, a1, a2, a3)
+}
+func (v c1Env) PyList_AsTuple(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_AsTuple(v.hm, a0)
+}
+func (v c1Env) PyType_IsSubtype(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyType_IsSubtype(v.hm, a0, a1)
+}
+func (v c1Env) PyObject_VectorcallDict(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_VectorcallDict(v.hm, a0, a1, a2, a3)
+}
+func (v c1Env) X_PyObject_GC_New(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X__PyObject_GC_New(v.hm, a0)
+}
+func (v c1Env) PyObject_GC_Track(m *c1b.Module, a0 int32) {
+	v.hm.G0 = m.G0
+	h.X_PyObject_GC_Track(v.hm, a0)
 }
 func (v c1Env) Strrchr(m *c1b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
@@ -3624,6 +3628,30 @@ func (v c1Env) PyDict_Pop(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyDict_Pop(v.hm, a0, a1, a2)
 }
+func (v c1Env) PySequence_Contains(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySequence_Contains(v.hm, a0, a1)
+}
+func (v c1Env) PyObject_IsSubclass(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_IsSubclass(v.hm, a0, a1)
+}
+func (v c1Env) PyObject_IsTrue(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_IsTrue(v.hm, a0)
+}
+func (v c1Env) PyUnicode_Format(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_Format(v.hm, a0, a1)
+}
+func (v c1Env) PySequence_Tuple(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySequence_Tuple(v.hm, a0)
+}
+func (v c1Env) PyNumber_Add(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Add(v.hm, a0, a1)
+}
 func (v c1Env) PyArg_ValidateKeywordArguments(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyArg_ValidateKeywordArguments(v.hm, a0)
@@ -3644,37 +3672,173 @@ func (v c1Env) PyObject_RichCompareBool(m *c1b.Module, a0 int32, a1 int32, a2 in
 	v.hm.G0 = m.G0
 	return h.X_PyObject_RichCompareBool(v.hm, a0, a1, a2)
 }
-func (v c1Env) PyObject_Vectorcall(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+func (v c1Env) PyErr_SetObject(m *c1b.Module, a0 int32, a1 int32) {
 	v.hm.G0 = m.G0
-	return h.X_PyObject_Vectorcall(v.hm, a0, a1, a2, a3)
+	h.X_PyErr_SetObject(v.hm, a0, a1)
 }
-func (v c1Env) PyObject_IsTrue(m *c1b.Module, a0 int32) int32 {
+func (v c1Env) PyLong_AsSsize_t(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyObject_IsTrue(v.hm, a0)
+	return h.X_PyLong_AsSsize_t(v.hm, a0)
 }
-func (v c1Env) PyObject_VectorcallMethod(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+func (v c1Env) PyNumber_Index(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyObject_VectorcallMethod(v.hm, a0, a1, a2, a3)
+	return h.X_PyNumber_Index(v.hm, a0)
 }
-func (v c1Env) PyDict_Copy(m *c1b.Module, a0 int32) int32 {
+func (v c1Env) PyLong_FromSsize_t(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyDict_Copy(v.hm, a0)
+	return h.X_PyLong_FromSsize_t(v.hm, a0)
+}
+func (v c1Env) Py_GenericAlias(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_Py_GenericAlias(v.hm, a0, a1)
+}
+func (v c1Env) PyObject_GetItem(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_GetItem(v.hm, a0, a1)
+}
+func (v c1Env) PyObject_GetIter(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_GetIter(v.hm, a0)
 }
 func (v c1Env) PyException_GetTraceback(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyException_GetTraceback(v.hm, a0)
 }
-func (v c1Env) PySlice_New(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
+func (v c1Env) PyIter_Next(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PySlice_New(v.hm, a0, a1, a2)
+	return h.X_PyIter_Next(v.hm, a0)
 }
-func (v c1Env) PyUnicode_FindChar(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+func (v c1Env) PyObject_Size(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyUnicode_FindChar(v.hm, a0, a1, a2, a3, a4)
+	return h.X_PyObject_Size(v.hm, a0)
 }
-func (v c1Env) PyUnicode_Substring(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
+func (v c1Env) PyObject_Format(m *c1b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Substring(v.hm, a0, a1, a2)
+	return h.X_PyObject_Format(v.hm, a0, a1)
+}
+func (v c1Env) PyUnicode_New(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_New(v.hm, a0, a1)
+}
+func (v c1Env) PyUnicode_CopyCharacters(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_CopyCharacters(v.hm, a0, a1, a2, a3, a4)
+}
+func (v c1Env) PyDict_Copy(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyDict_Copy(v.hm, a0)
+}
+func (v c1Env) PyEval_GetBuiltins(m *c1b.Module) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyEval_GetBuiltins(v.hm)
+}
+func (v c1Env) PyNumber_Or(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Or(v.hm, a0, a1)
+}
+func (v c1Env) PyException_SetCause(m *c1b.Module, a0 int32, a1 int32) {
+	v.hm.G0 = m.G0
+	h.X_PyException_SetCause(v.hm, a0, a1)
+}
+func (v c1Env) PyObject_RichCompare(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_RichCompare(v.hm, a0, a1, a2)
+}
+func (v c1Env) PyUnicode_Equal(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_Equal(v.hm, a0, a1)
+}
+func (v c1Env) PyNumber_And(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_And(v.hm, a0, a1)
+}
+func (v c1Env) PyObject_IsInstance(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_IsInstance(v.hm, a0, a1)
+}
+func (v c1Env) PyObject_Repr(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_Repr(v.hm, a0)
+}
+func (v c1Env) PyObject_Str(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_Str(v.hm, a0)
+}
+func (v c1Env) PyNumber_Long(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Long(v.hm, a0)
+}
+func (v c1Env) PyObject_DelItem(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_DelItem(v.hm, a0, a1)
+}
+func (v c1Env) PyMapping_Keys(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyMapping_Keys(v.hm, a0)
+}
+func (v c1Env) PySequence_GetItem(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySequence_GetItem(v.hm, a0, a1)
+}
+func (v c1Env) PyDict_Items(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyDict_Items(v.hm, a0)
+}
+func (v c1Env) PyUnicode_FromObject(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_FromObject(v.hm, a0)
+}
+func (v c1Env) PyUnicode_GetLength(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_GetLength(v.hm, a0)
+}
+func (v c1Env) PyUnstable_Object_IsUniquelyReferenced(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnstable_Object_IsUniquelyReferenced(v.hm, a0)
+}
+func (v c1Env) PySequence_List(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySequence_List(v.hm, a0)
+}
+func (v c1Env) PyObject_Vectorcall(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_Vectorcall(v.hm, a0, a1, a2, a3)
+}
+func (v c1Env) PyLong_FromLongLong(m *c1b.Module, a0 int64) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyLong_FromLongLong(v.hm, a0)
+}
+func (v c1Env) PyFloat_FromDouble(m *c1b.Module, a0 float64) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyFloat_FromDouble(v.hm, a0)
+}
+func (v c1Env) PyNumber_Subtract(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Subtract(v.hm, a0, a1)
+}
+func (v c1Env) PyNumber_InPlaceSubtract(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceSubtract(v.hm, a0, a1)
+}
+func (v c1Env) PyLong_FromUnsignedLongLong(m *c1b.Module, a0 int64) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyLong_FromUnsignedLongLong(v.hm, a0)
+}
+func (v c1Env) PyNumber_Lshift(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Lshift(v.hm, a0, a1)
+}
+func (v c1Env) PyNumber_Power(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Power(v.hm, a0, a1, a2)
+}
+func (v c1Env) PyDescr_NewClassMethod(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyDescr_NewClassMethod(v.hm, a0, a1)
+}
+func (v c1Env) PyClassMethod_New(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyClassMethod_New(v.hm, a0)
 }
 func (v c1Env) PyErr_WriteUnraisable(m *c1b.Module, a0 int32) {
 	v.hm.G0 = m.G0
@@ -3696,149 +3860,149 @@ func (v c1Env) PyThreadState_GetFrame(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyThreadState_GetFrame(v.hm, a0)
 }
-func (v c1Env) PyErr_SetObject(m *c1b.Module, a0 int32, a1 int32) {
-	v.hm.G0 = m.G0
-	h.X_PyErr_SetObject(v.hm, a0, a1)
-}
-func (v c1Env) PyObject_IsSubclass(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_IsSubclass(v.hm, a0, a1)
-}
 func (v c1Env) PyObject_Init(m *c1b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyObject_Init(v.hm, a0, a1)
 }
-func (v c1Env) PyLong_AsSsize_t(m *c1b.Module, a0 int32) int32 {
+func (v c1Env) PyList_Sort(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyLong_AsSsize_t(v.hm, a0)
-}
-func (v c1Env) PyNumber_Index(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Index(v.hm, a0)
-}
-func (v c1Env) Py_GenericAlias(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_Py_GenericAlias(v.hm, a0, a1)
-}
-func (v c1Env) PyLong_FromSsize_t(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyLong_FromSsize_t(v.hm, a0)
-}
-func (v c1Env) PyObject_GetItem(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_GetItem(v.hm, a0, a1)
-}
-func (v c1Env) PyObject_GetIter(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_GetIter(v.hm, a0)
-}
-func (v c1Env) PyList_Extend(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_Extend(v.hm, a0, a1)
-}
-func (v c1Env) PyUnicode_Join(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Join(v.hm, a0, a1)
-}
-func (v c1Env) PyObject_RichCompare(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_RichCompare(v.hm, a0, a1, a2)
-}
-func (v c1Env) PyUnicode_Equal(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Equal(v.hm, a0, a1)
-}
-func (v c1Env) PyObject_Size(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_Size(v.hm, a0)
-}
-func (v c1Env) PyNumber_Add(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Add(v.hm, a0, a1)
-}
-func (v c1Env) PyFloat_FromDouble(m *c1b.Module, a0 float64) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyFloat_FromDouble(v.hm, a0)
-}
-func (v c1Env) PyLong_AsDouble(m *c1b.Module, a0 int32) float64 {
-	v.hm.G0 = m.G0
-	return h.X_PyLong_AsDouble(v.hm, a0)
-}
-func (v c1Env) PyObject_CallFunction(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_CallFunction(v.hm, a0, a1, a2)
-}
-func (v c1Env) PyException_SetCause(m *c1b.Module, a0 int32, a1 int32) {
-	v.hm.G0 = m.G0
-	h.X_PyException_SetCause(v.hm, a0, a1)
-}
-func (v c1Env) PyObject_Str(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_Str(v.hm, a0)
-}
-func (v c1Env) PyUnicode_New(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_New(v.hm, a0, a1)
-}
-func (v c1Env) PyUnicode_CopyCharacters(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_CopyCharacters(v.hm, a0, a1, a2, a3, a4)
-}
-func (v c1Env) PyObject_Format(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_Format(v.hm, a0, a1)
-}
-func (v c1Env) PyLong_FromLongLong(m *c1b.Module, a0 int64) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyLong_FromLongLong(v.hm, a0)
-}
-func (v c1Env) PySequence_Contains(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySequence_Contains(v.hm, a0, a1)
-}
-func (v c1Env) PyNumber_InPlaceAdd(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceAdd(v.hm, a0, a1)
-}
-func (v c1Env) PyNumber_InPlaceSubtract(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceSubtract(v.hm, a0, a1)
-}
-func (v c1Env) PyNumber_Subtract(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Subtract(v.hm, a0, a1)
-}
-func (v c1Env) PyErr_WarnFormat(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyErr_WarnFormat(v.hm, a0, a1, a2, a3)
-}
-func (v c1Env) PyNumber_Multiply(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Multiply(v.hm, a0, a1)
-}
-func (v c1Env) PyNumber_Long(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Long(v.hm, a0)
-}
-func (v c1Env) PySequence_List(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySequence_List(v.hm, a0)
-}
-func (v c1Env) PySequence_Tuple(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySequence_Tuple(v.hm, a0)
-}
-func (v c1Env) PyUnicode_Format(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Format(v.hm, a0, a1)
+	return h.X_PyList_Sort(v.hm, a0)
 }
 func (v c1Env) PyNumber_Remainder(m *c1b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_Remainder(v.hm, a0, a1)
 }
-func (v c1Env) PyObject_IsInstance(m *c1b.Module, a0 int32, a1 int32) int32 {
+func (v c1Env) PyNumber_ToBase(m *c1b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyObject_IsInstance(v.hm, a0, a1)
+	return h.X_PyNumber_ToBase(v.hm, a0, a1)
+}
+func (v c1Env) PyNumber_InPlaceXor(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceXor(v.hm, a0, a1)
+}
+func (v c1Env) PyUnicode_Join(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_Join(v.hm, a0, a1)
+}
+func (v c1Env) PyBytes_Join(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyBytes_Join(v.hm, a0, a1)
+}
+func (v c1Env) PyNumber_Check(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Check(v.hm, a0)
+}
+func (v c1Env) PyNumber_Multiply(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Multiply(v.hm, a0, a1)
+}
+func (v c1Env) PyNumber_Negative(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Negative(v.hm, a0)
+}
+func (v c1Env) PyLong_AsDouble(m *c1b.Module, a0 int32) float64 {
+	v.hm.G0 = m.G0
+	return h.X_PyLong_AsDouble(v.hm, a0)
+}
+func (v c1Env) PyNumber_InPlaceAdd(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceAdd(v.hm, a0, a1)
+}
+func (v c1Env) PyUnicode_Resize(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_Resize(v.hm, a0, a1)
+}
+func (v c1Env) PyObject_CallFunction(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_CallFunction(v.hm, a0, a1, a2)
+}
+func (v c1Env) PyNumber_FloorDivide(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_FloorDivide(v.hm, a0, a1)
+}
+func (v c1Env) PyNumber_Rshift(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Rshift(v.hm, a0, a1)
+}
+func (v c1Env) PyNumber_InPlaceLshift(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceLshift(v.hm, a0, a1)
+}
+func (v c1Env) PyNumber_InPlaceOr(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceOr(v.hm, a0, a1)
+}
+func (v c1Env) PySlice_New(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySlice_New(v.hm, a0, a1, a2)
+}
+func (v c1Env) PyUnicode_Compare(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_Compare(v.hm, a0, a1)
+}
+func (v c1Env) PySet_Contains(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySet_Contains(v.hm, a0, a1)
+}
+func (v c1Env) X_PyType_Lookup(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X__PyType_Lookup(v.hm, a0, a1)
+}
+func (v c1Env) PyLong_AsLong(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyLong_AsLong(v.hm, a0)
+}
+func (v c1Env) PyUnicode_FromOrdinal(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_FromOrdinal(v.hm, a0)
+}
+func (v c1Env) PyErr_WarnFormat(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyErr_WarnFormat(v.hm, a0, a1, a2, a3)
+}
+func (v c1Env) PySequence_GetSlice(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySequence_GetSlice(v.hm, a0, a1, a2)
+}
+func (v c1Env) PyStaticMethod_New(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyStaticMethod_New(v.hm, a0)
+}
+func (v c1Env) PyUnicode_Replace(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_Replace(v.hm, a0, a1, a2, a3)
+}
+func (v c1Env) PyList_Extend(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_Extend(v.hm, a0, a1)
+}
+func (v c1Env) PySet_Pop(m *c1b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySet_Pop(v.hm, a0)
+}
+func (v c1Env) PyUnicode_Split(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_Split(v.hm, a0, a1, a2)
+}
+func (v c1Env) PyUnicode_Contains(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_Contains(v.hm, a0, a1)
+}
+func (v c1Env) PyList_Insert(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_Insert(v.hm, a0, a1, a2)
+}
+func (v c1Env) PyUnicode_FromKindAndData(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_FromKindAndData(v.hm, a0, a1, a2)
+}
+func (v c1Env) Memchr(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_memchr(v.hm, a0, a1, a2)
+}
+func (v c1Env) PyDict_DelItem(m *c1b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyDict_DelItem(v.hm, a0, a1)
 }
 func (v c1Env) PyGen_GetCode(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
@@ -3860,42 +4024,6 @@ func (v c1Env) PyException_SetContext(m *c1b.Module, a0 int32, a1 int32) {
 	v.hm.G0 = m.G0
 	h.X_PyException_SetContext(v.hm, a0, a1)
 }
-func (v c1Env) X_PyType_Lookup(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X__PyType_Lookup(v.hm, a0, a1)
-}
-func (v c1Env) PyEval_GetBuiltins(m *c1b.Module) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyEval_GetBuiltins(v.hm)
-}
-func (v c1Env) PyNumber_Or(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Or(v.hm, a0, a1)
-}
-func (v c1Env) PyIter_Next(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyIter_Next(v.hm, a0)
-}
-func (v c1Env) PySet_New(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySet_New(v.hm, a0)
-}
-func (v c1Env) PySet_Contains(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySet_Contains(v.hm, a0, a1)
-}
-func (v c1Env) PySet_Add(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySet_Add(v.hm, a0, a1)
-}
-func (v c1Env) PyFrozenSet_New(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyFrozenSet_New(v.hm, a0)
-}
-func (v c1Env) PyDict_DelItem(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyDict_DelItem(v.hm, a0, a1)
-}
 func (v c1Env) X_Py_NewReference(m *c1b.Module, a0 int32) {
 	v.hm.G0 = m.G0
 	h.X__Py_NewReference(v.hm, a0)
@@ -3903,34 +4031,6 @@ func (v c1Env) X_Py_NewReference(m *c1b.Module, a0 int32) {
 func (v c1Env) PyArg_UnpackTuple(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyArg_UnpackTuple(v.hm, a0, a1, a2, a3, a4)
-}
-func (v c1Env) PyDescr_NewClassMethod(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyDescr_NewClassMethod(v.hm, a0, a1)
-}
-func (v c1Env) PyClassMethod_New(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyClassMethod_New(v.hm, a0)
-}
-func (v c1Env) PyList_Sort(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_Sort(v.hm, a0)
-}
-func (v c1Env) PyUnicode_Compare(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Compare(v.hm, a0, a1)
-}
-func (v c1Env) PyObject_Repr(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_Repr(v.hm, a0)
-}
-func (v c1Env) PyUnstable_Object_IsUniquelyReferenced(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnstable_Object_IsUniquelyReferenced(v.hm, a0)
-}
-func (v c1Env) PyObject_DelItem(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_DelItem(v.hm, a0, a1)
 }
 func (v c1Env) PyDict_GetItemWithError(m *c1b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
@@ -3956,49 +4056,17 @@ func (v c1Env) PyFloat_FromString(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyFloat_FromString(v.hm, a0)
 }
-func (v c1Env) PyNumber_Check(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Check(v.hm, a0)
-}
 func (v c1Env) PyNumber_InPlaceAnd(m *c1b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_InPlaceAnd(v.hm, a0, a1)
-}
-func (v c1Env) PyUnicode_Resize(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Resize(v.hm, a0, a1)
-}
-func (v c1Env) PyUnicode_FromOrdinal(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_FromOrdinal(v.hm, a0)
 }
 func (v c1Env) PyUnicode_AsUTF8String(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyUnicode_AsUTF8String(v.hm, a0)
 }
-func (v c1Env) PyBytes_Join(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyBytes_Join(v.hm, a0, a1)
-}
-func (v c1Env) PyNumber_And(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_And(v.hm, a0, a1)
-}
-func (v c1Env) PyStaticMethod_New(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyStaticMethod_New(v.hm, a0)
-}
-func (v c1Env) PyNumber_Power(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Power(v.hm, a0, a1, a2)
-}
 func (v c1Env) PyNumber_Absolute(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_Absolute(v.hm, a0)
-}
-func (v c1Env) PyNumber_Negative(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Negative(v.hm, a0)
 }
 func (v c1Env) PyLong_FromSize_t(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
@@ -4007,10 +4075,6 @@ func (v c1Env) PyLong_FromSize_t(m *c1b.Module, a0 int32) int32 {
 func (v c1Env) X_PyLong_Copy(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X__PyLong_Copy(v.hm, a0)
-}
-func (v c1Env) PyNumber_Rshift(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Rshift(v.hm, a0, a1)
 }
 func (v c1Env) PyNumber_Divmod(m *c1b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
@@ -4028,18 +4092,6 @@ func (v c1Env) Pow(m *c1b.Module, a0 float64, a1 float64) float64 {
 	v.hm.G0 = m.G0
 	return h.X_pow(v.hm, a0, a1)
 }
-func (v c1Env) PyNumber_FloorDivide(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_FloorDivide(v.hm, a0, a1)
-}
-func (v c1Env) PyUnicode_Contains(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Contains(v.hm, a0, a1)
-}
-func (v c1Env) PyUnicode_FromKindAndData(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_FromKindAndData(v.hm, a0, a1, a2)
-}
 func (v c1Env) Cpow(m *c1b.Module, a0 int32, a1 int32, a2 int32) {
 	v.hm.G0 = m.G0
 	h.X_cpow(v.hm, a0, a1, a2)
@@ -4055,10 +4107,6 @@ func (v c1Env) PyNumber_TrueDivide(m *c1b.Module, a0 int32, a1 int32) int32 {
 func (v c1Env) PyDict_Clear(m *c1b.Module, a0 int32) {
 	v.hm.G0 = m.G0
 	h.X_PyDict_Clear(v.hm, a0)
-}
-func (v c1Env) PySet_Pop(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySet_Pop(v.hm, a0)
 }
 func (v c1Env) PyEval_EvalCode(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
@@ -4076,41 +4124,9 @@ func (v c1Env) PyMemoryView_FromObject(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyMemoryView_FromObject(v.hm, a0)
 }
-func (v c1Env) PySequence_GetSlice(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySequence_GetSlice(v.hm, a0, a1, a2)
-}
-func (v c1Env) PyMapping_Keys(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyMapping_Keys(v.hm, a0)
-}
-func (v c1Env) PySequence_GetItem(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySequence_GetItem(v.hm, a0, a1)
-}
-func (v c1Env) PyDict_Items(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyDict_Items(v.hm, a0)
-}
-func (v c1Env) PyUnicode_FromObject(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_FromObject(v.hm, a0)
-}
-func (v c1Env) PyUnicode_GetLength(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_GetLength(v.hm, a0)
-}
-func (v c1Env) PyLong_AsLong(m *c1b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyLong_AsLong(v.hm, a0)
-}
 func (v c1Env) PyUnicode_DecodeLatin1(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyUnicode_DecodeLatin1(v.hm, a0, a1, a2)
-}
-func (v c1Env) PyUnicode_Split(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Split(v.hm, a0, a1, a2)
 }
 func (v c1Env) PyUnicode_Tailmatch(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
 	v.hm.G0 = m.G0
@@ -4124,45 +4140,13 @@ func (v c1Env) PyUnicode_AsASCIIString(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyUnicode_AsASCIIString(v.hm, a0)
 }
-func (v c1Env) PyLong_FromUnsignedLongLong(m *c1b.Module, a0 int64) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyLong_FromUnsignedLongLong(v.hm, a0)
-}
-func (v c1Env) PyNumber_Lshift(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Lshift(v.hm, a0, a1)
-}
 func (v c1Env) PyNumber_Invert(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_Invert(v.hm, a0)
 }
-func (v c1Env) PyNumber_InPlaceXor(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceXor(v.hm, a0, a1)
-}
 func (v c1Env) PyNumber_Xor(m *c1b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_Xor(v.hm, a0, a1)
-}
-func (v c1Env) PyNumber_ToBase(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_ToBase(v.hm, a0, a1)
-}
-func (v c1Env) Memchr(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_memchr(v.hm, a0, a1, a2)
-}
-func (v c1Env) PyNumber_InPlaceLshift(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceLshift(v.hm, a0, a1)
-}
-func (v c1Env) PyNumber_InPlaceOr(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceOr(v.hm, a0, a1)
-}
-func (v c1Env) PyUnicode_Replace(m *c1b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Replace(v.hm, a0, a1, a2, a3)
 }
 func (v c1Env) PyList_Reverse(m *c1b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
@@ -4175,34 +4159,6 @@ func (v c1Env) PyNumber_Positive(m *c1b.Module, a0 int32) int32 {
 func (v c1Env) PyFloat_AsDouble(m *c1b.Module, a0 int32) float64 {
 	v.hm.G0 = m.G0
 	return h.X_PyFloat_AsDouble(v.hm, a0)
-}
-func (v c1Env) PyLong_FromString(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyLong_FromString(v.hm, a0, a1, a2)
-}
-func (v c1Env) PyNumber_MatrixMultiply(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_MatrixMultiply(v.hm, a0, a1)
-}
-func (v c1Env) PyNumber_InPlaceRemainder(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceRemainder(v.hm, a0, a1)
-}
-func (v c1Env) PyNumber_InPlaceMatrixMultiply(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceMatrixMultiply(v.hm, a0, a1)
-}
-func (v c1Env) PyNumber_InPlacePower(m *c1b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlacePower(v.hm, a0, a1, a2)
-}
-func (v c1Env) PyNumber_InPlaceRshift(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceRshift(v.hm, a0, a1)
-}
-func (v c1Env) PyNumber_InPlaceTrueDivide(m *c1b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceTrueDivide(v.hm, a0, a1)
 }
 
 func wrapH_c1(o *hb.Module, f any) any {
@@ -5076,49 +5032,29 @@ func (v c2Env) PyDict_SetItem(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32
 	v.hm.G0 = m.G0
 	return h.X_PyDict_SetItem(v.hm, a0, a1, a2)
 }
-func (v c2Env) PyThreadState_GetUnchecked(m *c2b.Module) int32 {
+func (v c2Env) PyDict_New(m *c2b.Module) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyThreadState_GetUnchecked(v.hm)
-}
-func (v c2Env) PyTuple_FromArray(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyTuple_FromArray(v.hm, a0, a1)
+	return h.X_PyDict_New(v.hm)
 }
 func (v c2Env) PyUnstable_Object_EnableDeferredRefcount(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyUnstable_Object_EnableDeferredRefcount(v.hm, a0)
 }
-func (v c2Env) PyObject_SetItem(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
+func (v c2Env) PyObject_CallObject(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyObject_SetItem(v.hm, a0, a1, a2)
+	return h.X_PyObject_CallObject(v.hm, a0, a1)
 }
 func (v c2Env) PyObject_GetAttr(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyObject_GetAttr(v.hm, a0, a1)
 }
-func (v c2Env) PyObject_GetItem(m *c2b.Module, a0 int32, a1 int32) int32 {
+func (v c2Env) PyTuple_FromArray(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyObject_GetItem(v.hm, a0, a1)
+	return h.X_PyTuple_FromArray(v.hm, a0, a1)
 }
-func (v c2Env) PyDict_New(m *c2b.Module) int32 {
+func (v c2Env) PyObject_SetItem(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyDict_New(v.hm)
-}
-func (v c2Env) PyObject_VectorcallMethod(m *c2b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_VectorcallMethod(v.hm, a0, a1, a2, a3)
-}
-func (v c2Env) PyList_New(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_New(v.hm, a0)
-}
-func (v c2Env) PyObject_HasAttrWithError(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_HasAttrWithError(v.hm, a0, a1)
-}
-func (v c2Env) PyObject_IsTrue(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_IsTrue(v.hm, a0)
+	return h.X_PyObject_SetItem(v.hm, a0, a1, a2)
 }
 func (v c2Env) PyObject_GetOptionalAttr(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
@@ -5128,49 +5064,25 @@ func (v c2Env) PyErr_Format(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyErr_Format(v.hm, a0, a1, a2)
 }
-func (v c2Env) PySlice_New(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySlice_New(v.hm, a0, a1, a2)
-}
 func (v c2Env) PyImport_GetModule(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyImport_GetModule(v.hm, a0)
 }
-func (v c2Env) PyUnicode_FindChar(m *c2b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+func (v c2Env) PyObject_HasAttrWithError(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyUnicode_FindChar(v.hm, a0, a1, a2, a3, a4)
-}
-func (v c2Env) PyUnicode_Substring(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Substring(v.hm, a0, a1, a2)
+	return h.X_PyObject_HasAttrWithError(v.hm, a0, a1)
 }
 func (v c2Env) PyFrozenDict_New(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyFrozenDict_New(v.hm, a0)
 }
+func (v c2Env) PyList_New(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_New(v.hm, a0)
+}
 func (v c2Env) PyImport_ImportModuleLevelObject(m *c2b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyImport_ImportModuleLevelObject(v.hm, a0, a1, a2, a3, a4)
-}
-func (v c2Env) PyMapping_Keys(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyMapping_Keys(v.hm, a0)
-}
-func (v c2Env) PySequence_GetItem(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySequence_GetItem(v.hm, a0, a1)
-}
-func (v c2Env) PyDict_Items(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyDict_Items(v.hm, a0)
-}
-func (v c2Env) PyUnicode_FromObject(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_FromObject(v.hm, a0)
-}
-func (v c2Env) PyUnicode_GetLength(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_GetLength(v.hm, a0)
 }
 func (v c2Env) PyModule_GetName(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
@@ -5184,13 +5096,57 @@ func (v c2Env) PyUnicode_Concat(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyUnicode_Concat(v.hm, a0, a1)
 }
-func (v c2Env) PyException_GetTraceback(m *c2b.Module, a0 int32) int32 {
+func (v c2Env) X_PyDict_GetItem_KnownHash(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyException_GetTraceback(v.hm, a0)
+	return h.X__PyDict_GetItem_KnownHash(v.hm, a0, a1, a2)
 }
 func (v c2Env) PyErr_GivenExceptionMatches(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyErr_GivenExceptionMatches(v.hm, a0, a1)
+}
+func (v c2Env) Py_EnterRecursiveCall(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_Py_EnterRecursiveCall(v.hm, a0)
+}
+func (v c2Env) Py_LeaveRecursiveCall(m *c2b.Module) {
+	v.hm.G0 = m.G0
+	h.X_Py_LeaveRecursiveCall(v.hm)
+}
+func (v c2Env) PyObject_Call(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_Call(v.hm, a0, a1, a2)
+}
+func (v c2Env) PyObject_VectorcallDict(m *c2b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_VectorcallDict(v.hm, a0, a1, a2, a3)
+}
+func (v c2Env) X_PyObject_GC_New(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X__PyObject_GC_New(v.hm, a0)
+}
+func (v c2Env) PyObject_GC_Track(m *c2b.Module, a0 int32) {
+	v.hm.G0 = m.G0
+	h.X_PyObject_GC_Track(v.hm, a0)
+}
+func (v c2Env) PyList_Append(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_Append(v.hm, a0, a1)
+}
+func (v c2Env) PyList_SetSlice(m *c2b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_SetSlice(v.hm, a0, a1, a2, a3)
+}
+func (v c2Env) PyList_AsTuple(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_AsTuple(v.hm, a0)
+}
+func (v c2Env) PyType_IsSubtype(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyType_IsSubtype(v.hm, a0, a1)
+}
+func (v c2Env) PyThreadState_GetUnchecked(m *c2b.Module) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyThreadState_GetUnchecked(v.hm)
 }
 func (v c2Env) PyCode_NewEmpty(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
@@ -5215,70 +5171,6 @@ func (v c2Env) PyFrame_New(m *c2b.Module, a0 int32, a1 int32, a2 int32, a3 int32
 func (v c2Env) PyTraceBack_Here(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyTraceBack_Here(v.hm, a0)
-}
-func (v c2Env) PyList_Append(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_Append(v.hm, a0, a1)
-}
-func (v c2Env) PyList_SetSlice(m *c2b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_SetSlice(v.hm, a0, a1, a2, a3)
-}
-func (v c2Env) PyList_AsTuple(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_AsTuple(v.hm, a0)
-}
-func (v c2Env) PyType_IsSubtype(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyType_IsSubtype(v.hm, a0, a1)
-}
-func (v c2Env) PyObject_VectorcallDict(m *c2b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_VectorcallDict(v.hm, a0, a1, a2, a3)
-}
-func (v c2Env) X_PyDict_GetItem_KnownHash(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X__PyDict_GetItem_KnownHash(v.hm, a0, a1, a2)
-}
-func (v c2Env) X_PyObject_GC_New(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X__PyObject_GC_New(v.hm, a0)
-}
-func (v c2Env) PyObject_GC_Track(m *c2b.Module, a0 int32) {
-	v.hm.G0 = m.G0
-	h.X_PyObject_GC_Track(v.hm, a0)
-}
-func (v c2Env) PyStaticMethod_New(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyStaticMethod_New(v.hm, a0)
-}
-func (v c2Env) Py_EnterRecursiveCall(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_Py_EnterRecursiveCall(v.hm, a0)
-}
-func (v c2Env) Py_LeaveRecursiveCall(m *c2b.Module) {
-	v.hm.G0 = m.G0
-	h.X_Py_LeaveRecursiveCall(v.hm)
-}
-func (v c2Env) PyObject_Call(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_Call(v.hm, a0, a1, a2)
-}
-func (v c2Env) PyDescr_NewClassMethod(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyDescr_NewClassMethod(v.hm, a0, a1)
-}
-func (v c2Env) PyClassMethod_New(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyClassMethod_New(v.hm, a0)
-}
-func (v c2Env) PyUnicode_Equal(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Equal(v.hm, a0, a1)
-}
-func (v c2Env) PyObject_RichCompare(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_RichCompare(v.hm, a0, a1, a2)
 }
 func (v c2Env) Strrchr(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
@@ -5320,6 +5212,10 @@ func (v c2Env) PyIter_Check(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyIter_Check(v.hm, a0)
 }
+func (v c2Env) PyObject_VectorcallMethod(m *c2b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_VectorcallMethod(v.hm, a0, a1, a2, a3)
+}
 func (v c2Env) PyErr_NormalizeException(m *c2b.Module, a0 int32, a1 int32, a2 int32) {
 	v.hm.G0 = m.G0
 	h.X_PyErr_NormalizeException(v.hm, a0, a1, a2)
@@ -5332,6 +5228,10 @@ func (v c2Env) PyThreadState_GetFrame(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyThreadState_GetFrame(v.hm, a0)
 }
+func (v c2Env) PyException_GetTraceback(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyException_GetTraceback(v.hm, a0)
+}
 func (v c2Env) PyErr_SetObject(m *c2b.Module, a0 int32, a1 int32) {
 	v.hm.G0 = m.G0
 	h.X_PyErr_SetObject(v.hm, a0, a1)
@@ -5339,14 +5239,6 @@ func (v c2Env) PyErr_SetObject(m *c2b.Module, a0 int32, a1 int32) {
 func (v c2Env) PyObject_IsSubclass(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyObject_IsSubclass(v.hm, a0, a1)
-}
-func (v c2Env) PyObject_CallObject(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_CallObject(v.hm, a0, a1)
-}
-func (v c2Env) PyException_SetCause(m *c2b.Module, a0 int32, a1 int32) {
-	v.hm.G0 = m.G0
-	h.X_PyException_SetCause(v.hm, a0, a1)
 }
 func (v c2Env) PyDict_SetDefault(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
@@ -5376,10 +5268,6 @@ func (v c2Env) PyObject_GC_IsFinalized(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyObject_GC_IsFinalized(v.hm, a0)
 }
-func (v c2Env) PyObject_Init(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_Init(v.hm, a0, a1)
-}
 func (v c2Env) PyErr_NoMemory(m *c2b.Module) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyErr_NoMemory(v.hm)
@@ -5395,6 +5283,10 @@ func (v c2Env) PyMem_Free(m *c2b.Module, a0 int32) {
 func (v c2Env) X_PyDict_NewPresized(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X__PyDict_NewPresized(v.hm, a0)
+}
+func (v c2Env) PyObject_Init(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_Init(v.hm, a0, a1)
 }
 func (v c2Env) PyUnicode_FromFormat(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
@@ -5448,17 +5340,29 @@ func (v c2Env) PyDict_Pop(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyDict_Pop(v.hm, a0, a1, a2)
 }
+func (v c2Env) PyObject_Size(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_Size(v.hm, a0)
+}
+func (v c2Env) PyLong_FromSsize_t(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyLong_FromSsize_t(v.hm, a0)
+}
+func (v c2Env) PyObject_RichCompare(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_RichCompare(v.hm, a0, a1, a2)
+}
+func (v c2Env) PySlice_New(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySlice_New(v.hm, a0, a1, a2)
+}
+func (v c2Env) PyNumber_Add(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Add(v.hm, a0, a1)
+}
 func (v c2Env) PyArg_ValidateKeywordArguments(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyArg_ValidateKeywordArguments(v.hm, a0)
-}
-func (v c2Env) PyDict_Update(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyDict_Update(v.hm, a0, a1)
-}
-func (v c2Env) PyDict_Contains(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyDict_Contains(v.hm, a0, a1)
 }
 func (v c2Env) Memcmp(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
@@ -5468,41 +5372,21 @@ func (v c2Env) PyObject_RichCompareBool(m *c2b.Module, a0 int32, a1 int32, a2 in
 	v.hm.G0 = m.G0
 	return h.X_PyObject_RichCompareBool(v.hm, a0, a1, a2)
 }
-func (v c2Env) PyObject_Size(m *c2b.Module, a0 int32) int32 {
+func (v c2Env) PyObject_IsTrue(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyObject_Size(v.hm, a0)
-}
-func (v c2Env) PyLong_FromSsize_t(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyLong_FromSsize_t(v.hm, a0)
-}
-func (v c2Env) PySequence_Tuple(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySequence_Tuple(v.hm, a0)
-}
-func (v c2Env) PyLong_AsDouble(m *c2b.Module, a0 int32) float64 {
-	v.hm.G0 = m.G0
-	return h.X_PyLong_AsDouble(v.hm, a0)
-}
-func (v c2Env) PyFloat_FromDouble(m *c2b.Module, a0 float64) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyFloat_FromDouble(v.hm, a0)
-}
-func (v c2Env) PyNumber_InPlaceAdd(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceAdd(v.hm, a0, a1)
-}
-func (v c2Env) PyNumber_Negative(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Negative(v.hm, a0)
+	return h.X_PyObject_IsTrue(v.hm, a0)
 }
 func (v c2Env) PyLong_FromLongLong(m *c2b.Module, a0 int64) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyLong_FromLongLong(v.hm, a0)
 }
-func (v c2Env) PyNumber_Subtract(m *c2b.Module, a0 int32, a1 int32) int32 {
+func (v c2Env) PyFloat_FromDouble(m *c2b.Module, a0 float64) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyNumber_Subtract(v.hm, a0, a1)
+	return h.X_PyFloat_FromDouble(v.hm, a0)
+}
+func (v c2Env) PySequence_Contains(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySequence_Contains(v.hm, a0, a1)
 }
 func (v c2Env) PyObject_GetIter(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
@@ -5512,57 +5396,53 @@ func (v c2Env) PyObject_CallFunction(m *c2b.Module, a0 int32, a1 int32, a2 int32
 	v.hm.G0 = m.G0
 	return h.X_PyObject_CallFunction(v.hm, a0, a1, a2)
 }
-func (v c2Env) PyLong_AsSsize_t(m *c2b.Module, a0 int32) int32 {
+func (v c2Env) PyException_SetCause(m *c2b.Module, a0 int32, a1 int32) {
 	v.hm.G0 = m.G0
-	return h.X_PyLong_AsSsize_t(v.hm, a0)
+	h.X_PyException_SetCause(v.hm, a0, a1)
 }
-func (v c2Env) PyNumber_Index(m *c2b.Module, a0 int32) int32 {
+func (v c2Env) PyObject_Vectorcall(m *c2b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyNumber_Index(v.hm, a0)
-}
-func (v c2Env) Py_GenericAlias(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_Py_GenericAlias(v.hm, a0, a1)
-}
-func (v c2Env) PyObject_IsInstance(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_IsInstance(v.hm, a0, a1)
-}
-func (v c2Env) PyList_Extend(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_Extend(v.hm, a0, a1)
-}
-func (v c2Env) PyObject_Repr(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_Repr(v.hm, a0)
-}
-func (v c2Env) PyObject_Format(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_Format(v.hm, a0, a1)
-}
-func (v c2Env) PyNumber_Add(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Add(v.hm, a0, a1)
-}
-func (v c2Env) PyObject_Str(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_Str(v.hm, a0)
+	return h.X_PyObject_Vectorcall(v.hm, a0, a1, a2, a3)
 }
 func (v c2Env) PyUnicode_Compare(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyUnicode_Compare(v.hm, a0, a1)
 }
-func (v c2Env) PyUnicode_Contains(m *c2b.Module, a0 int32, a1 int32) int32 {
+func (v c2Env) PyNumber_InPlaceAdd(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Contains(v.hm, a0, a1)
+	return h.X_PyNumber_InPlaceAdd(v.hm, a0, a1)
 }
-func (v c2Env) PyUnicode_Replace(m *c2b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+func (v c2Env) PyLong_AsDouble(m *c2b.Module, a0 int32) float64 {
 	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Replace(v.hm, a0, a1, a2, a3)
+	return h.X_PyLong_AsDouble(v.hm, a0)
 }
-func (v c2Env) PySequence_Contains(m *c2b.Module, a0 int32, a1 int32) int32 {
+func (v c2Env) PyNumber_Subtract(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PySequence_Contains(v.hm, a0, a1)
+	return h.X_PyNumber_Subtract(v.hm, a0, a1)
+}
+func (v c2Env) PySet_New(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySet_New(v.hm, a0)
+}
+func (v c2Env) PyObject_GetItem(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_GetItem(v.hm, a0, a1)
+}
+func (v c2Env) PyUnicode_Join(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_Join(v.hm, a0, a1)
+}
+func (v c2Env) PySet_Add(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySet_Add(v.hm, a0, a1)
+}
+func (v c2Env) PyIter_Next(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyIter_Next(v.hm, a0)
+}
+func (v c2Env) PyObject_Str(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_Str(v.hm, a0)
 }
 func (v c2Env) PyUnicode_Resize(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
@@ -5572,77 +5452,293 @@ func (v c2Env) PyUnicode_CopyCharacters(m *c2b.Module, a0 int32, a1 int32, a2 in
 	v.hm.G0 = m.G0
 	return h.X_PyUnicode_CopyCharacters(v.hm, a0, a1, a2, a3, a4)
 }
-func (v c2Env) PyUnicode_New(m *c2b.Module, a0 int32, a1 int32) int32 {
+func (v c2Env) PyUnicode_FindChar(m *c2b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyUnicode_New(v.hm, a0, a1)
+	return h.X_PyUnicode_FindChar(v.hm, a0, a1, a2, a3, a4)
 }
-func (v c2Env) PyObject_Vectorcall(m *c2b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+func (v c2Env) PyUnicode_Substring(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyObject_Vectorcall(v.hm, a0, a1, a2, a3)
+	return h.X_PyUnicode_Substring(v.hm, a0, a1, a2)
 }
-func (v c2Env) X_PyType_Lookup(m *c2b.Module, a0 int32, a1 int32) int32 {
+func (v c2Env) PyLong_AsSsize_t(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X__PyType_Lookup(v.hm, a0, a1)
+	return h.X_PyLong_AsSsize_t(v.hm, a0)
 }
-func (v c2Env) PyMemoryView_FromObject(m *c2b.Module, a0 int32) int32 {
+func (v c2Env) PyNumber_Index(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyMemoryView_FromObject(v.hm, a0)
+	return h.X_PyNumber_Index(v.hm, a0)
 }
-func (v c2Env) PyNumber_Remainder(m *c2b.Module, a0 int32, a1 int32) int32 {
+func (v c2Env) PyDict_Contains(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyNumber_Remainder(v.hm, a0, a1)
-}
-func (v c2Env) PyUnicode_Format(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Format(v.hm, a0, a1)
-}
-func (v c2Env) PySequence_List(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySequence_List(v.hm, a0)
-}
-func (v c2Env) PyNumber_InPlaceOr(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceOr(v.hm, a0, a1)
+	return h.X_PyDict_Contains(v.hm, a0, a1)
 }
 func (v c2Env) PyNumber_Or(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_Or(v.hm, a0, a1)
 }
+func (v c2Env) X_PyType_Lookup(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X__PyType_Lookup(v.hm, a0, a1)
+}
+func (v c2Env) PyUnicode_Equal(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_Equal(v.hm, a0, a1)
+}
 func (v c2Env) PyDict_Copy(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyDict_Copy(v.hm, a0)
 }
-func (v c2Env) PyNumber_TrueDivide(m *c2b.Module, a0 int32, a1 int32) int32 {
+func (v c2Env) PyObject_IsInstance(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyNumber_TrueDivide(v.hm, a0, a1)
+	return h.X_PyObject_IsInstance(v.hm, a0, a1)
 }
-func (v c2Env) PyList_Sort(m *c2b.Module, a0 int32) int32 {
+func (v c2Env) PyFrozenSet_New(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyList_Sort(v.hm, a0)
+	return h.X_PyFrozenSet_New(v.hm, a0)
 }
-func (v c2Env) PyUnicode_Join(m *c2b.Module, a0 int32, a1 int32) int32 {
+func (v c2Env) PySequence_Tuple(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Join(v.hm, a0, a1)
+	return h.X_PySequence_Tuple(v.hm, a0)
+}
+func (v c2Env) Py_GenericAlias(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_Py_GenericAlias(v.hm, a0, a1)
+}
+func (v c2Env) PyObject_Format(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_Format(v.hm, a0, a1)
+}
+func (v c2Env) PyUnicode_New(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_New(v.hm, a0, a1)
+}
+func (v c2Env) PySequence_List(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySequence_List(v.hm, a0)
+}
+func (v c2Env) PyUnstable_Object_IsUniquelyReferenced(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnstable_Object_IsUniquelyReferenced(v.hm, a0)
+}
+func (v c2Env) PyDict_Update(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyDict_Update(v.hm, a0, a1)
+}
+func (v c2Env) PyLong_FromString(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyLong_FromString(v.hm, a0, a1, a2)
+}
+func (v c2Env) PyDescr_NewClassMethod(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyDescr_NewClassMethod(v.hm, a0, a1)
+}
+func (v c2Env) PyClassMethod_New(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyClassMethod_New(v.hm, a0)
+}
+func (v c2Env) PyStaticMethod_New(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyStaticMethod_New(v.hm, a0)
+}
+func (v c2Env) PyNumber_And(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_And(v.hm, a0, a1)
+}
+func (v c2Env) PyList_Extend(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_Extend(v.hm, a0, a1)
+}
+func (v c2Env) PyObject_Repr(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_Repr(v.hm, a0)
 }
 func (v c2Env) PyEval_GetBuiltins(m *c2b.Module) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyEval_GetBuiltins(v.hm)
 }
-func (v c2Env) PyDict_Keys(m *c2b.Module, a0 int32) int32 {
+func (v c2Env) PyEval_EvalCode(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyDict_Keys(v.hm, a0)
+	return h.X_PyEval_EvalCode(v.hm, a0, a1, a2)
 }
-func (v c2Env) PyIter_Next(m *c2b.Module, a0 int32) int32 {
+func (v c2Env) PyUnicode_AsUTF8String(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyIter_Next(v.hm, a0)
+	return h.X_PyUnicode_AsUTF8String(v.hm, a0)
+}
+func (v c2Env) PyEval_MergeCompilerFlags(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyEval_MergeCompilerFlags(v.hm, a0)
+}
+func (v c2Env) PyRun_StringFlags(m *c2b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyRun_StringFlags(v.hm, a0, a1, a2, a3, a4)
+}
+func (v c2Env) PyErr_WarnFormat(m *c2b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyErr_WarnFormat(v.hm, a0, a1, a2, a3)
+}
+func (v c2Env) PyGen_GetCode(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyGen_GetCode(v.hm, a0)
+}
+func (v c2Env) PyErr_GetRaisedException(m *c2b.Module) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyErr_GetRaisedException(v.hm)
+}
+func (v c2Env) PyObject_HasAttr(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_HasAttr(v.hm, a0, a1)
+}
+func (v c2Env) PyErr_SetRaisedException(m *c2b.Module, a0 int32) {
+	v.hm.G0 = m.G0
+	h.X_PyErr_SetRaisedException(v.hm, a0)
+}
+func (v c2Env) PyException_SetContext(m *c2b.Module, a0 int32, a1 int32) {
+	v.hm.G0 = m.G0
+	h.X_PyException_SetContext(v.hm, a0, a1)
+}
+func (v c2Env) PyMapping_Keys(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyMapping_Keys(v.hm, a0)
+}
+func (v c2Env) PySequence_GetItem(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySequence_GetItem(v.hm, a0, a1)
+}
+func (v c2Env) PyDict_Items(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyDict_Items(v.hm, a0)
+}
+func (v c2Env) PyUnicode_FromObject(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_FromObject(v.hm, a0)
+}
+func (v c2Env) PyUnicode_GetLength(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_GetLength(v.hm, a0)
+}
+func (v c2Env) PyNumber_InPlaceAnd(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceAnd(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_FloorDivide(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_FloorDivide(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_Invert(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Invert(v.hm, a0)
+}
+func (v c2Env) PyNumber_Lshift(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Lshift(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_Remainder(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Remainder(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_InPlaceMultiply(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceMultiply(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_Multiply(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Multiply(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_MatrixMultiply(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_MatrixMultiply(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_Negative(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Negative(v.hm, a0)
+}
+func (v c2Env) PyNumber_InPlaceOr(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceOr(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_Positive(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Positive(v.hm, a0)
+}
+func (v c2Env) PyNumber_Power(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Power(v.hm, a0, a1, a2)
 }
 func (v c2Env) PyNumber_Rshift(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_Rshift(v.hm, a0, a1)
 }
-func (v c2Env) PyNumber_And(m *c2b.Module, a0 int32, a1 int32) int32 {
+func (v c2Env) PyNumber_InPlaceSubtract(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyNumber_And(v.hm, a0, a1)
+	return h.X_PyNumber_InPlaceSubtract(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_TrueDivide(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_TrueDivide(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_InPlaceXor(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceXor(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_Xor(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Xor(v.hm, a0, a1)
+}
+func (v c2Env) PyUnicode_Format(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_Format(v.hm, a0, a1)
+}
+func (v c2Env) PyObject_DelItem(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_DelItem(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_InPlaceFloorDivide(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceFloorDivide(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_InPlaceLshift(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceLshift(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_InPlaceRemainder(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceRemainder(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_InPlaceMatrixMultiply(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceMatrixMultiply(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_InPlacePower(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlacePower(v.hm, a0, a1, a2)
+}
+func (v c2Env) PyNumber_InPlaceRshift(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceRshift(v.hm, a0, a1)
+}
+func (v c2Env) PyNumber_InPlaceTrueDivide(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceTrueDivide(v.hm, a0, a1)
+}
+func (v c2Env) PyUnicode_Contains(m *c2b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_Contains(v.hm, a0, a1)
+}
+func (v c2Env) PyUnicode_Replace(m *c2b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_Replace(v.hm, a0, a1, a2, a3)
+}
+func (v c2Env) PyMemoryView_FromObject(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyMemoryView_FromObject(v.hm, a0)
+}
+func (v c2Env) PyList_Sort(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_Sort(v.hm, a0)
+}
+func (v c2Env) PyDict_Keys(m *c2b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyDict_Keys(v.hm, a0)
 }
 func (v c2Env) PyNumber_Long(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
@@ -5655,10 +5751,6 @@ func (v c2Env) PyUnicode_AsASCIIString(m *c2b.Module, a0 int32) int32 {
 func (v c2Env) PyNumber_Check(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_Check(v.hm, a0)
-}
-func (v c2Env) PyNumber_Multiply(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Multiply(v.hm, a0, a1)
 }
 func (v c2Env) PySet_Pop(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
@@ -5683,26 +5775,6 @@ func (v c2Env) X_PyUnicode_IsWhitespace(m *c2b.Module, a0 int32) int32 {
 func (v c2Env) PyFloat_FromString(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyFloat_FromString(v.hm, a0)
-}
-func (v c2Env) PySet_New(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySet_New(v.hm, a0)
-}
-func (v c2Env) PyFrozenSet_New(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyFrozenSet_New(v.hm, a0)
-}
-func (v c2Env) PyObject_DelItem(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_DelItem(v.hm, a0, a1)
-}
-func (v c2Env) PySet_Add(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySet_Add(v.hm, a0, a1)
-}
-func (v c2Env) PyUnstable_Object_IsUniquelyReferenced(m *c2b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnstable_Object_IsUniquelyReferenced(v.hm, a0)
 }
 func (v c2Env) PyObject_Dir(m *c2b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
@@ -5744,29 +5816,13 @@ func (v c2Env) PyFloat_AsDouble(m *c2b.Module, a0 int32) float64 {
 	v.hm.G0 = m.G0
 	return h.X_PyFloat_AsDouble(v.hm, a0)
 }
-func (v c2Env) PyNumber_InPlaceSubtract(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceSubtract(v.hm, a0, a1)
-}
 func (v c2Env) PyUnicode_FromKindAndData(m *c2b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyUnicode_FromKindAndData(v.hm, a0, a1, a2)
 }
-func (v c2Env) PyNumber_InPlaceMultiply(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceMultiply(v.hm, a0, a1)
-}
-func (v c2Env) PyNumber_InPlaceTrueDivide(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceTrueDivide(v.hm, a0, a1)
-}
 func (v c2Env) PyNumber_Divmod(m *c2b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_Divmod(v.hm, a0, a1)
-}
-func (v c2Env) PyNumber_InPlaceAnd(m *c2b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceAnd(v.hm, a0, a1)
 }
 
 func wrapH_c2(o *hb.Module, f any) any {
@@ -6615,6 +6671,18 @@ func (v c3Env) PyErr_Occurred(m *c3b.Module) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyErr_Occurred(v.hm)
 }
+func (v c3Env) PyEval_GetBuiltins(m *c3b.Module) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyEval_GetBuiltins(v.hm)
+}
+func (v c3Env) PyObject_GetItem(m *c3b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_GetItem(v.hm, a0, a1)
+}
+func (v c3Env) PyObject_IsTrue(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_IsTrue(v.hm, a0)
+}
 func (v c3Env) PyTuple_Pack(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyTuple_Pack(v.hm, a0, a1)
@@ -6639,49 +6707,61 @@ func (v c3Env) PyTuple_FromArray(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyTuple_FromArray(v.hm, a0, a1)
 }
-func (v c3Env) PyObject_IsTrue(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_IsTrue(v.hm, a0)
-}
 func (v c3Env) PyDict_New(m *c3b.Module) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyDict_New(v.hm)
-}
-func (v c3Env) PyUnstable_Object_EnableDeferredRefcount(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnstable_Object_EnableDeferredRefcount(v.hm, a0)
-}
-func (v c3Env) PyObject_Vectorcall(m *c3b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_Vectorcall(v.hm, a0, a1, a2, a3)
 }
 func (v c3Env) X_PyDict_NewPresized(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X__PyDict_NewPresized(v.hm, a0)
 }
-func (v c3Env) PyObject_CallObject(m *c3b.Module, a0 int32, a1 int32) int32 {
+func (v c3Env) PyObject_SetItem(m *c3b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyObject_CallObject(v.hm, a0, a1)
+	return h.X_PyObject_SetItem(v.hm, a0, a1, a2)
+}
+func (v c3Env) PyUnstable_Object_EnableDeferredRefcount(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnstable_Object_EnableDeferredRefcount(v.hm, a0)
+}
+func (v c3Env) PyObject_VectorcallDict(m *c3b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_VectorcallDict(v.hm, a0, a1, a2, a3)
+}
+func (v c3Env) PyList_New(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_New(v.hm, a0)
+}
+func (v c3Env) PySet_New(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySet_New(v.hm, a0)
+}
+func (v c3Env) PyList_Append(m *c3b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_Append(v.hm, a0, a1)
+}
+func (v c3Env) PySet_Add(m *c3b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySet_Add(v.hm, a0, a1)
 }
 func (v c3Env) PyObject_GetAttr(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyObject_GetAttr(v.hm, a0, a1)
 }
-func (v c3Env) PyType_Ready(m *c3b.Module, a0 int32) int32 {
+func (v c3Env) PyNumber_Add(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyType_Ready(v.hm, a0)
+	return h.X_PyNumber_Add(v.hm, a0, a1)
+}
+func (v c3Env) PyObject_GetOptionalAttr(m *c3b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_GetOptionalAttr(v.hm, a0, a1, a2)
 }
 func (v c3Env) PyErr_Format(m *c3b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyErr_Format(v.hm, a0, a1, a2)
 }
-func (v c3Env) PyGC_Disable(m *c3b.Module) int32 {
+func (v c3Env) PySlice_New(m *c3b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyGC_Disable(v.hm)
-}
-func (v c3Env) PyGC_Enable(m *c3b.Module) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyGC_Enable(v.hm)
+	return h.X_PySlice_New(v.hm, a0, a1, a2)
 }
 func (v c3Env) PyImport_GetModule(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
@@ -6702,10 +6782,6 @@ func (v c3Env) PyUnicode_Substring(m *c3b.Module, a0 int32, a1 int32, a2 int32) 
 func (v c3Env) PyFrozenDict_New(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyFrozenDict_New(v.hm, a0)
-}
-func (v c3Env) PyList_New(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_New(v.hm, a0)
 }
 func (v c3Env) PyImport_ImportModuleLevelObject(m *c3b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
 	v.hm.G0 = m.G0
@@ -6731,6 +6807,26 @@ func (v c3Env) PyErr_GivenExceptionMatches(m *c3b.Module, a0 int32, a1 int32) in
 	v.hm.G0 = m.G0
 	return h.X_PyErr_GivenExceptionMatches(v.hm, a0, a1)
 }
+func (v c3Env) PyList_SetSlice(m *c3b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_SetSlice(v.hm, a0, a1, a2, a3)
+}
+func (v c3Env) PyList_AsTuple(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyList_AsTuple(v.hm, a0)
+}
+func (v c3Env) PyErr_WriteUnraisable(m *c3b.Module, a0 int32) {
+	v.hm.G0 = m.G0
+	h.X_PyErr_WriteUnraisable(v.hm, a0)
+}
+func (v c3Env) PyType_IsSubtype(m *c3b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyType_IsSubtype(v.hm, a0, a1)
+}
+func (v c3Env) PyDict_DelItem(m *c3b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyDict_DelItem(v.hm, a0, a1)
+}
 func (v c3Env) X_PyObject_GC_New(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X__PyObject_GC_New(v.hm, a0)
@@ -6751,9 +6847,17 @@ func (v c3Env) PyObject_Call(m *c3b.Module, a0 int32, a1 int32, a2 int32) int32 
 	v.hm.G0 = m.G0
 	return h.X_PyObject_Call(v.hm, a0, a1, a2)
 }
-func (v c3Env) PyObject_VectorcallDict(m *c3b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+func (v c3Env) PyStaticMethod_New(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyObject_VectorcallDict(v.hm, a0, a1, a2, a3)
+	return h.X_PyStaticMethod_New(v.hm, a0)
+}
+func (v c3Env) PyDescr_NewClassMethod(m *c3b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyDescr_NewClassMethod(v.hm, a0, a1)
+}
+func (v c3Env) PyClassMethod_New(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyClassMethod_New(v.hm, a0)
 }
 func (v c3Env) PyThreadState_GetUnchecked(m *c3b.Module) int32 {
 	v.hm.G0 = m.G0
@@ -6799,6 +6903,62 @@ func (v c3Env) PyDict_SetDefaultRef(m *c3b.Module, a0 int32, a1 int32, a2 int32,
 	v.hm.G0 = m.G0
 	return h.X_PyDict_SetDefaultRef(v.hm, a0, a1, a2, a3)
 }
+func (v c3Env) PyObject_GC_UnTrack(m *c3b.Module, a0 int32) {
+	v.hm.G0 = m.G0
+	h.X_PyObject_GC_UnTrack(v.hm, a0)
+}
+func (v c3Env) PyObject_ClearWeakRefs(m *c3b.Module, a0 int32) {
+	v.hm.G0 = m.G0
+	h.X_PyObject_ClearWeakRefs(v.hm, a0)
+}
+func (v c3Env) PyObject_CallFinalizerFromDealloc(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_CallFinalizerFromDealloc(v.hm, a0)
+}
+func (v c3Env) PyObject_GC_Del(m *c3b.Module, a0 int32) {
+	v.hm.G0 = m.G0
+	h.X_PyObject_GC_Del(v.hm, a0)
+}
+func (v c3Env) PyIter_Check(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyIter_Check(v.hm, a0)
+}
+func (v c3Env) PyObject_VectorcallMethod(m *c3b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_VectorcallMethod(v.hm, a0, a1, a2, a3)
+}
+func (v c3Env) PyErr_NormalizeException(m *c3b.Module, a0 int32, a1 int32, a2 int32) {
+	v.hm.G0 = m.G0
+	h.X_PyErr_NormalizeException(v.hm, a0, a1, a2)
+}
+func (v c3Env) PyErr_SetNone(m *c3b.Module, a0 int32) {
+	v.hm.G0 = m.G0
+	h.X_PyErr_SetNone(v.hm, a0)
+}
+func (v c3Env) PyThreadState_GetFrame(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyThreadState_GetFrame(v.hm, a0)
+}
+func (v c3Env) PyException_GetTraceback(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyException_GetTraceback(v.hm, a0)
+}
+func (v c3Env) PyErr_SetObject(m *c3b.Module, a0 int32, a1 int32) {
+	v.hm.G0 = m.G0
+	h.X_PyErr_SetObject(v.hm, a0, a1)
+}
+func (v c3Env) PyObject_IsSubclass(m *c3b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_IsSubclass(v.hm, a0, a1)
+}
+func (v c3Env) PyObject_CallObject(m *c3b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_CallObject(v.hm, a0, a1)
+}
+func (v c3Env) PyException_SetCause(m *c3b.Module, a0 int32, a1 int32) {
+	v.hm.G0 = m.G0
+	h.X_PyException_SetCause(v.hm, a0, a1)
+}
 func (v c3Env) PyDict_SetDefault(m *c3b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyDict_SetDefault(v.hm, a0, a1, a2)
@@ -6811,17 +6971,25 @@ func (v c3Env) PyUnstable_Code_NewWithPosOnlyArgs(m *c3b.Module, a0 int32, a1 in
 	v.hm.G0 = m.G0
 	return h.X_PyUnstable_Code_NewWithPosOnlyArgs(v.hm, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17)
 }
+func (v c3Env) PyType_Ready(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyType_Ready(v.hm, a0)
+}
+func (v c3Env) PyGC_Disable(m *c3b.Module) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyGC_Disable(v.hm)
+}
+func (v c3Env) PyGC_Enable(m *c3b.Module) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyGC_Enable(v.hm)
+}
 func (v c3Env) PyObject_GC_IsFinalized(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyObject_GC_IsFinalized(v.hm, a0)
 }
-func (v c3Env) PyObject_CallFinalizerFromDealloc(m *c3b.Module, a0 int32) int32 {
+func (v c3Env) PyObject_Init(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyObject_CallFinalizerFromDealloc(v.hm, a0)
-}
-func (v c3Env) PyObject_GC_UnTrack(m *c3b.Module, a0 int32) {
-	v.hm.G0 = m.G0
-	h.X_PyObject_GC_UnTrack(v.hm, a0)
+	return h.X_PyObject_Init(v.hm, a0, a1)
 }
 func (v c3Env) PyErr_NoMemory(m *c3b.Module) int32 {
 	v.hm.G0 = m.G0
@@ -6834,18 +7002,6 @@ func (v c3Env) PyDict_Next(m *c3b.Module, a0 int32, a1 int32, a2 int32, a3 int32
 func (v c3Env) PyMem_Free(m *c3b.Module, a0 int32) {
 	v.hm.G0 = m.G0
 	h.X_PyMem_Free(v.hm, a0)
-}
-func (v c3Env) PyType_IsSubtype(m *c3b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyType_IsSubtype(v.hm, a0, a1)
-}
-func (v c3Env) PyObject_ClearWeakRefs(m *c3b.Module, a0 int32) {
-	v.hm.G0 = m.G0
-	h.X_PyObject_ClearWeakRefs(v.hm, a0)
-}
-func (v c3Env) PyObject_GC_Del(m *c3b.Module, a0 int32) {
-	v.hm.G0 = m.G0
-	h.X_PyObject_GC_Del(v.hm, a0)
 }
 func (v c3Env) PyUnicode_FromFormat(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
@@ -6899,10 +7055,6 @@ func (v c3Env) PyDict_Pop(m *c3b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyDict_Pop(v.hm, a0, a1, a2)
 }
-func (v c3Env) PyObject_GetOptionalAttr(m *c3b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_GetOptionalAttr(v.hm, a0, a1, a2)
-}
 func (v c3Env) PyLong_AsSsize_t(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyLong_AsSsize_t(v.hm, a0)
@@ -6911,17 +7063,13 @@ func (v c3Env) PyNumber_Index(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_Index(v.hm, a0)
 }
-func (v c3Env) PyLong_FromSsize_t(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyLong_FromSsize_t(v.hm, a0)
-}
 func (v c3Env) Py_GenericAlias(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_Py_GenericAlias(v.hm, a0, a1)
 }
-func (v c3Env) PyObject_GetItem(m *c3b.Module, a0 int32, a1 int32) int32 {
+func (v c3Env) PyLong_FromSsize_t(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyObject_GetItem(v.hm, a0, a1)
+	return h.X_PyLong_FromSsize_t(v.hm, a0)
 }
 func (v c3Env) PyObject_Format(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
@@ -6934,6 +7082,10 @@ func (v c3Env) PyUnicode_New(m *c3b.Module, a0 int32, a1 int32) int32 {
 func (v c3Env) PyUnicode_CopyCharacters(m *c3b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyUnicode_CopyCharacters(v.hm, a0, a1, a2, a3, a4)
+}
+func (v c3Env) PyDict_Copy(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyDict_Copy(v.hm, a0)
 }
 func (v c3Env) PyArg_ValidateKeywordArguments(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
@@ -6955,121 +7107,21 @@ func (v c3Env) PyObject_RichCompareBool(m *c3b.Module, a0 int32, a1 int32, a2 in
 	v.hm.G0 = m.G0
 	return h.X_PyObject_RichCompareBool(v.hm, a0, a1, a2)
 }
-func (v c3Env) PyDict_Copy(m *c3b.Module, a0 int32) int32 {
+func (v c3Env) PyNumber_InPlaceAdd(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyDict_Copy(v.hm, a0)
-}
-func (v c3Env) PyLong_FromLongLong(m *c3b.Module, a0 int64) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyLong_FromLongLong(v.hm, a0)
-}
-func (v c3Env) PyObject_SetItem(m *c3b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_SetItem(v.hm, a0, a1, a2)
-}
-func (v c3Env) PySet_New(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySet_New(v.hm, a0)
-}
-func (v c3Env) PySet_Add(m *c3b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySet_Add(v.hm, a0, a1)
+	return h.X_PyNumber_InPlaceAdd(v.hm, a0, a1)
 }
 func (v c3Env) PySequence_Contains(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PySequence_Contains(v.hm, a0, a1)
 }
-func (v c3Env) PyObject_VectorcallMethod(m *c3b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+func (v c3Env) PyFloat_FromDouble(m *c3b.Module, a0 float64) int32 {
 	v.hm.G0 = m.G0
-	return h.X_PyObject_VectorcallMethod(v.hm, a0, a1, a2, a3)
+	return h.X_PyFloat_FromDouble(v.hm, a0)
 }
-func (v c3Env) PySlice_New(m *c3b.Module, a0 int32, a1 int32, a2 int32) int32 {
+func (v c3Env) PyLong_AsDouble(m *c3b.Module, a0 int32) float64 {
 	v.hm.G0 = m.G0
-	return h.X_PySlice_New(v.hm, a0, a1, a2)
-}
-func (v c3Env) PyList_Append(m *c3b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_Append(v.hm, a0, a1)
-}
-func (v c3Env) PyList_SetSlice(m *c3b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_SetSlice(v.hm, a0, a1, a2, a3)
-}
-func (v c3Env) PyList_AsTuple(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyList_AsTuple(v.hm, a0)
-}
-func (v c3Env) PyStaticMethod_New(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyStaticMethod_New(v.hm, a0)
-}
-func (v c3Env) PyDescr_NewClassMethod(m *c3b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyDescr_NewClassMethod(v.hm, a0, a1)
-}
-func (v c3Env) PyClassMethod_New(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyClassMethod_New(v.hm, a0)
-}
-func (v c3Env) PyObject_GetIter(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_GetIter(v.hm, a0)
-}
-func (v c3Env) PyIter_Next(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyIter_Next(v.hm, a0)
-}
-func (v c3Env) PyErr_WriteUnraisable(m *c3b.Module, a0 int32) {
-	v.hm.G0 = m.G0
-	h.X_PyErr_WriteUnraisable(v.hm, a0)
-}
-func (v c3Env) PyIter_Check(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyIter_Check(v.hm, a0)
-}
-func (v c3Env) PyErr_NormalizeException(m *c3b.Module, a0 int32, a1 int32, a2 int32) {
-	v.hm.G0 = m.G0
-	h.X_PyErr_NormalizeException(v.hm, a0, a1, a2)
-}
-func (v c3Env) PyErr_SetNone(m *c3b.Module, a0 int32) {
-	v.hm.G0 = m.G0
-	h.X_PyErr_SetNone(v.hm, a0)
-}
-func (v c3Env) PyThreadState_GetFrame(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyThreadState_GetFrame(v.hm, a0)
-}
-func (v c3Env) PyException_GetTraceback(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyException_GetTraceback(v.hm, a0)
-}
-func (v c3Env) PyErr_SetObject(m *c3b.Module, a0 int32, a1 int32) {
-	v.hm.G0 = m.G0
-	h.X_PyErr_SetObject(v.hm, a0, a1)
-}
-func (v c3Env) PyObject_IsSubclass(m *c3b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_IsSubclass(v.hm, a0, a1)
-}
-func (v c3Env) PyObject_Init(m *c3b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_Init(v.hm, a0, a1)
-}
-func (v c3Env) PyObject_CallFunction(m *c3b.Module, a0 int32, a1 int32, a2 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_CallFunction(v.hm, a0, a1, a2)
-}
-func (v c3Env) PyException_SetCause(m *c3b.Module, a0 int32, a1 int32) {
-	v.hm.G0 = m.G0
-	h.X_PyException_SetCause(v.hm, a0, a1)
-}
-func (v c3Env) PyNumber_Negative(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Negative(v.hm, a0)
-}
-func (v c3Env) PyObject_DelItem(m *c3b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_DelItem(v.hm, a0, a1)
+	return h.X_PyLong_AsDouble(v.hm, a0)
 }
 func (v c3Env) PyObject_RichCompare(m *c3b.Module, a0 int32, a1 int32, a2 int32) int32 {
 	v.hm.G0 = m.G0
@@ -7079,33 +7131,93 @@ func (v c3Env) PyUnicode_Equal(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyUnicode_Equal(v.hm, a0, a1)
 }
+func (v c3Env) PyObject_GetIter(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_GetIter(v.hm, a0)
+}
+func (v c3Env) PyIter_Next(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyIter_Next(v.hm, a0)
+}
+func (v c3Env) PyObject_Vectorcall(m *c3b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_Vectorcall(v.hm, a0, a1, a2, a3)
+}
+func (v c3Env) PyObject_CallFunction(m *c3b.Module, a0 int32, a1 int32, a2 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_CallFunction(v.hm, a0, a1, a2)
+}
 func (v c3Env) PyObject_Size(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyObject_Size(v.hm, a0)
+}
+func (v c3Env) PyNumber_Long(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Long(v.hm, a0)
+}
+func (v c3Env) PyUnicode_Join(m *c3b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_Join(v.hm, a0, a1)
+}
+func (v c3Env) PyObject_Repr(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_Repr(v.hm, a0)
 }
 func (v c3Env) PyObject_IsInstance(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyObject_IsInstance(v.hm, a0, a1)
 }
+func (v c3Env) PySequence_Tuple(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySequence_Tuple(v.hm, a0)
+}
+func (v c3Env) PySet_Contains(m *c3b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySet_Contains(v.hm, a0, a1)
+}
+func (v c3Env) PyFrozenSet_New(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyFrozenSet_New(v.hm, a0)
+}
+func (v c3Env) PyNumber_InPlaceOr(m *c3b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_InPlaceOr(v.hm, a0, a1)
+}
+func (v c3Env) PyUnicode_Replace(m *c3b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_Replace(v.hm, a0, a1, a2, a3)
+}
 func (v c3Env) PyObject_Str(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyObject_Str(v.hm, a0)
 }
+func (v c3Env) PySequence_List(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PySequence_List(v.hm, a0)
+}
+func (v c3Env) PyUnstable_Object_IsUniquelyReferenced(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnstable_Object_IsUniquelyReferenced(v.hm, a0)
+}
+func (v c3Env) PyNumber_Subtract(m *c3b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Subtract(v.hm, a0, a1)
+}
+func (v c3Env) PyLong_FromLongLong(m *c3b.Module, a0 int64) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyLong_FromLongLong(v.hm, a0)
+}
+func (v c3Env) PyNumber_Negative(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyNumber_Negative(v.hm, a0)
+}
+func (v c3Env) PyObject_DelItem(m *c3b.Module, a0 int32, a1 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyObject_DelItem(v.hm, a0, a1)
+}
 func (v c3Env) PyNumber_Absolute(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_Absolute(v.hm, a0)
-}
-func (v c3Env) PyLong_AsDouble(m *c3b.Module, a0 int32) float64 {
-	v.hm.G0 = m.G0
-	return h.X_PyLong_AsDouble(v.hm, a0)
-}
-func (v c3Env) PyFloat_FromDouble(m *c3b.Module, a0 float64) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyFloat_FromDouble(v.hm, a0)
-}
-func (v c3Env) PyNumber_Add(m *c3b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Add(v.hm, a0, a1)
 }
 func (v c3Env) PyLong_FromSize_t(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
@@ -7115,10 +7227,6 @@ func (v c3Env) X_PyLong_Copy(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X__PyLong_Copy(v.hm, a0)
 }
-func (v c3Env) PyNumber_Subtract(m *c3b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Subtract(v.hm, a0, a1)
-}
 func (v c3Env) PyUnicode_Compare(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyUnicode_Compare(v.hm, a0, a1)
@@ -7126,10 +7234,6 @@ func (v c3Env) PyUnicode_Compare(m *c3b.Module, a0 int32, a1 int32) int32 {
 func (v c3Env) PyNumber_Check(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_Check(v.hm, a0)
-}
-func (v c3Env) PyNumber_Long(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_Long(v.hm, a0)
 }
 func (v c3Env) PyNumber_Multiply(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
@@ -7146,10 +7250,6 @@ func (v c3Env) PyNumber_InPlaceMultiply(m *c3b.Module, a0 int32, a1 int32) int32
 func (v c3Env) PyNumber_InPlaceSubtract(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_InPlaceSubtract(v.hm, a0, a1)
-}
-func (v c3Env) PyNumber_InPlaceAdd(m *c3b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceAdd(v.hm, a0, a1)
 }
 func (v c3Env) PyUnicode_AsUTF8AndSize(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
@@ -7187,37 +7287,9 @@ func (v c3Env) PyNumber_TrueDivide(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_TrueDivide(v.hm, a0, a1)
 }
-func (v c3Env) PyUnstable_Object_IsUniquelyReferenced(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnstable_Object_IsUniquelyReferenced(v.hm, a0)
-}
-func (v c3Env) PySequence_List(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySequence_List(v.hm, a0)
-}
 func (v c3Env) PyList_Extend(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyList_Extend(v.hm, a0, a1)
-}
-func (v c3Env) PySequence_Tuple(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySequence_Tuple(v.hm, a0)
-}
-func (v c3Env) PyUnicode_Replace(m *c3b.Module, a0 int32, a1 int32, a2 int32, a3 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Replace(v.hm, a0, a1, a2, a3)
-}
-func (v c3Env) PyUnicode_Join(m *c3b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyUnicode_Join(v.hm, a0, a1)
-}
-func (v c3Env) PyEval_GetBuiltins(m *c3b.Module) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyEval_GetBuiltins(v.hm)
-}
-func (v c3Env) PyObject_Repr(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyObject_Repr(v.hm, a0)
 }
 func (v c3Env) PyObject_Dir(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
@@ -7239,21 +7311,9 @@ func (v c3Env) PyUnicode_AsEncodedString(m *c3b.Module, a0 int32, a1 int32, a2 i
 	v.hm.G0 = m.G0
 	return h.X_PyUnicode_AsEncodedString(v.hm, a0, a1, a2)
 }
-func (v c3Env) PyFrozenSet_New(m *c3b.Module, a0 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyFrozenSet_New(v.hm, a0)
-}
-func (v c3Env) PySet_Contains(m *c3b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PySet_Contains(v.hm, a0, a1)
-}
 func (v c3Env) PyNumber_Or(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_Or(v.hm, a0, a1)
-}
-func (v c3Env) PyDict_DelItem(m *c3b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyDict_DelItem(v.hm, a0, a1)
 }
 func (v c3Env) PyUnicode_Format(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
@@ -7286,10 +7346,6 @@ func (v c3Env) PyNumber_InPlaceAnd(m *c3b.Module, a0 int32, a1 int32) int32 {
 func (v c3Env) PyNumber_And(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyNumber_And(v.hm, a0, a1)
-}
-func (v c3Env) PyNumber_InPlaceOr(m *c3b.Module, a0 int32, a1 int32) int32 {
-	v.hm.G0 = m.G0
-	return h.X_PyNumber_InPlaceOr(v.hm, a0, a1)
 }
 func (v c3Env) X_PyType_Lookup(m *c3b.Module, a0 int32, a1 int32) int32 {
 	v.hm.G0 = m.G0
@@ -7398,6 +7454,10 @@ func (v c3Env) X_Py_NewReference(m *c3b.Module, a0 int32) {
 func (v c3Env) PyArg_UnpackTuple(m *c3b.Module, a0 int32, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
 	v.hm.G0 = m.G0
 	return h.X_PyArg_UnpackTuple(v.hm, a0, a1, a2, a3, a4)
+}
+func (v c3Env) PyUnicode_AsLatin1String(m *c3b.Module, a0 int32) int32 {
+	v.hm.G0 = m.G0
+	return h.X_PyUnicode_AsLatin1String(v.hm, a0)
 }
 func (v c3Env) PyObject_ASCII(m *c3b.Module, a0 int32) int32 {
 	v.hm.G0 = m.G0
@@ -8229,6 +8289,72 @@ func link(hm *hb.Module, mb []int32, first bool) *Linked {
 	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_annotationlib"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio__core__concurrency_utils"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio__core__contextmanagers"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio__core__eventloop"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio__core__exceptions"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio__core__fileio"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio__core__futures"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio__core__resources"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio__core__signals"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio__core__sockets"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio__core__streams"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio__core__subprocesses"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio__core__synchronization"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio__core__tempfile"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio__core__testing"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio__core__typedattr"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_abc__eventloop"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_abc__resources"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_abc__sockets"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_abc__streams"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_abc__subprocesses"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_abc__tasks"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_abc__testing"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_from_thread"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_functools"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_itertools"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_lowlevel"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_streams_buffered"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_streams_memory"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_streams_stapled"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_streams_tls"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_to_interpreter"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_to_process"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_anyio_to_thread"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_ast"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_asyncio"] = int32(len(hm.T0))
@@ -8299,6 +8425,12 @@ func link(hm *hb.Module, mb []int32, first bool) *Linked {
 	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_contextlib"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
+	mb2 := mb[2]
+	if first {
+		mb2 = (h.X_calloc(hm, 1, c1.GlueMemSize+c1.GlueMemAlign) + c1.GlueMemAlign - 1) &^ (c1.GlueMemAlign - 1)
+	}
+	tb2 := int32(len(hm.T0))
+	hm.T0 = append(hm.T0, make([]any, c1.GlueTableSize)...)
 	l.Slots["PyInit_contextvars"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_copy"] = int32(len(hm.T0))
@@ -8339,12 +8471,6 @@ func link(hm *hb.Module, mb []int32, first bool) *Linked {
 	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_email_message"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
-	mb2 := mb[2]
-	if first {
-		mb2 = (h.X_calloc(hm, 1, c1.GlueMemSize+c1.GlueMemAlign) + c1.GlueMemAlign - 1) &^ (c1.GlueMemAlign - 1)
-	}
-	tb2 := int32(len(hm.T0))
-	hm.T0 = append(hm.T0, make([]any, c1.GlueTableSize)...)
 	l.Slots["PyInit_email_parser"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_email_policy"] = int32(len(hm.T0))
@@ -8509,6 +8635,12 @@ func link(hm *hb.Module, mb []int32, first bool) *Linked {
 	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_opentelemetry_baggage"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
+	mb3 := mb[3]
+	if first {
+		mb3 = (h.X_calloc(hm, 1, c2.GlueMemSize+c2.GlueMemAlign) + c2.GlueMemAlign - 1) &^ (c2.GlueMemAlign - 1)
+	}
+	tb3 := int32(len(hm.T0))
+	hm.T0 = append(hm.T0, make([]any, c2.GlueTableSize)...)
 	l.Slots["PyInit_opentelemetry_baggage_propagation"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_opentelemetry_context"] = int32(len(hm.T0))
@@ -8561,12 +8693,6 @@ func link(hm *hb.Module, mb []int32, first bool) *Linked {
 	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_operator"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
-	mb3 := mb[3]
-	if first {
-		mb3 = (h.X_calloc(hm, 1, c2.GlueMemSize+c2.GlueMemAlign) + c2.GlueMemAlign - 1) &^ (c2.GlueMemAlign - 1)
-	}
-	tb3 := int32(len(hm.T0))
-	hm.T0 = append(hm.T0, make([]any, c2.GlueTableSize)...)
 	l.Slots["PyInit_pathlib"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_pathlib__os"] = int32(len(hm.T0))
@@ -8679,18 +8805,18 @@ func link(hm *hb.Module, mb []int32, first bool) *Linked {
 	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_pydantic_v1_main"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
-	l.Slots["PyInit_pydantic_v1_networks"] = int32(len(hm.T0))
-	hm.T0 = append(hm.T0, nil)
-	l.Slots["PyInit_pydantic_v1_parse"] = int32(len(hm.T0))
-	hm.T0 = append(hm.T0, nil)
-	l.Slots["PyInit_pydantic_v1_schema"] = int32(len(hm.T0))
-	hm.T0 = append(hm.T0, nil)
 	mb4 := mb[4]
 	if first {
 		mb4 = (h.X_calloc(hm, 1, c3.GlueMemSize+c3.GlueMemAlign) + c3.GlueMemAlign - 1) &^ (c3.GlueMemAlign - 1)
 	}
 	tb4 := int32(len(hm.T0))
 	hm.T0 = append(hm.T0, make([]any, c3.GlueTableSize)...)
+	l.Slots["PyInit_pydantic_v1_networks"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_pydantic_v1_parse"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_pydantic_v1_schema"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_pydantic_v1_tools"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_pydantic_v1_types"] = int32(len(hm.T0))
@@ -8747,6 +8873,8 @@ func link(hm *hb.Module, mb []int32, first bool) *Linked {
 	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_starlette__exception_handler"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_starlette__utils"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_starlette__version"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_starlette_applications"] = int32(len(hm.T0))
@@ -8776,6 +8904,10 @@ func link(hm *hb.Module, mb []int32, first bool) *Linked {
 	l.Slots["PyInit_starlette_middleware_httpsredirect"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_starlette_middleware_trustedhost"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_starlette_requests"] = int32(len(hm.T0))
+	hm.T0 = append(hm.T0, nil)
+	l.Slots["PyInit_starlette_responses"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
 	l.Slots["PyInit_starlette_routing"] = int32(len(hm.T0))
 	hm.T0 = append(hm.T0, nil)
@@ -8835,13 +8967,13 @@ func link(hm *hb.Module, mb []int32, first bool) *Linked {
 	}
 	l.P = p.NewShared(pEnv{hm}, pWasi{hm}, hm.M, mem, hm.MemSize, hm.MemMu, make([]any, n), [50]int32{hm.G0, mb0, tb0, 19619052, 19583352, 19608672, 19646544, 19583208, 19638760, 19583232, 396, 395, 19583340, 19583580, 19611248, 19619644, 19637168, 19583588, 19571784, 19571608, 19603868, 19573120, 19634640, 19635216, 19579228, 19575216, 19583860, 19614240, 19635908, 19583200, 19610276, 19571624, 19583600, 19583328, 19583332, 19638356, 19583204, 19583864, 19620436, 19583624, 19583620, 19583228, 19605664, 19583608, 19551288, 19949944, 138, 363, 19583628, 19583240}, first)
 	l.Bases = append(l.Bases, mb0)
-	l.C0 = c0.NewShared(c0Env{hm}, c0Wasi{hm}, hm.M, mem, hm.MemSize, hm.MemMu, make([]any, n), [90]int32{hm.G0, mb1, tb1, 19583240, 19583352, 19619644, 19583328, 17253152, 19638356, 19611248, 19583208, 19583204, 19583628, 19618264, 19638760, 19583344, 19583876, 19646544, 395, 396, 19608672, 19637168, 19583216, 19583608, 132, 19583232, 19851308, 19583348, 19614240, 19583220, 19571624, 19571608, 144, 19583612, 19583624, 19603868, 19610276, 19575216, 19573120, 1693, 1706, 19620436, 19579712, 19577000, 19583620, 19583584, 1683, 1696, 19583580, 1685, 1698, 17218448, 19579228, 19632480, 19583588, 19583864, 19634640, 19583340, 19583356, 19571784, 19636064, 19635908, 19635216, 19583252, 19583224, 19583236, 19583260, 19600612, 19601172, 19583900, 19583312, 19583200, 19583288, 19583304, 19583308, 19583324, 19583300, 19583256, 19583272, 19617476, 19583280, 19583268, 19583212, 19583276, 19583264, 19583596, 19583880, 19583872, 19583600, 19583592}, first)
+	l.C0 = c0.NewShared(c0Env{hm}, c0Wasi{hm}, hm.M, mem, hm.MemSize, hm.MemMu, make([]any, n), [89]int32{hm.G0, mb1, tb1, 19583240, 19583352, 19619644, 19583328, 17253152, 19638356, 19611248, 19583208, 19583204, 19583628, 19618264, 19638760, 19583344, 19583876, 19646544, 395, 396, 19608672, 19637168, 19583216, 19583608, 132, 19583232, 19851308, 19583348, 19614240, 19583220, 19571624, 19571608, 144, 19583612, 19583624, 19603868, 19610276, 19575216, 19573120, 1693, 1706, 19620436, 19579712, 19577000, 19583620, 19583584, 1683, 1696, 19583580, 1685, 1698, 17218448, 19579228, 19632480, 19583588, 19583864, 19634640, 19583340, 19583356, 19571784, 19636064, 19635908, 19635216, 19583212, 19600612, 19601172, 19583248, 19583252, 19583288, 19583596, 19583200, 19583900, 19583308, 19583324, 19583224, 19583236, 19583260, 19583312, 19583304, 19583300, 19583256, 19583272, 19617476, 19583280, 19583268, 19583276, 19583264, 19583880, 19583872}, first)
 	l.Bases = append(l.Bases, mb1)
-	l.C1 = c1.NewShared(c1Env{hm}, c1Wasi{hm}, hm.M, mem, hm.MemSize, hm.MemMu, make([]any, n), [78]int32{hm.G0, mb2, tb2, 19583240, 19583352, 19619644, 19583328, 17253152, 19638356, 19611248, 19583208, 19571624, 19571608, 132, 19583628, 19583204, 19583344, 19618264, 19638760, 19583876, 19646544, 19577000, 395, 396, 19583232, 19583216, 19583220, 19851308, 19583620, 19583584, 19608672, 19637168, 19614240, 19603868, 19610276, 19575216, 19573120, 19583348, 19620436, 144, 19583596, 19583864, 19583580, 19571784, 19600612, 19601172, 19583588, 19634640, 19635216, 19583860, 19635908, 19583608, 19583212, 19583200, 19583224, 19583236, 19579712, 17218448, 19583248, 19583600, 19583260, 19583324, 19632480, 1683, 1696, 19583624, 19579228, 19583252, 19583340, 19578504, 19583256, 19583280, 19583288, 19583292, 19583296, 19583304, 1693, 1706}, first)
+	l.C1 = c1.NewShared(c1Env{hm}, c1Wasi{hm}, hm.M, mem, hm.MemSize, hm.MemMu, make([]any, n), [82]int32{hm.G0, mb2, tb2, 19583240, 19583352, 19619644, 19583328, 17253152, 19583204, 19583344, 19638356, 19610276, 19603868, 19571784, 19579228, 19646544, 19637168, 19575216, 19614240, 19635216, 19632480, 19636064, 19608672, 19611248, 19634640, 19573120, 19583208, 132, 19583628, 19618264, 19638760, 19583876, 19577000, 19571608, 19571624, 19583620, 19583584, 19583216, 19583588, 19583232, 395, 396, 19583608, 19620436, 19851308, 1693, 1706, 19579712, 19583220, 19583356, 19583348, 144, 19583864, 19583600, 19583596, 19583580, 1683, 1696, 19583340, 19583592, 19617476, 19600612, 19601172, 19583860, 19635908, 19583212, 19583200, 19583224, 19583236, 17218448, 19583248, 19583260, 19583324, 19583624, 19583252, 19578504, 19583256, 19583280, 19583288, 19583292, 19583296, 19583304}, first)
 	l.Bases = append(l.Bases, mb2)
-	l.C2 = c2.NewShared(c2Env{hm}, c2Wasi{hm}, hm.M, mem, hm.MemSize, hm.MemMu, make([]any, n), [70]int32{hm.G0, mb3, tb3, 19583240, 19583352, 19619644, 19583328, 17253152, 19638356, 19583340, 19611248, 19571624, 19571608, 19583208, 19583344, 132, 19583584, 19583204, 19583628, 19638760, 19618264, 19579712, 19577000, 19603868, 19610276, 19646544, 19583232, 19583216, 19583220, 19851308, 19583876, 19636064, 19637168, 19632480, 19620436, 19583348, 19583620, 19608672, 19614240, 19575216, 19573120, 19583252, 19583288, 144, 395, 396, 19571784, 19634640, 19635216, 19635908, 19583324, 19583588, 19583608, 19583200, 19583596, 19583600, 17218448, 19583860, 19583224, 19583236, 19583356, 19579228, 19583864, 19583580, 19583248, 1693, 1706, 1683, 1696, 19583880}, first)
+	l.C2 = c2.NewShared(c2Env{hm}, c2Wasi{hm}, hm.M, mem, hm.MemSize, hm.MemMu, make([]any, n), [73]int32{hm.G0, mb3, tb3, 19583240, 19583352, 19619644, 19583328, 17253152, 19638356, 19611248, 19583208, 19583344, 132, 19583204, 19618264, 19638760, 19583628, 19583232, 19583216, 19583220, 19851308, 19571624, 19571608, 19583876, 19610276, 19603868, 19646544, 19577000, 19608672, 19637168, 19575216, 19573120, 19620436, 19614240, 19583620, 144, 395, 396, 19583584, 19583588, 19635216, 19583348, 19571784, 19579712, 19578504, 19600612, 19601172, 19635908, 19583340, 19636064, 19632480, 19583252, 19583288, 19634640, 19583324, 19583608, 19583200, 19583596, 19583600, 17218448, 19583860, 19583224, 19583236, 19583356, 19579228, 19583864, 19583580, 19583248, 1693, 1706, 1683, 1696, 19583880}, first)
 	l.Bases = append(l.Bases, mb3)
-	l.C3 = c3.NewShared(c3Env{hm}, c3Wasi{hm}, hm.M, mem, hm.MemSize, hm.MemMu, make([]any, n), [87]int32{hm.G0, mb4, tb4, 19583240, 19583352, 19619644, 19583328, 17253152, 19638356, 19611248, 19646544, 19571608, 19571624, 19583208, 132, 19583204, 19583628, 19618264, 19638760, 19583344, 19608672, 19637168, 19614240, 19583620, 19583584, 19583876, 19610276, 19603868, 19577000, 19635908, 395, 396, 19575216, 19571784, 19634640, 19635216, 19579712, 19583216, 19583232, 19583220, 19851308, 19573120, 19583348, 19620436, 19583864, 19632480, 19583588, 17218448, 144, 19579228, 19583608, 19583624, 19583860, 19583856, 19583252, 1683, 1696, 1693, 1706, 19583340, 19583300, 19583292, 19583288, 19583224, 19583236, 19583200, 19583304, 19583296, 19583580, 19583312, 19583256, 19583260, 19600612, 19601172, 19583248, 19583600, 19583212, 19583284, 19583900, 19578504, 19583592, 1692, 1705, 19583596, 1690, 1703, 19583324}, first)
+	l.C3 = c3.NewShared(c3Env{hm}, c3Wasi{hm}, hm.M, mem, hm.MemSize, hm.MemMu, make([]any, n), [88]int32{hm.G0, mb4, tb4, 19583240, 19583352, 19619644, 19583328, 17253152, 19638356, 19571608, 19571624, 19611248, 19610276, 19575216, 19646544, 19583208, 19583344, 132, 19583204, 19583628, 19618264, 19638760, 19579712, 19577000, 19583620, 19583584, 19583232, 19583216, 19583220, 19851308, 19583876, 19608672, 19637168, 19614240, 19603868, 19620436, 19573120, 19583608, 19583588, 19583348, 144, 395, 396, 19571784, 19634640, 19635216, 19583860, 19635908, 19583864, 19632480, 17218448, 19579228, 19583624, 19583856, 19583252, 1683, 1696, 1693, 1706, 19583340, 19583300, 19583292, 19583288, 19583224, 19583236, 19583200, 19583304, 19583296, 19583580, 19583312, 19583256, 19583260, 19600612, 19601172, 19583212, 19583248, 19583600, 19617476, 19583284, 19583900, 19578504, 19583592, 1692, 1705, 19583596, 1690, 1703, 19583324}, first)
 	l.Bases = append(l.Bases, mb4)
 	for i, f := range p.GlueElems() {
 		l.P.T0[int(tb0)+i] = f
@@ -8863,6 +8995,39 @@ func link(hm *hb.Module, mb []int32, first bool) *Linked {
 	hm.T0[l.Slots["PyInit_annotated_doc_main"]] = wrapE_c0(l.C0, any(c0.X_PyInit_annotated_doc_main))
 	hm.T0[l.Slots["PyInit_annotated_types"]] = wrapE_c0(l.C0, any(c0.X_PyInit_annotated_types))
 	hm.T0[l.Slots["PyInit_annotationlib"]] = wrapE_c0(l.C0, any(c0.X_PyInit_annotationlib))
+	hm.T0[l.Slots["PyInit_anyio__core__concurrency_utils"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio__core__concurrency_utils))
+	hm.T0[l.Slots["PyInit_anyio__core__contextmanagers"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio__core__contextmanagers))
+	hm.T0[l.Slots["PyInit_anyio__core__eventloop"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio__core__eventloop))
+	hm.T0[l.Slots["PyInit_anyio__core__exceptions"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio__core__exceptions))
+	hm.T0[l.Slots["PyInit_anyio__core__fileio"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio__core__fileio))
+	hm.T0[l.Slots["PyInit_anyio__core__futures"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio__core__futures))
+	hm.T0[l.Slots["PyInit_anyio__core__resources"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio__core__resources))
+	hm.T0[l.Slots["PyInit_anyio__core__signals"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio__core__signals))
+	hm.T0[l.Slots["PyInit_anyio__core__sockets"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio__core__sockets))
+	hm.T0[l.Slots["PyInit_anyio__core__streams"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio__core__streams))
+	hm.T0[l.Slots["PyInit_anyio__core__subprocesses"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio__core__subprocesses))
+	hm.T0[l.Slots["PyInit_anyio__core__synchronization"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio__core__synchronization))
+	hm.T0[l.Slots["PyInit_anyio__core__tempfile"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio__core__tempfile))
+	hm.T0[l.Slots["PyInit_anyio__core__testing"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio__core__testing))
+	hm.T0[l.Slots["PyInit_anyio__core__typedattr"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio__core__typedattr))
+	hm.T0[l.Slots["PyInit_anyio_abc__eventloop"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_abc__eventloop))
+	hm.T0[l.Slots["PyInit_anyio_abc__resources"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_abc__resources))
+	hm.T0[l.Slots["PyInit_anyio_abc__sockets"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_abc__sockets))
+	hm.T0[l.Slots["PyInit_anyio_abc__streams"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_abc__streams))
+	hm.T0[l.Slots["PyInit_anyio_abc__subprocesses"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_abc__subprocesses))
+	hm.T0[l.Slots["PyInit_anyio_abc__tasks"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_abc__tasks))
+	hm.T0[l.Slots["PyInit_anyio_abc__testing"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_abc__testing))
+	hm.T0[l.Slots["PyInit_anyio_from_thread"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_from_thread))
+	hm.T0[l.Slots["PyInit_anyio_functools"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_functools))
+	hm.T0[l.Slots["PyInit_anyio_itertools"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_itertools))
+	hm.T0[l.Slots["PyInit_anyio_lowlevel"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_lowlevel))
+	hm.T0[l.Slots["PyInit_anyio_streams_buffered"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_streams_buffered))
+	hm.T0[l.Slots["PyInit_anyio_streams_memory"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_streams_memory))
+	hm.T0[l.Slots["PyInit_anyio_streams_stapled"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_streams_stapled))
+	hm.T0[l.Slots["PyInit_anyio_streams_tls"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_streams_tls))
+	hm.T0[l.Slots["PyInit_anyio_to_interpreter"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_to_interpreter))
+	hm.T0[l.Slots["PyInit_anyio_to_process"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_to_process))
+	hm.T0[l.Slots["PyInit_anyio_to_thread"]] = wrapE_c0(l.C0, any(c0.X_PyInit_anyio_to_thread))
 	hm.T0[l.Slots["PyInit_ast"]] = wrapE_c0(l.C0, any(c0.X_PyInit_ast))
 	hm.T0[l.Slots["PyInit_asyncio"]] = wrapE_c0(l.C0, any(c0.X_PyInit_asyncio))
 	hm.T0[l.Slots["PyInit_asyncio_base_events"]] = wrapE_c0(l.C0, any(c0.X_PyInit_asyncio_base_events))
@@ -8898,30 +9063,30 @@ func link(hm *hb.Module, mb []int32, first bool) *Linked {
 	hm.T0[l.Slots["PyInit_concurrent_interpreters__crossinterp"]] = wrapE_c0(l.C0, any(c0.X_PyInit_concurrent_interpreters__crossinterp))
 	hm.T0[l.Slots["PyInit_concurrent_interpreters__queues"]] = wrapE_c0(l.C0, any(c0.X_PyInit_concurrent_interpreters__queues))
 	hm.T0[l.Slots["PyInit_contextlib"]] = wrapE_c0(l.C0, any(c0.X_PyInit_contextlib))
-	hm.T0[l.Slots["PyInit_contextvars"]] = wrapE_c0(l.C0, any(c0.X_PyInit_contextvars))
-	hm.T0[l.Slots["PyInit_copy"]] = wrapE_c0(l.C0, any(c0.X_PyInit_copy))
-	hm.T0[l.Slots["PyInit_copyreg"]] = wrapE_c0(l.C0, any(c0.X_PyInit_copyreg))
-	hm.T0[l.Slots["PyInit_datetime"]] = wrapE_c0(l.C0, any(c0.X_PyInit_datetime))
-	hm.T0[l.Slots["PyInit_dis"]] = wrapE_c0(l.C0, any(c0.X_PyInit_dis))
-	hm.T0[l.Slots["PyInit_email"]] = wrapE_c0(l.C0, any(c0.X_PyInit_email))
-	hm.T0[l.Slots["PyInit_email__encoded_words"]] = wrapE_c0(l.C0, any(c0.X_PyInit_email__encoded_words))
-	hm.T0[l.Slots["PyInit_email__header_value_parser"]] = wrapE_c0(l.C0, any(c0.X_PyInit_email__header_value_parser))
-	hm.T0[l.Slots["PyInit_email__parseaddr"]] = wrapE_c0(l.C0, any(c0.X_PyInit_email__parseaddr))
-	hm.T0[l.Slots["PyInit_email__policybase"]] = wrapE_c0(l.C0, any(c0.X_PyInit_email__policybase))
-	hm.T0[l.Slots["PyInit_email_base64mime"]] = wrapE_c0(l.C0, any(c0.X_PyInit_email_base64mime))
-	hm.T0[l.Slots["PyInit_email_charset"]] = wrapE_c0(l.C0, any(c0.X_PyInit_email_charset))
-	hm.T0[l.Slots["PyInit_email_contentmanager"]] = wrapE_c0(l.C0, any(c0.X_PyInit_email_contentmanager))
-	hm.T0[l.Slots["PyInit_email_encoders"]] = wrapE_c0(l.C0, any(c0.X_PyInit_email_encoders))
-	hm.T0[l.Slots["PyInit_email_errors"]] = wrapE_c0(l.C0, any(c0.X_PyInit_email_errors))
-	hm.T0[l.Slots["PyInit_email_feedparser"]] = wrapE_c0(l.C0, any(c0.X_PyInit_email_feedparser))
-	hm.T0[l.Slots["PyInit_email_header"]] = wrapE_c0(l.C0, any(c0.X_PyInit_email_header))
-	hm.T0[l.Slots["PyInit_email_headerregistry"]] = wrapE_c0(l.C0, any(c0.X_PyInit_email_headerregistry))
-	hm.T0[l.Slots["PyInit_email_iterators"]] = wrapE_c0(l.C0, any(c0.X_PyInit_email_iterators))
-	hm.T0[l.Slots["PyInit_email_message"]] = wrapE_c0(l.C0, any(c0.X_PyInit_email_message))
 	for i, f := range c1.GlueElems() {
 		l.C1.T0[int(tb2)+i] = f
 		hm.T0[int(tb2)+i] = wrapE_c1(l.C1, f)
 	}
+	hm.T0[l.Slots["PyInit_contextvars"]] = wrapE_c1(l.C1, any(c1.X_PyInit_contextvars))
+	hm.T0[l.Slots["PyInit_copy"]] = wrapE_c1(l.C1, any(c1.X_PyInit_copy))
+	hm.T0[l.Slots["PyInit_copyreg"]] = wrapE_c1(l.C1, any(c1.X_PyInit_copyreg))
+	hm.T0[l.Slots["PyInit_datetime"]] = wrapE_c1(l.C1, any(c1.X_PyInit_datetime))
+	hm.T0[l.Slots["PyInit_dis"]] = wrapE_c1(l.C1, any(c1.X_PyInit_dis))
+	hm.T0[l.Slots["PyInit_email"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email))
+	hm.T0[l.Slots["PyInit_email__encoded_words"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email__encoded_words))
+	hm.T0[l.Slots["PyInit_email__header_value_parser"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email__header_value_parser))
+	hm.T0[l.Slots["PyInit_email__parseaddr"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email__parseaddr))
+	hm.T0[l.Slots["PyInit_email__policybase"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email__policybase))
+	hm.T0[l.Slots["PyInit_email_base64mime"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email_base64mime))
+	hm.T0[l.Slots["PyInit_email_charset"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email_charset))
+	hm.T0[l.Slots["PyInit_email_contentmanager"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email_contentmanager))
+	hm.T0[l.Slots["PyInit_email_encoders"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email_encoders))
+	hm.T0[l.Slots["PyInit_email_errors"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email_errors))
+	hm.T0[l.Slots["PyInit_email_feedparser"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email_feedparser))
+	hm.T0[l.Slots["PyInit_email_header"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email_header))
+	hm.T0[l.Slots["PyInit_email_headerregistry"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email_headerregistry))
+	hm.T0[l.Slots["PyInit_email_iterators"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email_iterators))
+	hm.T0[l.Slots["PyInit_email_message"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email_message))
 	hm.T0[l.Slots["PyInit_email_parser"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email_parser))
 	hm.T0[l.Slots["PyInit_email_policy"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email_policy))
 	hm.T0[l.Slots["PyInit_email_utils"]] = wrapE_c1(l.C1, any(c1.X_PyInit_email_utils))
@@ -9004,36 +9169,36 @@ func link(hm *hb.Module, mb []int32, first bool) *Linked {
 	hm.T0[l.Slots["PyInit_opcode"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opcode))
 	hm.T0[l.Slots["PyInit_opentelemetry_attributes"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_attributes))
 	hm.T0[l.Slots["PyInit_opentelemetry_baggage"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_baggage))
-	hm.T0[l.Slots["PyInit_opentelemetry_baggage_propagation"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_baggage_propagation))
-	hm.T0[l.Slots["PyInit_opentelemetry_context"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_context))
-	hm.T0[l.Slots["PyInit_opentelemetry_context_context"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_context_context))
-	hm.T0[l.Slots["PyInit_opentelemetry_context_contextvars_context"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_context_contextvars_context))
-	hm.T0[l.Slots["PyInit_opentelemetry_environment_variables"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_environment_variables))
-	hm.T0[l.Slots["PyInit_opentelemetry_logs"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_logs))
-	hm.T0[l.Slots["PyInit_opentelemetry_logs__internal"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_logs__internal))
-	hm.T0[l.Slots["PyInit_opentelemetry_metrics"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_metrics))
-	hm.T0[l.Slots["PyInit_opentelemetry_metrics__internal"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_metrics__internal))
-	hm.T0[l.Slots["PyInit_opentelemetry_metrics__internal_instrument"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_metrics__internal_instrument))
-	hm.T0[l.Slots["PyInit_opentelemetry_metrics__internal_observation"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_metrics__internal_observation))
-	hm.T0[l.Slots["PyInit_opentelemetry_propagate"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_propagate))
-	hm.T0[l.Slots["PyInit_opentelemetry_propagators_composite"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_propagators_composite))
-	hm.T0[l.Slots["PyInit_opentelemetry_propagators_textmap"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_propagators_textmap))
-	hm.T0[l.Slots["PyInit_opentelemetry_trace"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_trace))
-	hm.T0[l.Slots["PyInit_opentelemetry_trace_propagation"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_trace_propagation))
-	hm.T0[l.Slots["PyInit_opentelemetry_trace_propagation_tracecontext"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_trace_propagation_tracecontext))
-	hm.T0[l.Slots["PyInit_opentelemetry_trace_span"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_trace_span))
-	hm.T0[l.Slots["PyInit_opentelemetry_trace_status"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_trace_status))
-	hm.T0[l.Slots["PyInit_opentelemetry_util__compat"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_util__compat))
-	hm.T0[l.Slots["PyInit_opentelemetry_util__decorator"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_util__decorator))
-	hm.T0[l.Slots["PyInit_opentelemetry_util__kwargs"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_util__kwargs))
-	hm.T0[l.Slots["PyInit_opentelemetry_util__once"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_util__once))
-	hm.T0[l.Slots["PyInit_opentelemetry_util__providers"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_util__providers))
-	hm.T0[l.Slots["PyInit_opentelemetry_util_types"]] = wrapE_c1(l.C1, any(c1.X_PyInit_opentelemetry_util_types))
-	hm.T0[l.Slots["PyInit_operator"]] = wrapE_c1(l.C1, any(c1.X_PyInit_operator))
 	for i, f := range c2.GlueElems() {
 		l.C2.T0[int(tb3)+i] = f
 		hm.T0[int(tb3)+i] = wrapE_c2(l.C2, f)
 	}
+	hm.T0[l.Slots["PyInit_opentelemetry_baggage_propagation"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_baggage_propagation))
+	hm.T0[l.Slots["PyInit_opentelemetry_context"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_context))
+	hm.T0[l.Slots["PyInit_opentelemetry_context_context"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_context_context))
+	hm.T0[l.Slots["PyInit_opentelemetry_context_contextvars_context"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_context_contextvars_context))
+	hm.T0[l.Slots["PyInit_opentelemetry_environment_variables"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_environment_variables))
+	hm.T0[l.Slots["PyInit_opentelemetry_logs"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_logs))
+	hm.T0[l.Slots["PyInit_opentelemetry_logs__internal"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_logs__internal))
+	hm.T0[l.Slots["PyInit_opentelemetry_metrics"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_metrics))
+	hm.T0[l.Slots["PyInit_opentelemetry_metrics__internal"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_metrics__internal))
+	hm.T0[l.Slots["PyInit_opentelemetry_metrics__internal_instrument"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_metrics__internal_instrument))
+	hm.T0[l.Slots["PyInit_opentelemetry_metrics__internal_observation"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_metrics__internal_observation))
+	hm.T0[l.Slots["PyInit_opentelemetry_propagate"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_propagate))
+	hm.T0[l.Slots["PyInit_opentelemetry_propagators_composite"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_propagators_composite))
+	hm.T0[l.Slots["PyInit_opentelemetry_propagators_textmap"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_propagators_textmap))
+	hm.T0[l.Slots["PyInit_opentelemetry_trace"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_trace))
+	hm.T0[l.Slots["PyInit_opentelemetry_trace_propagation"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_trace_propagation))
+	hm.T0[l.Slots["PyInit_opentelemetry_trace_propagation_tracecontext"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_trace_propagation_tracecontext))
+	hm.T0[l.Slots["PyInit_opentelemetry_trace_span"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_trace_span))
+	hm.T0[l.Slots["PyInit_opentelemetry_trace_status"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_trace_status))
+	hm.T0[l.Slots["PyInit_opentelemetry_util__compat"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_util__compat))
+	hm.T0[l.Slots["PyInit_opentelemetry_util__decorator"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_util__decorator))
+	hm.T0[l.Slots["PyInit_opentelemetry_util__kwargs"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_util__kwargs))
+	hm.T0[l.Slots["PyInit_opentelemetry_util__once"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_util__once))
+	hm.T0[l.Slots["PyInit_opentelemetry_util__providers"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_util__providers))
+	hm.T0[l.Slots["PyInit_opentelemetry_util_types"]] = wrapE_c2(l.C2, any(c2.X_PyInit_opentelemetry_util_types))
+	hm.T0[l.Slots["PyInit_operator"]] = wrapE_c2(l.C2, any(c2.X_PyInit_operator))
 	hm.T0[l.Slots["PyInit_pathlib"]] = wrapE_c2(l.C2, any(c2.X_PyInit_pathlib))
 	hm.T0[l.Slots["PyInit_pathlib__os"]] = wrapE_c2(l.C2, any(c2.X_PyInit_pathlib__os))
 	hm.T0[l.Slots["PyInit_pathlib_types"]] = wrapE_c2(l.C2, any(c2.X_PyInit_pathlib_types))
@@ -9090,13 +9255,13 @@ func link(hm *hb.Module, mb []int32, first bool) *Linked {
 	hm.T0[l.Slots["PyInit_pydantic_v1_fields"]] = wrapE_c2(l.C2, any(c2.X_PyInit_pydantic_v1_fields))
 	hm.T0[l.Slots["PyInit_pydantic_v1_json"]] = wrapE_c2(l.C2, any(c2.X_PyInit_pydantic_v1_json))
 	hm.T0[l.Slots["PyInit_pydantic_v1_main"]] = wrapE_c2(l.C2, any(c2.X_PyInit_pydantic_v1_main))
-	hm.T0[l.Slots["PyInit_pydantic_v1_networks"]] = wrapE_c2(l.C2, any(c2.X_PyInit_pydantic_v1_networks))
-	hm.T0[l.Slots["PyInit_pydantic_v1_parse"]] = wrapE_c2(l.C2, any(c2.X_PyInit_pydantic_v1_parse))
-	hm.T0[l.Slots["PyInit_pydantic_v1_schema"]] = wrapE_c2(l.C2, any(c2.X_PyInit_pydantic_v1_schema))
 	for i, f := range c3.GlueElems() {
 		l.C3.T0[int(tb4)+i] = f
 		hm.T0[int(tb4)+i] = wrapE_c3(l.C3, f)
 	}
+	hm.T0[l.Slots["PyInit_pydantic_v1_networks"]] = wrapE_c3(l.C3, any(c3.X_PyInit_pydantic_v1_networks))
+	hm.T0[l.Slots["PyInit_pydantic_v1_parse"]] = wrapE_c3(l.C3, any(c3.X_PyInit_pydantic_v1_parse))
+	hm.T0[l.Slots["PyInit_pydantic_v1_schema"]] = wrapE_c3(l.C3, any(c3.X_PyInit_pydantic_v1_schema))
 	hm.T0[l.Slots["PyInit_pydantic_v1_tools"]] = wrapE_c3(l.C3, any(c3.X_PyInit_pydantic_v1_tools))
 	hm.T0[l.Slots["PyInit_pydantic_v1_types"]] = wrapE_c3(l.C3, any(c3.X_PyInit_pydantic_v1_types))
 	hm.T0[l.Slots["PyInit_pydantic_v1_typing"]] = wrapE_c3(l.C3, any(c3.X_PyInit_pydantic_v1_typing))
@@ -9125,6 +9290,7 @@ func link(hm *hb.Module, mb []int32, first bool) *Linked {
 	hm.T0[l.Slots["PyInit_ssl"]] = wrapE_c3(l.C3, any(c3.X_PyInit_ssl))
 	hm.T0[l.Slots["PyInit_starlette"]] = wrapE_c3(l.C3, any(c3.X_PyInit_starlette))
 	hm.T0[l.Slots["PyInit_starlette__exception_handler"]] = wrapE_c3(l.C3, any(c3.X_PyInit_starlette__exception_handler))
+	hm.T0[l.Slots["PyInit_starlette__utils"]] = wrapE_c3(l.C3, any(c3.X_PyInit_starlette__utils))
 	hm.T0[l.Slots["PyInit_starlette__version"]] = wrapE_c3(l.C3, any(c3.X_PyInit_starlette__version))
 	hm.T0[l.Slots["PyInit_starlette_applications"]] = wrapE_c3(l.C3, any(c3.X_PyInit_starlette_applications))
 	hm.T0[l.Slots["PyInit_starlette_background"]] = wrapE_c3(l.C3, any(c3.X_PyInit_starlette_background))
@@ -9140,6 +9306,8 @@ func link(hm *hb.Module, mb []int32, first bool) *Linked {
 	hm.T0[l.Slots["PyInit_starlette_middleware_gzip"]] = wrapE_c3(l.C3, any(c3.X_PyInit_starlette_middleware_gzip))
 	hm.T0[l.Slots["PyInit_starlette_middleware_httpsredirect"]] = wrapE_c3(l.C3, any(c3.X_PyInit_starlette_middleware_httpsredirect))
 	hm.T0[l.Slots["PyInit_starlette_middleware_trustedhost"]] = wrapE_c3(l.C3, any(c3.X_PyInit_starlette_middleware_trustedhost))
+	hm.T0[l.Slots["PyInit_starlette_requests"]] = wrapE_c3(l.C3, any(c3.X_PyInit_starlette_requests))
+	hm.T0[l.Slots["PyInit_starlette_responses"]] = wrapE_c3(l.C3, any(c3.X_PyInit_starlette_responses))
 	hm.T0[l.Slots["PyInit_starlette_routing"]] = wrapE_c3(l.C3, any(c3.X_PyInit_starlette_routing))
 	hm.T0[l.Slots["PyInit_starlette_staticfiles"]] = wrapE_c3(l.C3, any(c3.X_PyInit_starlette_staticfiles))
 	hm.T0[l.Slots["PyInit_starlette_status"]] = wrapE_c3(l.C3, any(c3.X_PyInit_starlette_status))
