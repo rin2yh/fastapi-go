@@ -36,3 +36,29 @@ jobs:
         run: go test -count=1 . ./internal/py
       - name: test (race)
         run: go test -race -count=1 .
+
+  lint:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2 # 1つ前のコミット(PRではマージ先)と比べる
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
+          # .custom-gcl.ymlを含めて、testジョブとキャッシュを分ける
+          cache-dependency-path: |
+            go.mod
+            .custom-gcl.yml
+            internal/link/link_gen.go
+            internal/link/mods_gen.go
+      - name: go-rinlint入りのgolangci-lintを作る
+        run: go run github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.16.0 custom # 版は.custom-gcl.ymlと合わせる
+        env:
+          CGO_ENABLED: "0"
+          GOFLAGS: -trimpath
+      # 導入前からあるコードの指摘は残っているので、変更した行だけを見る
+      - name: go-rinlint
+        run: bin/golangci-lint-rinlint run --new-from-rev=HEAD^1
