@@ -11,7 +11,7 @@ permissions:
 jobs:
   rebuild:
     runs-on: ubuntu-26.04
-    timeout-minutes: 90
+    timeout-minutes: 180
     env:
       RUSTUP_TOOLCHAIN: 1.100.1 # build/build.shのRUSTと合わせる
     steps:
@@ -26,10 +26,10 @@ jobs:
       - run: build/build.sh
         env:
           WORK: ${{ runner.temp }}/work
-      - run: go vet . ./examples/... && go test -count=1 .
+      - run: go vet . ./examples/... ./internal/py ./internal/link && go test -count=1 . ./internal/py
       - name: コミット済みのものとの差
         run: git diff --stat | tail -20
-      - run: tar czf "$RUNNER_TEMP/generated.tar.gz" internal/guest internal/pylib/python.zip
+      - run: tar czf "$RUNNER_TEMP/generated.tar.gz" internal/parts internal/link internal/pylib/python.zip
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: generated

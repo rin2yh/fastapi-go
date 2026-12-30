@@ -1,0 +1,500 @@
+diff --git a/cmd/glue/main.go b/cmd/glue/main.go
+new file mode 100644
+index 0000000..25652f6
+--- /dev/null
++++ b/cmd/glue/main.go
+@@ -0,0 +1,414 @@
++// glue writes the Go code that joins a host module and a PIC extension module, each translated on its own.
++// usage: glue host.wasm hostImport linkDir name=part.so=importPath=dir ...
++//
++//	glue -needs part.so ...   prints the linker flags that make the host export what the parts import
++package main
++
++import (
++	"bytes"
++	"fmt"
++	"os"
++	"path/filepath"
++	"regexp"
++	"sort"
++	"strings"
++
++	"github.com/goccy/wasm2go/internal/codegen"
++	"github.com/goccy/wasm2go/internal/wasm"
++)
++
++func must(err error) {
++	if err != nil {
++		panic(err)
++	}
++}
++func parse(p string) (*wasm.Module, []byte) {
++	b, err := os.ReadFile(p)
++	must(err)
++	m, err := wasm.Parse(bytes.NewReader(b))
++	must(err)
++	return m, b
++}
++func leb(b []byte) (uint32, []byte) {
++	var v uint32
++	for s := 0; ; s += 7 {
++		c := b[0]
++		b = b[1:]
++		v |= uint32(c&0x7f) << s
++		if c&0x80 == 0 {
++			return v, b
++		}
++	}
++}
++func sleb(b []byte) int32 {
++	var v int32
++	s := 0
++	for {
++		c := b[0]
++		b = b[1:]
++		v |= int32(c&0x7f) << s
++		s += 7
++		if c&0x80 == 0 {
++			if s < 32 && c&0x40 != 0 {
++				v |= -1 << s
++			}
++			return v
++		}
++	}
++}
++func vt(t wasm.ValType) string {
++	switch byte(t) {
++	case 0x7f:
++		return "int32"
++	case 0x7e:
++		return "int64"
++	case 0x7d:
++		return "float32"
++	case 0x7c:
++		return "float64"
++	}
++	panic(fmt.Sprint("valtype ", t))
++}
++func ftype(m *wasm.Module, idx uint32) wasm.FuncType {
++	if idx < m.NumImportedFuncs {
++		imp, _ := m.FuncImport(idx)
++		return m.Types[imp.TypeIdx]
++	}
++	return m.Types[m.Functions[idx-m.NumImportedFuncs].TypeIdx]
++}
++
++// sig returns "func(*M, int32) int32", the parameter list "a0 int32", the argument list "a0" and the result type.
++func sig(ft wasm.FuncType, mod string) (typ, params, args, res string) {
++	var ps, as, ts []string
++	for i, p := range ft.Params {
++		ps = append(ps, fmt.Sprintf("a%d %s", i, vt(p)))
++		as = append(as, fmt.Sprintf("a%d", i))
++		ts = append(ts, vt(p))
++	}
++	if len(ft.Results) > 1 {
++		panic("multi-value")
++	}
++	if len(ft.Results) == 1 {
++		res = vt(ft.Results[0])
++	}
++	typ = "func(" + strings.Join(append([]string{"*" + mod}, ts...), ", ") + ")"
++	if res != "" {
++		typ += " " + res
++	}
++	return typ, strings.Join(ps, ", "), strings.Join(as, ", "), res
++}
++func capitalize(s string) string {
++	c := s[0]
++	if c >= 'a' && c <= 'z' {
++		return string(c-32) + s[1:]
++	}
++	if c >= 'A' && c <= 'Z' {
++		return s
++	}
++	return "X" + s
++}
++func exportName(n string) string { return "X_" + codegen.MangleID(n) }
++
++type part struct {
++	name, imp, dir string
++	m              *wasm.Module
++	memSize        uint32
++	memAlign       uint32
++	tableSize      uint32
++}
++
++var fnDecl = regexp.MustCompile(`(?m)^func Fn(\d+)\(`)
++
++// needs prints, for the host's link, the flags that keep and export every symbol a part imports.
++func needs(files []string) {
++	seen := map[string]bool{}
++	for _, f := range files {
++		m, _ := parse(f)
++		for _, imp := range m.Imports {
++			switch {
++			case imp.Module == "env" && imp.Kind == wasm.ImportFunc, imp.Module == "GOT.mem", imp.Module == "GOT.func":
++				seen[imp.Name] = true
++			}
++		}
++	}
++	names := make([]string, 0, len(seen))
++	for n := range seen {
++		names = append(names, n)
++	}
++	sort.Strings(names)
++	for _, n := range names {
++		fmt.Printf("-Wl,-u,%s -Wl,--export=%s ", n, n)
++	}
++	fmt.Println()
++}
++
++func main() {
++	if os.Args[1] == "-needs" {
++		needs(os.Args[2:])
++		return
++	}
++	h, _ := parse(os.Args[1])
++	hImp, lDir := os.Args[2], os.Args[3]
++	var parts []*part
++	for _, a := range os.Args[4:] {
++		f := strings.Split(a, "=")
++		m, raw := parse(f[1])
++		i := bytes.Index(raw, []byte("dylink.0"))
++		b := raw[i+8:]
++		if b[0] != 1 {
++			panic("dylink.0: no mem info")
++		}
++		_, b = leb(b[1:])
++		p := &part{name: f[0], imp: f[2], dir: f[3], m: m}
++		p.memSize, b = leb(b)
++		p.memAlign, b = leb(b)
++		p.tableSize, _ = leb(b)
++		parts = append(parts, p)
++	}
++
++	// Host exports and imports.
++	hf := map[string]uint32{}
++	hg := map[string]int32{}
++	hwasi := map[string]bool{}
++	spField := ""
++	for _, imp := range h.Imports {
++		if imp.Kind == wasm.ImportFunc {
++			hwasi[imp.Module+"."+imp.Name] = true
++		}
++	}
++	for _, x := range h.Exports {
++		switch x.Kind {
++		case wasm.ExportFunc:
++			hf[x.Name] = x.Index
++		case wasm.ExportGlobal:
++			g := h.Globals[x.Index-h.NumImportedGlobals]
++			if g.Init[0] != 0x41 {
++				panic("global init " + x.Name)
++			}
++			hg[x.Name] = sleb(g.Init[1:])
++			if x.Name == "__stack_pointer" {
++				spField = fmt.Sprintf("G%d", x.Index)
++			}
++		}
++	}
++	hslot := map[uint32]int32{}
++	for _, el := range h.Elements {
++		if el.Offset[0] != 0x41 {
++			panic("host elem offset")
++		}
++		off := sleb(el.Offset[1:])
++		for k, f := range el.FuncIdxs {
++			if _, ok := hslot[f]; !ok {
++				hslot[f] = off + int32(k)
++			}
++		}
++	}
++
++	var lk bytes.Buffer
++	fmt.Fprintf(&lk, "// Code generated by glue. DO NOT EDIT.\npackage link\n\nimport (\n\t\"fmt\"\n\n\th %q\n\thb %q\n", hImp, hImp+"/base")
++	for _, p := range parts {
++		fmt.Fprintf(&lk, "\t%s %q\n\t%sb %q\n", p.name, p.imp, p.name, p.imp+"/base")
++	}
++	fmt.Fprintf(&lk, ")\n\n// Linked holds the parts joined to a host.\ntype Linked struct {\n\tHost *hb.Module\n\t// Bases are the addresses of the parts' data, in order; Relink takes them.\n\tBases []int32\n\t// Slots are the host table slots of the parts' exported functions.\n\tSlots map[string]int32\n")
++	for _, p := range parts {
++		fmt.Fprintf(&lk, "\t%s *%sb.Module\n", strings.ToUpper(p.name[:1])+p.name[1:], p.name)
++	}
++	fmt.Fprintf(&lk, "}\n")
++
++	// Every signature any table entry can have.
++	allTypes := append([]wasm.FuncType{}, h.Types...)
++	for _, p := range parts {
++		allTypes = append(allTypes, p.m.Types...)
++	}
++	wrap := func(name string, types []wasm.FuncType, from, to, before string) {
++		seen := map[string]bool{}
++		var cases []string
++		for _, ft := range types {
++			typ, ps, as, res := sig(ft, from)
++			if seen[typ] {
++				continue
++			}
++			seen[typ] = true
++			ret, sep := "", ""
++			if res != "" {
++				ret = "return "
++			}
++			if ps != "" {
++				sep = ", "
++			}
++			cases = append(cases, fmt.Sprintf("\tcase %s:\n\t\treturn func(m *%s%s%s) %s {\n\t\t\t%s\n\t\t\t%sf(o%s%s)\n\t\t}\n", typ, to, sep, ps, res, before, ret, sep, as))
++		}
++		sort.Strings(cases)
++		fmt.Fprintf(&lk, "\nfunc %s(o *%s, f any) any {\n\tswitch f := f.(type) {\n\tcase nil:\n\t\treturn nil\n%s\t}\n\tpanic(fmt.Sprintf(\"glue: no wrapper for %%T\", f))\n}\n", name, from, strings.Join(cases, ""))
++	}
++
++	var phaseA, phaseB, phaseC, phaseD, phaseE bytes.Buffer
++	for pi, p := range parts {
++		e, n := p.m, p.name
++		var eg bytes.Buffer
++		fmt.Fprintf(&eg, "// Code generated by glue. DO NOT EDIT.\npackage %s\n\nimport (\n\t\"sync\"\n\t\"sync/atomic\"\n\t\"unsafe\"\n\n\tbase %q\n", filepath.Base(p.dir), p.imp+"/base")
++		chunkOf := map[string]string{}
++		dirs, _ := filepath.Glob(p.dir + "/p*/decls.go")
++		for _, d := range dirs {
++			c := filepath.Base(filepath.Dir(d))
++			fmt.Fprintf(&eg, "\t_ %q\n", p.imp+"/"+c)
++			src, err := os.ReadFile(d)
++			must(err)
++			for _, mm := range fnDecl.FindAllSubmatch(src, -1) {
++				chunkOf[string(mm[1])] = c
++			}
++		}
++		fmt.Fprintf(&eg, ")\n\n")
++
++		// Imports.
++		fmt.Fprintf(&lk, "\ntype %sEnv struct{ hm *hb.Module }\ntype %sWasi struct{ hm *hb.Module }\n\n", n, n)
++		var gvals []string
++		gi, spIdx, mbIdx := 0, -1, -1
++		hasWasi := false
++		for _, imp := range e.Imports {
++			switch imp.Kind {
++			case wasm.ImportFunc:
++				ft := e.Types[imp.TypeIdx]
++				_, ps, as, res := sig(ft, "")
++				ret, sep := "", ""
++				if res != "" {
++					ret = "return "
++				}
++				if ps != "" {
++					sep = ", "
++				}
++				mn := capitalize(codegen.MangleID(imp.Name))
++				if imp.Module != "env" {
++					if !hwasi[imp.Module+"."+imp.Name] || imp.Module != "wasi_snapshot_preview1" {
++						panic("host does not import " + imp.Module + "." + imp.Name)
++					}
++					hasWasi = true
++					fmt.Fprintf(&lk, "func (v %sWasi) %s(m *%sb.Module%s%s) %s {\n\t%sv.hm.Wasi_snapshot_preview1.%s(v.hm%s%s)\n}\n", n, mn, n, sep, ps, res, ret, mn, sep, as)
++					continue
++				}
++				idx, ok := hf[imp.Name]
++				if !ok {
++					panic("host does not export " + imp.Name)
++				}
++				a1, _, _, _ := sig(ft, "M")
++				a2, _, _, _ := sig(ftype(h, idx), "M")
++				if a1 != a2 {
++					panic("signature mismatch " + imp.Name)
++				}
++				fmt.Fprintf(&lk, "func (v %sEnv) %s(m *%sb.Module%s%s) %s {\n\tv.hm.%s = m.G%d\n\t%sh.%s(v.hm%s%s)\n}\n", n, mn, n, sep, ps, res, spField, 0, ret, exportName(imp.Name), sep, as)
++			case wasm.ImportGlobal:
++				switch {
++				case imp.Module == "env" && imp.Name == "__stack_pointer":
++					spIdx = gi
++					gvals = append(gvals, "hm."+spField)
++				case imp.Module == "env" && imp.Name == "__memory_base":
++					mbIdx = gi
++					gvals = append(gvals, fmt.Sprintf("mb%d", pi))
++				case imp.Module == "env" && imp.Name == "__table_base":
++					gvals = append(gvals, fmt.Sprintf("tb%d", pi))
++				case imp.Module == "GOT.mem":
++					v, ok := hg[imp.Name]
++					if !ok {
++						panic("host does not export data " + imp.Name)
++					}
++					gvals = append(gvals, fmt.Sprint(v))
++				case imp.Module == "GOT.func":
++					idx, ok := hf[imp.Name]
++					if !ok {
++						panic("host does not export " + imp.Name)
++					}
++					if s, ok := hslot[idx]; ok {
++						gvals = append(gvals, fmt.Sprint(s))
++					} else {
++						v := fmt.Sprintf("x%d_%d", pi, gi)
++						gvals = append(gvals, v)
++						fmt.Fprintf(&phaseA, "\t%s := int32(len(hm.T0))\n\thm.T0 = append(hm.T0, any(h.%s))\n", v, exportName(imp.Name))
++					}
++				default:
++					panic("global import " + imp.Module + "." + imp.Name)
++				}
++				gi++
++			}
++		}
++		if spIdx != 0 {
++			panic("stack pointer is expected to be the first imported global")
++		}
++		wrap("wrapH_"+n, allTypes, "hb.Module", n+"b.Module", "o."+spField+" = m.G0")
++		wrap("wrapE_"+n, e.Types, n+"b.Module", "hb.Module", "o.G0 = m."+spField)
++
++		// The part's own side.
++		fmt.Fprintf(&eg, "const (\n\tGlueMemSize = %d\n\tGlueMemAlign = %d\n\tGlueTableSize = %d\n)\n\n", p.memSize, 1<<p.memAlign, p.tableSize)
++		fmt.Fprintf(&eg, "func NewShared(env base.EnvImports, wasi any, mem unsafe.Pointer, memory []byte, memSize *atomic.Uint64, memMu *sync.Mutex, table []any, g [%d]int32, first bool) *base.Module {\n\tm := &base.Module{Env: env, M: mem, Memory: memory, MemSize: memSize, MemMu: memMu, MemShared: true, T0: table}\n", gi)
++		if hasWasi {
++			fmt.Fprintf(&eg, "\tm.Wasi_snapshot_preview1 = wasi.(base.Wasi_snapshot_preview1Imports)\n")
++		}
++		for k := 0; k < gi; k++ {
++			fmt.Fprintf(&eg, "\tm.G%d = g[%d]\n", k, k)
++		}
++		for k, d := range e.Datas {
++			if d.Passive || d.Offset[0] != 0x23 || len(e.Datas) != 1 {
++				panic("data segment form")
++			}
++			fmt.Fprintf(&eg, "\tif first {\n\t\tcopy(unsafe.Slice((*byte)(unsafe.Add(mem, uint32(g[%d]))), %d), glueData%d)\n\t}\n", mbIdx, len(d.Bytes), k)
++		}
++		fmt.Fprintf(&eg, "\treturn m\n}\n\n")
++		for k, d := range e.Datas {
++			must(os.WriteFile(fmt.Sprintf("%s/glue_data%d.bin", p.dir, k), d.Bytes, 0o644))
++			fmt.Fprintf(&eg, "//go:embed glue_data%d.bin\nvar glueData%d string\n", k, k)
++		}
++		if len(e.Elements) != 1 || e.Elements[0].Offset[0] != 0x23 {
++			panic("element segment form")
++		}
++		done := map[uint32]bool{}
++		var list []string
++		for _, f := range e.Elements[0].FuncIdxs {
++			list = append(list, fmt.Sprintf("Fn%d", f))
++			if done[f] {
++				continue
++			}
++			done[f] = true
++			c, ok := chunkOf[fmt.Sprint(f)]
++			if !ok {
++				panic(fmt.Sprintf("%s: no chunk declares Fn%d", n, f))
++			}
++			typ, _, _, _ := sig(ftype(e, f), "base.Module")
++			fmt.Fprintf(&eg, "\n//go:linkname Fn%d %s/%s.Fn%d\nfunc Fn%d%s", f, p.imp, c, f, f, strings.TrimPrefix(typ, "func"))
++		}
++		fmt.Fprintf(&eg, "\n\n// GlueElems are the functions of the table segment, in order.\nfunc GlueElems() []any {\n\treturn []any{%s}\n}\n", strings.Join(list, ", "))
++		out := eg.Bytes()
++		if len(e.Datas) > 0 {
++			out = bytes.Replace(out, []byte("import (\n"), []byte("import (\n\t_ \"embed\"\n"), 1)
++		}
++		must(os.WriteFile(p.dir+"/glue_gen.go", out, 0o644))
++
++		// Link phases.
++		fmt.Fprintf(&phaseA, "\tmb%d := mb[%d]\n\tif first {\n\t\tmb%d = (h.X_calloc(hm, 1, %s.GlueMemSize+%s.GlueMemAlign) + %s.GlueMemAlign - 1) &^ (%s.GlueMemAlign - 1)\n\t}\n\ttb%d := int32(len(hm.T0))\n\thm.T0 = append(hm.T0, make([]any, %s.GlueTableSize)...)\n", pi, pi, pi, n, n, n, n, pi, n)
++		field := strings.ToUpper(n[:1]) + n[1:]
++		fmt.Fprintf(&phaseB, "\tl.%s = %s.NewShared(%sEnv{hm}, %sWasi{hm}, hm.M, mem, hm.MemSize, hm.MemMu, make([]any, n), [%d]int32{%s}, first)\n\tl.Bases = append(l.Bases, mb%d)\n", field, n, n, n, gi, strings.Join(gvals, ", "), pi)
++		fmt.Fprintf(&phaseC, "\tfor i, f := range %s.GlueElems() {\n\t\tl.%s.T0[int(tb%d)+i] = f\n\t\thm.T0[int(tb%d)+i] = wrapE_%s(l.%s, f)\n\t}\n", n, field, pi, pi, n, field)
++		reloc := ""
++		for _, x := range e.Exports {
++			if x.Kind != wasm.ExportFunc {
++				continue
++			}
++			if x.Name == "__wasm_apply_data_relocs" {
++				reloc = fmt.Sprintf("\t\t%s.%s(l.%s)\n", n, exportName(x.Name), field)
++				continue
++			}
++			fmt.Fprintf(&phaseA, "\tl.Slots[%q] = int32(len(hm.T0))\n\thm.T0 = append(hm.T0, nil)\n", x.Name)
++			fmt.Fprintf(&phaseC, "\thm.T0[l.Slots[%q]] = wrapE_%s(l.%s, any(%s.%s))\n", x.Name, n, field, n, exportName(x.Name))
++		}
++		fmt.Fprintf(&phaseD, "\tfor i, f := range l.%s.T0 {\n\t\tif f == nil {\n\t\t\tl.%s.T0[i] = wrapH_%s(hm, hm.T0[i])\n\t\t}\n\t}\n", field, field, n)
++		fmt.Fprintf(&phaseE, "\tl.%s.G0 = hm.%s\n\tif first {\n%s\t}\n", field, spField, reloc)
++	}
++	fmt.Fprintf(&lk, "\n// Link places the parts in the host's memory and table.\n// Relink joins them to a host started from a snapshot taken after Link; bases are Linked.Bases of that Link.\nfunc Link(hm *hb.Module) *Linked { return link(hm, make([]int32, %d), true) }\nfunc Relink(hm *hb.Module, bases []int32) *Linked { return link(hm, bases, false) }\n\nfunc link(hm *hb.Module, mb []int32, first bool) *Linked {\n\tl := &Linked{Host: hm, Slots: map[string]int32{}}\n", len(parts))
++	lk.Write(phaseA.Bytes())
++	fmt.Fprintf(&lk, "\tn := len(hm.T0)\n\t// The parts see the whole reservation: the host's own slice is replaced when memory grows.\n\tmem := hm.MemReserve\n\tif mem == nil {\n\t\tpanic(\"glue: the host memory is not a fixed reservation\")\n\t}\n")
++	lk.Write(phaseB.Bytes())
++	lk.Write(phaseC.Bytes())
++	lk.Write(phaseD.Bytes())
++	lk.Write(phaseE.Bytes())
++	fmt.Fprintf(&lk, "\treturn l\n}\n")
++	must(os.MkdirAll(lDir, 0o755))
++	must(os.WriteFile(lDir+"/link_gen.go", lk.Bytes(), 0o644))
++}
+diff --git a/internal/codegen/ids.go b/internal/codegen/ids.go
+index 4cc85f2..8283ede 100644
+--- a/internal/codegen/ids.go
++++ b/internal/codegen/ids.go
+@@ -1,6 +1,7 @@
+ package codegen
+ 
+ import (
++	"os"
+ 	"fmt"
+ 	"strings"
+ 	"unicode"
+@@ -70,6 +71,9 @@ func MangleModuleField(name string) string {
+ // dropped and CamelCased — `wasm_alloc` → `WasmAlloc`. Always starts with
+ // an uppercase letter so the method is exported.
+ func ExportMethodName(name string) string {
++	if os.Getenv("W2G_EXACT_EXPORTS") != "" {
++		return "X_" + MangleID(name)
++	}
+ 	if name == "" {
+ 		return "Export_"
+ 	}
+diff --git a/internal/codegen/translate.go b/internal/codegen/translate.go
+index bf3a8f7..d97efba 100644
+--- a/internal/codegen/translate.go
++++ b/internal/codegen/translate.go
+@@ -1953,9 +1953,28 @@ func (t *translator) emitModuleStruct() ast.Decl {
+ 			})
+ 	}
+ 
++	{
++		gi, ti := 0, 0
++		for _, imp := range t.mod.Imports {
++			switch imp.Kind {
++			case wasm.ImportGlobal:
++				fields = append(fields, &ast.Field{
++					Names: []*ast.Ident{newID(t.fieldName(fmt.Sprintf("g%d", gi)))},
++					Type:  goTypeOf(imp.Global.Type),
++				})
++				gi++
++			case wasm.ImportTable:
++				fields = append(fields, &ast.Field{
++					Names: []*ast.Ident{newID(t.fieldName(fmt.Sprintf("t%d", ti)))},
++					Type:  &ast.ArrayType{Elt: newID("any")},
++				})
++				ti++
++			}
++		}
++	}
+ 	for i := range t.mod.Tables {
+ 		fields = append(fields, &ast.Field{
+-			Names: []*ast.Ident{newID(t.fieldName(fmt.Sprintf("t%d", i)))},
++			Names: []*ast.Ident{newID(t.fieldName(fmt.Sprintf("t%d", i+importedTables(t.mod))))},
+ 			Type:  &ast.ArrayType{Elt: newID("any")},
+ 		})
+ 	}
+@@ -2364,6 +2383,9 @@ func memLenExpr() ast.Expr {
+ // NewWithMemory: the same body, except the linear memory (and the size the
+ // guest sees) come from parameters.
+ func (t *translator) emitNewFuncsMode(mode newMode) []ast.Decl {
++	if os.Getenv("W2G_NO_CTOR") != "" {
++		return nil
++	}
+ 	memFromArg := mode != newAlloc
+ 	primaryName := "New"
+ 	emitNativeWASIWrapper := false
+@@ -4712,3 +4734,13 @@ func rewriteHelperInPlace(n ast.Node, helperNames map[string]bool) {
+ 		return true
+ 	})
+ }
++
++func importedTables(m *wasm.Module) int {
++	n := 0
++	for _, imp := range m.Imports {
++		if imp.Kind == wasm.ImportTable {
++			n++
++		}
++	}
++	return n
++}

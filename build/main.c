@@ -1,4 +1,5 @@
-/* go-fastapi-wasm2go guest: CPython as a WASI reactor whose event loop waits in the Go host. */
+/* go-fastapi-wasm2go host part: CPython as a WASI reactor whose event loop waits in the Go host.
+   pydantic-core and the converted modules are separate parts; internal/py registers them before fg_init. */
 #include <Python.h>
 #include <stdint.h>
 #include <stdlib.h>
@@ -31,13 +32,11 @@ static PyMethodDef methods[] = {
     {"poll", guest_poll, METH_O, NULL}, {"send", guest_send, METH_O, NULL}, {NULL}};
 static struct PyModuleDef mod = {PyModuleDef_HEAD_INIT, "_fastapigo", NULL, 0, methods};
 static PyObject *init_mod(void) { return PyModuleDef_Init(&mod); }
-extern PyObject *PyInit__pydantic_core(void);
 
 EXPORT("fg_alloc") void *fg_alloc(int32_t n) { return malloc(n > 0 ? n : 1); }
 
 EXPORT("fg_init") int32_t fg_init(void) {
     PyImport_AppendInittab("_fastapigo", init_mod);
-    PyImport_AppendInittab("pydantic_core._pydantic_core", PyInit__pydantic_core);
     PyConfig c;
     PyConfig_InitIsolatedConfig(&c);
     c.site_import = 0; c.write_bytecode = 0; c.install_signal_handlers = 0;
@@ -58,9 +57,4 @@ EXPORT("fg_exec") int32_t fg_exec(char *src) {
     int r = PyRun_SimpleString(src);
     free(src); fflush(stdout); fflush(stderr);
     return r;
-}
-/* Run once at build time by wizer: the interpreter, with FastAPI imported, becomes the module's initial memory. */
-EXPORT("fg_wizer") void fg_wizer(void) {
-    if (fg_init() || PyRun_SimpleString("import fastapigo_guest, gc; gc.collect(); gc.freeze()")) abort();
-    fflush(stdout); fflush(stderr);
 }
