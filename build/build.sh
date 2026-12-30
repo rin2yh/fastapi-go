@@ -91,7 +91,11 @@ python3 "$HERE/mkzip.py" root/lib/python.zip cpython/Lib site
 (cd wasm2go && go build -o "$W/wasm2go-bin" ./cmd/wasm2go && go build -o "$W/glue-bin" ./cmd/glue)
 
 # The converted modules, grouped into parts.
-[ -d cytool ] || python3 -m pip install -q --disable-pip-version-check --root-user-action ignore --only-binary=:all: --target cytool cython==$CYTHON
+if [ ! -d cytool ]; then
+  python3 -m pip install -q --disable-pip-version-check --root-user-action ignore --only-binary=:all: --target cytool.tmp cython==$CYTHON
+  patch -s -p0 -d cytool.tmp < "$HERE/cython-coroutine.patch"
+  mv cytool.tmp cytool
+fi
 python3 "$HERE/cythonize.py" "$W" "$HERE/convert.txt"
 python3 "$HERE/parts.py" "$W" "$HERE/convert.txt" $PARTS "$ROOT/internal/link/mods_gen.go"
 SO="$W/sdk/bin/clang --target=wasm32-wasip1 -shared -nostdlib -Wl,--no-entry -Wl,--unresolved-symbols=import-dynamic"

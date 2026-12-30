@@ -5,7 +5,6 @@
 失敗	Cythonで変換した関数はPythonの呼び出し履歴に載らない。`warnings.warn` の `stacklevel` が数える段がずれ、警告が利用者のコードではない行を指す	tests/test_frontend.py::test_check_dir_auto_router_warning_points_to_user_code
 失敗	Cythonで変換した関数はPythonの呼び出し履歴に載らない。`warnings.warn` の `stacklevel` が数える段がずれ、警告が利用者のコードではない行を指す	tests/test_frontend.py::test_check_dir_auto_warns_in_development
 失敗	テストが `unittest.mock` の `autospec` で `APIRoute.get_route_handler` を差し替える。Cythonで変換した関数は `types.FunctionType` ではないので引数の数が合わず、`TypeError` になる	tests/test_router_include_context.py::test_included_api_routes_build_handlers_on_demand[*
-失敗	Cythonで変換した非同期ジェネレーターは、一度も読まれずに破棄されると「awaitされなかった」という警告を出す。HEADでは本文のストリームを読まないため、この警告をpytestが失敗として扱う。応答そのものは正しい	tests/test_head.py::test_head_does_not_consume_streams
 失敗	pydantic-extra-typesの `Color` を変換できない。FastAPIは起動時に見つかった場合だけ対応を登録するが、焼き込んだ構成にこのパッケージを含めていない	tests/test_jsonable_encoder.py::test_encode_color[pydantic_extra_types.color]
 対象外	anyioのtrioバックエンドを使う。trioは `_ctypes` とソケットを必要とする	tests/test_dependency_concurrency.py::test_app_can_be_reused_across_event_loops
 対象外	anyioのtrioバックエンドを使う。trioは `_ctypes` とソケットを必要とする	*[trio*

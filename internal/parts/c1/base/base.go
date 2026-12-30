@@ -125,6 +125,7 @@ type EnvImports interface {
 	PyErr_SetNone(m *Module, l0 int32)
 	PyThreadState_GetFrame(m *Module, l0 int32) int32
 	PyException_GetTraceback(m *Module, l0 int32) int32
+	PyUnicode_FromFormat(m *Module, l0 int32, l1 int32) int32
 	PyDict_SetDefault(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyBytes_AsString(m *Module, l0 int32) int32
 	PyUnstable_Code_NewWithPosOnlyArgs(m *Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32, l13 int32, l14 int32, l15 int32, l16 int32, l17 int32) int32
@@ -135,7 +136,6 @@ type EnvImports interface {
 	PyObject_Init(m *Module, l0 int32, l1 int32) int32
 	PyErr_NoMemory(m *Module) int32
 	PyMem_Free(m *Module, l0 int32)
-	PyUnicode_FromFormat(m *Module, l0 int32, l1 int32) int32
 	PyTuple_GetSlice(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyTuple_GetItem(m *Module, l0 int32, l1 int32) int32
 	PyObject_VisitManagedDict(m *Module, l0 int32, l1 int32, l2 int32) int32

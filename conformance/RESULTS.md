@@ -4,8 +4,8 @@
 
 | 結果 | 件数 |
 |---|---:|
-| 成功 | 4911 |
-| 失敗 | 8 |
+| 成功 | 4912 |
+| 失敗 | 7 |
 | 対象外 | 423 |
 | スキップ(公式テスト自身の判断) | 23 |
 
@@ -23,7 +23,6 @@
 | 対象外 | 外部へのHTTPS接続を準備する。`_ssl` がない | 2 |
 | 失敗 | テストが `unittest.mock` の `autospec` で `APIRoute.get_route_handler` を差し替える。Cythonで変換した関数は `types.FunctionType` ではないので引数の数が合わず、`TypeError` になる | 3 |
 | 失敗 | Cythonで変換した関数はPythonの呼び出し履歴に載らない。`warnings.warn` の `stacklevel` が数える段がずれ、警告が利用者のコードではない行を指す | 2 |
-| 失敗 | Cythonで変換した非同期ジェネレーターは、一度も読まれずに破棄されると「awaitされなかった」という警告を出す。HEADでは本文のストリームを読まないため、この警告をpytestが失敗として扱う。応答そのものは正しい | 1 |
 | 失敗 | pydantic-extra-typesの `Color` を変換できない。FastAPIは起動時に見つかった場合だけ対応を登録するが、焼き込んだ構成にこのパッケージを含めていない | 1 |
 | 失敗 | Cythonで変換した関数は、型の注釈をソースの文字列のまま持つ。`fastapi.applications` と `fastapi.routing` で同じ型の書き方が違う(`Dependency` と `params.Dependency`)ため、文字列では一致しない | 1 |
 
@@ -233,10 +232,6 @@
 
 - `tests/test_frontend.py::test_check_dir_auto_router_warning_points_to_user_code`
 - `tests/test_frontend.py::test_check_dir_auto_warns_in_development`
-
-### 失敗: Cythonで変換した非同期ジェネレーターは、一度も読まれずに破棄されると「awaitされなかった」という警告を出す。HEADでは本文のストリームを読まないため、この警告をpytestが失敗として扱う。応答そのものは正しい
-
-- `tests/test_head.py::test_head_does_not_consume_streams`
 
 ### 失敗: pydantic-extra-typesの `Color` を変換できない。FastAPIは起動時に見つかった場合だけ対応を登録するが、焼き込んだ構成にこのパッケージを含めていない
 

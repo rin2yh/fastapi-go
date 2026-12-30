@@ -19,6 +19,7 @@ anyio._core._sockets
 anyio._core._streams
 anyio._core._subprocesses
 anyio._core._synchronization
+anyio._core._tasks
 anyio._core._tempfile
 anyio._core._testing
 anyio._core._typedattr
@@ -296,11 +297,13 @@ starlette._utils
 starlette._version
 starlette.applications
 starlette.background
+starlette.concurrency
 starlette.convertors
 starlette.datastructures
 starlette.exceptions
 starlette.formparsers
 starlette.middleware
+starlette.middleware.base
 starlette.middleware.body_limit
 starlette.middleware.cors
 starlette.middleware.errors

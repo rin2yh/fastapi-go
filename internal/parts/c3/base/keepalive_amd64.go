@@ -114,7 +114,6 @@ func init() {
 	(EnvImports)(nil).PyNumber_Add(nil, 0, 0)
 	(EnvImports)(nil).PyNumber_And(nil, 0, 0)
 	(EnvImports)(nil).PyNumber_Check(nil, 0)
-	(EnvImports)(nil).PyNumber_Divmod(nil, 0, 0)
 	(EnvImports)(nil).PyNumber_Float(nil, 0)
 	(EnvImports)(nil).PyNumber_FloorDivide(nil, 0, 0)
 	(EnvImports)(nil).PyNumber_InPlaceAdd(nil, 0, 0)
