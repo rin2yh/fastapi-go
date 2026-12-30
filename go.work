@@ -1,0 +1,11 @@
+go 1.27
+
+use (
+	.
+	./internal/parts/c0
+	./internal/parts/c1
+	./internal/parts/c2
+	./internal/parts/c3
+	./internal/parts/h
+	./internal/parts/p
+)
