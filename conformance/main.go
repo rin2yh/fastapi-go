@@ -1,12 +1,3 @@
-// Command conformance runs FastAPI's own test suite inside the translated interpreter and sorts the
-// outcome into passed, failed and out of scope. Prepare its files with conformance/setup.sh first.
-//
-//	go run ./conformance                           the whole suite, and rewrites RESULTS.md
-//	go run ./conformance tests/test_application.py some files
-//
-// The output of the tests that failed goes to conformance/work/failures.txt.
-//
-// Every test file gets an interpreter of its own, so a trap costs one test and not the run.
 package main
 
 import (
@@ -33,7 +24,6 @@ import (
 	"github.com/rin2yh/go-fastapi-wasm2go/internal/pylib"
 )
 
-// event is what guest.py reports.
 type event struct {
 	Kind    string `json:"kind"`
 	ID      string `json:"id"`
@@ -43,7 +33,6 @@ type event struct {
 	Code    int    `json:"code"`
 }
 
-// test is the final state of one test, or of a file that could not be collected.
 type test struct {
 	id, outcome, text string
 }
@@ -54,7 +43,6 @@ const (
 	skipped = "skipped"
 )
 
-// host is the guest's imports. Only send is used: guest.py replaces what would poll.
 type host struct{ events chan event }
 
 func (host) Poll(*base.Module, int64) int32 { return -2 }
@@ -102,7 +90,6 @@ func run(dir string, jobs int, limit time.Duration, only []string) error {
 	var errs []error
 	var wg sync.WaitGroup
 	for range min(jobs, len(files)) {
-		// Tests write files, so each interpreter running at the same time has its own.
 		fsys, err := guestFiles(dir, repo)
 		if err != nil {
 			return err
@@ -153,7 +140,6 @@ func run(dir string, jobs int, limit time.Duration, only []string) error {
 			}
 		}
 	}
-	// A pattern that also covers passing tests would hide it when they break.
 	for _, t := range tests {
 		if t.outcome != passed {
 			continue
@@ -187,8 +173,6 @@ func testFiles(repo string) ([]string, error) {
 	return files, nil
 }
 
-// addMissing adds the tests that exist and that the interpreter did not run, as failures. A file that
-// could not be loaded gives its error to its tests.
 func addMissing(name string, files []string, tests []test) ([]test, error) {
 	b, err := os.ReadFile(name)
 	if err != nil {
@@ -240,7 +224,15 @@ func guestFiles(dir, repo string) (*base.MemFS, error) {
 	return fsys, err
 }
 
-// runFile runs one test file, again without the tests already done when the interpreter trapped.
+const (
+	pytestPassed      = 0
+	pytestFailed      = 1
+	pytestInterrupted = 2
+	pytestNoTests     = 5
+)
+
+var ranToTheEnd = []int{pytestPassed, pytestFailed, pytestInterrupted, pytestNoTests}
+
 func runFile(fsys base.FS, source, file string, limit time.Duration) ([]test, error) {
 	done := map[string]*test{}
 	for {
@@ -248,7 +240,7 @@ func runFile(fsys base.FS, source, file string, limit time.Duration) ([]test, er
 		if err != nil {
 			return nil, err
 		}
-		literal, err := json.Marshal(string(job)) // a JSON string is a Python string too
+		literal, err := json.Marshal(string(job))
 		if err != nil {
 			return nil, err
 		}
@@ -269,7 +261,6 @@ func runFile(fsys base.FS, source, file string, limit time.Duration) ([]test, er
 			select {
 			case e, open = <-events:
 			case <-timer.C:
-				// The goroutine cannot be stopped. Draining lets it end if the test ever does.
 				go func() {
 					for range events {
 					}
@@ -287,8 +278,6 @@ func runFile(fsys base.FS, source, file string, limit time.Duration) ([]test, er
 				current = &test{id: e.ID}
 				done[e.ID] = current
 			case "report":
-				// Setup, call and teardown each report: the first that did not pass counts.
-				// Without a report of its teardown a test did not pass.
 				if current.outcome == "" && (e.Outcome != passed || e.When == "teardown") {
 					current.outcome, current.text = e.Outcome, e.Text
 				}
@@ -297,8 +286,7 @@ func runFile(fsys base.FS, source, file string, limit time.Duration) ([]test, er
 				if current != nil && current.outcome == "" {
 					current.outcome, current.text = failed, fmt.Sprintf("pytest ended with %d during the test", e.Code)
 				}
-				// 0: passed, 1: some failed, 2: a collection error, 5: nothing to run
-				if !slices.Contains([]int{0, 1, 2, 5}, e.Code) {
+				if !slices.Contains(ranToTheEnd, e.Code) {
 					done[file] = &test{file, failed, fmt.Sprintf("pytest ended with %d\n%s", e.Code, out.String())}
 				}
 			}
@@ -347,7 +335,6 @@ func execute(fsys base.FS, h host, out io.Writer, source string) (trap any) {
 	return nil
 }
 
-// A reason explains the failures of the tests that match a pattern.
 type reason struct {
 	scope, why, pattern string
 	used                bool
@@ -355,7 +342,6 @@ type reason struct {
 
 const outOfScope = "対象外"
 
-// readKnown reads known.tsv: 対象外 or 失敗, the reason, and a pattern of test ids where * is anything.
 func readKnown(name string) ([]*reason, error) {
 	b, err := os.ReadFile(name)
 	if err != nil {
@@ -399,7 +385,6 @@ var (
 	bootErr   error
 )
 
-// booted is the interpreter image every test file starts from.
 func booted(fsys base.FS) (*py.Image, error) {
 	bootOnce.Do(func() { bootImage, bootErr = py.NewImage(fsys, host{}) })
 	return bootImage, bootErr

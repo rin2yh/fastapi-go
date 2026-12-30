@@ -6,7 +6,6 @@ import (
 	"strings"
 )
 
-// results is the outcome of a run, each failure put under its reason.
 type results struct {
 	passed           int
 	skipped, unknown []test
@@ -45,7 +44,7 @@ func sortOut(tests []test, known []*reason) results {
 	}
 	slices.SortStableFunc(r.groups, func(a, b group) int {
 		if a.scope != b.scope {
-			return strings.Compare(b.scope, a.scope) // 対象外 last
+			return strings.Compare(b.scope, a.scope)
 		}
 		return len(b.tests) - len(a.tests)
 	})
@@ -104,7 +103,6 @@ func (r results) markdown() string {
 	return b.String()
 }
 
-// writeTests lists the tests, the parameter sets of one function on one line.
 func writeTests(b *strings.Builder, tests []test, why bool) {
 	line := func(t test) string {
 		name, _, _ := strings.Cut(t.id, "[")

@@ -10,7 +10,6 @@ import (
 	"github.com/rin2yh/go-fastapi-wasm2go/internal/pylib"
 )
 
-// newImage is an image booted on a file system that holds the library.
 func newImage(t *testing.T) (base.FS, *Image) {
 	t.Helper()
 	fsys := base.NewMemFS()
@@ -27,7 +26,6 @@ func newImage(t *testing.T) (base.FS, *Image) {
 	return fsys, image
 }
 
-// run executes source in an interpreter started from image and returns its result and output.
 func run(t *testing.T, fsys base.FS, image *Image, source string) (int32, string) {
 	t.Helper()
 	var out bytes.Buffer

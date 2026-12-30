@@ -1,4 +1,3 @@
-// Command shop is a FastAPI application written in Go. Open http://localhost:8000/docs.
 package main
 
 import (

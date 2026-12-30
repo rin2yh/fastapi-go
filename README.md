@@ -47,6 +47,21 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 
 `time.Time` はタイムゾーンつきの日時だけを受け付けます。
 
+## APIの決まり
+
+- **`App`**: `http.Handler` です。`app.Start()` が全ワーカーでアプリを組み立てます。呼ばなければ、最初のリクエストのときに行います。
+  `app.Close()` は処理中のリクエストを取り消し、すべてのワーカーの終了を待ちます。
+- **`fastapi.None`**: 入力のないハンドラーの入力型、または値を返さないハンドラーの出力型です。
+- **ルートの登録**: FastAPIに対応するものがない型を入力や出力に使うと、登録時にpanicします。
+- **`app.Depends`**: 使うルートより先に登録します。1つのリクエストにつき1回だけ実行されます。
+- **`fastapi.Require`**: 依存性を実行しますが、その値はハンドラーに渡しません。
+- **`fastapi.Arg` `fastapi.RouteArg`**: 値はJSONで表せるものに限ります。`app.CORS` と `app.GZip` の引数は、Starletteのミドルウェアのキーワード引数です。
+- **`fastapi.Response`**: レスポンスモデルを通さず、そのまま送ります。
+- **`security` タグの型**: `HTTPBearer` は `fastapi.HTTPCredentials`、`HTTPBasic` は `fastapi.BasicCredentials`、ほかは文字列です。
+- **`fastapi.Request(ctx)`**: 処理中の `*http.Request` を返します。ボディはFastAPIが読むので、ハンドラーでは読まないでください。
+- **ハンドラーの関数名**: `createItem` は `create_item` としてFastAPIに渡り、OpenAPIの要約とoperation IDになります。
+- **Goの型に収まらない値**: 64ビットを超える整数のように、pydanticが受け付けてもGoの型に入らない値は422になります。
+
 ## しくみ
 
 - 変換後のGoコードは `internal/parts` にあり、部品ごとに別のGoモジュールです。

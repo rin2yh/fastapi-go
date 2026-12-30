@@ -1,4 +1,3 @@
-// Package py starts the Python interpreter: CPython joined with the separately translated parts.
 package py
 
 import (
@@ -13,7 +12,6 @@ import (
 	"github.com/rin2yh/go-fastapi-wasm2go/internal/parts/h/base"
 )
 
-// prelude makes the converted packages importable and lets inspect see converted functions as functions.
 const prelude = `import sys
 BuiltinImporter = sys.meta_path[0]
 ModuleSpec = type(sys.__spec__)
@@ -31,9 +29,6 @@ _f = inspect.isfunction
 inspect.isfunction = lambda o: _f(o) or type(o).__name__ == "cython_function_or_method"
 `
 
-// settle imports FastAPI and leaves the interpreter at rest: an image of it must hold no open file, because
-// an interpreter started from the image has none. The metadata finder keeps the library's zip open until its
-// cache is cleared.
 const settle = `import fastapigo_guest, gc, importlib, os
 importlib.invalidate_caches()
 gc.collect()
@@ -53,16 +48,12 @@ func cstr(m *base.Module, s string) int32 {
 	return p
 }
 
-// Exec runs source in __main__ and returns 0 when it ended without an exception.
 func Exec(m *base.Module, source string) int32 { return h.X_fg_exec(m, cstr(m, source)) }
 
-// Memory is the interpreter's memory.
 func Memory(m *base.Module) []byte { return h.Memory(m) }
 
-// mappings holds the memory mapped for each interpreter started from an image.
 var mappings sync.Map
 
-// Release gives the interpreter's memory back. Nothing may use the interpreter afterwards.
 func Release(m *base.Module) {
 	if mem, ok := mappings.LoadAndDelete(m); ok {
 		_ = base.UnmapMemory(mem.([]byte))
@@ -71,7 +62,6 @@ func Release(m *base.Module) {
 	h.ReleaseMemory(m)
 }
 
-// boot starts Python with the converted parts joined to it and FastAPI imported.
 func boot(wasi *base.WasiStubs, host base.HostImports) (*base.Module, *link.Linked) {
 	m := h.NewWithWASI(wasi, host)
 	h.X__initialize(m)
@@ -95,16 +85,13 @@ func boot(wasi *base.WasiStubs, host base.HostImports) (*base.Module, *link.Link
 	return m, l
 }
 
-// memoryCeiling is the address space reserved for one interpreter's memory.
 const memoryCeiling = 1 << 30
 
-// Image is one interpreter with FastAPI imported, kept so that every interpreter starts from it.
 type Image struct {
 	image *base.SharedImage
 	bases []int32
 }
 
-// NewImage boots an interpreter on fsys and keeps its memory. host is not called.
 func NewImage(fsys base.FS, host base.HostImports) (*Image, error) {
 	s := &Image{}
 	s.image = base.NewSharedSnapshot(func() (*base.Module, error) {
@@ -116,7 +103,6 @@ func NewImage(fsys base.FS, host base.HostImports) (*Image, error) {
 	return s, s.image.Err()
 }
 
-// Start starts an interpreter from the image.
 func (s *Image) Start(wasi *base.WasiStubs, host base.HostImports) (*base.Module, error) {
 	mem, err := s.image.Memory(memoryCeiling)
 	if err != nil {
