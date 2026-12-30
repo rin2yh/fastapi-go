@@ -77,9 +77,9 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 
 変換するPythonモジュールを変えるときは `build/convert.txt` を編集します。
 
-リポジトリの中では、`go.work` によって `internal/parts` のフォルダがそのまま使われます。外から `go get` したときは、
-`go.mod` に書いた版の部品が使われます。部品を作り直してmainに入れたあとは、そのコミットの版を `go.mod` に書き直してください
-(`GOWORK=off go get github.com/rin2yh/go-fastapi-wasm2go/internal/parts/h@<コミット>` を部品ごとに実行します)。
+リポジトリの中では、`go.mod` の `replace` によって `internal/parts` のフォルダがそのまま使われます。外から `go get` したときは
+`replace` は読まれず、`go.mod` の `require` に書いた版の部品が使われます。部品を作り直してmainに入れたあとは、
+`require` の版をそのコミットのものに書き直してください。
 
 材料の版を変えたときは、`THIRD_PARTY_LICENSES.txt` も更新してください。
 
