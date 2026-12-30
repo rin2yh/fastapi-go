@@ -1,0 +1,114 @@
+# 変換後のインタプリタで通らないテストと、その理由。main.goが読み、結果をRESULTS.mdへ書き出す。
+# 区分(失敗 / 対象外)、理由、テストのIDをタブで区切る。* は任意の文字列。上から順に、最初に合ったものを使う。
+# 失敗: FastAPIの結果が通常のPythonと違う。対象外: WASIにない機能や、焼き込んでいない拡張をテストか例が必要とする。
+失敗	Cythonで変換した関数は、型の注釈をソースの文字列のまま持つ。`fastapi.applications` と `fastapi.routing` で同じ型の書き方が違う(`Dependency` と `params.Dependency`)ため、文字列では一致しない	tests/test_operations_signatures.py::test_signatures_consistency
+失敗	Cythonで変換した関数はPythonの呼び出し履歴に載らない。`warnings.warn` の `stacklevel` が数える段がずれ、警告が利用者のコードではない行を指す	tests/test_frontend.py::test_check_dir_auto_router_warning_points_to_user_code
+失敗	Cythonで変換した関数はPythonの呼び出し履歴に載らない。`warnings.warn` の `stacklevel` が数える段がずれ、警告が利用者のコードではない行を指す	tests/test_frontend.py::test_check_dir_auto_warns_in_development
+失敗	テストが `unittest.mock` の `autospec` で `APIRoute.get_route_handler` を差し替える。Cythonで変換した関数は `types.FunctionType` ではないので引数の数が合わず、`TypeError` になる	tests/test_router_include_context.py::test_included_api_routes_build_handlers_on_demand[*
+失敗	Cythonで変換した非同期ジェネレーターは、一度も読まれずに破棄されると「awaitされなかった」という警告を出す。HEADでは本文のストリームを読まないため、この警告をpytestが失敗として扱う。応答そのものは正しい	tests/test_head.py::test_head_does_not_consume_streams
+失敗	pydantic-extra-typesの `Color` を変換できない。FastAPIは起動時に見つかった場合だけ対応を登録するが、焼き込んだ構成にこのパッケージを含めていない	tests/test_jsonable_encoder.py::test_encode_color[pydantic_extra_types.color]
+対象外	anyioのtrioバックエンドを使う。trioは `_ctypes` とソケットを必要とする	tests/test_dependency_concurrency.py::test_app_can_be_reused_across_event_loops
+対象外	anyioのtrioバックエンドを使う。trioは `_ctypes` とソケットを必要とする	*[trio*
+対象外	anyioのtrioバックエンドを使う。trioは `_ctypes` とソケットを必要とする	*-trio*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[asyncio-False-True-False-function]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[asyncio-False-True-False-request]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[asyncio-False-True-True-function]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[asyncio-False-True-True-request]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[asyncio-True-True-False-function]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[asyncio-True-True-False-request]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[asyncio-True-True-True-function]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_async_dependency_cleanup.py::test_cancel_scope_dependency_and_mixed_cleanup_order[asyncio-True-True-True-request]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_concurrency.py::test_asyncio_cancellation_in_body_runs_cleanup[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_concurrency.py::test_cancellation_waits_for_worker_and_cleanup[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_concurrency.py::test_cancelled_body_exits_in_worker[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_concurrency.py::test_cancelled_request_closes_nested_sync_dependencies[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_concurrency.py::test_cancelled_scope_exits_before_next_checkpoint[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_concurrency.py::test_cancelled_wait_for_worker_does_not_enter_or_exit[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_concurrency.py::test_cleanup_does_not_need_default_worker_capacity[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_concurrency.py::test_cleanup_exception_propagates[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_concurrency.py::test_contextmanager_returns_value_and_exits_in_worker[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_concurrency.py::test_exit_receives_body_exception[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_cancellation_holds_capacity_until_sync_cleanup_finishes[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_cancellation_waiting_for_entry_worker_releases_ownership[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_declaration_survives_parameterless_and_inferred_dependencies[asyncio-inferred]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_resource_limit_allows_sync_endpoint_and_response_validation[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_shared_declaration_limits_both_routes_before_worker_entry[asyncio-False-sync]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_shared_declaration_limits_both_routes_before_worker_entry[asyncio-False-sync_yield]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_shared_declaration_limits_both_routes_before_worker_entry[asyncio-True-sync]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_dependency_concurrency.py::test_shared_declaration_limits_both_routes_before_worker_entry[asyncio-True-sync_yield]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_frontend.py::test_auto_fallback_uses_index_when_404_is_missing
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_router_include_context.py::test_included_router_candidate_cache_is_thread_safe
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_sse.py::test_keepalive_ping_sync
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_telemetry/test_background.py::test_background_task_spans[True-asyncio]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_telemetry/test_operations.py::test_native_operations_and_worker_context[True]
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_telemetry/test_runtime.py::test_concurrent_provider_owner_wins[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_telemetry/test_runtime.py::test_failed_registration_closes_new_exporter[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_telemetry/test_runtime.py::test_lifespan_flush_runs_off_event_loop[*
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_tutorial/test_opentelemetry/test_tutorial002.py::test_console_provider_example
+対象外	別スレッドで動くこと、スレッドの上限、スレッドどうしの同期を確かめている	tests/test_tutorial/test_wsgi/test_tutorial001.py::test_flask
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_fastapi_cli.py::test_fastapi_cli
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_telemetry/test_background.py::test_background_task_integrations[*
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[*
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_telemetry/test_http.py::test_late_global_providers_enable_existing_app[*
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_telemetry/test_integrations.py::test_api_only_and_no_implicit_sdk_import
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_telemetry/test_integrations.py::test_current_contrib[*
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_telemetry/test_integrations.py::test_current_logfire[*
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_telemetry/test_integrations.py::test_current_sentry[*
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_telemetry/test_integrations.py::test_logfire_global_provider_without_fastapi_instrumentor
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_telemetry/test_native_integrations.py::test_logfire_native_spans_and_exception_logs
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_telemetry/test_native_integrations.py::test_sentry_standard_log_processor[*
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_telemetry/test_runtime.py::test_external_globals_are_unchanged_when_auto_configuration_is_disabled[*
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_telemetry/test_runtime.py::test_missing_sdk_warns_without_preventing_startup
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_telemetry/test_runtime.py::test_no_implicit_export[*
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_telemetry/test_runtime.py::test_real_otlp_exception_export_without_traces_or_metrics
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_telemetry/test_runtime.py::test_real_otlp_export_and_repeated_lifespans[*
+対象外	子プロセスを起動する(`git`、または別のPython)	tests/test_translate.py::test_commit_translation_changes
+対象外	ソケットで待ち受けるサーバーを立てる	tests/test_telemetry/test_data.py::test_request_objects_are_not_exported
+対象外	ソケットで待ち受けるサーバーを立てる	tests/test_telemetry/test_runtime.py::test_otlp_collector_does_not_resolve_hostname
+対象外	外部へのHTTPS接続を準備する。`_ssl` がない	tests/test_tutorial/test_events/test_github.py::test_client_lifespan[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial004.py::test_create_access_token[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial004.py::test_get_password_hash[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial004.py::test_incorrect_token[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial004.py::test_incorrect_token_type[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial004.py::test_login[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial004.py::test_login_incorrect_password[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial004.py::test_login_incorrect_username[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial004.py::test_no_token[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial004.py::test_openapi_schema[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial004.py::test_read_items[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial004.py::test_token[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial004.py::test_token_inactive_user[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial004.py::test_token_no_sub[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial004.py::test_token_no_username[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial004.py::test_token_nonexistent_user[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial004.py::test_verify_password[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_create_access_token[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_get_password_hash[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_incorrect_token[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_incorrect_token_type[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_login[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_login_incorrect_password[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_login_incorrect_username[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_no_token[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_openapi_schema[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_read_items[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_read_system_status[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_read_system_status_no_token[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_token[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_token_inactive_user[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_token_no_scope[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_token_no_sub[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_token_no_username[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_token_nonexistent_user[*
+対象外	例がargon2-cffi(C拡張)でパスワードをハッシュ化する	tests/test_tutorial/test_security/test_tutorial005.py::test_verify_password[*
+対象外	例がSQLiteを使う。`_sqlite3` がない	tests/test_tutorial/test_sql_databases/test_tutorial001.py::test_crud_app[*
+対象外	例がSQLiteを使う。`_sqlite3` がない	tests/test_tutorial/test_sql_databases/test_tutorial001.py::test_openapi_schema[*
+対象外	例がSQLiteを使う。`_sqlite3` がない	tests/test_tutorial/test_sql_databases/test_tutorial002.py::test_crud_app[*
+対象外	例がSQLiteを使う。`_sqlite3` がない	tests/test_tutorial/test_sql_databases/test_tutorial002.py::test_openapi_schema[*
+対象外	fastmcpがcryptography(Rustの拡張)を読み込む	tests/test_mcp.py::test_mcp_auth_and_discovery
+対象外	fastmcpがcryptography(Rustの拡張)を読み込む	tests/test_mcp.py::test_mcp_lifespans_and_routes
+対象外	fastmcpがcryptography(Rustの拡張)を読み込む	tests/test_mcp.py::test_mcp_preserves_request_app_in_middleware
+対象外	fastmcpがcryptography(Rustの拡張)を読み込む	tests/test_mcp.py::test_mcp_rejects_duplicate_endpoint
+対象外	fastmcpがcryptography(Rustの拡張)を読み込む	tests/test_mcp.py::test_mcp_rejects_late_auth
+対象外	fastmcpがcryptography(Rustの拡張)を読み込む	tests/test_mcp.py::test_mcp_tools[*
+対象外	fastmcpがcryptography(Rustの拡張)を読み込む	tests/test_tutorial/test_mcp/test_tutorial.py::*

@@ -29,9 +29,9 @@ jobs:
             internal/link/link_gen.go
             internal/link/mods_gen.go
       - name: gofmt
-        run: test -z "$(gofmt -l ./*.go examples internal/pylib internal/py internal/link | tee /dev/stderr)"
+        run: test -z "$(gofmt -l ./*.go examples internal/pylib internal/py internal/link conformance | tee /dev/stderr)"
       - name: go vet
-        run: go vet . ./examples/... ./internal/pylib ./internal/py ./internal/link
+        run: go vet . ./examples/... ./internal/pylib ./internal/py ./internal/link ./conformance
       - name: test
         run: go test -count=1 . ./internal/py
       - name: test (race)

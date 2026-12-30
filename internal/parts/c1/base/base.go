@@ -32,165 +32,164 @@ type EnvImports interface {
 	PyUnicode_DecodeUTF8(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyUnicode_InternInPlace(m *Module, l0 int32)
 	PyObject_Hash(m *Module, l0 int32) int32
+	PyLong_FromLong(m *Module, l0 int32) int32
+	PyErr_Occurred(m *Module) int32
+	PyEval_GetBuiltins(m *Module) int32
+	PyObject_GetItem(m *Module, l0 int32, l1 int32) int32
+	PyObject_IsTrue(m *Module, l0 int32) int32
+	PyTuple_Pack(m *Module, l0 int32, l1 int32) int32
 	PyObject_SetAttr(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyImport_GetModuleDict(m *Module) int32
 	PyDict_GetItemString(m *Module, l0 int32, l1 int32) int32
-	PyTuple_FromArray(m *Module, l0 int32, l1 int32) int32
 	PyDict_SetItem(m *Module, l0 int32, l1 int32, l2 int32) int32
+	PyNumber_Add(m *Module, l0 int32, l1 int32) int32
 	PyObject_GetAttr(m *Module, l0 int32, l1 int32) int32
-	PyModule_GetName(m *Module, l0 int32) int32
-	PyUnicode_FromString(m *Module, l0 int32) int32
-	PyUnicode_Concat(m *Module, l0 int32, l1 int32) int32
-	PyImport_GetModule(m *Module, l0 int32) int32
+	PyTuple_FromArray(m *Module, l0 int32, l1 int32) int32
+	PyUnstable_Object_IsUniquelyReferenced(m *Module, l0 int32) int32
+	PySequence_List(m *Module, l0 int32) int32
 	PyErr_Format(m *Module, l0 int32, l1 int32, l2 int32) int32
-	PyObject_VectorcallMethod(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+	PyObject_Size(m *Module, l0 int32) int32
+	PyLong_FromSsize_t(m *Module, l0 int32) int32
+	PyObject_SetItem(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyDict_New(m *Module) int32
-	PyThreadState_GetUnchecked(m *Module) int32
-	PyErr_Occurred(m *Module) int32
-	PyCode_NewEmpty(m *Module, l0 int32, l1 int32, l2 int32) int32
-	PyException_SetTraceback(m *Module, l0 int32, l1 int32) int32
-	PyMem_Malloc(m *Module, l0 int32) int32
-	PyMem_Realloc(m *Module, l0 int32, l1 int32) int32
-	PyFrame_New(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-	PyTraceBack_Here(m *Module, l0 int32) int32
+	PyObject_GetIter(m *Module, l0 int32) int32
+	PyUnstable_Object_EnableDeferredRefcount(m *Module, l0 int32) int32
+	X_PyDict_NewPresized(m *Module, l0 int32) int32
+	PyList_New(m *Module, l0 int32) int32
+	PyObject_Vectorcall(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+	PyObject_GetOptionalAttr(m *Module, l0 int32, l1 int32, l2 int32) int32
+	PyImport_GetModule(m *Module, l0 int32) int32
 	PyObject_HasAttrWithError(m *Module, l0 int32, l1 int32) int32
 	PyUnicode_FindChar(m *Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 	PyUnicode_Substring(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyFrozenDict_New(m *Module, l0 int32) int32
-	PyList_New(m *Module, l0 int32) int32
 	PyImport_ImportModuleLevelObject(m *Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+	PyMapping_Keys(m *Module, l0 int32) int32
+	PySequence_GetItem(m *Module, l0 int32, l1 int32) int32
+	PyDict_Items(m *Module, l0 int32) int32
+	PyUnicode_FromObject(m *Module, l0 int32) int32
+	PyUnicode_GetLength(m *Module, l0 int32) int32
+	PyModule_GetName(m *Module, l0 int32) int32
+	PyUnicode_FromString(m *Module, l0 int32) int32
+	PyUnicode_Concat(m *Module, l0 int32, l1 int32) int32
 	X_PyDict_GetItem_KnownHash(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyErr_GivenExceptionMatches(m *Module, l0 int32, l1 int32) int32
-	PyObject_GetOptionalAttr(m *Module, l0 int32, l1 int32, l2 int32) int32
-	PyLong_FromLong(m *Module, l0 int32) int32
-	PyTuple_Pack(m *Module, l0 int32, l1 int32) int32
-	PyUnstable_Object_EnableDeferredRefcount(m *Module, l0 int32) int32
-	PySet_New(m *Module, l0 int32) int32
-	PySet_Add(m *Module, l0 int32, l1 int32) int32
-	PyFrozenSet_New(m *Module, l0 int32) int32
+	PyDict_GetItemRef(m *Module, l0 int32, l1 int32, l2 int32) int32
+	PyErr_SetObject(m *Module, l0 int32, l1 int32)
+	Py_EnterRecursiveCall(m *Module, l0 int32) int32
+	Py_LeaveRecursiveCall(m *Module)
+	PyObject_Call(m *Module, l0 int32, l1 int32, l2 int32) int32
+	PyObject_VectorcallDict(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+	PyObject_VectorcallMethod(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+	PyDict_Size(m *Module, l0 int32) int32
+	PyDict_Next(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+	PyIter_Next(m *Module, l0 int32) int32
+	PyObject_RichCompare(m *Module, l0 int32, l1 int32, l2 int32) int32
+	PyObject_IsSubclass(m *Module, l0 int32, l1 int32) int32
 	PyObject_CallObject(m *Module, l0 int32, l1 int32) int32
-	PyObject_SetItem(m *Module, l0 int32, l1 int32, l2 int32) int32
-	PyType_Ready(m *Module, l0 int32) int32
-	PyGC_Disable(m *Module) int32
-	PyGC_Enable(m *Module) int32
+	PyException_SetCause(m *Module, l0 int32, l1 int32)
+	PyException_SetTraceback(m *Module, l0 int32, l1 int32) int32
+	X_PyObject_GC_New(m *Module, l0 int32) int32
+	PyObject_GC_Track(m *Module, l0 int32)
 	PyList_Append(m *Module, l0 int32, l1 int32) int32
 	PyList_SetSlice(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 	PyList_AsTuple(m *Module, l0 int32) int32
 	PyType_IsSubtype(m *Module, l0 int32, l1 int32) int32
-	PyObject_VectorcallDict(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-	X_PyObject_GC_New(m *Module, l0 int32) int32
-	PyObject_GC_Track(m *Module, l0 int32)
+	PyLong_FromLongLong(m *Module, l0 int64) int32
+	PyFloat_FromDouble(m *Module, l0 float64) int32
+	PyNumber_Subtract(m *Module, l0 int32, l1 int32) int32
+	PyNumber_InPlaceSubtract(m *Module, l0 int32, l1 int32) int32
+	PyLong_AsSsize_t(m *Module, l0 int32) int32
+	PyLong_FromUnsignedLongLong(m *Module, l0 int64) int32
+	PyNumber_Lshift(m *Module, l0 int32, l1 int32) int32
+	PyNumber_Power(m *Module, l0 int32, l1 int32, l2 int32) int32
+	PyDescr_NewClassMethod(m *Module, l0 int32, l1 int32) int32
+	PyClassMethod_New(m *Module, l0 int32) int32
+	PyUnicode_Equal(m *Module, l0 int32, l1 int32) int32
+	PyThreadState_GetUnchecked(m *Module) int32
+	PyCode_NewEmpty(m *Module, l0 int32, l1 int32, l2 int32) int32
+	PyMem_Malloc(m *Module, l0 int32) int32
+	PyMem_Realloc(m *Module, l0 int32, l1 int32) int32
+	PyFrame_New(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+	PyTraceBack_Here(m *Module, l0 int32) int32
 	Strrchr(m *Module, l0 int32, l1 int32) int32
-	PyDict_GetItemRef(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyType_FromMetaclass(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 	PyDict_SetDefaultRef(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+	PyObject_GC_UnTrack(m *Module, l0 int32)
+	PyObject_ClearWeakRefs(m *Module, l0 int32)
+	PyObject_CallFinalizerFromDealloc(m *Module, l0 int32) int32
+	PyObject_GC_Del(m *Module, l0 int32)
+	PyErr_WriteUnraisable(m *Module, l0 int32)
+	PyIter_Check(m *Module, l0 int32) int32
+	PyErr_NormalizeException(m *Module, l0 int32, l1 int32, l2 int32)
+	PyErr_SetNone(m *Module, l0 int32)
+	PyThreadState_GetFrame(m *Module, l0 int32) int32
+	PyException_GetTraceback(m *Module, l0 int32) int32
 	PyDict_SetDefault(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyBytes_AsString(m *Module, l0 int32) int32
 	PyUnstable_Code_NewWithPosOnlyArgs(m *Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32, l13 int32, l14 int32, l15 int32, l16 int32, l17 int32) int32
+	PyType_Ready(m *Module, l0 int32) int32
+	PyGC_Disable(m *Module) int32
+	PyGC_Enable(m *Module) int32
 	PyObject_GC_IsFinalized(m *Module, l0 int32) int32
-	PyObject_CallFinalizerFromDealloc(m *Module, l0 int32) int32
-	PyObject_GC_UnTrack(m *Module, l0 int32)
+	PyObject_Init(m *Module, l0 int32, l1 int32) int32
 	PyErr_NoMemory(m *Module) int32
-	PyDict_Next(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 	PyMem_Free(m *Module, l0 int32)
-	X_PyDict_NewPresized(m *Module, l0 int32) int32
-	PyObject_ClearWeakRefs(m *Module, l0 int32)
-	PyObject_GC_Del(m *Module, l0 int32)
 	PyUnicode_FromFormat(m *Module, l0 int32, l1 int32) int32
 	PyTuple_GetSlice(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyTuple_GetItem(m *Module, l0 int32, l1 int32) int32
 	PyObject_VisitManagedDict(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyMethod_New(m *Module, l0 int32, l1 int32) int32
 	PyObject_ClearManagedDict(m *Module, l0 int32)
-	PyDict_Size(m *Module, l0 int32) int32
-	Py_EnterRecursiveCall(m *Module, l0 int32) int32
-	Py_LeaveRecursiveCall(m *Module)
 	X_PyObject_GetDictPtr(m *Module, l0 int32) int32
-	PyObject_Call(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyUnicode_InternFromString(m *Module, l0 int32) int32
 	PyCMethod_New(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 	PyCallable_Check(m *Module, l0 int32) int32
 	PyObject_GenericGetDict(m *Module, l0 int32, l1 int32) int32
 	PyDict_Pop(m *Module, l0 int32, l1 int32, l2 int32) int32
-	PySequence_Contains(m *Module, l0 int32, l1 int32) int32
-	PyObject_IsSubclass(m *Module, l0 int32, l1 int32) int32
-	PyObject_IsTrue(m *Module, l0 int32) int32
-	PyUnicode_Format(m *Module, l0 int32, l1 int32) int32
-	PySequence_Tuple(m *Module, l0 int32) int32
-	PyNumber_Add(m *Module, l0 int32, l1 int32) int32
 	PyArg_ValidateKeywordArguments(m *Module, l0 int32) int32
 	PyDict_Update(m *Module, l0 int32, l1 int32) int32
 	PyDict_Contains(m *Module, l0 int32, l1 int32) int32
 	Memcmp(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyObject_RichCompareBool(m *Module, l0 int32, l1 int32, l2 int32) int32
-	PyErr_SetObject(m *Module, l0 int32, l1 int32)
-	PyLong_AsSsize_t(m *Module, l0 int32) int32
-	PyNumber_Index(m *Module, l0 int32) int32
-	PyLong_FromSsize_t(m *Module, l0 int32) int32
-	Py_GenericAlias(m *Module, l0 int32, l1 int32) int32
-	PyObject_GetItem(m *Module, l0 int32, l1 int32) int32
-	PyObject_GetIter(m *Module, l0 int32) int32
-	PyException_GetTraceback(m *Module, l0 int32) int32
-	PyIter_Next(m *Module, l0 int32) int32
-	PyObject_Size(m *Module, l0 int32) int32
-	PyObject_Format(m *Module, l0 int32, l1 int32) int32
-	PyUnicode_New(m *Module, l0 int32, l1 int32) int32
-	PyUnicode_CopyCharacters(m *Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-	PyDict_Copy(m *Module, l0 int32) int32
-	PyEval_GetBuiltins(m *Module) int32
-	PyNumber_Or(m *Module, l0 int32, l1 int32) int32
-	PyException_SetCause(m *Module, l0 int32, l1 int32)
-	PyObject_RichCompare(m *Module, l0 int32, l1 int32, l2 int32) int32
-	PyUnicode_Equal(m *Module, l0 int32, l1 int32) int32
-	PyNumber_And(m *Module, l0 int32, l1 int32) int32
-	PyObject_IsInstance(m *Module, l0 int32, l1 int32) int32
-	PyObject_Repr(m *Module, l0 int32) int32
-	PyObject_Str(m *Module, l0 int32) int32
-	PyNumber_Long(m *Module, l0 int32) int32
-	PyObject_DelItem(m *Module, l0 int32, l1 int32) int32
-	PyMapping_Keys(m *Module, l0 int32) int32
-	PySequence_GetItem(m *Module, l0 int32, l1 int32) int32
-	PyDict_Items(m *Module, l0 int32) int32
-	PyUnicode_FromObject(m *Module, l0 int32) int32
-	PyUnicode_GetLength(m *Module, l0 int32) int32
-	PyUnstable_Object_IsUniquelyReferenced(m *Module, l0 int32) int32
-	PySequence_List(m *Module, l0 int32) int32
-	PyObject_Vectorcall(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-	PyLong_FromLongLong(m *Module, l0 int64) int32
-	PyFloat_FromDouble(m *Module, l0 float64) int32
-	PyNumber_Subtract(m *Module, l0 int32, l1 int32) int32
-	PyNumber_InPlaceSubtract(m *Module, l0 int32, l1 int32) int32
-	PyLong_FromUnsignedLongLong(m *Module, l0 int64) int32
-	PyNumber_Lshift(m *Module, l0 int32, l1 int32) int32
-	PyNumber_Power(m *Module, l0 int32, l1 int32, l2 int32) int32
-	PyDescr_NewClassMethod(m *Module, l0 int32, l1 int32) int32
-	PyClassMethod_New(m *Module, l0 int32) int32
-	PyErr_WriteUnraisable(m *Module, l0 int32)
-	PyIter_Check(m *Module, l0 int32) int32
-	PyErr_NormalizeException(m *Module, l0 int32, l1 int32, l2 int32)
-	PyErr_SetNone(m *Module, l0 int32)
-	PyThreadState_GetFrame(m *Module, l0 int32) int32
-	PyObject_Init(m *Module, l0 int32, l1 int32) int32
 	PyList_Sort(m *Module, l0 int32) int32
+	PyObject_IsInstance(m *Module, l0 int32, l1 int32) int32
 	PyNumber_Remainder(m *Module, l0 int32, l1 int32) int32
+	PyUnicode_Format(m *Module, l0 int32, l1 int32) int32
+	PyObject_Str(m *Module, l0 int32) int32
+	PyNumber_And(m *Module, l0 int32, l1 int32) int32
 	PyNumber_ToBase(m *Module, l0 int32, l1 int32) int32
 	PyNumber_InPlaceXor(m *Module, l0 int32, l1 int32) int32
 	PyUnicode_Join(m *Module, l0 int32, l1 int32) int32
+	PySequence_Contains(m *Module, l0 int32, l1 int32) int32
+	PyNumber_Index(m *Module, l0 int32) int32
+	Py_GenericAlias(m *Module, l0 int32, l1 int32) int32
 	PyBytes_Join(m *Module, l0 int32, l1 int32) int32
 	PyNumber_Check(m *Module, l0 int32) int32
+	PyNumber_Long(m *Module, l0 int32) int32
 	PyNumber_Multiply(m *Module, l0 int32, l1 int32) int32
 	PyNumber_Negative(m *Module, l0 int32) int32
 	PyLong_AsDouble(m *Module, l0 int32) float64
 	PyNumber_InPlaceAdd(m *Module, l0 int32, l1 int32) int32
+	PyObject_Format(m *Module, l0 int32, l1 int32) int32
+	PyUnicode_New(m *Module, l0 int32, l1 int32) int32
+	PyUnicode_CopyCharacters(m *Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+	PySequence_Tuple(m *Module, l0 int32) int32
+	PyObject_Repr(m *Module, l0 int32) int32
 	PyUnicode_Resize(m *Module, l0 int32, l1 int32) int32
 	PyObject_CallFunction(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyNumber_FloorDivide(m *Module, l0 int32, l1 int32) int32
 	PyNumber_Rshift(m *Module, l0 int32, l1 int32) int32
+	PyDict_Copy(m *Module, l0 int32) int32
 	PyNumber_InPlaceLshift(m *Module, l0 int32, l1 int32) int32
 	PyNumber_InPlaceOr(m *Module, l0 int32, l1 int32) int32
+	PyNumber_Or(m *Module, l0 int32, l1 int32) int32
 	PySlice_New(m *Module, l0 int32, l1 int32, l2 int32) int32
+	PySet_New(m *Module, l0 int32) int32
 	PyUnicode_Compare(m *Module, l0 int32, l1 int32) int32
+	PySet_Add(m *Module, l0 int32, l1 int32) int32
 	PySet_Contains(m *Module, l0 int32, l1 int32) int32
+	PyFrozenSet_New(m *Module, l0 int32) int32
 	X_PyType_Lookup(m *Module, l0 int32, l1 int32) int32
 	PyLong_AsLong(m *Module, l0 int32) int32
 	PyUnicode_FromOrdinal(m *Module, l0 int32) int32
@@ -203,6 +202,7 @@ type EnvImports interface {
 	PyUnicode_Split(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyUnicode_Contains(m *Module, l0 int32, l1 int32) int32
 	PyList_Insert(m *Module, l0 int32, l1 int32, l2 int32) int32
+	PyObject_DelItem(m *Module, l0 int32, l1 int32) int32
 	PyUnicode_FromKindAndData(m *Module, l0 int32, l1 int32, l2 int32) int32
 	Memchr(m *Module, l0 int32, l1 int32, l2 int32) int32
 	PyDict_DelItem(m *Module, l0 int32, l1 int32) int32
@@ -242,9 +242,6 @@ type EnvImports interface {
 	PyUnicode_AsASCIIString(m *Module, l0 int32) int32
 	PyNumber_Invert(m *Module, l0 int32) int32
 	PyNumber_Xor(m *Module, l0 int32, l1 int32) int32
-	PyList_Reverse(m *Module, l0 int32) int32
-	PyNumber_Positive(m *Module, l0 int32) int32
-	PyFloat_AsDouble(m *Module, l0 int32) float64
 }
 type GOT_x2ememImports interface {
 }

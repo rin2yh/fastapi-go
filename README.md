@@ -52,12 +52,14 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 - 変換後のGoコードは `internal/parts` にあり、部品ごとに別のGoモジュールです。
   - `h`: CPython
   - `p`: pydantic-core
-  - `c0`〜`c3`: `build/convert.txt` に挙げたPythonモジュール(FastAPI、Starlette、pydantic、anyio、標準ライブラリなど335個)
+  - `c0`〜`c3`: `build/convert.txt` に挙げたPythonモジュール(FastAPI、Starlette、pydantic、anyio、標準ライブラリなど337個)
 - 部品は1つのメモリを共有します。`internal/link` が部品どうしの呼び出しをつなぎ、`internal/py` がインタプリタを起動します。
   どちらも手書きではなく、`internal/link` はビルド時に生成されます。
 - `build/convert.txt` にないモジュールは、`internal/pylib/python.zip` のバイトコードをCPythonが実行します。
-  FastAPI・Starlette・anyioでは、次の5個だけがこれにあたります。変換すると公式テストの結果が変わるためです。
-  `fastapi.routing`、`fastapi.applications`、`starlette.concurrency`、`starlette.middleware.base`、`anyio._core._tasks`
+  FastAPI・Starlette・anyioでは、次の3個だけがこれにあたります。変換すると公式テストの結果が変わるためです。
+  `starlette.concurrency`、`starlette.middleware.base`、`anyio._core._tasks`
+- FastAPIの公式テストを変換後のインタプリタで動かす仕組みが `conformance` にあります。結果と、失敗・対象外の理由は
+  [conformance/RESULTS.md](conformance/RESULTS.md) にまとめています。
 - プロセスで最初にアプリを起動するとき、FastAPIをインポートしたインタプリタを1つ作り、そのメモリを保存します(約1秒)。
   以後のワーカーは保存したメモリから始まります。
 - 1つのワーカーが1つのインタプリタを持ちます。状態はGo側にあるので、どのワーカーでもリクエストを処理できます。数は `app.Workers` で変えられ、既定は `GOMAXPROCS` です。

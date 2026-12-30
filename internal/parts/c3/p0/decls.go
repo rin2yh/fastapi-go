@@ -14,4 +14,4 @@ var _ = unsafe.Pointer(nil)
 
 var _ = base.Module{}
 
-func Fn231(m *base.Module)
+func Fn232(m *base.Module)

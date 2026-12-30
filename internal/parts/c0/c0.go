@@ -2,7 +2,7 @@ package c0
 
 import (
 	base "github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c0/base"
-	_ "github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c0/p173"
+	_ "github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c0/p176"
 )
 
 const InitialMemoryBytes = 1048576
@@ -699,6 +699,42 @@ func X_PyInit_contextlib(m *base.Module) int32 {
 		}
 	}(base.SetPanicOnFault(true))
 	return Fn13759(m)
+}
+func X_PyInit_contextvars(m *base.Module) int32 {
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
+	return Fn14183(m)
+}
+func X_PyInit_copy(m *base.Module) int32 {
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
+	return Fn14190(m)
+}
+func X_PyInit_copyreg(m *base.Module) int32 {
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
+	return Fn14297(m)
+}
+func X_PyInit_datetime(m *base.Module) int32 {
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
+	return Fn14397(m)
 }
 func X___wasm_apply_data_relocs(m *base.Module) {
 	defer func(old bool) {

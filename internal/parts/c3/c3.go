@@ -2,11 +2,29 @@ package c3
 
 import (
 	base "github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/base"
-	_ "github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p173"
+	_ "github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p180"
 )
 
 const InitialMemoryBytes = 983040
 
+func X_PyInit_pydantic_v1_json(m *base.Module) int32 {
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
+	return Fn234(m)
+}
+func X_PyInit_pydantic_v1_main(m *base.Module) int32 {
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
+	return Fn323(m)
+}
 func X_PyInit_pydantic_v1_networks(m *base.Module) int32 {
 	defer func(old bool) {
 		base.SetPanicOnFault(old)
@@ -14,7 +32,7 @@ func X_PyInit_pydantic_v1_networks(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn233(m)
+	return Fn600(m)
 }
 func X_PyInit_pydantic_v1_parse(m *base.Module) int32 {
 	defer func(old bool) {
@@ -23,7 +41,7 @@ func X_PyInit_pydantic_v1_parse(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn477(m)
+	return Fn844(m)
 }
 func X_PyInit_pydantic_v1_schema(m *base.Module) int32 {
 	defer func(old bool) {
@@ -32,7 +50,7 @@ func X_PyInit_pydantic_v1_schema(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn555(m)
+	return Fn922(m)
 }
 func X_PyInit_pydantic_v1_tools(m *base.Module) int32 {
 	defer func(old bool) {
@@ -41,7 +59,7 @@ func X_PyInit_pydantic_v1_tools(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn811(m)
+	return Fn1178(m)
 }
 func X_PyInit_pydantic_v1_types(m *base.Module) int32 {
 	defer func(old bool) {
@@ -50,7 +68,7 @@ func X_PyInit_pydantic_v1_types(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn892(m)
+	return Fn1259(m)
 }
 func X_PyInit_pydantic_v1_typing(m *base.Module) int32 {
 	defer func(old bool) {
@@ -59,7 +77,7 @@ func X_PyInit_pydantic_v1_typing(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn1325(m)
+	return Fn1692(m)
 }
 func X_PyInit_pydantic_v1_utils(m *base.Module) int32 {
 	defer func(old bool) {
@@ -68,7 +86,7 @@ func X_PyInit_pydantic_v1_utils(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn1503(m)
+	return Fn1870(m)
 }
 func X_PyInit_pydantic_v1_validators(m *base.Module) int32 {
 	defer func(old bool) {
@@ -77,7 +95,7 @@ func X_PyInit_pydantic_v1_validators(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn1780(m)
+	return Fn2147(m)
 }
 func X_PyInit_pydantic_v1_version(m *base.Module) int32 {
 	defer func(old bool) {
@@ -86,7 +104,7 @@ func X_PyInit_pydantic_v1_version(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn2049(m)
+	return Fn2416(m)
 }
 func X_PyInit_pydantic_version(m *base.Module) int32 {
 	defer func(old bool) {
@@ -95,7 +113,7 @@ func X_PyInit_pydantic_version(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn2144(m)
+	return Fn2511(m)
 }
 func X_PyInit_pydantic_warnings(m *base.Module) int32 {
 	defer func(old bool) {
@@ -104,7 +122,7 @@ func X_PyInit_pydantic_warnings(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn2254(m)
+	return Fn2621(m)
 }
 func X_PyInit_pydantic_core(m *base.Module) int32 {
 	defer func(old bool) {
@@ -113,7 +131,7 @@ func X_PyInit_pydantic_core(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn2330(m)
+	return Fn2697(m)
 }
 func X_PyInit_pydantic_core_core_schema(m *base.Module) int32 {
 	defer func(old bool) {
@@ -122,7 +140,7 @@ func X_PyInit_pydantic_core_core_schema(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn2345(m)
+	return Fn2712(m)
 }
 func X_PyInit_python_multipart(m *base.Module) int32 {
 	defer func(old bool) {
@@ -131,7 +149,7 @@ func X_PyInit_python_multipart(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn2606(m)
+	return Fn2973(m)
 }
 func X_PyInit_python_multipart__version(m *base.Module) int32 {
 	defer func(old bool) {
@@ -140,7 +158,7 @@ func X_PyInit_python_multipart__version(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn2612(m)
+	return Fn2979(m)
 }
 func X_PyInit_python_multipart_decoders(m *base.Module) int32 {
 	defer func(old bool) {
@@ -149,7 +167,7 @@ func X_PyInit_python_multipart_decoders(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn2616(m)
+	return Fn2983(m)
 }
 func X_PyInit_python_multipart_exceptions(m *base.Module) int32 {
 	defer func(old bool) {
@@ -158,7 +176,7 @@ func X_PyInit_python_multipart_exceptions(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn2701(m)
+	return Fn3068(m)
 }
 func X_PyInit_python_multipart_multipart(m *base.Module) int32 {
 	defer func(old bool) {
@@ -167,7 +185,7 @@ func X_PyInit_python_multipart_multipart(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn2760(m)
+	return Fn3127(m)
 }
 func X_PyInit_queue(m *base.Module) int32 {
 	defer func(old bool) {
@@ -176,7 +194,7 @@ func X_PyInit_queue(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn3070(m)
+	return Fn3437(m)
 }
 func X_PyInit_quopri(m *base.Module) int32 {
 	defer func(old bool) {
@@ -185,7 +203,7 @@ func X_PyInit_quopri(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn3193(m)
+	return Fn3560(m)
 }
 func X_PyInit_random(m *base.Module) int32 {
 	defer func(old bool) {
@@ -194,7 +212,7 @@ func X_PyInit_random(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn3305(m)
+	return Fn3672(m)
 }
 func X_PyInit_reprlib(m *base.Module) int32 {
 	defer func(old bool) {
@@ -203,7 +221,7 @@ func X_PyInit_reprlib(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn3550(m)
+	return Fn3917(m)
 }
 func X_PyInit_secrets(m *base.Module) int32 {
 	defer func(old bool) {
@@ -212,7 +230,7 @@ func X_PyInit_secrets(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn3681(m)
+	return Fn4048(m)
 }
 func X_PyInit_selectors(m *base.Module) int32 {
 	defer func(old bool) {
@@ -221,7 +239,7 @@ func X_PyInit_selectors(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn3743(m)
+	return Fn4110(m)
 }
 func X_PyInit_shlex(m *base.Module) int32 {
 	defer func(old bool) {
@@ -230,7 +248,7 @@ func X_PyInit_shlex(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn3888(m)
+	return Fn4255(m)
 }
 func X_PyInit_shutil(m *base.Module) int32 {
 	defer func(old bool) {
@@ -239,7 +257,7 @@ func X_PyInit_shutil(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn4036(m)
+	return Fn4403(m)
 }
 func X_PyInit_signal(m *base.Module) int32 {
 	defer func(old bool) {
@@ -248,7 +266,7 @@ func X_PyInit_signal(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn4339(m)
+	return Fn4706(m)
 }
 func X_PyInit_socket(m *base.Module) int32 {
 	defer func(old bool) {
@@ -257,7 +275,7 @@ func X_PyInit_socket(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn4458(m)
+	return Fn4825(m)
 }
 func X_PyInit_ssl(m *base.Module) int32 {
 	defer func(old bool) {
@@ -266,7 +284,7 @@ func X_PyInit_ssl(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn4652(m)
+	return Fn5019(m)
 }
 func X_PyInit_starlette(m *base.Module) int32 {
 	defer func(old bool) {
@@ -275,7 +293,7 @@ func X_PyInit_starlette(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn4710(m)
+	return Fn5077(m)
 }
 func X_PyInit_starlette__exception_handler(m *base.Module) int32 {
 	defer func(old bool) {
@@ -284,7 +302,7 @@ func X_PyInit_starlette__exception_handler(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn4715(m)
+	return Fn5082(m)
 }
 func X_PyInit_starlette__utils(m *base.Module) int32 {
 	defer func(old bool) {
@@ -293,7 +311,7 @@ func X_PyInit_starlette__utils(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn4856(m)
+	return Fn5223(m)
 }
 func X_PyInit_starlette__version(m *base.Module) int32 {
 	defer func(old bool) {
@@ -302,7 +320,7 @@ func X_PyInit_starlette__version(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn5051(m)
+	return Fn5418(m)
 }
 func X_PyInit_starlette_applications(m *base.Module) int32 {
 	defer func(old bool) {
@@ -311,7 +329,7 @@ func X_PyInit_starlette_applications(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn5055(m)
+	return Fn5422(m)
 }
 func X_PyInit_starlette_background(m *base.Module) int32 {
 	defer func(old bool) {
@@ -320,7 +338,7 @@ func X_PyInit_starlette_background(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn5178(m)
+	return Fn5545(m)
 }
 func X_PyInit_starlette_convertors(m *base.Module) int32 {
 	defer func(old bool) {
@@ -329,7 +347,7 @@ func X_PyInit_starlette_convertors(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn5307(m)
+	return Fn5674(m)
 }
 func X_PyInit_starlette_datastructures(m *base.Module) int32 {
 	defer func(old bool) {
@@ -338,7 +356,7 @@ func X_PyInit_starlette_datastructures(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn5396(m)
+	return Fn5763(m)
 }
 func X_PyInit_starlette_exceptions(m *base.Module) int32 {
 	defer func(old bool) {
@@ -347,7 +365,7 @@ func X_PyInit_starlette_exceptions(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn5700(m)
+	return Fn6067(m)
 }
 func X_PyInit_starlette_formparsers(m *base.Module) int32 {
 	defer func(old bool) {
@@ -356,7 +374,7 @@ func X_PyInit_starlette_formparsers(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn5768(m)
+	return Fn6135(m)
 }
 func X_PyInit_starlette_middleware(m *base.Module) int32 {
 	defer func(old bool) {
@@ -365,7 +383,7 @@ func X_PyInit_starlette_middleware(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn5935(m)
+	return Fn6302(m)
 }
 func X_PyInit_starlette_middleware_body_limit(m *base.Module) int32 {
 	defer func(old bool) {
@@ -374,7 +392,7 @@ func X_PyInit_starlette_middleware_body_limit(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn6013(m)
+	return Fn6380(m)
 }
 func X_PyInit_starlette_middleware_cors(m *base.Module) int32 {
 	defer func(old bool) {
@@ -383,7 +401,7 @@ func X_PyInit_starlette_middleware_cors(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn6178(m)
+	return Fn6545(m)
 }
 func X_PyInit_starlette_middleware_errors(m *base.Module) int32 {
 	defer func(old bool) {
@@ -392,7 +410,7 @@ func X_PyInit_starlette_middleware_errors(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn6321(m)
+	return Fn6688(m)
 }
 func X_PyInit_starlette_middleware_exceptions(m *base.Module) int32 {
 	defer func(old bool) {
@@ -401,7 +419,7 @@ func X_PyInit_starlette_middleware_exceptions(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn6479(m)
+	return Fn6846(m)
 }
 func X_PyInit_starlette_middleware_gzip(m *base.Module) int32 {
 	defer func(old bool) {
@@ -410,7 +428,7 @@ func X_PyInit_starlette_middleware_gzip(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn6619(m)
+	return Fn6986(m)
 }
 func X_PyInit_starlette_middleware_httpsredirect(m *base.Module) int32 {
 	defer func(old bool) {
@@ -419,7 +437,7 @@ func X_PyInit_starlette_middleware_httpsredirect(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn6827(m)
+	return Fn7194(m)
 }
 func X_PyInit_starlette_middleware_trustedhost(m *base.Module) int32 {
 	defer func(old bool) {
@@ -428,7 +446,7 @@ func X_PyInit_starlette_middleware_trustedhost(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn6942(m)
+	return Fn7309(m)
 }
 func X_PyInit_starlette_requests(m *base.Module) int32 {
 	defer func(old bool) {
@@ -437,7 +455,7 @@ func X_PyInit_starlette_requests(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn7061(m)
+	return Fn7428(m)
 }
 func X_PyInit_starlette_responses(m *base.Module) int32 {
 	defer func(old bool) {
@@ -446,7 +464,7 @@ func X_PyInit_starlette_responses(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn7334(m)
+	return Fn7701(m)
 }
 func X_PyInit_starlette_routing(m *base.Module) int32 {
 	defer func(old bool) {
@@ -455,7 +473,7 @@ func X_PyInit_starlette_routing(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn7705(m)
+	return Fn8072(m)
 }
 func X_PyInit_starlette_staticfiles(m *base.Module) int32 {
 	defer func(old bool) {
@@ -464,7 +482,7 @@ func X_PyInit_starlette_staticfiles(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn8073(m)
+	return Fn8440(m)
 }
 func X_PyInit_starlette_status(m *base.Module) int32 {
 	defer func(old bool) {
@@ -473,7 +491,7 @@ func X_PyInit_starlette_status(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn8241(m)
+	return Fn8608(m)
 }
 func X_PyInit_starlette_types(m *base.Module) int32 {
 	defer func(old bool) {
@@ -482,7 +500,7 @@ func X_PyInit_starlette_types(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn8300(m)
+	return Fn8667(m)
 }
 func X_PyInit_starlette_websockets(m *base.Module) int32 {
 	defer func(old bool) {
@@ -491,7 +509,7 @@ func X_PyInit_starlette_websockets(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn8317(m)
+	return Fn8684(m)
 }
 func X_PyInit_string(m *base.Module) int32 {
 	defer func(old bool) {
@@ -500,7 +518,7 @@ func X_PyInit_string(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn8605(m)
+	return Fn8972(m)
 }
 func X_PyInit_struct(m *base.Module) int32 {
 	defer func(old bool) {
@@ -509,7 +527,7 @@ func X_PyInit_struct(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn8736(m)
+	return Fn9103(m)
 }
 func X_PyInit_sysconfig(m *base.Module) int32 {
 	defer func(old bool) {
@@ -518,7 +536,7 @@ func X_PyInit_sysconfig(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn8743(m)
+	return Fn9110(m)
 }
 func X_PyInit_tempfile(m *base.Module) int32 {
 	defer func(old bool) {
@@ -527,7 +545,7 @@ func X_PyInit_tempfile(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn8890(m)
+	return Fn9257(m)
 }
 func X_PyInit_textwrap(m *base.Module) int32 {
 	defer func(old bool) {
@@ -536,7 +554,7 @@ func X_PyInit_textwrap(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn9165(m)
+	return Fn9532(m)
 }
 func X_PyInit_threading(m *base.Module) int32 {
 	defer func(old bool) {
@@ -545,7 +563,7 @@ func X_PyInit_threading(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn9325(m)
+	return Fn9692(m)
 }
 func X_PyInit_token(m *base.Module) int32 {
 	defer func(old bool) {
@@ -554,7 +572,7 @@ func X_PyInit_token(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn9611(m)
+	return Fn9978(m)
 }
 func X_PyInit_typing_inspection_introspection(m *base.Module) int32 {
 	defer func(old bool) {
@@ -563,7 +581,7 @@ func X_PyInit_typing_inspection_introspection(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn9686(m)
+	return Fn10053(m)
 }
 func X_PyInit_typing_inspection_typing_objects(m *base.Module) int32 {
 	defer func(old bool) {
@@ -572,7 +590,7 @@ func X_PyInit_typing_inspection_typing_objects(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn9854(m)
+	return Fn10221(m)
 }
 func X_PyInit_urllib_parse(m *base.Module) int32 {
 	defer func(old bool) {
@@ -581,7 +599,7 @@ func X_PyInit_urllib_parse(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn9933(m)
+	return Fn10300(m)
 }
 func X_PyInit_uuid(m *base.Module) int32 {
 	defer func(old bool) {
@@ -590,7 +608,7 @@ func X_PyInit_uuid(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn10251(m)
+	return Fn10618(m)
 }
 func X_PyInit_warnings(m *base.Module) int32 {
 	defer func(old bool) {
@@ -599,7 +617,7 @@ func X_PyInit_warnings(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn10518(m)
+	return Fn10885(m)
 }
 func X_PyInit_weakref(m *base.Module) int32 {
 	defer func(old bool) {
@@ -608,7 +626,7 @@ func X_PyInit_weakref(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn10592(m)
+	return Fn10959(m)
 }
 func X_PyInit_zipfile(m *base.Module) int32 {
 	defer func(old bool) {
@@ -617,7 +635,7 @@ func X_PyInit_zipfile(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn10861(m)
+	return Fn11228(m)
 }
 func X_PyInit_zipfile__path(m *base.Module) int32 {
 	defer func(old bool) {
@@ -626,7 +644,7 @@ func X_PyInit_zipfile__path(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn11267(m)
+	return Fn11634(m)
 }
 func X_PyInit_zipfile__path__functools(m *base.Module) int32 {
 	defer func(old bool) {
@@ -635,7 +653,7 @@ func X_PyInit_zipfile__path__functools(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn11440(m)
+	return Fn11807(m)
 }
 func X_PyInit_zipfile__path_glob(m *base.Module) int32 {
 	defer func(old bool) {
@@ -644,7 +662,7 @@ func X_PyInit_zipfile__path_glob(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn11506(m)
+	return Fn11873(m)
 }
 func X_PyInit_zoneinfo(m *base.Module) int32 {
 	defer func(old bool) {
@@ -653,7 +671,7 @@ func X_PyInit_zoneinfo(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn11627(m)
+	return Fn11994(m)
 }
 func X_PyInit_zoneinfo__common(m *base.Module) int32 {
 	defer func(old bool) {
@@ -662,7 +680,7 @@ func X_PyInit_zoneinfo__common(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn11693(m)
+	return Fn12060(m)
 }
 func X_PyInit_zoneinfo__tzpath(m *base.Module) int32 {
 	defer func(old bool) {
@@ -671,7 +689,7 @@ func X_PyInit_zoneinfo__tzpath(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn11836(m)
+	return Fn12203(m)
 }
 func X___wasm_apply_data_relocs(m *base.Module) {
 	defer func(old bool) {
@@ -680,7 +698,7 @@ func X___wasm_apply_data_relocs(m *base.Module) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn231(m)
+	Fn232(m)
 }
 // Memory returns the linear memory. A memory in a guarded reservation
 // (on 64-bit linux and darwin) lives outside the Go heap, so

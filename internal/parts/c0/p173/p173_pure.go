@@ -8,583 +8,4578 @@ import (
 	"unsafe"
 )
 
-func Fn254(m *base.Module, l0 int32) int32 {
-	Fn248(m, l0)
-	return 0
-}
-func Fn286(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+634832)
-	return b
-}
-func Fn318(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn361(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+635836)
-	return b
-}
-func Fn366(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+635920)
-	return b
-}
-func Fn427(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn497(m *base.Module, l0 int32) int32 {
-	Fn491(m, l0)
-	return 0
-}
-func Fn910(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+643552)
-	return b
-}
-func Fn945(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn1044(m *base.Module, l0 int32) int32 {
-	Fn1038(m, l0)
-	return 0
-}
-func Fn1123(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+647656)
-	return b
-}
-func Fn1128(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+647744)
-	return b
-}
-func Fn1146(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn1155(m *base.Module, l0 int32) int32 {
-	Fn1149(m, l0)
-	return 0
-}
-func Fn1193(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+648628)
-	return b
-}
-func Fn1234(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn1283(m *base.Module, l0 int32) int32 {
-	Fn1277(m, l0)
-	return 0
-}
-func Fn1337(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+650480)
-	return b
-}
-func Fn1379(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn1471(m *base.Module, l0 int32) int32 {
-	Fn1465(m, l0)
-	return 0
-}
-func Fn1606(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+654960)
-	return b
-}
-func Fn1642(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn1688(m *base.Module, l0 int32) int32 {
+func Fn231(m *base.Module) int32 {
 	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn1689(m, b)
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[0])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[1])))
+	c = Fn228(m, f, b+643512, 0)
 	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[0]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn271(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn269(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
 	return c
 }
-func Fn1789(m *base.Module, l0 int32) int32 {
-	Fn1783(m, l0)
+func Fn276(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[2])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn331(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn328(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn325(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn380(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[3])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[4])))
+	c = Fn370(m, f, b+651080, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[3]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
 	return 0
 }
-func Fn1858(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+660476)
-	return b
-}
-func Fn1889(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn1928(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn419(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn1896(m, b, l1, l2)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn1951(m *base.Module, l0 int32) int32 {
-	Fn1945(m, l0)
+func Fn420(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn443(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn438(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn435(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn444(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn445(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn457(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
 	return 0
 }
-func Fn2000(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+662432)
-	return b
-}
-func Fn2033(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn2070(m *base.Module, l0 int32) int32 {
+func Fn481(m *base.Module, l0 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn2071(m, b)
-	a = m.M
-	return c
-}
-func Fn2072(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn2040(m, b, l1, l2)
-	a = m.M
-	return c
-}
-func Fn2104(m *base.Module, l0 int32) int32 {
-	Fn2098(m, l0)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
 	return 0
 }
-func Fn2162(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+665344)
-	return b
-}
-func Fn2191(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn2234(m *base.Module, l0 int32) int32 {
-	Fn2228(m, l0)
+func Fn499(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn500(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
 	return 0
 }
-func Fn2276(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+666920)
-	return b
-}
-func Fn2384(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn2428(m *base.Module, l0 int32) int32 {
-	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn2429(m, b)
-	a = m.M
+func Fn511(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn512(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
 	return c
 }
-func Fn2430(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn2391(m, b, l1, l2)
-	a = m.M
+func Fn514(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn512(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
 	return c
 }
-func Fn2447(m *base.Module, l0 int32, l1 int32) int32 {
-	var a int32
-	a = Fn2446(m, l0, l1, 0)
-	return a
+func Fn519(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[5])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
 }
-func Fn2452(m *base.Module, l0 int32) int32 {
-	var a, b int32
-	a = m.G5
-	b = Fn2453(m, l0, a, 1)
-	return b
+func Fn536(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn534(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn535(m, l0, l1)
+	a = m.M
+	return i
 }
-func Fn2454(m *base.Module, l0 int32, l1 int32) int32 {
-	var a int32
-	a = Fn2453(m, l0, l1, 0)
-	return a
+func Fn600(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, b, d, e, f int32
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+16))
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	if c <= b {
+		goto a
+	}
+	if b <= c>>1 {
+		goto a
+	}
+	d = *(*int32)(unsafe.Add(a, uint32(l1)))
+	if 1073741823 < d {
+		goto b
+	}
+	*(*int32)(unsafe.Add(a, uint32(l1))) = d + 1
+b:
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = b + 1
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+12))
+	*(*int32)(unsafe.Add(a, uint32(e+b<<2))) = l1
+	return 0
+a:
+	f = m.Env.PyList_Append(m, l0, l1)
+	a = m.M
+	return f
 }
-func Fn2796(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn2460(m, a+1350, l0, l1, l2)
-	return b
+func Fn711(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, f, g, h, i, d, j, k, c int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	e = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != e {
+		goto a
+	}
+	f = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+16)))
+	g = int32(*(*uint8)(unsafe.Add(a, uint32(l1)+16)))
+	if f != g {
+		goto a
+	}
+	h = m.G31
+	if b == 1 {
+		c = h
+		goto b
+	}
+	i = m.G31
+	d = 16
+	j = m.Env.Memcmp(m, l0+d, l1+d, b)
+	a = m.M
+	if j == 0 {
+		c = i
+		goto b
+	}
+a:
+	k = m.G30
+	c = k
+b:
+	return c
 }
-func Fn2801(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn2460(m, a+1352, l0, l1, l2)
-	return b
+func Fn712(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, f, d, g, h, i, j, k, c int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	e = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != e {
+		goto a
+	}
+	f = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+16)))
+	d = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	g = int32(*(*uint8)(unsafe.Add(a, uint32(d))))
+	if f != g {
+		goto a
+	}
+	h = m.G31
+	if b == 1 {
+		c = h
+		goto b
+	}
+	i = m.G31
+	j = m.Env.Memcmp(m, l0+16, d, b)
+	a = m.M
+	if j == 0 {
+		c = i
+		goto b
+	}
+a:
+	k = m.G30
+	c = k
+b:
+	return c
 }
-func Fn2806(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn2460(m, a+1354, l0, l1, l2)
-	return b
-}
-func Fn2811(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn2460(m, a+1356, l0, l1, l2)
-	return b
-}
-func Fn2816(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn2460(m, a+1358, l0, l1, l2)
-	return b
-}
-func Fn2821(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn2460(m, a+1360, l0, l1, l2)
-	return b
-}
-func Fn2826(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn2460(m, a+1362, l0, l1, l2)
-	return b
-}
-func Fn2831(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn2460(m, a+1364, l0, l1, l2)
-	return b
-}
-func Fn2841(m *base.Module, l0 int32) int32 {
-	Fn2835(m, l0)
+func Fn928(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[6])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[7])))
+	c = Fn914(m, f, b+656272, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[6]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
 	return 0
 }
-func Fn3086(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+688216)
-	return b
+func Fn964(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn956(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn953(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
 }
-func Fn3118(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn3156(m *base.Module, l0 int32) int32 {
+func Fn965(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn3157(m, b)
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
 	a = m.M
-	return c
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn966(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
 }
-func Fn3158(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn979(m *base.Module, l0 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn3125(m, b, l1, l2)
-	a = m.M
-	return c
-}
-func Fn3164(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3166(m, a+1873, l0, l1, l2)
-	return b
-}
-func Fn3171(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3166(m, a+1875, l0, l1, l2)
-	return b
-}
-func Fn3181(m *base.Module, l0 int32) int32 {
-	Fn3175(m, l0)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
 	return 0
 }
-func Fn3236(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+690632)
-	return b
-}
-func Fn3253(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn3293(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn997(m *base.Module, l0 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn3260(m, b, l1, l2)
-	a = m.M
-	return c
-}
-func Fn3309(m *base.Module, l0 int32) int32 {
-	Fn3303(m, l0)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
 	return 0
 }
-func Fn3340(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+692264)
-	return b
-}
-func Fn3356(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn3364(m *base.Module, l0 int32) int32 {
-	Fn3358(m, l0)
+func Fn1023(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
 	return 0
 }
-func Fn3391(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+693068)
-	return b
-}
-func Fn3448(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn3487(m *base.Module, l0 int32) int32 {
+func Fn1046(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn3488(m, b)
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn1047(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
 	a = m.M
-	return c
-}
-func Fn3489(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn3455(m, b, l1, l2)
-	a = m.M
-	return c
-}
-func Fn3496(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2055, l0, l1, l2)
-	return b
-}
-func Fn3503(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2057, l0, l1, l2)
-	return b
-}
-func Fn3508(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2059, l0, l1, l2)
-	return b
-}
-func Fn3513(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2061, l0, l1, l2)
-	return b
-}
-func Fn3518(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2063, l0, l1, l2)
-	return b
-}
-func Fn3523(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2065, l0, l1, l2)
-	return b
-}
-func Fn3528(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2067, l0, l1, l2)
-	return b
-}
-func Fn3533(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2069, l0, l1, l2)
-	return b
-}
-func Fn3538(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2071, l0, l1, l2)
-	return b
-}
-func Fn3543(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2073, l0, l1, l2)
-	return b
-}
-func Fn3548(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2075, l0, l1, l2)
-	return b
-}
-func Fn3553(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2077, l0, l1, l2)
-	return b
-}
-func Fn3558(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2079, l0, l1, l2)
-	return b
-}
-func Fn3563(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2081, l0, l1, l2)
-	return b
-}
-func Fn3568(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2083, l0, l1, l2)
-	return b
-}
-func Fn3573(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2085, l0, l1, l2)
-	return b
-}
-func Fn3578(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2087, l0, l1, l2)
-	return b
-}
-func Fn3583(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2089, l0, l1, l2)
-	return b
-}
-func Fn3588(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2091, l0, l1, l2)
-	return b
-}
-func Fn3593(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3498(m, a+2093, l0, l1, l2)
-	return b
-}
-func Fn3603(m *base.Module, l0 int32) int32 {
-	Fn3597(m, l0)
 	return 0
 }
-func Fn3715(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+700132)
-	return b
-}
-func Fn3743(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn3751(m *base.Module, l0 int32) int32 {
-	Fn3745(m, l0)
-	return 0
-}
-func Fn3787(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+700960)
-	return b
-}
-func Fn3819(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn3860(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn3826(m, b, l1, l2)
-	a = m.M
+func Fn1058(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn1059(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
 	return c
 }
-func Fn3867(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3869(m, a+2298, l0, l1, l2)
-	return b
+func Fn1061(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn1059(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn1066(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[8])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn1135(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[9])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[10])))
+	c = Fn1132(m, f, b+657320, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[9]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn1157(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn1158(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn1170(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn1171(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn1173(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn1171(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn1178(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[11])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn1189(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, f, g, h, i, d, j, k, c int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	e = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != e {
+		goto a
+	}
+	f = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+16)))
+	g = int32(*(*uint8)(unsafe.Add(a, uint32(l1)+16)))
+	if f != g {
+		goto a
+	}
+	h = m.G31
+	if b == 1 {
+		c = h
+		goto b
+	}
+	i = m.G31
+	d = 16
+	j = m.Env.Memcmp(m, l0+d, l1+d, b)
+	a = m.M
+	if j == 0 {
+		c = i
+		goto b
+	}
+a:
+	k = m.G30
+	c = k
+b:
+	return c
+}
+func Fn1190(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, f, d, g, h, i, j, k, c int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	e = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != e {
+		goto a
+	}
+	f = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+16)))
+	d = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	g = int32(*(*uint8)(unsafe.Add(a, uint32(d))))
+	if f != g {
+		goto a
+	}
+	h = m.G31
+	if b == 1 {
+		c = h
+		goto b
+	}
+	i = m.G31
+	j = m.Env.Memcmp(m, l0+16, d, b)
+	a = m.M
+	if j == 0 {
+		c = i
+		goto b
+	}
+a:
+	k = m.G30
+	c = k
+b:
+	return c
+}
+func Fn1203(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[12])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[13])))
+	c = Fn1197(m, f, b+659180, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[12]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn1215(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn1229(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn1230(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn1251(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn1245(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn1242(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn1252(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn1253(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn1285(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn1286(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn1297(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn1298(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn1300(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn1298(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn1305(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[14])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn1354(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[15])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[16])))
+	c = Fn1341(m, f, b+663092, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[15]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn1397(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn1390(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn1387(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn1398(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn1399(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn1413(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn1432(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn1438(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn1444(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn1450(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn1473(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn1474(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn1485(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn1486(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn1488(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn1486(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn1493(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[17])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn1508(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	b := m.M
+	var e, a, f, g, d, c int32
+	e = m.G0
+	a = e - 16
+	m.G0 = a
+	f = m.Env.PyObject_GetOptionalAttr(m, l0, l1, a+12)
+	b = m.M
+	if f == 0 {
+		d = *(*int32)(unsafe.Add(b, uint32(l2)))
+		if 1073741823 < d {
+			c = l2
+		} else {
+			*(*int32)(unsafe.Add(b, uint32(l2))) = d + 1
+			c = l2
+		}
+	} else {
+		g = *(*int32)(unsafe.Add(b, uint32(a)+12))
+		c = g
+	}
+	m.G0 = a + 16
+	return c
+}
+func Fn1510(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn1523(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn1524(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn1516(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn1517(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn1536(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, f, g, h, i, d, j, k, c int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	e = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != e {
+		goto a
+	}
+	f = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+16)))
+	g = int32(*(*uint8)(unsafe.Add(a, uint32(l1)+16)))
+	if f != g {
+		goto a
+	}
+	h = m.G31
+	if b == 1 {
+		c = h
+		goto b
+	}
+	i = m.G31
+	d = 16
+	j = m.Env.Memcmp(m, l0+d, l1+d, b)
+	a = m.M
+	if j == 0 {
+		c = i
+		goto b
+	}
+a:
+	k = m.G30
+	c = k
+b:
+	return c
+}
+func Fn1537(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, f, d, g, h, i, j, k, c int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	e = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != e {
+		goto a
+	}
+	f = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+16)))
+	d = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	g = int32(*(*uint8)(unsafe.Add(a, uint32(d))))
+	if f != g {
+		goto a
+	}
+	h = m.G31
+	if b == 1 {
+		c = h
+		goto b
+	}
+	i = m.G31
+	j = m.Env.Memcmp(m, l0+16, d, b)
+	a = m.M
+	if j == 0 {
+		c = i
+		goto b
+	}
+a:
+	k = m.G30
+	c = k
+b:
+	return c
+}
+func Fn1545(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, b, d, e, f int32
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+16))
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	if c <= b {
+		goto a
+	}
+	if b <= c>>1 {
+		goto a
+	}
+	d = *(*int32)(unsafe.Add(a, uint32(l1)))
+	if 1073741823 < d {
+		goto b
+	}
+	*(*int32)(unsafe.Add(a, uint32(l1))) = d + 1
+b:
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = b + 1
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+12))
+	*(*int32)(unsafe.Add(a, uint32(e+b<<2))) = l1
+	return 0
+a:
+	f = m.Env.PyList_Append(m, l0, l1)
+	a = m.M
+	return f
+}
+func Fn1627(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[18])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[19])))
+	c = Fn1610(m, f, b+669136, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[18]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn1650(m *base.Module, l0 int32) {
+	a := m.M
+	var b, f, c, g, h, i, d, e int32
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[20])))
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	g = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[21])))
+	h = m.G25
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	if c == f {
+		d = 61826
+	} else {
+		d = 61832
+	}
+	if c == g {
+		e = 61860
+	} else {
+		e = d
+	}
+	m.Env.PyErr_SetString(m, i, b+e)
+	a = m.M
+	return
+}
+func Fn1791(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn1792(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn1803(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn1804(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn1806(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn1804(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn1811(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[22])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn1844(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn1839(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn1840(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn1867(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[23])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[24])))
+	c = Fn1862(m, f, b+671112, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[23]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn1871(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn1882(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn1883(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn1901(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn1896(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn1902(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn1903(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn1904(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn1914(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[25])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn1929(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn1896(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn1902(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn1953(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn1954(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn1965(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn1966(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn1968(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn1966(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn1973(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[26])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn2011(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[27])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[28])))
+	c = Fn2004(m, f, b+673988, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[27]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn2045(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn2040(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn2046(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn2047(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn2048(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn2057(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[29])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn2073(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn2040(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn2046(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn2106(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn2107(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn2118(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn2119(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn2121(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn2119(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn2126(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[30])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn2171(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[31])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[32])))
+	c = Fn2166(m, f, b+675576, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[31]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn2210(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn2202(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn2199(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn2211(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn2212(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn2236(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn2237(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn2248(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn2249(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn2251(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn2249(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn2256(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[33])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn2359(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[34])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[35])))
+	c = Fn2280(m, f, b+696216, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[34]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn2364(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn2377(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn2378(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn2392(m *base.Module, l0 int32) {
+	a := m.M
+	var b, f, c, g, h, i, d, e int32
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[36])))
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	g = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[37])))
+	h = m.G25
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	if c == f {
+		d = 61826
+	} else {
+		d = 61832
+	}
+	if c == g {
+		e = 61860
+	} else {
+		e = d
+	}
+	m.Env.PyErr_SetString(m, i, b+e)
+	a = m.M
+	return
+}
+func Fn2457(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn2575(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn2843(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn2844(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn2855(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn2856(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn2858(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn2856(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn2863(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[38])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn3096(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[39])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[40])))
+	c = Fn3090(m, f, b+699308, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[39]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn3101(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn3111(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn3112(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn3130(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn3125(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn3131(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn3132(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn3133(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn3143(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[41])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn3159(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn3125(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn3131(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn3183(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn3184(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn3195(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn3196(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn3198(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn3196(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn3203(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[42])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn3217(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn3218(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn3243(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[43])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[44])))
+	c = Fn3240(m, f, b+700960, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[43]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn3265(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn3260(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn3266(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn3267(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn3268(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn3278(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[45])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn3294(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn3260(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn3266(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn3311(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn3312(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn3323(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn3324(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn3326(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn3324(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn3331(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[46])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn3346(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[47])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[48])))
+	c = Fn3344(m, f, b+701784, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[47]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn3366(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn3367(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn3379(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn3380(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn3382(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn3380(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn3419(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[49])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[50])))
+	c = Fn3395(m, f, b+708240, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[49]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn3424(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	b := m.M
+	var e, a, f, g, d, c int32
+	e = m.G0
+	a = e - 16
+	m.G0 = a
+	f = m.Env.PyObject_GetOptionalAttr(m, l0, l1, a+12)
+	b = m.M
+	if f == 0 {
+		d = *(*int32)(unsafe.Add(b, uint32(l2)))
+		if 1073741823 < d {
+			c = l2
+		} else {
+			*(*int32)(unsafe.Add(b, uint32(l2))) = d + 1
+			c = l2
+		}
+	} else {
+		g = *(*int32)(unsafe.Add(b, uint32(a)+12))
+		c = g
+	}
+	m.G0 = a + 16
+	return c
+}
+func Fn3425(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn3441(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn3442(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn3461(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn3455(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn3462(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn3463(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn3464(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn3474(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[51])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn3490(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn3455(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn3462(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn3495(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn3605(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn3606(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn3617(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn3618(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn3620(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn3618(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn3625(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[52])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn3663(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn3664(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn3722(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[53])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[54])))
+	c = Fn3719(m, f, b+709656, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[53]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn3727(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn3736(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn3737(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn3753(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn3754(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn3765(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn3766(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn3768(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn3766(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn3773(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[55])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn3799(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[56])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[57])))
+	c = Fn3791(m, f, b+712160, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[56]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn3803(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn3812(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn3813(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn3832(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn3826(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn3833(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn3834(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn3835(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn3846(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[58])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn3861(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn3826(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn3833(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
 }
 func Fn3868(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	a := m.M
@@ -594,3619 +4589,16249 @@ func Fn3868(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	a = m.M
 	return c
 }
-func Fn3875(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3869(m, a+2300, l0, l1, l2)
-	return b
-}
-func Fn3876(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn3902(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn3903(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
 	a = m.M
-	return c
-}
-func Fn3880(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3869(m, a+2302, l0, l1, l2)
-	return b
-}
-func Fn3885(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3869(m, a+2304, l0, l1, l2)
-	return b
-}
-func Fn3890(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn3869(m, a+2306, l0, l1, l2)
-	return b
-}
-func Fn3900(m *base.Module, l0 int32) int32 {
-	Fn3894(m, l0)
 	return 0
 }
-func Fn3949(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+703612)
-	return b
+func Fn3914(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn3915(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
 }
-func Fn4004(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
+func Fn3917(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn3915(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
 }
-func Fn4045(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn3922(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[59])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn3982(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[60])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[61])))
+	c = Fn3953(m, f, b+720528, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[60]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn4017(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn4011(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn4018(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn4019(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn4020(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn4031(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[62])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn4046(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn4011(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn4018(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn4185(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn4186(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn4197(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn4198(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn4200(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn4198(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn4205(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[63])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn4394(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[64])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[65])))
+	c = Fn4356(m, f, b+730184, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[64]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn4398(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn4411(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn4412(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn4431(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn4425(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn4432(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn4433(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn4434(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn4444(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[66])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn4459(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn4425(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn4432(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn4464(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn4011(m, b, l1, l2)
-	a = m.M
-	return c
-}
-func Fn4051(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2388, l0, l1, l2)
-	return b
-}
-func Fn4058(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2390, l0, l1, l2)
-	return b
-}
-func Fn4063(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2392, l0, l1, l2)
-	return b
-}
-func Fn4068(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2394, l0, l1, l2)
-	return b
-}
-func Fn4073(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2396, l0, l1, l2)
-	return b
-}
-func Fn4078(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2398, l0, l1, l2)
-	return b
-}
-func Fn4083(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2400, l0, l1, l2)
-	return b
-}
-func Fn4088(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2402, l0, l1, l2)
-	return b
-}
-func Fn4093(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2404, l0, l1, l2)
-	return b
-}
-func Fn4098(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2406, l0, l1, l2)
-	return b
-}
-func Fn4103(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2408, l0, l1, l2)
-	return b
-}
-func Fn4108(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2410, l0, l1, l2)
-	return b
-}
-func Fn4113(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2412, l0, l1, l2)
-	return b
-}
-func Fn4118(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2414, l0, l1, l2)
-	return b
-}
-func Fn4123(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2416, l0, l1, l2)
-	return b
-}
-func Fn4128(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2418, l0, l1, l2)
-	return b
-}
-func Fn4133(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2420, l0, l1, l2)
-	return b
-}
-func Fn4138(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2422, l0, l1, l2)
-	return b
-}
-func Fn4143(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2424, l0, l1, l2)
-	return b
-}
-func Fn4148(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2426, l0, l1, l2)
-	return b
-}
-func Fn4153(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2428, l0, l1, l2)
-	return b
-}
-func Fn4158(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2430, l0, l1, l2)
-	return b
-}
-func Fn4163(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2432, l0, l1, l2)
-	return b
-}
-func Fn4168(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2434, l0, l1, l2)
-	return b
-}
-func Fn4173(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4053(m, a+2436, l0, l1, l2)
-	return b
-}
-func Fn4183(m *base.Module, l0 int32) int32 {
-	Fn4177(m, l0)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
 	return 0
 }
-func Fn4352(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+712052)
-	return b
-}
-func Fn4418(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn4458(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn4642(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn4643(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn4654(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn4655(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn4657(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn4655(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn4662(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[67])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn4772(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[68])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[69])))
+	c = Fn4767(m, f, b+732292, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[68]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn4797(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn4792(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn4798(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn4799(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn4800(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn4810(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[70])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn4826(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn4792(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn4798(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn4842(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn4843(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn4854(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn4855(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn4857(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn4855(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn4862(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[71])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn4871(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, f, g, h, i, d, j, k, c int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn4425(m, b, l1, l2)
+	e = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != e {
+		goto a
+	}
+	f = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+16)))
+	g = int32(*(*uint8)(unsafe.Add(a, uint32(l1)+16)))
+	if f != g {
+		goto a
+	}
+	h = m.G31
+	if b == 1 {
+		c = h
+		goto b
+	}
+	i = m.G31
+	d = 16
+	j = m.Env.Memcmp(m, l0+d, l1+d, b)
 	a = m.M
+	if j == 0 {
+		c = i
+		goto b
+	}
+a:
+	k = m.G30
+	c = k
+b:
 	return c
 }
-func Fn4465(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2691, l0, l1, l2)
-	return b
-}
-func Fn4466(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn4872(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
-	a = m.M
-	return c
-}
-func Fn4472(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2693, l0, l1, l2)
-	return b
-}
-func Fn4477(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2695, l0, l1, l2)
-	return b
-}
-func Fn4482(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2697, l0, l1, l2)
-	return b
-}
-func Fn4487(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2699, l0, l1, l2)
-	return b
-}
-func Fn4492(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2701, l0, l1, l2)
-	return b
-}
-func Fn4497(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2703, l0, l1, l2)
-	return b
-}
-func Fn4502(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2705, l0, l1, l2)
-	return b
-}
-func Fn4507(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2707, l0, l1, l2)
-	return b
-}
-func Fn4512(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2709, l0, l1, l2)
-	return b
-}
-func Fn4517(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2711, l0, l1, l2)
-	return b
-}
-func Fn4522(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2713, l0, l1, l2)
-	return b
-}
-func Fn4527(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2715, l0, l1, l2)
-	return b
-}
-func Fn4532(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2717, l0, l1, l2)
-	return b
-}
-func Fn4537(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2719, l0, l1, l2)
-	return b
-}
-func Fn4542(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2721, l0, l1, l2)
-	return b
-}
-func Fn4547(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2723, l0, l1, l2)
-	return b
-}
-func Fn4552(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2725, l0, l1, l2)
-	return b
-}
-func Fn4557(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2727, l0, l1, l2)
-	return b
-}
-func Fn4562(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2729, l0, l1, l2)
-	return b
-}
-func Fn4567(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2731, l0, l1, l2)
-	return b
-}
-func Fn4572(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2733, l0, l1, l2)
-	return b
-}
-func Fn4577(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2735, l0, l1, l2)
-	return b
-}
-func Fn4582(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2737, l0, l1, l2)
-	return b
-}
-func Fn4587(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2739, l0, l1, l2)
-	return b
-}
-func Fn4592(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2741, l0, l1, l2)
-	return b
-}
-func Fn4597(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2743, l0, l1, l2)
-	return b
-}
-func Fn4602(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2745, l0, l1, l2)
-	return b
-}
-func Fn4607(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2747, l0, l1, l2)
-	return b
-}
-func Fn4612(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2749, l0, l1, l2)
-	return b
-}
-func Fn4617(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2751, l0, l1, l2)
-	return b
-}
-func Fn4622(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2753, l0, l1, l2)
-	return b
-}
-func Fn4626(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2755, l0, l1, l2)
-	return b
-}
-func Fn4630(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn4467(m, a+2757, l0, l1, l2)
-	return b
-}
-func Fn4640(m *base.Module, l0 int32) int32 {
-	Fn4634(m, l0)
-	return 0
-}
-func Fn4763(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+721856)
-	return b
-}
-func Fn4785(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn4825(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	a := m.M
-	var b, c int32
+	var b, e, f, d, g, h, i, j, k, c int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn4792(m, b, l1, l2)
+	e = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != e {
+		goto a
+	}
+	f = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+16)))
+	d = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	g = int32(*(*uint8)(unsafe.Add(a, uint32(d))))
+	if f != g {
+		goto a
+	}
+	h = m.G31
+	if b == 1 {
+		c = h
+		goto b
+	}
+	i = m.G31
+	j = m.Env.Memcmp(m, l0+16, d, b)
 	a = m.M
+	if j == 0 {
+		c = i
+		goto b
+	}
+a:
+	k = m.G30
+	c = k
+b:
 	return c
 }
-func Fn4840(m *base.Module, l0 int32) int32 {
-	Fn4834(m, l0)
-	return 0
-}
-func Fn4884(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+723632)
-	return b
-}
-func Fn4913(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn4927(m *base.Module, l0 int32) int32 {
-	Fn4921(m, l0)
-	return 0
-}
-func Fn4979(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+724800)
-	return b
-}
-func Fn5035(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn5074(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn4893(m *base.Module) int32 {
 	a := m.M
-	var b, c int32
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[72])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[73])))
+	c = Fn4888(m, f, b+733452, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[72]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn4916(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn5042(m, b, l1, l2)
-	a = m.M
-	return c
-}
-func Fn5081(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3113, l0, l1, l2)
-	return b
-}
-func Fn5082(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
-	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
-	a = m.M
-	return c
-}
-func Fn5088(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3115, l0, l1, l2)
-	return b
-}
-func Fn5093(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3117, l0, l1, l2)
-	return b
-}
-func Fn5098(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3119, l0, l1, l2)
-	return b
-}
-func Fn5103(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3121, l0, l1, l2)
-	return b
-}
-func Fn5108(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3123, l0, l1, l2)
-	return b
-}
-func Fn5113(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3125, l0, l1, l2)
-	return b
-}
-func Fn5118(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3127, l0, l1, l2)
-	return b
-}
-func Fn5123(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3129, l0, l1, l2)
-	return b
-}
-func Fn5128(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3131, l0, l1, l2)
-	return b
-}
-func Fn5133(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3133, l0, l1, l2)
-	return b
-}
-func Fn5138(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3135, l0, l1, l2)
-	return b
-}
-func Fn5143(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3137, l0, l1, l2)
-	return b
-}
-func Fn5148(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3139, l0, l1, l2)
-	return b
-}
-func Fn5153(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3141, l0, l1, l2)
-	return b
-}
-func Fn5158(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3143, l0, l1, l2)
-	return b
-}
-func Fn5163(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3145, l0, l1, l2)
-	return b
-}
-func Fn5168(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3147, l0, l1, l2)
-	return b
-}
-func Fn5173(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3149, l0, l1, l2)
-	return b
-}
-func Fn5178(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3151, l0, l1, l2)
-	return b
-}
-func Fn5183(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3153, l0, l1, l2)
-	return b
-}
-func Fn5188(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3155, l0, l1, l2)
-	return b
-}
-func Fn5193(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3157, l0, l1, l2)
-	return b
-}
-func Fn5198(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3159, l0, l1, l2)
-	return b
-}
-func Fn5203(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5083(m, a+3161, l0, l1, l2)
-	return b
-}
-func Fn5213(m *base.Module, l0 int32) int32 {
-	Fn5207(m, l0)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
 	return 0
 }
-func Fn5326(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+732716)
-	return b
-}
-func Fn5354(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn5392(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn4929(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn4930(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn4941(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn4942(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn4944(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn4942(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn4949(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[74])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn5011(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[75])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[76])))
+	c = Fn4983(m, f, b+740988, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[75]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn5017(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn5028(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn5029(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn5047(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn5042(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn5048(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn5049(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn5050(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn5060(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[77])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn5075(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn5042(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn5048(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn5080(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn5361(m, b, l1, l2)
-	a = m.M
-	return c
-}
-func Fn5398(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5400(m, a+3368, l0, l1, l2)
-	return b
-}
-func Fn5405(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5400(m, a+3370, l0, l1, l2)
-	return b
-}
-func Fn5410(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5400(m, a+3372, l0, l1, l2)
-	return b
-}
-func Fn5420(m *base.Module, l0 int32) int32 {
-	Fn5414(m, l0)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
 	return 0
 }
-func Fn5458(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+734800)
-	return b
-}
-func Fn5506(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn5546(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn5215(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn5216(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn5227(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn5228(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn5230(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn5228(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn5235(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[78])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn5257(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn5513(m, b, l1, l2)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn5553(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5555(m, a+3447, l0, l1, l2)
-	return b
-}
-func Fn5554(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn5258(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
-	a = m.M
-	return c
-}
-func Fn5561(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5555(m, a+3449, l0, l1, l2)
-	return b
-}
-func Fn5566(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5555(m, a+3451, l0, l1, l2)
-	return b
-}
-func Fn5571(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5555(m, a+3453, l0, l1, l2)
-	return b
-}
-func Fn5576(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5555(m, a+3455, l0, l1, l2)
-	return b
-}
-func Fn5581(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5555(m, a+3457, l0, l1, l2)
-	return b
-}
-func Fn5586(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5555(m, a+3459, l0, l1, l2)
-	return b
-}
-func Fn5591(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5555(m, a+3461, l0, l1, l2)
-	return b
-}
-func Fn5596(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5555(m, a+3463, l0, l1, l2)
-	return b
-}
-func Fn5601(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5555(m, a+3465, l0, l1, l2)
-	return b
-}
-func Fn5606(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5555(m, a+3467, l0, l1, l2)
-	return b
-}
-func Fn5611(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5555(m, a+3469, l0, l1, l2)
-	return b
-}
-func Fn5616(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5555(m, a+3471, l0, l1, l2)
-	return b
-}
-func Fn5621(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5555(m, a+3473, l0, l1, l2)
-	return b
-}
-func Fn5626(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5555(m, a+3475, l0, l1, l2)
-	return b
-}
-func Fn5636(m *base.Module, l0 int32) int32 {
-	Fn5630(m, l0)
-	return 0
-}
-func Fn5723(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+739900)
-	return b
-}
-func Fn5764(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn5803(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	a := m.M
-	var b, c int32
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn5771(m, b, l1, l2)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn5809(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5811(m, a+3616, l0, l1, l2)
-	return b
-}
-func Fn5816(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5811(m, a+3618, l0, l1, l2)
-	return b
-}
-func Fn5821(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5811(m, a+3620, l0, l1, l2)
-	return b
-}
-func Fn5826(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5811(m, a+3622, l0, l1, l2)
-	return b
-}
-func Fn5831(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5811(m, a+3624, l0, l1, l2)
-	return b
-}
-func Fn5836(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5811(m, a+3626, l0, l1, l2)
-	return b
-}
-func Fn5841(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5811(m, a+3628, l0, l1, l2)
-	return b
-}
-func Fn5846(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5811(m, a+3630, l0, l1, l2)
-	return b
-}
-func Fn5851(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5811(m, a+3632, l0, l1, l2)
-	return b
-}
-func Fn5856(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5811(m, a+3634, l0, l1, l2)
-	return b
-}
-func Fn5861(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn5811(m, a+3636, l0, l1, l2)
-	return b
-}
-func Fn5871(m *base.Module, l0 int32) int32 {
-	Fn5865(m, l0)
+func Fn5336(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[79])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[80])))
+	c = Fn5330(m, f, b+743484, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[79]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
 	return 0
 }
-func Fn5931(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+743864)
-	return b
+func Fn5366(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn5361(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn5367(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
 }
-func Fn5957(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn5994(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn5368(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn5369(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn5378(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[81])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn5393(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn5361(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn5367(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn5422(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn5423(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn5434(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn5435(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn5437(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn5435(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn5442(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[82])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn5481(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[83])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[84])))
+	c = Fn5462(m, f, b+748360, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[83]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn5486(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn5499(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn5500(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn5519(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn5513(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn5520(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn5521(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn5522(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn5532(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[85])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn5547(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn5513(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn5520(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn5552(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn5964(m, b, l1, l2)
-	a = m.M
-	return c
-}
-func Fn6010(m *base.Module, l0 int32) int32 {
-	Fn6004(m, l0)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
 	return 0
 }
-func Fn6050(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+745616)
-	return b
-}
-func Fn6085(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn6124(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn5638(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn5639(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn5650(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn5651(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn5653(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn5651(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn5658(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[86])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn5678(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn6092(m, b, l1, l2)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn6130(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6132(m, a+3823, l0, l1, l2)
-	return b
-}
-func Fn6137(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6132(m, a+3825, l0, l1, l2)
-	return b
-}
-func Fn6142(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6132(m, a+3827, l0, l1, l2)
-	return b
-}
-func Fn6147(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6132(m, a+3829, l0, l1, l2)
-	return b
-}
-func Fn6152(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6132(m, a+3831, l0, l1, l2)
-	return b
-}
-func Fn6162(m *base.Module, l0 int32) int32 {
-	Fn6156(m, l0)
-	return 0
-}
-func Fn6220(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+748484)
-	return b
-}
-func Fn6244(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn6252(m *base.Module, l0 int32) int32 {
-	Fn6246(m, l0)
-	return 0
-}
-func Fn6286(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+749448)
-	return b
-}
-func Fn6330(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn6370(m *base.Module, l0 int32) int32 {
+func Fn5679(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn6371(m, b)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn5741(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[87])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[88])))
+	c = Fn5727(m, f, b+752524, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[87]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn5746(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn5757(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn5758(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn5776(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn5771(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn5777(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn5778(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn5779(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn5789(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[89])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn5804(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn5771(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn5777(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn5873(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn5874(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn5885(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn5886(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
 	return c
 }
-func Fn6372(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn5888(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn5886(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn5893(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[90])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn5939(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[91])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[92])))
+	c = Fn5935(m, f, b+754308, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[91]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn5969(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn5964(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn5970(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn5971(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn5972(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn5981(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[93])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn5995(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn5964(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn5970(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn6012(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn6013(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn6024(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn6025(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn6027(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn6025(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn6032(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[94])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn6062(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[95])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[96])))
+	c = Fn6054(m, f, b+756996, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[95]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn6069(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn6082(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn6083(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn6097(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn6092(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn6098(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn6099(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn6100(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn6110(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[97])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn6111(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var f, A, B, C, c, g, h, r, s, i, j, t, k, D, l, u int32
+	var E, v, n, w, o, p, x, y, q, z, F, b, d, G, H, e int32
+	f = 1
+	if l0 == l1 {
+		e = f
+		goto b
+	}
+	if l0 == l2 {
+		e = f
+		goto b
+	}
+	A = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	B = *(*int32)(unsafe.Add(a, uint32(A)+84))
+	if -1 < B {
+		goto d
+	}
+	C = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+87)))
+	if C&64 == 0 {
+		goto d
+	}
+	if l1 == 0 {
+		goto e
+	}
+	c = 1
+	if l0 == l1 {
+		b = c
+		goto a
+	}
+	if l0 == l2 {
+		b = c
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(l0)+172))
+	if g != 0 {
+		goto f
+	}
+	h = l0
+g:
+	if h == 0 {
+		goto h
+	}
+	r = *(*int32)(unsafe.Add(a, uint32(h)+128))
+	if r != l1 {
+		h = r
+		goto g
+	}
+	b = c
+a:
+	d = b
+c:
+	return d
+b:
+	return e
+d:
+	G = m.Env.PyErr_GivenExceptionMatches(m, l0, l1)
+	a = m.M
+	if G != 0 {
+		e = f
+		goto b
+	}
+	H = m.Env.PyErr_GivenExceptionMatches(m, l0, l2)
+	a = m.M
+	e = base.B2i32(H != 0)
+	goto b
+e:
+	v = 1
+	if l0 == l2 {
+		b = v
+		goto a
+	}
+	n = *(*int32)(unsafe.Add(a, uint32(l0)+172))
+	if n == 0 {
+		goto i
+	}
+	w = *(*int32)(unsafe.Add(a, uint32(n)+8))
+	if 1 <= w {
+		goto j
+	}
+	d = 0
+	goto c
+h:
+	D = m.G14
+	if l1 == D {
+		b = c
+		goto a
+	}
+	l = l0
+k:
+	if l == 0 {
+		goto l
+	}
+	u = *(*int32)(unsafe.Add(a, uint32(l)+128))
+	if u != l2 {
+		l = u
+		goto k
+	}
+	b = c
+	goto a
+f:
+	s = *(*int32)(unsafe.Add(a, uint32(g)+8))
+	if !(1 <= s) {
+		d = 0
+		goto c
+	}
+	i = g + 16
+	j = s + -1
+m:
+	t = *(*int32)(unsafe.Add(a, uint32(i)))
+	k = base.B2i32(t == l1) | base.B2i32(t == l2)
+	if k != 0 {
+		b = k
+		goto a
+	}
+	if j != 0 {
+		i = i + 4
+		j = j + -1
+		goto m
+	}
+	b = k
+	goto a
+l:
+	E = m.G14
+	d = base.B2i32(l2 == E)
+	goto c
+i:
+	q = l0
+n:
+	if q == 0 {
+		goto o
+	}
+	z = *(*int32)(unsafe.Add(a, uint32(q)+128))
+	if z != l2 {
+		q = z
+		goto n
+	}
+	b = v
+	goto a
+j:
+	o = n + 16
+	p = w + -1
+p:
+	x = *(*int32)(unsafe.Add(a, uint32(o)))
+	y = base.B2i32(x == l2)
+	if x == l2 {
+		b = y
+		goto a
+	}
+	if p != 0 {
+		o = o + 4
+		p = p + -1
+		goto p
+	}
+	b = y
+	goto a
+o:
+	F = m.G14
+	b = base.B2i32(l2 == F)
+	goto a
+}
+func Fn6125(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn6092(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn6098(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn6164(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn6165(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn6176(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn6177(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn6179(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn6177(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn6184(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[98])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn6227(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[99])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[100])))
+	c = Fn6224(m, f, b+758088, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[99]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn6254(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn6255(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn6266(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn6267(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn6269(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn6267(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn6274(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[101])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn6307(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[102])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[103])))
+	c = Fn6290(m, f, b+763220, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[102]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn6314(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn6327(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn6328(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn6343(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn6337(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn6344(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn6345(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn6346(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn6357(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[104])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn6373(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn6337(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn6344(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn6430(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn6337(m, b, l1, l2)
-	a = m.M
-	return c
-}
-func Fn6378(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6380(m, a+3962, l0, l1, l2)
-	return b
-}
-func Fn6385(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6380(m, a+3964, l0, l1, l2)
-	return b
-}
-func Fn6390(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6380(m, a+3966, l0, l1, l2)
-	return b
-}
-func Fn6395(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6380(m, a+3968, l0, l1, l2)
-	return b
-}
-func Fn6400(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6380(m, a+3970, l0, l1, l2)
-	return b
-}
-func Fn6405(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6380(m, a+3972, l0, l1, l2)
-	return b
-}
-func Fn6410(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6380(m, a+3974, l0, l1, l2)
-	return b
-}
-func Fn6415(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6380(m, a+3976, l0, l1, l2)
-	return b
-}
-func Fn6420(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6380(m, a+3978, l0, l1, l2)
-	return b
-}
-func Fn6425(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6380(m, a+3980, l0, l1, l2)
-	return b
-}
-func Fn6431(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6380(m, a+3982, l0, l1, l2)
-	return b
-}
-func Fn6436(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6380(m, a+3984, l0, l1, l2)
-	return b
-}
-func Fn6441(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6380(m, a+3986, l0, l1, l2)
-	return b
-}
-func Fn6451(m *base.Module, l0 int32) int32 {
-	Fn6445(m, l0)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
 	return 0
 }
-func Fn6557(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+754944)
-	return b
-}
-func Fn6596(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn6636(m *base.Module, l0 int32) int32 {
+func Fn6453(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn6454(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn6465(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn6466(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn6468(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn6466(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn6473(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[105])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn6511(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn6637(m, b)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn6638(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn6512(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn6603(m, b, l1, l2)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn6645(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6647(m, a+4139, l0, l1, l2)
-	return b
-}
-func Fn6646(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn6573(m *base.Module) int32 {
 	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[106])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[107])))
+	c = Fn6561(m, f, b+767552, 0)
 	a = m.M
-	return c
-}
-func Fn6652(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6647(m, a+4141, l0, l1, l2)
-	return b
-}
-func Fn6657(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6647(m, a+4143, l0, l1, l2)
-	return b
-}
-func Fn6662(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6647(m, a+4145, l0, l1, l2)
-	return b
-}
-func Fn6667(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6647(m, a+4147, l0, l1, l2)
-	return b
-}
-func Fn6672(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6647(m, a+4149, l0, l1, l2)
-	return b
-}
-func Fn6677(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6647(m, a+4151, l0, l1, l2)
-	return b
-}
-func Fn6682(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6647(m, a+4153, l0, l1, l2)
-	return b
-}
-func Fn6692(m *base.Module, l0 int32) int32 {
-	Fn6686(m, l0)
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[106]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
 	return 0
 }
-func Fn6785(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+759008)
-	return b
-}
-func Fn6843(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn6889(m *base.Module, l0 int32) int32 {
+func Fn6582(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn6589(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn6590(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn6609(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn6603(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn6610(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn6611(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn6612(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn6623(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[108])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn6639(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn6603(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn6610(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn6644(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn6890(m, b)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn6694(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn6695(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
 	a = m.M
+	return 0
+}
+func Fn6706(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn6707(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
 	return c
 }
-func Fn6891(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn6709(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn6707(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn6714(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[109])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn6819(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[110])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[111])))
+	c = Fn6789(m, f, b+776280, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[110]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn6825(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn6836(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn6837(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn6851(m *base.Module, l0 int32) {
+	a := m.M
+	var b, f, c, g, h, i, d, e int32
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[112])))
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	g = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[113])))
+	h = m.G25
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	if c == f {
+		d = 61826
+	} else {
+		d = 61832
+	}
+	if c == g {
+		e = 61860
+	} else {
+		e = d
+	}
+	m.Env.PyErr_SetString(m, i, b+e)
+	a = m.M
+	return
+}
+func Fn6918(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn6850(m, b, l1, l2)
-	a = m.M
-	return c
-}
-func Fn6906(m *base.Module, l0 int32) int32 {
-	var a, b int32
-	a = m.G5
-	b = Fn6907(m, l0, a, 1)
-	return b
-}
-func Fn6908(m *base.Module, l0 int32, l1 int32) int32 {
-	var a int32
-	a = Fn6907(m, l0, l1, 0)
-	return a
-}
-func Fn6913(m *base.Module, l0 int32) int32 {
-	var a, b int32
-	a = m.G5
-	b = Fn6914(m, l0, a, 1)
-	return b
-}
-func Fn6915(m *base.Module, l0 int32, l1 int32) int32 {
-	var a int32
-	a = Fn6914(m, l0, l1, 0)
-	return a
-}
-func Fn6919(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4272, l0, l1, l2)
-	return b
-}
-func Fn6920(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
-	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
-	a = m.M
-	return c
-}
-func Fn6926(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4274, l0, l1, l2)
-	return b
-}
-func Fn6931(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4276, l0, l1, l2)
-	return b
-}
-func Fn6936(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4278, l0, l1, l2)
-	return b
-}
-func Fn6941(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4280, l0, l1, l2)
-	return b
-}
-func Fn6946(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4282, l0, l1, l2)
-	return b
-}
-func Fn6951(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4284, l0, l1, l2)
-	return b
-}
-func Fn6956(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4286, l0, l1, l2)
-	return b
-}
-func Fn6961(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4288, l0, l1, l2)
-	return b
-}
-func Fn6966(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4290, l0, l1, l2)
-	return b
-}
-func Fn6971(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4292, l0, l1, l2)
-	return b
-}
-func Fn6976(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4294, l0, l1, l2)
-	return b
-}
-func Fn6981(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4296, l0, l1, l2)
-	return b
-}
-func Fn6986(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4298, l0, l1, l2)
-	return b
-}
-func Fn6991(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4300, l0, l1, l2)
-	return b
-}
-func Fn6996(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4302, l0, l1, l2)
-	return b
-}
-func Fn7001(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4304, l0, l1, l2)
-	return b
-}
-func Fn7006(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4306, l0, l1, l2)
-	return b
-}
-func Fn7011(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4308, l0, l1, l2)
-	return b
-}
-func Fn7016(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4310, l0, l1, l2)
-	return b
-}
-func Fn7021(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4312, l0, l1, l2)
-	return b
-}
-func Fn7026(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4314, l0, l1, l2)
-	return b
-}
-func Fn7032(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4316, l0, l1, l2)
-	return b
-}
-func Fn7037(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4318, l0, l1, l2)
-	return b
-}
-func Fn7042(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4320, l0, l1, l2)
-	return b
-}
-func Fn7047(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn6921(m, a+4322, l0, l1, l2)
-	return b
-}
-func Fn7057(m *base.Module, l0 int32) int32 {
-	Fn7051(m, l0)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
 	return 0
 }
-func Fn7183(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+767808)
-	return b
-}
-func Fn7219(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn7258(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn7059(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn7060(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn7071(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn7072(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn7074(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn7072(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn7079(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[114])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn7118(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, b, d, e, f int32
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+16))
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn7226(m, b, l1, l2)
-	a = m.M
-	return c
-}
-func Fn7265(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7267(m, a+4542, l0, l1, l2)
-	return b
-}
-func Fn7266(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
-	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
-	a = m.M
-	return c
-}
-func Fn7271(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7267(m, a+4544, l0, l1, l2)
-	return b
-}
-func Fn7275(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7267(m, a+4546, l0, l1, l2)
-	return b
-}
-func Fn7279(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7267(m, a+4548, l0, l1, l2)
-	return b
-}
-func Fn7289(m *base.Module, l0 int32) int32 {
-	Fn7283(m, l0)
+	if c <= b {
+		goto a
+	}
+	if b <= c>>1 {
+		goto a
+	}
+	d = *(*int32)(unsafe.Add(a, uint32(l1)))
+	if 1073741823 < d {
+		goto b
+	}
+	*(*int32)(unsafe.Add(a, uint32(l1))) = d + 1
+b:
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = b + 1
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+12))
+	*(*int32)(unsafe.Add(a, uint32(e+b<<2))) = l1
 	return 0
+a:
+	f = m.Env.PyList_Append(m, l0, l1)
+	a = m.M
+	return f
 }
-func Fn7348(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+770400)
-	return b
+func Fn7123(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var g, a, h, i, d, e, f, c int32
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = m.Env.PyObject_GetOptionalAttr(m, l0, l1, a+12)
+	b = m.M
+	if h == 0 {
+		d = m.G5
+		e = *(*int32)(unsafe.Add(b, uint32(d)))
+		if 1073741823 < e {
+			c = d
+		} else {
+			f = m.G5
+			*(*int32)(unsafe.Add(b, uint32(f))) = e + 1
+			c = f
+		}
+	} else {
+		i = *(*int32)(unsafe.Add(b, uint32(a)+12))
+		c = i
+	}
+	m.G0 = a + 16
+	return c
 }
-func Fn7384(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn7423(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn7126(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var d, b, c, e, f int32
+	d = *(*int32)(unsafe.Add(a, uint32(l0)+16))
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn7391(m, b, l1, l2)
-	a = m.M
-	return c
-}
-func Fn7429(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7431(m, a+4635, l0, l1, l2)
-	return b
-}
-func Fn7436(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7431(m, a+4637, l0, l1, l2)
-	return b
-}
-func Fn7441(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7431(m, a+4639, l0, l1, l2)
-	return b
-}
-func Fn7446(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7431(m, a+4641, l0, l1, l2)
-	return b
-}
-func Fn7451(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7431(m, a+4643, l0, l1, l2)
-	return b
-}
-func Fn7456(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7431(m, a+4645, l0, l1, l2)
-	return b
-}
-func Fn7461(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7431(m, a+4647, l0, l1, l2)
-	return b
-}
-func Fn7471(m *base.Module, l0 int32) int32 {
-	Fn7465(m, l0)
+	if d <= b {
+		f = m.Env.PyList_Append(m, l0, l1)
+		a = m.M
+		return f
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(l1)))
+	if 1073741823 < c {
+	} else {
+		*(*int32)(unsafe.Add(a, uint32(l1))) = c + 1
+	}
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = b + 1
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+12))
+	*(*int32)(unsafe.Add(a, uint32(e+b<<2))) = l1
 	return 0
 }
-func Fn7532(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+773552)
-	return b
-}
-func Fn7566(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn7605(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn7195(m *base.Module) int32 {
 	a := m.M
-	var b, c int32
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[115])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[116])))
+	c = Fn7187(m, f, b+778992, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[115]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn7205(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn7216(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn7217(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn7231(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn7226(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn7232(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn7233(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn7234(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn7244(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[117])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn7259(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn7226(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn7232(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn7264(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn7573(m, b, l1, l2)
-	a = m.M
-	return c
-}
-func Fn7611(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7613(m, a+4746, l0, l1, l2)
-	return b
-}
-func Fn7618(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7613(m, a+4748, l0, l1, l2)
-	return b
-}
-func Fn7623(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7613(m, a+4750, l0, l1, l2)
-	return b
-}
-func Fn7628(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7613(m, a+4752, l0, l1, l2)
-	return b
-}
-func Fn7638(m *base.Module, l0 int32) int32 {
-	Fn7632(m, l0)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
 	return 0
 }
-func Fn7710(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+776192)
-	return b
-}
-func Fn7750(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn7790(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn7291(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn7292(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn7303(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn7304(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn7306(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn7304(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn7311(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[118])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn7363(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[119])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[120])))
+	c = Fn7352(m, f, b+782172, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[119]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn7396(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn7391(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn7397(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn7398(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn7399(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn7409(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[121])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn7424(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn7391(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn7397(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn7473(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn7474(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn7485(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn7486(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn7488(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn7486(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn7493(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[122])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn7544(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[123])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[124])))
+	c = Fn7536(m, f, b+784848, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[123]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn7553(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn7559(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn7560(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn7578(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn7573(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn7579(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn7580(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn7581(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn7591(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[125])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn7606(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn7573(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn7579(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn7640(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn7641(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn7652(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn7653(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn7655(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn7653(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn7660(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[126])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn7728(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[127])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[128])))
+	c = Fn7714(m, f, b+788660, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[127]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn7738(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn7747(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn7748(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn7763(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn7757(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn7764(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn7765(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn7766(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn7776(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[129])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn7791(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn7757(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn7764(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn7855(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn7856(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn7867(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn7868(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn7870(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn7868(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn7875(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[130])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn7944(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[131])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[132])))
+	c = Fn7925(m, f, b+793544, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[131]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn7950(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn7961(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn7962(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn7981(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn7975(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn7982(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn7983(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn7984(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn7995(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[133])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn8010(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn7975(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn7982(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn8057(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn7757(m, b, l1, l2)
-	a = m.M
-	return c
-}
-func Fn7796(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7798(m, a+4849, l0, l1, l2)
-	return b
-}
-func Fn7803(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7798(m, a+4851, l0, l1, l2)
-	return b
-}
-func Fn7808(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7798(m, a+4853, l0, l1, l2)
-	return b
-}
-func Fn7813(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7798(m, a+4855, l0, l1, l2)
-	return b
-}
-func Fn7818(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7798(m, a+4857, l0, l1, l2)
-	return b
-}
-func Fn7823(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7798(m, a+4859, l0, l1, l2)
-	return b
-}
-func Fn7828(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7798(m, a+4861, l0, l1, l2)
-	return b
-}
-func Fn7833(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7798(m, a+4863, l0, l1, l2)
-	return b
-}
-func Fn7838(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7798(m, a+4865, l0, l1, l2)
-	return b
-}
-func Fn7843(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn7798(m, a+4867, l0, l1, l2)
-	return b
-}
-func Fn7853(m *base.Module, l0 int32) int32 {
-	Fn7847(m, l0)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
 	return 0
 }
-func Fn7921(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+780024)
-	return b
-}
-func Fn7968(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn8009(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn8083(m *base.Module, l0 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn7975(m, b, l1, l2)
-	a = m.M
-	return c
-}
-func Fn8015(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8017(m, a+4982, l0, l1, l2)
-	return b
-}
-func Fn8022(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8017(m, a+4984, l0, l1, l2)
-	return b
-}
-func Fn8027(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8017(m, a+4986, l0, l1, l2)
-	return b
-}
-func Fn8032(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8017(m, a+4988, l0, l1, l2)
-	return b
-}
-func Fn8037(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8017(m, a+4990, l0, l1, l2)
-	return b
-}
-func Fn8042(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8017(m, a+4992, l0, l1, l2)
-	return b
-}
-func Fn8047(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8017(m, a+4994, l0, l1, l2)
-	return b
-}
-func Fn8052(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8017(m, a+4996, l0, l1, l2)
-	return b
-}
-func Fn8058(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8017(m, a+4998, l0, l1, l2)
-	return b
-}
-func Fn8063(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8017(m, a+5000, l0, l1, l2)
-	return b
-}
-func Fn8068(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8017(m, a+5002, l0, l1, l2)
-	return b
-}
-func Fn8073(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8017(m, a+5004, l0, l1, l2)
-	return b
-}
-func Fn8078(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8017(m, a+5006, l0, l1, l2)
-	return b
-}
-func Fn8084(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8017(m, a+5008, l0, l1, l2)
-	return b
-}
-func Fn8089(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8017(m, a+5010, l0, l1, l2)
-	return b
-}
-func Fn8099(m *base.Module, l0 int32) int32 {
-	Fn8093(m, l0)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
 	return 0
 }
-func Fn8177(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+785104)
-	return b
-}
-func Fn8207(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn8246(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn8101(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn8102(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn8113(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn8114(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn8116(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn8114(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn8121(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[134])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn8186(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[135])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[136])))
+	c = Fn8181(m, f, b+795632, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[135]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn8196(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn8204(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn8205(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn8219(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn8214(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn8220(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn8221(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn8222(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn8232(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[137])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn8247(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn8214(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn8220(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn8264(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn8265(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn8276(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn8277(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn8279(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn8277(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn8284(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[138])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn8306(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn8214(m, b, l1, l2)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn8262(m *base.Module, l0 int32) int32 {
-	Fn8256(m, l0)
-	return 0
-}
-func Fn8334(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+787004)
-	return b
-}
-func Fn8361(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn8402(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn8307(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn8368(m, b, l1, l2)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn8408(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8410(m, a+5228, l0, l1, l2)
-	return b
-}
-func Fn8415(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8410(m, a+5230, l0, l1, l2)
-	return b
-}
-func Fn8425(m *base.Module, l0 int32) int32 {
-	Fn8419(m, l0)
+func Fn8344(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[139])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[140])))
+	c = Fn8338(m, f, b+797572, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[139]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
 	return 0
 }
-func Fn8492(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+788920)
-	return b
+func Fn8374(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn8368(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn8375(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
 }
-func Fn8515(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn8553(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn8376(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn8377(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn8388(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[141])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn8403(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn8368(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn8375(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn8427(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn8428(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn8439(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn8440(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn8442(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn8440(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn8447(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[142])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn8474(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, b, d, e, f int32
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+16))
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn8522(m, b, l1, l2)
+	if c <= b {
+		goto a
+	}
+	if b <= c>>1 {
+		goto a
+	}
+	d = *(*int32)(unsafe.Add(a, uint32(l1)))
+	if 1073741823 < d {
+		goto b
+	}
+	*(*int32)(unsafe.Add(a, uint32(l1))) = d + 1
+b:
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = b + 1
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+12))
+	*(*int32)(unsafe.Add(a, uint32(e+b<<2))) = l1
+	return 0
+a:
+	f = m.Env.PyList_Append(m, l0, l1)
 	a = m.M
+	return f
+}
+func Fn8500(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[143])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[144])))
+	c = Fn8496(m, f, b+799252, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[143]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn8527(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn8522(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn8528(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn8529(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn8530(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn8539(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[145])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn8554(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn8522(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn8528(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn8571(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn8572(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn8583(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn8584(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
 	return c
 }
-func Fn8569(m *base.Module, l0 int32) int32 {
-	Fn8563(m, l0)
-	return 0
+func Fn8586(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn8584(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
 }
-func Fn8600(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+790564)
-	return b
-}
-func Fn8637(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn8672(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8674(m, a+5366, l0, l1, l2)
-	return b
-}
-func Fn8680(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8674(m, a+5368, l0, l1, l2)
-	return b
-}
-func Fn8685(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8674(m, a+5370, l0, l1, l2)
-	return b
-}
-func Fn8691(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8674(m, a+5372, l0, l1, l2)
-	return b
-}
-func Fn8696(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8674(m, a+5374, l0, l1, l2)
-	return b
-}
-func Fn8701(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8674(m, a+5376, l0, l1, l2)
-	return b
-}
-func Fn8706(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8674(m, a+5378, l0, l1, l2)
-	return b
-}
-func Fn8712(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn8674(m, a+5380, l0, l1, l2)
-	return b
-}
-func Fn8722(m *base.Module, l0 int32) int32 {
-	Fn8716(m, l0)
-	return 0
-}
-func Fn8838(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+794248)
-	return b
-}
-func Fn8859(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn8867(m *base.Module, l0 int32) int32 {
-	Fn8861(m, l0)
-	return 0
-}
-func Fn8897(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+795064)
-	return b
-}
-func Fn8973(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn9013(m *base.Module, l0 int32) int32 {
+func Fn8591(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[146])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn8616(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[147])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[148])))
+	c = Fn8604(m, f, b+802568, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[147]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn8655(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn8648(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn8645(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn8656(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn8657(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn8690(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn9014(m, b)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn8724(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn8725(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
 	a = m.M
+	return 0
+}
+func Fn8736(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn8737(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
 	return c
 }
-func Fn9015(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn8739(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn8737(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn8744(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[149])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn8764(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	b := m.M
+	var e, a, f, g, d, c int32
+	e = m.G0
+	a = e - 16
+	m.G0 = a
+	f = m.Env.PyObject_GetOptionalAttr(m, l0, l1, a+12)
+	b = m.M
+	if f == 0 {
+		d = *(*int32)(unsafe.Add(b, uint32(l2)))
+		if 1073741823 < d {
+			c = l2
+		} else {
+			*(*int32)(unsafe.Add(b, uint32(l2))) = d + 1
+			c = l2
+		}
+	} else {
+		g = *(*int32)(unsafe.Add(b, uint32(a)+12))
+		c = g
+	}
+	m.G0 = a + 16
+	return c
+}
+func Fn8769(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn8980(m, b, l1, l2)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn9022(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5528, l0, l1, l2)
-	return b
-}
-func Fn9023(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn8770(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
-	a = m.M
-	return c
-}
-func Fn9030(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5530, l0, l1, l2)
-	return b
-}
-func Fn9031(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
-	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
-	a = m.M
-	return c
-}
-func Fn9036(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5532, l0, l1, l2)
-	return b
-}
-func Fn9037(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
-	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
-	a = m.M
-	return c
-}
-func Fn9041(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5534, l0, l1, l2)
-	return b
-}
-func Fn9046(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5536, l0, l1, l2)
-	return b
-}
-func Fn9051(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5538, l0, l1, l2)
-	return b
-}
-func Fn9056(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5540, l0, l1, l2)
-	return b
-}
-func Fn9061(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5542, l0, l1, l2)
-	return b
-}
-func Fn9066(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5544, l0, l1, l2)
-	return b
-}
-func Fn9071(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5546, l0, l1, l2)
-	return b
-}
-func Fn9076(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5548, l0, l1, l2)
-	return b
-}
-func Fn9081(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5550, l0, l1, l2)
-	return b
-}
-func Fn9086(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5552, l0, l1, l2)
-	return b
-}
-func Fn9091(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5554, l0, l1, l2)
-	return b
-}
-func Fn9096(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5556, l0, l1, l2)
-	return b
-}
-func Fn9101(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5558, l0, l1, l2)
-	return b
-}
-func Fn9106(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5560, l0, l1, l2)
-	return b
-}
-func Fn9111(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5562, l0, l1, l2)
-	return b
-}
-func Fn9116(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5564, l0, l1, l2)
-	return b
-}
-func Fn9121(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5566, l0, l1, l2)
-	return b
-}
-func Fn9126(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5568, l0, l1, l2)
-	return b
-}
-func Fn9131(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5570, l0, l1, l2)
-	return b
-}
-func Fn9136(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5572, l0, l1, l2)
-	return b
-}
-func Fn9141(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5574, l0, l1, l2)
-	return b
-}
-func Fn9146(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5576, l0, l1, l2)
-	return b
-}
-func Fn9151(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5578, l0, l1, l2)
-	return b
-}
-func Fn9156(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5580, l0, l1, l2)
-	return b
-}
-func Fn9161(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5582, l0, l1, l2)
-	return b
-}
-func Fn9166(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5584, l0, l1, l2)
-	return b
-}
-func Fn9171(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5586, l0, l1, l2)
-	return b
-}
-func Fn9176(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5588, l0, l1, l2)
-	return b
-}
-func Fn9181(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5590, l0, l1, l2)
-	return b
-}
-func Fn9186(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5592, l0, l1, l2)
-	return b
-}
-func Fn9191(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5594, l0, l1, l2)
-	return b
-}
-func Fn9196(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5596, l0, l1, l2)
-	return b
-}
-func Fn9201(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5598, l0, l1, l2)
-	return b
-}
-func Fn9206(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5600, l0, l1, l2)
-	return b
-}
-func Fn9211(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9024(m, a+5602, l0, l1, l2)
-	return b
-}
-func Fn9221(m *base.Module, l0 int32) int32 {
-	Fn9215(m, l0)
-	return 0
-}
-func Fn9477(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+808172)
-	return b
-}
-func Fn9497(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn9505(m *base.Module, l0 int32) int32 {
-	Fn9499(m, l0)
-	return 0
-}
-func Fn9551(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+809072)
-	return b
-}
-func Fn9585(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn9625(m *base.Module, l0 int32) int32 {
-	a := m.M
-	var b, c int32
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn9626(m, b)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn9627(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn8807(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn8804(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn8805(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn8818(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, f, g, h, i, d, j, k, c int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn9592(m, b, l1, l2)
+	e = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != e {
+		goto a
+	}
+	f = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+16)))
+	g = int32(*(*uint8)(unsafe.Add(a, uint32(l1)+16)))
+	if f != g {
+		goto a
+	}
+	h = m.G31
+	if b == 1 {
+		c = h
+		goto b
+	}
+	i = m.G31
+	d = 16
+	j = m.Env.Memcmp(m, l0+d, l1+d, b)
 	a = m.M
+	if j == 0 {
+		c = i
+		goto b
+	}
+a:
+	k = m.G30
+	c = k
+b:
 	return c
 }
-func Fn9634(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9636(m, a+5964, l0, l1, l2)
-	return b
-}
-func Fn9635(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn8845(m *base.Module) int32 {
 	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[150])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[151])))
+	c = Fn8842(m, f, b+803768, 0)
 	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[150]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn8869(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn8870(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn8882(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn8883(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
 	return c
 }
-func Fn9641(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9636(m, a+5966, l0, l1, l2)
-	return b
+func Fn8885(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn8883(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
 }
-func Fn9646(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9636(m, a+5968, l0, l1, l2)
-	return b
-}
-func Fn9651(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn9636(m, a+5970, l0, l1, l2)
-	return b
-}
-func Fn9661(m *base.Module, l0 int32) int32 {
-	Fn9655(m, l0)
-	return 0
-}
-func Fn9761(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+812572)
-	return b
-}
-func Fn9783(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn9791(m *base.Module, l0 int32) int32 {
-	Fn9785(m, l0)
-	return 0
-}
-func Fn9832(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+813472)
-	return b
-}
-func Fn9843(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+813568)
-	return b
-}
-func Fn9864(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn9872(m *base.Module, l0 int32) int32 {
-	Fn9866(m, l0)
-	return 0
-}
-func Fn9919(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+814504)
-	return b
-}
-func Fn9944(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn9952(m *base.Module, l0 int32) int32 {
-	Fn9946(m, l0)
-	return 0
-}
-func Fn9986(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+815400)
-	return b
-}
-func Fn10031(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn10070(m *base.Module, l0 int32) int32 {
+func Fn8890(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[152])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn8943(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[153])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[154])))
+	c = Fn8901(m, f, b+815400, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[153]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn8986(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn8980(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn8987(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn8988(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn8989(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn8999(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[155])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn9001(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var f, A, B, C, c, g, h, r, s, i, j, t, k, D, l, u int32
+	var E, v, n, w, o, p, x, y, q, z, F, b, d, G, H, e int32
+	f = 1
+	if l0 == l1 {
+		e = f
+		goto b
+	}
+	if l0 == l2 {
+		e = f
+		goto b
+	}
+	A = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	B = *(*int32)(unsafe.Add(a, uint32(A)+84))
+	if -1 < B {
+		goto d
+	}
+	C = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+87)))
+	if C&64 == 0 {
+		goto d
+	}
+	if l1 == 0 {
+		goto e
+	}
+	c = 1
+	if l0 == l1 {
+		b = c
+		goto a
+	}
+	if l0 == l2 {
+		b = c
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(l0)+172))
+	if g != 0 {
+		goto f
+	}
+	h = l0
+g:
+	if h == 0 {
+		goto h
+	}
+	r = *(*int32)(unsafe.Add(a, uint32(h)+128))
+	if r != l1 {
+		h = r
+		goto g
+	}
+	b = c
+a:
+	d = b
+c:
+	return d
+b:
+	return e
+d:
+	G = m.Env.PyErr_GivenExceptionMatches(m, l0, l1)
+	a = m.M
+	if G != 0 {
+		e = f
+		goto b
+	}
+	H = m.Env.PyErr_GivenExceptionMatches(m, l0, l2)
+	a = m.M
+	e = base.B2i32(H != 0)
+	goto b
+e:
+	v = 1
+	if l0 == l2 {
+		b = v
+		goto a
+	}
+	n = *(*int32)(unsafe.Add(a, uint32(l0)+172))
+	if n == 0 {
+		goto i
+	}
+	w = *(*int32)(unsafe.Add(a, uint32(n)+8))
+	if 1 <= w {
+		goto j
+	}
+	d = 0
+	goto c
+h:
+	D = m.G14
+	if l1 == D {
+		b = c
+		goto a
+	}
+	l = l0
+k:
+	if l == 0 {
+		goto l
+	}
+	u = *(*int32)(unsafe.Add(a, uint32(l)+128))
+	if u != l2 {
+		l = u
+		goto k
+	}
+	b = c
+	goto a
+f:
+	s = *(*int32)(unsafe.Add(a, uint32(g)+8))
+	if !(1 <= s) {
+		d = 0
+		goto c
+	}
+	i = g + 16
+	j = s + -1
+m:
+	t = *(*int32)(unsafe.Add(a, uint32(i)))
+	k = base.B2i32(t == l1) | base.B2i32(t == l2)
+	if k != 0 {
+		b = k
+		goto a
+	}
+	if j != 0 {
+		i = i + 4
+		j = j + -1
+		goto m
+	}
+	b = k
+	goto a
+l:
+	E = m.G14
+	d = base.B2i32(l2 == E)
+	goto c
+i:
+	q = l0
+n:
+	if q == 0 {
+		goto o
+	}
+	z = *(*int32)(unsafe.Add(a, uint32(q)+128))
+	if z != l2 {
+		q = z
+		goto n
+	}
+	b = v
+	goto a
+j:
+	o = n + 16
+	p = w + -1
+p:
+	x = *(*int32)(unsafe.Add(a, uint32(o)))
+	y = base.B2i32(x == l2)
+	if x == l2 {
+		b = y
+		goto a
+	}
+	if p != 0 {
+		o = o + 4
+		p = p + -1
+		goto p
+	}
+	b = y
+	goto a
+o:
+	F = m.G14
+	b = base.B2i32(l2 == F)
+	goto a
+}
+func Fn9016(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn8980(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn8987(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn9021(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn10071(m, b)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn9223(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn9224(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
 	a = m.M
+	return 0
+}
+func Fn9235(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn9236(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
 	return c
 }
-func Fn10072(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn9238(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn9236(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn9243(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[156])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn9251(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	b := m.M
+	var e, a, f, g, d, c int32
+	e = m.G0
+	a = e - 16
+	m.G0 = a
+	f = m.Env.PyObject_GetOptionalAttr(m, l0, l1, a+12)
+	b = m.M
+	if f == 0 {
+		d = *(*int32)(unsafe.Add(b, uint32(l2)))
+		if 1073741823 < d {
+			c = l2
+		} else {
+			*(*int32)(unsafe.Add(b, uint32(l2))) = d + 1
+			c = l2
+		}
+	} else {
+		g = *(*int32)(unsafe.Add(b, uint32(a)+12))
+		c = g
+	}
+	m.G0 = a + 16
+	return c
+}
+func Fn9256(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn10038(m, b, l1, l2)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn10078(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6195, l0, l1, l2)
-	return b
-}
-func Fn10085(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6197, l0, l1, l2)
-	return b
-}
-func Fn10090(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6199, l0, l1, l2)
-	return b
-}
-func Fn10095(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6201, l0, l1, l2)
-	return b
-}
-func Fn10100(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6203, l0, l1, l2)
-	return b
-}
-func Fn10105(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6205, l0, l1, l2)
-	return b
-}
-func Fn10110(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6207, l0, l1, l2)
-	return b
-}
-func Fn10115(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6209, l0, l1, l2)
-	return b
-}
-func Fn10120(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6211, l0, l1, l2)
-	return b
-}
-func Fn10125(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6213, l0, l1, l2)
-	return b
-}
-func Fn10130(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6215, l0, l1, l2)
-	return b
-}
-func Fn10135(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6217, l0, l1, l2)
-	return b
-}
-func Fn10140(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6219, l0, l1, l2)
-	return b
-}
-func Fn10145(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6221, l0, l1, l2)
-	return b
-}
-func Fn10150(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6223, l0, l1, l2)
-	return b
-}
-func Fn10155(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6225, l0, l1, l2)
-	return b
-}
-func Fn10160(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10080(m, a+6227, l0, l1, l2)
-	return b
-}
-func Fn10170(m *base.Module, l0 int32) int32 {
-	Fn10164(m, l0)
-	return 0
-}
-func Fn10289(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+821608)
-	return b
-}
-func Fn10296(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+821696)
-	return b
-}
-func Fn10317(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn10325(m *base.Module, l0 int32) int32 {
-	Fn10319(m, l0)
-	return 0
-}
-func Fn10359(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+822536)
-	return b
-}
-func Fn10382(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn10390(m *base.Module, l0 int32) int32 {
-	Fn10384(m, l0)
-	return 0
-}
-func Fn10434(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+823700)
-	return b
-}
-func Fn10468(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn10507(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn9257(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn10475(m, b, l1, l2)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn10514(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10516(m, a+6484, l0, l1, l2)
-	return b
-}
-func Fn10515(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn9262(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
-	a = m.M
-	return c
-}
-func Fn10521(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10516(m, a+6486, l0, l1, l2)
-	return b
-}
-func Fn10526(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10516(m, a+6488, l0, l1, l2)
-	return b
-}
-func Fn10531(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10516(m, a+6490, l0, l1, l2)
-	return b
-}
-func Fn10541(m *base.Module, l0 int32) int32 {
-	Fn10535(m, l0)
+	var b, c, d, e, f, g int32
+	var h float64
+	if l0 != l1 {
+		b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+		c = m.G36
+		if b != c {
+			e = m.G35
+			if b != e {
+				f = m.Env.PyObject_RichCompare(m, l0, l1, int32(3))
+				a = m.M
+				g = Fn9258(m, f)
+				a = m.M
+				return g
+			}
+			h = *(*float64)(unsafe.Add(a, uint32(l0)+8))
+			return base.F64_ne(h, float64(0))
+		}
+		d = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+		return (d ^ -1) & 1
+	}
 	return 0
 }
-func Fn10621(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+826448)
-	return b
-}
-func Fn10647(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn10686(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn9433(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, c, d, e, f, g int32
+	var h float64
+	if l0 != l1 {
+		b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+		c = m.G36
+		if b != c {
+			e = m.G35
+			if b != e {
+				f = m.Env.PyObject_RichCompare(m, l0, l1, int32(2))
+				a = m.M
+				g = Fn9258(m, f)
+				a = m.M
+				return g
+			}
+			h = *(*float64)(unsafe.Add(a, uint32(l0)+8))
+			return base.F64_eq(h, float64(0))
+		}
+		d = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+		return d & 1
+	}
+	return 1
+}
+func Fn9483(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[157])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[158])))
+	c = Fn9481(m, f, b+817736, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[157]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn9507(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn9508(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn9519(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn9520(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn9522(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn9520(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn9527(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[159])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn9547(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn10654(m, b, l1, l2)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn10702(m *base.Module, l0 int32) int32 {
-	Fn10696(m, l0)
-	return 0
-}
-func Fn10757(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+828392)
-	return b
-}
-func Fn10808(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn10848(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn9548(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn10815(m, b, l1, l2)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn10855(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10857(m, a+6670, l0, l1, l2)
-	return b
-}
-func Fn10856(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn9563(m *base.Module) int32 {
 	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[160])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[161])))
+	c = Fn9555(m, f, b+820960, 0)
 	a = m.M
-	return c
-}
-func Fn10863(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10857(m, a+6672, l0, l1, l2)
-	return b
-}
-func Fn10864(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
-	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[160]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
 	a = m.M
-	return c
-}
-func Fn10868(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10857(m, a+6674, l0, l1, l2)
-	return b
-}
-func Fn10873(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10857(m, a+6676, l0, l1, l2)
-	return b
-}
-func Fn10878(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10857(m, a+6678, l0, l1, l2)
-	return b
-}
-func Fn10883(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10857(m, a+6680, l0, l1, l2)
-	return b
-}
-func Fn10888(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10857(m, a+6682, l0, l1, l2)
-	return b
-}
-func Fn10893(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10857(m, a+6684, l0, l1, l2)
-	return b
-}
-func Fn10898(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10857(m, a+6686, l0, l1, l2)
-	return b
-}
-func Fn10903(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10857(m, a+6688, l0, l1, l2)
-	return b
-}
-func Fn10908(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10857(m, a+6690, l0, l1, l2)
-	return b
-}
-func Fn10913(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn10857(m, a+6692, l0, l1, l2)
-	return b
-}
-func Fn10923(m *base.Module, l0 int32) int32 {
-	Fn10917(m, l0)
+	if g != 0 {
+		return -1
+	}
+a:
 	return 0
 }
-func Fn11092(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+834728)
-	return b
+func Fn9597(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn9592(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn9598(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
 }
-func Fn11128(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn11132(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11134(m, a+6886, l0, l1, l2)
-	return b
-}
-func Fn11133(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn9599(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
 	a = m.M
-	return c
-}
-func Fn11140(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11134(m, a+6888, l0, l1, l2)
-	return b
-}
-func Fn11150(m *base.Module, l0 int32) int32 {
-	Fn11144(m, l0)
 	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn9600(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
 }
-func Fn11304(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+837360)
-	return b
-}
-func Fn11342(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn11382(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn9611(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	a := m.M
-	var b, c int32
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[162])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn9613(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var f, A, B, C, c, g, h, r, s, i, j, t, k, D, l, u int32
+	var E, v, n, w, o, p, x, y, q, z, F, b, d, G, H, e int32
+	f = 1
+	if l0 == l1 {
+		e = f
+		goto b
+	}
+	if l0 == l2 {
+		e = f
+		goto b
+	}
+	A = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	B = *(*int32)(unsafe.Add(a, uint32(A)+84))
+	if -1 < B {
+		goto d
+	}
+	C = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+87)))
+	if C&64 == 0 {
+		goto d
+	}
+	if l1 == 0 {
+		goto e
+	}
+	c = 1
+	if l0 == l1 {
+		b = c
+		goto a
+	}
+	if l0 == l2 {
+		b = c
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(l0)+172))
+	if g != 0 {
+		goto f
+	}
+	h = l0
+g:
+	if h == 0 {
+		goto h
+	}
+	r = *(*int32)(unsafe.Add(a, uint32(h)+128))
+	if r != l1 {
+		h = r
+		goto g
+	}
+	b = c
+a:
+	d = b
+c:
+	return d
+b:
+	return e
+d:
+	G = m.Env.PyErr_GivenExceptionMatches(m, l0, l1)
+	a = m.M
+	if G != 0 {
+		e = f
+		goto b
+	}
+	H = m.Env.PyErr_GivenExceptionMatches(m, l0, l2)
+	a = m.M
+	e = base.B2i32(H != 0)
+	goto b
+e:
+	v = 1
+	if l0 == l2 {
+		b = v
+		goto a
+	}
+	n = *(*int32)(unsafe.Add(a, uint32(l0)+172))
+	if n == 0 {
+		goto i
+	}
+	w = *(*int32)(unsafe.Add(a, uint32(n)+8))
+	if 1 <= w {
+		goto j
+	}
+	d = 0
+	goto c
+h:
+	D = m.G14
+	if l1 == D {
+		b = c
+		goto a
+	}
+	l = l0
+k:
+	if l == 0 {
+		goto l
+	}
+	u = *(*int32)(unsafe.Add(a, uint32(l)+128))
+	if u != l2 {
+		l = u
+		goto k
+	}
+	b = c
+	goto a
+f:
+	s = *(*int32)(unsafe.Add(a, uint32(g)+8))
+	if !(1 <= s) {
+		d = 0
+		goto c
+	}
+	i = g + 16
+	j = s + -1
+m:
+	t = *(*int32)(unsafe.Add(a, uint32(i)))
+	k = base.B2i32(t == l1) | base.B2i32(t == l2)
+	if k != 0 {
+		b = k
+		goto a
+	}
+	if j != 0 {
+		i = i + 4
+		j = j + -1
+		goto m
+	}
+	b = k
+	goto a
+l:
+	E = m.G14
+	d = base.B2i32(l2 == E)
+	goto c
+i:
+	q = l0
+n:
+	if q == 0 {
+		goto o
+	}
+	z = *(*int32)(unsafe.Add(a, uint32(q)+128))
+	if z != l2 {
+		q = z
+		goto n
+	}
+	b = v
+	goto a
+j:
+	o = n + 16
+	p = w + -1
+p:
+	x = *(*int32)(unsafe.Add(a, uint32(o)))
+	y = base.B2i32(x == l2)
+	if x == l2 {
+		b = y
+		goto a
+	}
+	if p != 0 {
+		o = o + 4
+		p = p + -1
+		goto p
+	}
+	b = y
+	goto a
+o:
+	F = m.G14
+	b = base.B2i32(l2 == F)
+	goto a
+}
+func Fn9628(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn9592(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn9598(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn9633(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn11349(m, b, l1, l2)
-	a = m.M
-	return c
-}
-func Fn11389(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11391(m, a+6999, l0, l1, l2)
-	return b
-}
-func Fn11390(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
-	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
-	a = m.M
-	return c
-}
-func Fn11396(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11391(m, a+7001, l0, l1, l2)
-	return b
-}
-func Fn11401(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11391(m, a+7003, l0, l1, l2)
-	return b
-}
-func Fn11406(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11391(m, a+7005, l0, l1, l2)
-	return b
-}
-func Fn11411(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11391(m, a+7007, l0, l1, l2)
-	return b
-}
-func Fn11416(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11391(m, a+7009, l0, l1, l2)
-	return b
-}
-func Fn11421(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11391(m, a+7011, l0, l1, l2)
-	return b
-}
-func Fn11426(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11391(m, a+7013, l0, l1, l2)
-	return b
-}
-func Fn11436(m *base.Module, l0 int32) int32 {
-	Fn11430(m, l0)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
 	return 0
 }
-func Fn11512(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+841016)
-	return b
-}
-func Fn11535(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn11576(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn9663(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn9664(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn9675(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn9676(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn9678(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn9676(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn9683(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[163])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn9700(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn11542(m, b, l1, l2)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn11582(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11584(m, a+7127, l0, l1, l2)
-	return b
-}
-func Fn11589(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11584(m, a+7129, l0, l1, l2)
-	return b
-}
-func Fn11594(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11584(m, a+7131, l0, l1, l2)
-	return b
-}
-func Fn11604(m *base.Module, l0 int32) int32 {
-	Fn11598(m, l0)
-	return 0
-}
-func Fn11659(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+843280)
-	return b
-}
-func Fn11710(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn11748(m *base.Module, l0 int32) int32 {
+func Fn9701(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn11749(m, b)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn9769(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[164])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[165])))
+	c = Fn9765(m, f, b+822136, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[164]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn9793(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn9794(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn9805(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn9806(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
 	return c
 }
-func Fn11750(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn9808(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn9806(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn9813(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[166])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn9851(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[167])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[168])))
+	c = Fn9847(m, f, b+823160, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[167]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn9874(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn9875(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn9886(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn9887(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn9889(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn9887(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn9894(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[169])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn9927(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[170])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[171])))
+	c = Fn9923(m, f, b+824072, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[170]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn9954(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn9955(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn9966(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn9967(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn9969(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn9967(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn9974(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[172])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn10011(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[173])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[174])))
+	c = Fn9990(m, f, b+830196, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[173]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn10044(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn10038(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn10045(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn10046(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn10047(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn10057(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[175])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn10073(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn10038(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn10045(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn10172(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn10173(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn10184(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn10185(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn10187(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn10185(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn10192(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[176])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn10266(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn11717(m, b, l1, l2)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn11757(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11759(m, a+7213, l0, l1, l2)
-	return b
-}
-func Fn11758(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn10267(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
-	a = m.M
-	return c
-}
-func Fn11764(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11759(m, a+7215, l0, l1, l2)
-	return b
-}
-func Fn11769(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11759(m, a+7217, l0, l1, l2)
-	return b
-}
-func Fn11774(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11759(m, a+7219, l0, l1, l2)
-	return b
-}
-func Fn11779(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11759(m, a+7221, l0, l1, l2)
-	return b
-}
-func Fn11784(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11759(m, a+7223, l0, l1, l2)
-	return b
-}
-func Fn11789(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11759(m, a+7225, l0, l1, l2)
-	return b
-}
-func Fn11794(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11759(m, a+7227, l0, l1, l2)
-	return b
-}
-func Fn11798(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11759(m, a+7229, l0, l1, l2)
-	return b
-}
-func Fn11803(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11759(m, a+7231, l0, l1, l2)
-	return b
-}
-func Fn11808(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11759(m, a+7233, l0, l1, l2)
-	return b
-}
-func Fn11814(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11759(m, a+7235, l0, l1, l2)
-	return b
-}
-func Fn11820(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11759(m, a+7237, l0, l1, l2)
-	return b
-}
-func Fn11826(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11759(m, a+7239, l0, l1, l2)
-	return b
-}
-func Fn11832(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn11759(m, a+7241, l0, l1, l2)
-	return b
-}
-func Fn11842(m *base.Module, l0 int32) int32 {
-	Fn11836(m, l0)
-	return 0
-}
-func Fn11974(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+849704)
-	return b
-}
-func Fn11991(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn12031(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	a := m.M
-	var b, c int32
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn11998(m, b, l1, l2)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn12047(m *base.Module, l0 int32) int32 {
-	Fn12041(m, l0)
+func Fn10302(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[177])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[178])))
+	c = Fn10300(m, f, b+831236, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[177]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
 	return 0
 }
-func Fn12075(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+851308)
-	return b
-}
-func Fn12104(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn12142(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn10327(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn10328(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn10339(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn10340(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn10342(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn10340(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn10347(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[179])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn10366(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[180])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[181])))
+	c = Fn10363(m, f, b+832280, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[180]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn10392(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn10393(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn10404(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn10405(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn10407(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn10405(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn10412(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[182])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn10446(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[183])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[184])))
+	c = Fn10438(m, f, b+835040, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[183]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn10480(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn10475(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn10481(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn10482(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn10483(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn10493(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[185])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn10508(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn10475(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn10481(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn10513(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn12111(m, b, l1, l2)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn10543(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn10544(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
 	a = m.M
+	return 0
+}
+func Fn10555(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn10556(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
 	return c
 }
-func Fn12148(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn12150(m, a+7484, l0, l1, l2)
-	return b
+func Fn10558(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn10556(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
 }
-func Fn12155(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn12150(m, a+7486, l0, l1, l2)
-	return b
-}
-func Fn12165(m *base.Module, l0 int32) int32 {
-	Fn12159(m, l0)
-	return 0
-}
-func Fn12220(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+853352)
-	return b
-}
-func Fn12245(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn12253(m *base.Module, l0 int32) int32 {
-	Fn12247(m, l0)
-	return 0
-}
-func Fn12333(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+854840)
-	return b
-}
-func Fn12353(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn12362(m *base.Module, l0 int32) int32 {
-	Fn12356(m, l0)
-	return 0
-}
-func Fn12415(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+855972)
-	return b
-}
-func Fn12454(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn12494(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn10563(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[186])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn10629(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[187])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[188])))
+	c = Fn10625(m, f, b+836928, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[187]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn10659(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn10654(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn10660(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn10661(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn10662(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn10672(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[189])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn10687(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn10654(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn10660(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn10704(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn10705(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn10716(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn10717(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn10719(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn10717(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn10724(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[190])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn10744(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var g, a, h, i, d, e, f, c int32
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = m.Env.PyObject_GetOptionalAttr(m, l0, l1, a+12)
+	b = m.M
+	if h == 0 {
+		d = m.G5
+		e = *(*int32)(unsafe.Add(b, uint32(d)))
+		if 1073741823 < e {
+			c = d
+		} else {
+			f = m.G5
+			*(*int32)(unsafe.Add(b, uint32(f))) = e + 1
+			c = f
+		}
+	} else {
+		i = *(*int32)(unsafe.Add(b, uint32(a)+12))
+		c = i
+	}
+	m.G0 = a + 16
+	return c
+}
+func Fn10777(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[191])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[192])))
+	c = Fn10761(m, f, b+842432, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[191]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn10821(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn10815(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn10822(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn10823(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn10824(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn10833(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[193])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn10835(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var f, A, B, C, c, g, h, r, s, i, j, t, k, D, l, u int32
+	var E, v, n, w, o, p, x, y, q, z, F, b, d, G, H, e int32
+	f = 1
+	if l0 == l1 {
+		e = f
+		goto b
+	}
+	if l0 == l2 {
+		e = f
+		goto b
+	}
+	A = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	B = *(*int32)(unsafe.Add(a, uint32(A)+84))
+	if -1 < B {
+		goto d
+	}
+	C = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+87)))
+	if C&64 == 0 {
+		goto d
+	}
+	if l1 == 0 {
+		goto e
+	}
+	c = 1
+	if l0 == l1 {
+		b = c
+		goto a
+	}
+	if l0 == l2 {
+		b = c
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(l0)+172))
+	if g != 0 {
+		goto f
+	}
+	h = l0
+g:
+	if h == 0 {
+		goto h
+	}
+	r = *(*int32)(unsafe.Add(a, uint32(h)+128))
+	if r != l1 {
+		h = r
+		goto g
+	}
+	b = c
+a:
+	d = b
+c:
+	return d
+b:
+	return e
+d:
+	G = m.Env.PyErr_GivenExceptionMatches(m, l0, l1)
+	a = m.M
+	if G != 0 {
+		e = f
+		goto b
+	}
+	H = m.Env.PyErr_GivenExceptionMatches(m, l0, l2)
+	a = m.M
+	e = base.B2i32(H != 0)
+	goto b
+e:
+	v = 1
+	if l0 == l2 {
+		b = v
+		goto a
+	}
+	n = *(*int32)(unsafe.Add(a, uint32(l0)+172))
+	if n == 0 {
+		goto i
+	}
+	w = *(*int32)(unsafe.Add(a, uint32(n)+8))
+	if 1 <= w {
+		goto j
+	}
+	d = 0
+	goto c
+h:
+	D = m.G14
+	if l1 == D {
+		b = c
+		goto a
+	}
+	l = l0
+k:
+	if l == 0 {
+		goto l
+	}
+	u = *(*int32)(unsafe.Add(a, uint32(l)+128))
+	if u != l2 {
+		l = u
+		goto k
+	}
+	b = c
+	goto a
+f:
+	s = *(*int32)(unsafe.Add(a, uint32(g)+8))
+	if !(1 <= s) {
+		d = 0
+		goto c
+	}
+	i = g + 16
+	j = s + -1
+m:
+	t = *(*int32)(unsafe.Add(a, uint32(i)))
+	k = base.B2i32(t == l1) | base.B2i32(t == l2)
+	if k != 0 {
+		b = k
+		goto a
+	}
+	if j != 0 {
+		i = i + 4
+		j = j + -1
+		goto m
+	}
+	b = k
+	goto a
+l:
+	E = m.G14
+	d = base.B2i32(l2 == E)
+	goto c
+i:
+	q = l0
+n:
+	if q == 0 {
+		goto o
+	}
+	z = *(*int32)(unsafe.Add(a, uint32(q)+128))
+	if z != l2 {
+		q = z
+		goto n
+	}
+	b = v
+	goto a
+j:
+	o = n + 16
+	p = w + -1
+p:
+	x = *(*int32)(unsafe.Add(a, uint32(o)))
+	y = base.B2i32(x == l2)
+	if x == l2 {
+		b = y
+		goto a
+	}
+	if p != 0 {
+		o = o + 4
+		p = p + -1
+		goto p
+	}
+	b = y
+	goto a
+o:
+	F = m.G14
+	b = base.B2i32(l2 == F)
+	goto a
+}
+func Fn10849(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn10815(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn10822(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn10862(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn12461(m, b, l1, l2)
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn10925(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn10926(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
 	a = m.M
+	return 0
+}
+func Fn10937(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn10938(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
 	return c
 }
-func Fn12501(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn12503(m, a+7681, l0, l1, l2)
-	return b
-}
-func Fn12502(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
-	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
-	a = m.M
+func Fn10940(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn10938(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
 	return c
 }
-func Fn12508(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn12503(m, a+7683, l0, l1, l2)
-	return b
-}
-func Fn12513(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn12503(m, a+7685, l0, l1, l2)
-	return b
-}
-func Fn12518(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn12503(m, a+7687, l0, l1, l2)
-	return b
-}
-func Fn12523(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn12503(m, a+7689, l0, l1, l2)
-	return b
-}
-func Fn12529(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn12503(m, a+7691, l0, l1, l2)
-	return b
-}
-func Fn12539(m *base.Module, l0 int32) int32 {
-	Fn12533(m, l0)
-	return 0
-}
-func Fn12694(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+860320)
-	return b
-}
-func Fn12722(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn12736(m *base.Module, l0 int32) int32 {
-	Fn12730(m, l0)
-	return 0
-}
-func Fn12815(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+862104)
-	return b
-}
-func Fn12840(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn12848(m *base.Module, l0 int32) int32 {
-	Fn12842(m, l0)
-	return 0
-}
-func Fn12897(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+862984)
-	return b
-}
-func Fn12923(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn12931(m *base.Module, l0 int32) int32 {
-	Fn12925(m, l0)
-	return 0
-}
-func Fn12979(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+864052)
-	return b
-}
-func Fn12995(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn13003(m *base.Module, l0 int32) int32 {
-	Fn12997(m, l0)
-	return 0
-}
-func Fn13067(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+865040)
-	return b
-}
-func Fn13095(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn13109(m *base.Module, l0 int32) int32 {
-	Fn13103(m, l0)
-	return 0
-}
-func Fn13172(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+866360)
-	return b
-}
-func Fn13212(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn13247(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13249(m, a+8067, l0, l1, l2)
-	return b
-}
-func Fn13248(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn10945(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
-	b = *(*int32)(unsafe.Add(a, uint32(l0)+152))
-	c = m.T0[b].(func(*base.Module, int32, int32) int32)(m, l0, 0)
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
 	a = m.M
-	return c
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[194])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
 }
-func Fn13254(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13249(m, a+8069, l0, l1, l2)
-	return b
-}
-func Fn13259(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13249(m, a+8071, l0, l1, l2)
-	return b
-}
-func Fn13264(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13249(m, a+8073, l0, l1, l2)
-	return b
-}
-func Fn13269(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13249(m, a+8075, l0, l1, l2)
-	return b
-}
-func Fn13274(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13249(m, a+8077, l0, l1, l2)
-	return b
-}
-func Fn13280(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13249(m, a+8079, l0, l1, l2)
-	return b
-}
-func Fn13285(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13249(m, a+8081, l0, l1, l2)
-	return b
-}
-func Fn13290(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13249(m, a+8083, l0, l1, l2)
-	return b
-}
-func Fn13300(m *base.Module, l0 int32) int32 {
-	Fn13294(m, l0)
-	return 0
-}
-func Fn13423(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+870500)
-	return b
-}
-func Fn13454(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn13468(m *base.Module, l0 int32) int32 {
-	Fn13462(m, l0)
-	return 0
-}
-func Fn13544(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+871940)
-	return b
-}
-func Fn13573(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn13581(m *base.Module, l0 int32) int32 {
-	Fn13575(m, l0)
-	return 0
-}
-func Fn13632(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+872972)
-	return b
-}
-func Fn13665(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn13679(m *base.Module, l0 int32) int32 {
-	Fn13673(m, l0)
-	return 0
-}
-func Fn13759(m *base.Module) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyModuleDef_Init(m, a+874432)
-	return b
-}
-func Fn13815(m *base.Module, l0 int32, l1 int32) int32 {
-	var a, b int32
-	a = m.G1
-	b = m.Env.PyUnicode_FromString(m, a+114606)
-	return b
-}
-func Fn13860(m *base.Module, l0 int32) int32 {
+func Fn10974(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn13861(m, b)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
-	return c
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn13862(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn10975(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
-	var b, c int32
+	var b, g, e, h, f, i, c, j, d int32
 	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
-	c = Fn13822(m, b, l1, l2)
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
 	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn11102(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[195])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[196])))
+	c = Fn11096(m, f, b+845740, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[195]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn11131(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn11139(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn11152(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn11153(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn11164(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn11165(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
 	return c
 }
-func Fn13877(m *base.Module, l0 int32) int32 {
-	var a, b int32
-	a = m.G5
-	b = Fn13878(m, l0, a, 1)
-	return b
+func Fn11167(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn11165(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
 }
-func Fn13879(m *base.Module, l0 int32, l1 int32) int32 {
-	var a int32
-	a = Fn13878(m, l0, l1, 0)
-	return a
+func Fn11172(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[197])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
 }
-func Fn13884(m *base.Module, l0 int32) int32 {
-	var a, b int32
-	a = m.G5
-	b = Fn13885(m, l0, a, 1)
-	return b
+func Fn11236(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn13886(m *base.Module, l0 int32, l1 int32) int32 {
-	var a int32
-	a = Fn13885(m, l0, l1, 0)
-	return a
+func Fn11237(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
 }
-func Fn13889(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8373, l0, l1, l2)
-	return b
-}
-func Fn13896(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8375, l0, l1, l2)
-	return b
-}
-func Fn13902(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8377, l0, l1, l2)
-	return b
-}
-func Fn13907(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8379, l0, l1, l2)
-	return b
-}
-func Fn13912(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8381, l0, l1, l2)
-	return b
-}
-func Fn13917(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8383, l0, l1, l2)
-	return b
-}
-func Fn13923(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8385, l0, l1, l2)
-	return b
-}
-func Fn13928(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8387, l0, l1, l2)
-	return b
-}
-func Fn13933(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8389, l0, l1, l2)
-	return b
-}
-func Fn13938(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8391, l0, l1, l2)
-	return b
-}
-func Fn13943(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8393, l0, l1, l2)
-	return b
-}
-func Fn13948(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8395, l0, l1, l2)
-	return b
-}
-func Fn13953(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8397, l0, l1, l2)
-	return b
-}
-func Fn13959(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8399, l0, l1, l2)
-	return b
-}
-func Fn13965(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8401, l0, l1, l2)
-	return b
-}
-func Fn13970(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8403, l0, l1, l2)
-	return b
-}
-func Fn13975(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8405, l0, l1, l2)
-	return b
-}
-func Fn13981(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8407, l0, l1, l2)
-	return b
-}
-func Fn13987(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8409, l0, l1, l2)
-	return b
-}
-func Fn13993(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8411, l0, l1, l2)
-	return b
-}
-func Fn13998(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8413, l0, l1, l2)
-	return b
-}
-func Fn14003(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8415, l0, l1, l2)
-	return b
-}
-func Fn14008(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8417, l0, l1, l2)
-	return b
-}
-func Fn14013(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8419, l0, l1, l2)
-	return b
-}
-func Fn14018(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8421, l0, l1, l2)
-	return b
-}
-func Fn14023(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8423, l0, l1, l2)
-	return b
-}
-func Fn14028(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	var a, b int32
-	a = m.G2
-	b = Fn13891(m, a+8425, l0, l1, l2)
-	return b
-}
-func Fn14038(m *base.Module, l0 int32) int32 {
-	Fn14032(m, l0)
+func Fn11320(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[198])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[199])))
+	c = Fn11308(m, f, b+849488, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[198]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
 	return 0
+}
+func Fn11355(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn11349(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn11356(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn11357(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn11358(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn11368(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[200])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn11383(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn11349(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn11356(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn11388(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn11438(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn11439(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn11450(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn11451(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn11453(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn11451(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn11458(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[201])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn11521(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[202])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[203])))
+	c = Fn11516(m, f, b+851900, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[202]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn11547(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn11542(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn11548(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn11549(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn11550(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn11561(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[204])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn11577(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn11542(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn11548(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn11606(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn11607(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn11618(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn11619(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn11621(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn11619(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn11626(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[205])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn11651(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g int32
+	var h float64
+	if l0 != l1 {
+		b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+		c = m.G36
+		if b != c {
+			e = m.G35
+			if b != e {
+				f = m.Env.PyObject_RichCompare(m, l0, l1, int32(2))
+				a = m.M
+				g = Fn11653(m, f)
+				a = m.M
+				return g
+			}
+			h = *(*float64)(unsafe.Add(a, uint32(l0)+8))
+			return base.F64_eq(h, float64(0))
+		}
+		d = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+		return d & 1
+	}
+	return 1
+}
+func Fn11682(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[206])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[207])))
+	c = Fn11663(m, f, b+857804, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[206]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn11723(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn11717(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn11724(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn11725(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn11726(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn11735(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[208])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn11751(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn11717(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn11724(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn11756(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn11831(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn11844(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn11845(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn11856(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn11857(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn11859(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn11857(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn11864(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[209])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn11883(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn11884(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn11981(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[210])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[211])))
+	c = Fn11978(m, f, b+860020, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[210]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn12003(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn11998(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn12004(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn12005(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn12006(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn12016(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[212])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn12032(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn11998(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn12004(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn12049(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn12050(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn12061(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn12062(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn12064(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn12062(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn12069(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[213])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn12081(m *base.Module) int32 {
+	a := m.M
+	var g, d, b, c, h, e, f int32
+	var i int64
+	g = m.G0
+	d = 16
+	b = g - d
+	m.G0 = b
+	c = m.G1
+	h = *(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[214])))
+	*(*int32)(unsafe.Add(a, uint32(b)+4)) = h
+	i = *(*int64)(unsafe.Add(a, uint32(c)+uint32(_consts[215])))
+	*(*int64)(unsafe.Add(a, uint32(b)+8)) = i
+	e = m.Env.PyTuple_FromArray(m, b+4, int32(3))
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[216]))) = e
+	m.G0 = b + d
+	if e != 0 {
+		f = 0
+	} else {
+		f = -1
+	}
+	return f
+}
+func Fn12085(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[217])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[218])))
+	c = Fn12079(m, f, b+861992, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[217]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn12116(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn12111(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn12117(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn12118(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn12119(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn12129(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[219])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn12143(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn12111(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn12117(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn12167(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn12168(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn12179(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn12180(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn12182(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn12180(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn12187(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[220])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn12206(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn12207(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn12228(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[221])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[222])))
+	c = Fn12224(m, f, b+863376, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[221]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn12255(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn12256(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn12267(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn12268(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn12270(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn12268(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn12275(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[223])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn12340(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[224])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[225])))
+	c = Fn12337(m, f, b+864632, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[224]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn12364(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn12365(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn12376(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn12377(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn12379(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn12377(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn12384(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[226])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn12429(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[227])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[228])))
+	c = Fn12419(m, f, b+868336, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[227]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn12467(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn12461(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn12468(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn12469(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn12470(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn12479(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	if l2 != 0 {
+		goto a
+	}
+	b = m.G1
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[229])))
+	if c == d {
+		e = m.G1
+		f = m.G6
+		g = *(*int32)(unsafe.Add(a, uint32(f)))
+		m.Env.PyErr_SetString(m, g, e+78322)
+		a = m.M
+		return
+	}
+a:
+	if l1 == 0 {
+		goto b
+	}
+	h = m.G22
+	i = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.Env.PyErr_SetNone(m, i)
+	a = m.M
+b:
+	return
+}
+func Fn12481(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var f, A, B, C, c, g, h, r, s, i, j, t, k, D, l, u int32
+	var E, v, n, w, o, p, x, y, q, z, F, b, d, G, H, e int32
+	f = 1
+	if l0 == l1 {
+		e = f
+		goto b
+	}
+	if l0 == l2 {
+		e = f
+		goto b
+	}
+	A = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	B = *(*int32)(unsafe.Add(a, uint32(A)+84))
+	if -1 < B {
+		goto d
+	}
+	C = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+87)))
+	if C&64 == 0 {
+		goto d
+	}
+	if l1 == 0 {
+		goto e
+	}
+	c = 1
+	if l0 == l1 {
+		b = c
+		goto a
+	}
+	if l0 == l2 {
+		b = c
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(l0)+172))
+	if g != 0 {
+		goto f
+	}
+	h = l0
+g:
+	if h == 0 {
+		goto h
+	}
+	r = *(*int32)(unsafe.Add(a, uint32(h)+128))
+	if r != l1 {
+		h = r
+		goto g
+	}
+	b = c
+a:
+	d = b
+c:
+	return d
+b:
+	return e
+d:
+	G = m.Env.PyErr_GivenExceptionMatches(m, l0, l1)
+	a = m.M
+	if G != 0 {
+		e = f
+		goto b
+	}
+	H = m.Env.PyErr_GivenExceptionMatches(m, l0, l2)
+	a = m.M
+	e = base.B2i32(H != 0)
+	goto b
+e:
+	v = 1
+	if l0 == l2 {
+		b = v
+		goto a
+	}
+	n = *(*int32)(unsafe.Add(a, uint32(l0)+172))
+	if n == 0 {
+		goto i
+	}
+	w = *(*int32)(unsafe.Add(a, uint32(n)+8))
+	if 1 <= w {
+		goto j
+	}
+	d = 0
+	goto c
+h:
+	D = m.G14
+	if l1 == D {
+		b = c
+		goto a
+	}
+	l = l0
+k:
+	if l == 0 {
+		goto l
+	}
+	u = *(*int32)(unsafe.Add(a, uint32(l)+128))
+	if u != l2 {
+		l = u
+		goto k
+	}
+	b = c
+	goto a
+f:
+	s = *(*int32)(unsafe.Add(a, uint32(g)+8))
+	if !(1 <= s) {
+		d = 0
+		goto c
+	}
+	i = g + 16
+	j = s + -1
+m:
+	t = *(*int32)(unsafe.Add(a, uint32(i)))
+	k = base.B2i32(t == l1) | base.B2i32(t == l2)
+	if k != 0 {
+		b = k
+		goto a
+	}
+	if j != 0 {
+		i = i + 4
+		j = j + -1
+		goto m
+	}
+	b = k
+	goto a
+l:
+	E = m.G14
+	d = base.B2i32(l2 == E)
+	goto c
+i:
+	q = l0
+n:
+	if q == 0 {
+		goto o
+	}
+	z = *(*int32)(unsafe.Add(a, uint32(q)+128))
+	if z != l2 {
+		q = z
+		goto n
+	}
+	b = v
+	goto a
+j:
+	o = n + 16
+	p = w + -1
+p:
+	x = *(*int32)(unsafe.Add(a, uint32(o)))
+	y = base.B2i32(x == l2)
+	if x == l2 {
+		b = y
+		goto a
+	}
+	if p != 0 {
+		o = o + 4
+		p = p + -1
+		goto p
+	}
+	b = y
+	goto a
+o:
+	F = m.G14
+	b = base.B2i32(l2 == F)
+	goto a
+}
+func Fn12495(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, h, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = *(*int32)(unsafe.Add(b, uint32(l0)+8))
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn12461(m, h, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn12468(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn12500(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn12541(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn12542(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn12553(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn12554(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn12556(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn12554(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn12561(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[230])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn12588(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn12589(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn12631(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g int32
+	var h float64
+	if l0 != l1 {
+		b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+		c = m.G36
+		if b != c {
+			e = m.G35
+			if b != e {
+				f = m.Env.PyObject_RichCompare(m, l0, l1, int32(2))
+				a = m.M
+				g = Fn12562(m, f)
+				a = m.M
+				return g
+			}
+			h = *(*float64)(unsafe.Add(a, uint32(l0)+8))
+			return base.F64_eq(h, float64(0))
+		}
+		d = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+		return d & 1
+	}
+	return 1
+}
+func Fn12703(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[231])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[232])))
+	c = Fn12698(m, f, b+870468, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[231]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn12738(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn12739(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn12750(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn12751(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn12753(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn12751(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn12758(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[233])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn12822(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[234])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[235])))
+	c = Fn12819(m, f, b+871672, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[234]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn12850(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn12851(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn12863(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn12864(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn12866(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn12864(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn12871(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[236])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn12905(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[237])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[238])))
+	c = Fn12901(m, f, b+872612, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[237]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn12933(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn12934(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn12946(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn12947(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn12949(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn12947(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn12954(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[239])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn12985(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[240])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[241])))
+	c = Fn12983(m, f, b+873672, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[240]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn13005(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn13006(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn13018(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn13019(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn13021(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn13019(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn13026(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[242])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn13050(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, i, j, f, g, k, d, h int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	e = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b < e {
+		goto b
+	}
+	c = e
+c:
+	if c != 0 {
+		goto d
+	}
+	if b == 0 {
+		return 1
+	}
+e:
+	return 0
+d:
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+16)))
+	j = int32(*(*uint8)(unsafe.Add(a, uint32(l1)+16)))
+	f = i - j
+	if c < 2 {
+		d = f
+		goto a
+	}
+	if f != 0 {
+		d = f
+		goto a
+	}
+	g = 16
+	k = m.Env.Memcmp(m, l0+g, l1+g, c)
+	a = m.M
+	d = k
+a:
+	if d != 0 {
+		goto f
+	}
+	h = b - e
+g:
+	if 0 <= h {
+		goto e
+	}
+	return 1
+b:
+	c = b
+	goto c
+f:
+	h = d
+	goto g
+}
+func Fn13056(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn13057(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn13076(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[243])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[244])))
+	c = Fn13071(m, f, b+875000, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[243]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn13098(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn13111(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn13112(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn13115(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var g, b, d, c, e, f int32
+	g = m.G5
+	if l1 != 0 {
+		b = l1
+	} else {
+		b = g
+	}
+	d = *(*int32)(unsafe.Add(a, uint32(b)))
+	if 1073741823 < d {
+	} else {
+		*(*int32)(unsafe.Add(a, uint32(b))) = d + 1
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+40))
+	*(*int32)(unsafe.Add(a, uint32(l0)+40)) = b
+	if c == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(c)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(c))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, c)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn13123(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn13124(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn13126(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn13124(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn13131(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[245])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn13165(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn13166(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn13167(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, i, j, f, g, k, d, h int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	e = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b < e {
+		goto b
+	}
+	c = e
+c:
+	if c != 0 {
+		goto d
+	}
+	if b == 0 {
+		return 1
+	}
+e:
+	return 0
+d:
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+16)))
+	j = int32(*(*uint8)(unsafe.Add(a, uint32(l1)+16)))
+	f = i - j
+	if c < 2 {
+		d = f
+		goto a
+	}
+	if f != 0 {
+		d = f
+		goto a
+	}
+	g = 16
+	k = m.Env.Memcmp(m, l0+g, l1+g, c)
+	a = m.M
+	d = k
+a:
+	if d != 0 {
+		goto f
+	}
+	h = b - e
+g:
+	if 0 <= h {
+		goto e
+	}
+	return 1
+b:
+	c = b
+	goto c
+f:
+	h = d
+	goto g
+}
+func Fn13189(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[246])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[247])))
+	c = Fn13176(m, f, b+878916, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[246]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn13231(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var c, g, a, d, e, f int32
+	c = 0
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	*(*int32)(unsafe.Add(b, uint32(a)+12)) = c
+	d = Fn13223(m, l0, l1, a+12)
+	b = m.M
+	e = *(*int32)(unsafe.Add(b, uint32(a)+12))
+	if d != 1 {
+		Fn13220(m, d, e, 0)
+		b = m.M
+		f = c
+	} else {
+		f = e
+	}
+	m.G0 = a + 16
+	return f
+}
+func Fn13232(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var b, f, c, g, d, e, h, i, j, k, l int32
+	b = 0
+	switch l2 + -1 {
+	case 0:
+		d = b
+		e = b
+		goto a
+	case 1:
+		c = b
+		goto b
+	case 2:
+		goto c
+	default:
+	}
+	j = m.G1
+	k = m.G10
+	l = *(*int32)(unsafe.Add(a, uint32(k)))
+	m.Env.PyErr_SetString(m, l, j+20999)
+	a = m.M
+	return 0
+a:
+	h = *(*int32)(unsafe.Add(a, uint32(l1)))
+	i = Fn13233(m, l0, h, d, e)
+	a = m.M
+	return i
+b:
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	d = g
+	e = c
+	goto a
+c:
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	c = f
+	goto b
+}
+func Fn13246(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn13302(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn13303(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn13306(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var g, b, d, c, e, f int32
+	g = m.G5
+	if l1 != 0 {
+		b = l1
+	} else {
+		b = g
+	}
+	d = *(*int32)(unsafe.Add(a, uint32(b)))
+	if 1073741823 < d {
+	} else {
+		*(*int32)(unsafe.Add(a, uint32(b))) = d + 1
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+40))
+	*(*int32)(unsafe.Add(a, uint32(l0)+40)) = b
+	if c == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(c)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(c))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, c)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn13314(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn13315(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn13317(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn13315(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn13322(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[248])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn13355(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn13356(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = l1 + 16
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn13400(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, f, g, h, i, d, j, k, c int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	e = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != e {
+		goto a
+	}
+	f = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+16)))
+	g = int32(*(*uint8)(unsafe.Add(a, uint32(l1)+16)))
+	if f != g {
+		goto a
+	}
+	h = m.G31
+	if b == 1 {
+		c = h
+		goto b
+	}
+	i = m.G31
+	d = 16
+	j = m.Env.Memcmp(m, l0+d, l1+d, b)
+	a = m.M
+	if j == 0 {
+		c = i
+		goto b
+	}
+a:
+	k = m.G30
+	c = k
+b:
+	return c
+}
+func Fn13401(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, f, d, g, h, i, j, k, c int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	e = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != e {
+		goto a
+	}
+	f = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+16)))
+	d = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	g = int32(*(*uint8)(unsafe.Add(a, uint32(d))))
+	if f != g {
+		goto a
+	}
+	h = m.G31
+	if b == 1 {
+		c = h
+		goto b
+	}
+	i = m.G31
+	j = m.Env.Memcmp(m, l0+16, d, b)
+	a = m.M
+	if j == 0 {
+		c = i
+		goto b
+	}
+a:
+	k = m.G30
+	c = k
+b:
+	return c
+}
+func Fn13432(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[249])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[250])))
+	c = Fn13427(m, f, b+880564, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[249]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn13470(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn13471(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn13474(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var g, b, d, c, e, f int32
+	g = m.G5
+	if l1 != 0 {
+		b = l1
+	} else {
+		b = g
+	}
+	d = *(*int32)(unsafe.Add(a, uint32(b)))
+	if 1073741823 < d {
+	} else {
+		*(*int32)(unsafe.Add(a, uint32(b))) = d + 1
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+40))
+	*(*int32)(unsafe.Add(a, uint32(l0)+40)) = b
+	if c == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(c)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(c))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, c)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn13482(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn13483(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn13485(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn13483(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn13490(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, c, g, f, h, i, d int32
+	b = 0
+	e = m.Env.X_PyObject_GetDictPtr(m, l0)
+	a = m.M
+	if e == b {
+		d = b
+		goto a
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(e)))
+	if c == 0 {
+		d = b
+		goto a
+	}
+	g = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[251])))
+	if l1 == 0 {
+		goto b
+	}
+	h = m.Env.PyDict_SetItem(m, c, f, l1)
+	a = m.M
+	return h
+a:
+	return d
+b:
+	i = m.Env.PyDict_Pop(m, c, f, int32(0))
+	a = m.M
+	d = i
+	goto a
+}
+func Fn13517(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, g, e, h, f, i, c, j, d int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	g = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != g {
+		goto a
+	}
+	if b != 0 {
+		goto c
+	}
+	return 1
+b:
+	return d
+a:
+	d = 0
+	goto b
+c:
+	e = *(*int32)(unsafe.Add(a, uint32(l0)+20))
+	h = int32(*(*uint8)(unsafe.Add(a, uint32(e))))
+	f = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	i = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	if h != i {
+		goto a
+	}
+	c = 1
+	if b == c {
+		d = c
+		goto b
+	}
+	j = m.Env.Memcmp(m, e, f, b)
+	a = m.M
+	if j == 0 {
+		d = c
+		goto b
+	}
+	goto a
+	goto a
+}
+func Fn13521(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, f, g, h, i, d, j, k, c int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	e = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != e {
+		goto a
+	}
+	f = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+16)))
+	g = int32(*(*uint8)(unsafe.Add(a, uint32(l1)+16)))
+	if f != g {
+		goto a
+	}
+	h = m.G31
+	if b == 1 {
+		c = h
+		goto b
+	}
+	i = m.G31
+	d = 16
+	j = m.Env.Memcmp(m, l0+d, l1+d, b)
+	a = m.M
+	if j == 0 {
+		c = i
+		goto b
+	}
+a:
+	k = m.G30
+	c = k
+b:
+	return c
+}
+func Fn13522(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, e, f, d, g, h, i, j, k, c int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	e = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	if b != e {
+		goto a
+	}
+	f = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+16)))
+	d = *(*int32)(unsafe.Add(a, uint32(l1)+20))
+	g = int32(*(*uint8)(unsafe.Add(a, uint32(d))))
+	if f != g {
+		goto a
+	}
+	h = m.G31
+	if b == 1 {
+		c = h
+		goto b
+	}
+	i = m.G31
+	j = m.Env.Memcmp(m, l0+16, d, b)
+	a = m.M
+	if j == 0 {
+		c = i
+		goto b
+	}
+a:
+	k = m.G30
+	c = k
+b:
+	return c
+}
+func Fn13551(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[252])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[253])))
+	c = Fn13548(m, f, b+881576, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[252]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn13583(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn13584(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn13587(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var g, b, d, c, e, f int32
+	g = m.G5
+	if l1 != 0 {
+		b = l1
+	} else {
+		b = g
+	}
+	d = *(*int32)(unsafe.Add(a, uint32(b)))
+	if 1073741823 < d {
+	} else {
+		*(*int32)(unsafe.Add(a, uint32(b))) = d + 1
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+40))
+	*(*int32)(unsafe.Add(a, uint32(l0)+40)) = b
+	if c == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(c)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(c))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, c)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn13595(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn13596(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn13598(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn13596(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn13641(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[254])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[255])))
+	c = Fn13636(m, f, b+883012, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[254]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn13668(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn13681(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn13682(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn13685(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var g, b, d, c, e, f int32
+	g = m.G5
+	if l1 != 0 {
+		b = l1
+	} else {
+		b = g
+	}
+	d = *(*int32)(unsafe.Add(a, uint32(b)))
+	if 1073741823 < d {
+	} else {
+		*(*int32)(unsafe.Add(a, uint32(b))) = d + 1
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+40))
+	*(*int32)(unsafe.Add(a, uint32(l0)+40)) = b
+	if c == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(c)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(c))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, c)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn13693(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn13694(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn13696(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn13694(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn13794(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[256])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[257])))
+	c = Fn13763(m, f, b+892328, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[256]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn13958(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn13964(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn13986(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn14040(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn14041(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn14044(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var g, b, d, c, e, f int32
+	g = m.G5
+	if l1 != 0 {
+		b = l1
+	} else {
+		b = g
+	}
+	d = *(*int32)(unsafe.Add(a, uint32(b)))
+	if 1073741823 < d {
+	} else {
+		*(*int32)(unsafe.Add(a, uint32(b))) = d + 1
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+40))
+	*(*int32)(unsafe.Add(a, uint32(l0)+40)) = b
+	if c == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(c)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(c))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, c)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn14052(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn14053(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn14055(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn14053(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn14199(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[258])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[259])))
+	c = Fn14194(m, f, b+894136, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[258]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn14226(m *base.Module, l0 int32) int32 {
+	a := m.M
+	var b, c, d, g, e, f int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+8))
+	c = m.G5
+	*(*int32)(unsafe.Add(a, uint32(l0)+8)) = c
+	d = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < d {
+	} else {
+		g = m.G5
+		*(*int32)(unsafe.Add(a, uint32(g))) = d + 1
+	}
+	if b == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(b)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(b))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, b)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn14239(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn14240(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn14244(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var g, b, d, c, e, f int32
+	g = m.G5
+	if l1 != 0 {
+		b = l1
+	} else {
+		b = g
+	}
+	d = *(*int32)(unsafe.Add(a, uint32(b)))
+	if 1073741823 < d {
+	} else {
+		*(*int32)(unsafe.Add(a, uint32(b))) = d + 1
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+40))
+	*(*int32)(unsafe.Add(a, uint32(l0)+40)) = b
+	if c == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(c)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(c))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, c)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn14252(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn14253(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn14255(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn14253(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn14263(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var g, a, h, i, d, e, f, c int32
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = m.Env.PyObject_GetOptionalAttr(m, l0, l1, a+12)
+	b = m.M
+	if h == 0 {
+		d = m.G5
+		e = *(*int32)(unsafe.Add(b, uint32(d)))
+		if 1073741823 < e {
+			c = d
+		} else {
+			f = m.G5
+			*(*int32)(unsafe.Add(b, uint32(f))) = e + 1
+			c = f
+		}
+	} else {
+		i = *(*int32)(unsafe.Add(b, uint32(a)+12))
+		c = i
+	}
+	m.G0 = a + 16
+	return c
+}
+func Fn14273(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn14271(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn14272(m, l0, l1)
+	a = m.M
+	return i
+}
+func Fn14304(m *base.Module) int32 {
+	a := m.M
+	var d, e, b, f, c, g int32
+	d = m.G1
+	e = *(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[260])))
+	if e != 0 {
+		goto a
+	}
+	b = m.G1
+	f = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[261])))
+	c = Fn14301(m, f, b+895224, 0)
+	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[260]))) = c
+	if c != 0 {
+		goto a
+	}
+	g = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if g != 0 {
+		return -1
+	}
+a:
+	return 0
+}
+func Fn14327(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var c, d, e, f, g, h, b int32
+	if l0 != 0 {
+		f = m.G1
+		g = m.Env.Py_EnterRecursiveCall(m, f+71091)
+		a = m.M
+		if g != 0 {
+			b = 0
+		} else {
+			h = Fn14328(m, l0, l0)
+			a = m.M
+			m.Env.Py_LeaveRecursiveCall(m)
+			a = m.M
+			b = h
+		}
+		return b
+	}
+	c = m.G1
+	d = m.G12
+	e = *(*int32)(unsafe.Add(a, uint32(d)))
+	m.Env.PyErr_SetString(m, e, c+11117)
+	a = m.M
+	return 0
+}
+func Fn14331(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	a := m.M
+	var g, b, d, c, e, f int32
+	g = m.G5
+	if l1 != 0 {
+		b = l1
+	} else {
+		b = g
+	}
+	d = *(*int32)(unsafe.Add(a, uint32(b)))
+	if 1073741823 < d {
+	} else {
+		*(*int32)(unsafe.Add(a, uint32(b))) = d + 1
+	}
+	c = *(*int32)(unsafe.Add(a, uint32(l0)+40))
+	*(*int32)(unsafe.Add(a, uint32(l0)+40)) = b
+	if c == 0 {
+	} else {
+		e = *(*int32)(unsafe.Add(a, uint32(c)))
+		if 1073741823 < e {
+		} else {
+			f = e + -1
+			*(*int32)(unsafe.Add(a, uint32(c))) = f
+			if f != 0 {
+			} else {
+				m.Env.X_Py_Dealloc(m, c)
+				a = m.M
+			}
+		}
+	}
+	return 0
+}
+func Fn14339(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn14340(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+64))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn14342(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var d, g, h, e, i, j, a, f, c int32
+	d = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	if d != 0 {
+		a = d
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(b, uint32(l0)+72))
+	h = m.G5
+	if g == 0 {
+		a = h
+		goto a
+	}
+	e = 0
+	i = Fn14340(m, l0, l0)
+	b = m.M
+	if i < e {
+		c = e
+		goto b
+	}
+	j = *(*int32)(unsafe.Add(b, uint32(l0)+68))
+	a = j
+a:
+	f = *(*int32)(unsafe.Add(b, uint32(a)))
+	if 1073741823 < f {
+		c = a
+		goto b
+	}
+	*(*int32)(unsafe.Add(b, uint32(a))) = f + 1
+	c = a
+b:
+	return c
+}
+func Fn14374(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.M
+	var g, a, h, i, d, e, f, c int32
+	g = m.G0
+	a = g - 16
+	m.G0 = a
+	h = m.Env.PyObject_GetOptionalAttr(m, l0, l1, a+12)
+	b = m.M
+	if h == 0 {
+		d = m.G5
+		e = *(*int32)(unsafe.Add(b, uint32(d)))
+		if 1073741823 < e {
+			c = d
+		} else {
+			f = m.G5
+			*(*int32)(unsafe.Add(b, uint32(f))) = e + 1
+			c = f
+		}
+	} else {
+		i = *(*int32)(unsafe.Add(b, uint32(a)+12))
+		c = i
+	}
+	m.G0 = a + 16
+	return c
+}
+func Fn14389(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, c, d, e, f, g, h, i int32
+	b = *(*int32)(unsafe.Add(a, uint32(l0)+4))
+	c = *(*int32)(unsafe.Add(a, uint32(b)+52))
+	d = *(*int32)(unsafe.Add(a, uint32(b)+56))
+	if d == 0 {
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if e != 0 {
+		f = m.T0[e].(func(*base.Module, int32, int32) int32)(m, l0, l1)
+		a = m.M
+		return f
+	}
+a:
+	if c == 0 {
+		goto b
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if g != 0 {
+		h = Fn14390(m, l0, l1)
+		a = m.M
+		return h
+	}
+b:
+	i = Fn14391(m, l0, l1)
+	a = m.M
+	return i
 }
