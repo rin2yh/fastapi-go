@@ -290,6 +290,7 @@ type pool struct {
 	workers []atomic.Pointer[worker]
 	done    chan struct{}
 	once    sync.Once
+	keepers sync.WaitGroup
 }
 
 func newPool(n int, spec []byte, funcs map[string]*function) (*pool, error) {
@@ -301,7 +302,7 @@ func newPool(n int, spec []byte, funcs map[string]*function) (*pool, error) {
 			w, err := startWorker(spec, funcs)
 			if errs[i] = err; err == nil {
 				p.workers[i].Store(w)
-				go p.keep(i, w)
+				p.keepers.Go(func() { p.keep(i, w) })
 			}
 		})
 	}
@@ -320,6 +321,8 @@ func (p *pool) keep(i int, w *worker) {
 	for {
 		select {
 		case <-p.done:
+			close(w.stop)
+			<-w.dead
 			return
 		case <-w.dead:
 		}
@@ -336,12 +339,6 @@ func (p *pool) keep(i int, w *worker) {
 		}
 		w = next
 		p.workers[i].Store(w)
-		select {
-		case <-p.done:
-			close(w.stop)
-			return
-		default:
-		}
 	}
 }
 
@@ -356,19 +353,8 @@ func (p *pool) pick() *worker {
 }
 
 func (p *pool) close() {
-	p.once.Do(func() {
-		close(p.done)
-		for i := range p.workers {
-			if w := p.workers[i].Load(); w != nil {
-				select {
-				case <-w.stop:
-				default:
-					close(w.stop)
-				}
-				<-w.dead
-			}
-		}
-	})
+	p.once.Do(func() { close(p.done) })
+	p.keepers.Wait()
 }
 
 func (w *worker) add(id uint32, x *exchange) error {
