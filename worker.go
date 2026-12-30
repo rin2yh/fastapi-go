@@ -14,8 +14,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/rin2yh/go-fastapi-wasm2go/internal/guest"
-	"github.com/rin2yh/go-fastapi-wasm2go/internal/guest/base"
+	"github.com/rin2yh/go-fastapi-wasm2go/internal/parts/h/base"
+	"github.com/rin2yh/go-fastapi-wasm2go/internal/py"
 	"github.com/rin2yh/go-fastapi-wasm2go/internal/pylib"
 )
 
@@ -133,20 +133,22 @@ func (w *worker) run(fsys base.FS) {
 		close(w.dead)
 		_ = wasi.CloseAll()
 		if mod != nil {
-			guest.ReleaseMemory(mod)
+			py.Release(mod)
 		}
 	}()
-	mod = guest.NewWithWASI(wasi, w)
+	image, err := booted()
+	if err != nil {
+		panic(err)
+	}
+	if mod, err = image.Start(wasi, w); err != nil {
+		panic(err)
+	}
 	if exec(mod, "fastapigo_guest.build()") == 0 {
 		exec(mod, "fastapigo_guest.serve()")
 	}
 }
 
-func exec(m *base.Module, source string) int32 {
-	p := guest.FgAlloc(m, int32(len(source)+1))
-	copy(guest.Memory(m)[uint32(p):], source+"\x00")
-	return guest.FgExec(m, p)
-}
+func exec(m *base.Module, source string) int32 { return py.Exec(m, source) }
 
 // Poll, Read and Send are the guest's imports.
 func (w *worker) Poll(_ *base.Module, ms int64) int32 {
@@ -175,13 +177,13 @@ func (w *worker) Poll(_ *base.Module, ms int64) int32 {
 }
 
 func (w *worker) Read(m *base.Module, p int32) {
-	copy(guest.Memory(m)[uint32(p):], w.current)
+	copy(py.Memory(m)[uint32(p):], w.current)
 	w.current = nil
 }
 
 func (w *worker) Send(m *base.Module, p, n int32) {
 	b := make([]byte, n)
-	copy(b, guest.Memory(m)[uint32(p):])
+	copy(b, py.Memory(m)[uint32(p):])
 	f := decodeFrame(b)
 	switch f.kind {
 	case 'U':

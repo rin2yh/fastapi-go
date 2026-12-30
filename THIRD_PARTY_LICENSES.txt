@@ -1,11 +1,13 @@
 Third-party licenses
 
-internal/guest is Go code generated from a WebAssembly module, and
+internal/parts is Go code generated from WebAssembly modules, and
 internal/pylib/python.zip holds Python bytecode. Both are modified (compiled,
-translated or patched) forms of the software below. Where a component offers a
+translated or patched) forms of the software below. The Python modules listed
+in build/convert.txt are in internal/parts as well, converted to C by Cython. Where a component offers a
 choice of licenses that includes MIT, it is used under MIT.
 
-- wasm2go (runtime support code in internal/guest, build/wasm2go-jumptable.patch): MIT
+- wasm2go (runtime support code in internal/parts, build/wasm2go-jumptable.patch, build/wasm2go-parts.patch): MIT
+- Cython 3.3.2 (utility code in the converted modules): Apache-2.0
 - CPython 3.15.2: PSF-2.0 and the licenses of incorporated software
 - annotated-doc 0.0.7: MIT
 - annotated-types 0.9.0: MIT

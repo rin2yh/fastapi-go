@@ -1,7 +1,8 @@
 # go-fastapi-wasm2go
 
-本物のFastAPIをGoから使うためのライブラリです。FastAPI・pydantic・CPythonを1つのwasmに固め、
-[goccy/wasm2go](https://github.com/goccy/wasm2go) でGoのパッケージに変換しています。cgoもPythonもwasmランタイムも使いません。
+本物のFastAPIをGoから使うためのライブラリです。CPython、pydantic-core、そしてFastAPI・Starlette・pydanticなどのPythonモジュールを
+それぞれwasmにし、[goccy/wasm2go](https://github.com/goccy/wasm2go) でGoのパッケージに変換しています。
+PythonモジュールはCythonでCに直してからwasmにしています。cgoもPythonもwasmランタイムも使いません。
 
 非公式のプロジェクトです。FastAPIの開発者とは関係ありません。
 
@@ -48,20 +49,37 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 
 ## しくみ
 
-- `internal/guest` は変換後のGoコード、`internal/pylib/python.zip` は標準ライブラリとFastAPIのバイトコードです。
-- FastAPIはインポート済みの状態でwasmに焼き込まれています。
+- 変換後のGoコードは `internal/parts` にあり、部品ごとに別のGoモジュールです。
+  - `h`: CPython
+  - `p`: pydantic-core
+  - `c0`〜`c3`: `build/convert.txt` に挙げたPythonモジュール(FastAPI、Starlette、pydantic、標準ライブラリなど299個)
+- 部品は1つのメモリを共有します。`internal/link` が部品どうしの呼び出しをつなぎ、`internal/py` がインタプリタを起動します。
+  どちらも手書きではなく、`internal/link` はビルド時に生成されます。
+- `build/convert.txt` にないモジュールは、`internal/pylib/python.zip` のバイトコードをCPythonが実行します。
+  anyioの全体と、FastAPI・Starletteの一部(`fastapi.routing` など)がこれにあたります。変換すると公式テストの結果が変わるためです。
+- プロセスで最初にアプリを起動するとき、FastAPIをインポートしたインタプリタを1つ作り、そのメモリを保存します(約1秒)。
+  以後のワーカーは保存したメモリから始まります。
 - 1つのワーカーが1つのインタプリタを持ちます。状態はGo側にあるので、どのワーカーでもリクエストを処理できます。数は `app.Workers` で変えられ、既定は `GOMAXPROCS` です。
 - イベントループの待ち時間はGoが受け持ち、ハンドラーはgoroutineで動きます。1つのワーカーでも、待っているハンドラーは並行に進みます。
 
 ## 未対応
 
 - WebSocket、ストリーミング応答、ファイルのアップロード（`UploadFile`）、独自のミドルウェア
-- 文字列のハッシュの種は、wasmを作ったときの値に固定されます。同じ種を共有するため、公開環境ではハッシュ衝突攻撃への耐性が通常のPythonより下がります。
+- 文字列のハッシュの種は、プロセスごとに決まり、そのプロセスのワーカーすべてが同じ種を使います。
 
 ## wasmの作り直し
 
-`build/build.sh` が、固定した版の材料から `fastapi.wasm` を作り、`internal/guest` へ変換します。wasm2goには、
-未対応の形のジャンプテーブルを含む関数をGoの本体のまま残す3行の修正（`build/wasm2go-jumptable.patch`）を当てています。
+`build/build.sh` が、固定した版の材料から部品ごとのwasmを作り、`internal/parts` へ変換して、`internal/link` を生成します。
+4コア・16GBのLinuxで約90分かかります。wasm2goには2つの修正を当てています。
+
+- `build/wasm2go-jumptable.patch`: 未対応の形のジャンプテーブルを含む関数を、Goの本体のまま残します。
+- `build/wasm2go-parts.patch`: 取り込んだ変数と関数表を持つwasm(部品)を変換できるようにし、部品をつなぐコードを生成するツールを足します。
+
+変換するPythonモジュールを変えるときは `build/convert.txt` を編集します。
+
+リポジトリの中では、`go.mod` の `replace` によって `internal/parts` のフォルダがそのまま使われます。外から `go get` したときは
+`replace` は読まれず、`go.mod` の `require` に書いた版の部品が使われます。部品を作り直してmainに入れたあとは、
+`require` の版をそのコミットのものに書き直してください。
 
 材料の版を変えたときは、`THIRD_PARTY_LICENSES.txt` も更新してください。
 
@@ -69,5 +87,5 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 
 このリポジトリのコードは[MIT License](LICENSE)です。
 
-変換後のコードと `python.zip` には、CPython、pydantic-core、pydantic、FastAPIなどが含まれます。
+変換後のコードと `python.zip` には、CPython、pydantic-core、pydantic、FastAPI、Cythonの補助コードなどが含まれます。
 それぞれのライセンスは [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt) にまとめています。
