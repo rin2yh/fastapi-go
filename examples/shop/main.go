@@ -54,7 +54,7 @@ func (s *store) createItem(_ context.Context, in CreateItem) (Item, error) {
 	return in.Item, nil
 }
 
-func (s *store) getItem(_ context.Context, in GetItem) (Item, error) {
+func (s *store) readItem(_ context.Context, in GetItem) (Item, error) {
 	s.mu.Lock()
 	defer s.mu.Unlock()
 	if in.ID > len(s.items) {
@@ -71,7 +71,7 @@ func main() {
 	s := &store{}
 	items := app.Group("/items", fastapi.Tags("items"))
 	items.Post("", s.createItem, fastapi.Status(http.StatusCreated))
-	items.Get("/{id}", s.getItem)
+	items.Get("/{id}", s.readItem)
 
 	if err := app.Start(); err != nil {
 		log.Fatal(err)

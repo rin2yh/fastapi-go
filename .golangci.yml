@@ -15,6 +15,8 @@ linters:
     custom:
       funcname:
         type: module
+        settings:
+          verbs: [get, patch, pump, push, put, use]
       mimicmock:
         type: module
       nocomment:
@@ -36,6 +38,12 @@ linters:
     paths:
       - ^internal/parts/
       - ^internal/link/
+    rules:
+      # FastAPIの名前に合わせた公開API
+      - path: ^fastapi\.go$
+        linters:
+          - funcname
+        text: ^(Depends|CORS|GZip|Security) は
 issues:
   max-issues-per-linter: 0
   max-same-issues: 0
