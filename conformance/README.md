@@ -31,6 +31,8 @@ go run ./conformance tests/test_application.py
 理由は [known.tsv](known.tsv) に手で書いています。理由のない失敗があるとき、または理由を書いたテストが通るようになったときは、
 終了コードが1になります。通常のPythonで集めた全件と照合するので、読み込めなかったファイルのテストも数に入ります。
 
+`known.tsv` のパターンが、成功しているテストまで含むときも終了コードは1です。そのテストが壊れたときに気づけるようにするためです。
+
 ## しくみ
 
 - FastAPI、pydantic、Starletteなどは、`internal/parts` の変換後のコードと `internal/pylib/python.zip` をそのまま使います。
@@ -39,5 +41,8 @@ go run ./conformance tests/test_application.py
   置き換えます。同期の関数は、本番の `build/fastapigo_guest.py` と同じように、その場で実行されます。
 - テストのパッケージが読み込み時に求める `os.getuid` と `ssl` の定数、OpenTelemetry SDKのスレッドプールとctypesも補っています。
 - テストファイルごとに新しいインタプリタを使います。途中で止まったときは、そのテストを失敗とし、残りを続けます。
+- テストはファイルを書き込むので、同時に動くインタプリタは、それぞれ自分のファイルシステムを持ちます。
+- 1つのテストは、準備・本体・後片付けの3回結果を報告します。成功以外の最初の結果を採り、後片付けの報告まで届いて初めて成功とします。
+- 時間内に終わらないテストは失敗とします。goroutineは外から止められないので、そのまま残して次へ進みます。
 
 `build/build.sh` の版を変えたときは、`setup.sh` と `requirements.txt` も合わせてください。

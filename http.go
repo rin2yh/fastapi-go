@@ -63,13 +63,13 @@ func (a *App) ServeHTTP(rw http.ResponseWriter, r *http.Request) {
 	defer w.remove(id)
 	meta, err := json.Marshal(describe(r, more))
 	if err != nil {
-		http.Error(rw, "Bad Request", http.StatusBadRequest) // not UTF-8
+		http.Error(rw, "Bad Request", http.StatusBadRequest)
 		return
 	}
 	w.in.push(frame{'R', id, meta, first})
 	rc := http.NewResponseController(rw)
 	if more {
-		_ = rc.EnableFullDuplex() // HTTP/1 only; elsewhere it already is
+		_ = rc.EnableFullDuplex()
 		go w.pump(id, r.Body)
 	}
 
@@ -171,7 +171,6 @@ func describe(r *http.Request, more bool) requestMeta {
 	return m
 }
 
-// latin1 gives each byte its own code point, as ASGI's header bytes are read back.
 func latin1(s string) string {
 	for i := range len(s) {
 		if s[i] >= 0x80 {

@@ -19,8 +19,6 @@ import (
 	"github.com/rin2yh/go-fastapi-wasm2go/internal/pylib"
 )
 
-// A frame is a kind, a request or call id, a JSON header and raw bytes.
-// build/fastapigo_guest.py documents the kinds.
 type frame struct {
 	kind byte
 	id   uint32
@@ -41,7 +39,6 @@ func decodeFrame(b []byte) frame {
 	return frame{b[0], binary.LittleEndian.Uint32(b[1:]), b[9:n], b[n:]}
 }
 
-// queue never blocks its writer, so a slow client cannot hold up the event loop.
 type queue struct {
 	mu     sync.Mutex
 	items  []frame
@@ -77,7 +74,6 @@ type exchange struct {
 	out *queue
 }
 
-// worker is one interpreter. Only its own goroutine touches the module.
 type worker struct {
 	funcs   map[string]*function
 	in      *queue
@@ -150,7 +146,6 @@ func (w *worker) run(fsys base.FS) {
 
 func exec(m *base.Module, source string) int32 { return py.Exec(m, source) }
 
-// Poll, Read and Send are the guest's imports.
 func (w *worker) Poll(_ *base.Module, ms int64) int32 {
 	var timeout <-chan time.Time
 	if ms > 0 {
@@ -283,7 +278,6 @@ func result(id uint32, fn *function, ctx context.Context, args []byte) (out fram
 	return frame{kind: 'V', id: id, meta: []byte("{}"), body: body}
 }
 
-// pool spreads requests over workers. State lives in Go, so any worker can serve any request.
 type pool struct {
 	spec    []byte
 	funcs   map[string]*function
@@ -316,7 +310,6 @@ func newPool(n int, spec []byte, funcs map[string]*function) (*pool, error) {
 	return p, nil
 }
 
-// keep replaces a worker whose interpreter failed.
 func (p *pool) keep(i int, w *worker) {
 	for {
 		select {

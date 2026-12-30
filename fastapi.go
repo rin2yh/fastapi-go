@@ -1,8 +1,3 @@
-// Package fastapi is the real FastAPI, usable from Go.
-//
-// FastAPI, pydantic and CPython are compiled to WebAssembly and translated to Go by goccy/wasm2go,
-// so routing, validation, dependency injection and OpenAPI are FastAPI's own. Handlers, dependencies
-// and models are Go functions and structs.
 package fastapi
 
 import (
@@ -19,10 +14,8 @@ import (
 	"unicode"
 )
 
-// None is the input of a handler that takes nothing, and the output of one that returns nothing.
 type None = struct{}
 
-// HTTPError becomes FastAPI's HTTPException when a handler or dependency returns it.
 type HTTPError struct {
 	Status int               `json:"status"`
 	Detail any               `json:"detail"`
@@ -31,7 +24,6 @@ type HTTPError struct {
 
 func (e *HTTPError) Error() string { return fmt.Sprintf("%d: %v", e.Status, e.Detail) }
 
-// Response, returned by a handler, is sent as it is, without a response model.
 type Response struct {
 	Status int
 	Header http.Header
@@ -45,10 +37,9 @@ type function struct {
 	spec funcSpec
 }
 
-// App is a FastAPI application and an http.Handler.
 type App struct {
 	*Router
-	Workers int // interpreters to run, GOMAXPROCS if 0
+	Workers int
 	args    map[string]any
 	schemes map[string]schemeSpec
 	deps    map[string]*function
@@ -61,10 +52,8 @@ type App struct {
 	pool    *pool
 }
 
-// Option sets one argument of FastAPI(...).
 type Option func(map[string]any)
 
-// Arg passes any keyword argument of FastAPI(...) whose value is plain JSON.
 func Arg(name string, value any) Option { return func(a map[string]any) { a[name] = value } }
 
 func Title(s string) Option       { return Arg("title", s) }
@@ -83,14 +72,12 @@ func New(opts ...Option) *App {
 	return a
 }
 
-// Router registers routes under a prefix, with shared options.
 type Router struct {
 	app    *App
 	prefix string
 	opts   []RouteOption
 }
 
-// Group returns a router below r, as FastAPI's APIRouter.
 func (r *Router) Group(prefix string, opts ...RouteOption) *Router {
 	return &Router{app: r.app, prefix: r.prefix + prefix, opts: append(append([]RouteOption{}, r.opts...), opts...)}
 }
@@ -100,10 +87,8 @@ type routeOptions struct {
 	deps []string
 }
 
-// RouteOption sets one argument of a path operation.
 type RouteOption func(*routeOptions)
 
-// RouteArg passes any keyword argument of a path operation whose value is plain JSON.
 func RouteArg(name string, value any) RouteOption {
 	return func(o *routeOptions) { o.args[name] = value }
 }
@@ -120,7 +105,6 @@ func Tags(tags ...string) RouteOption {
 	}
 }
 
-// Require runs the named dependencies before the handler, without passing their values.
 func Require(names ...string) RouteOption {
 	return func(o *routeOptions) { o.deps = append(o.deps, names...) }
 }
@@ -143,7 +127,6 @@ func (r *Router) Delete[In, Out any](path string, h Handler[In, Out], opts ...Ro
 	r.Handle(http.MethodDelete, path, h, opts...)
 }
 
-// Handle registers h. It panics on an input or output type that has no FastAPI counterpart.
 func (r *Router) Handle[In, Out any](method, path string, h Handler[In, Out], opts ...RouteOption) {
 	a := r.app
 	path = r.prefix + path
@@ -168,8 +151,6 @@ func (r *Router) Handle[In, Out any](method, path string, h Handler[In, Out], op
 	a.routes = append(a.routes, route)
 }
 
-// Depends names a Go function as a dependency, used by an input field tagged depends:"name".
-// FastAPI resolves it, once per request. Register it before the routes that use it.
 func (a *App) Depends[In, Out any](name string, h Handler[In, Out]) {
 	if _, ok := a.deps[name]; ok {
 		panic("fastapi: dependency " + name + " registered twice")
@@ -203,7 +184,6 @@ func register[In, Out any](a *App, h Handler[In, Out], label string) *function {
 	return f
 }
 
-// funcName turns createItem into create_item, from which FastAPI makes the summary and operation id.
 func funcName(h any, label string) string {
 	name := runtime.FuncForPC(reflect.ValueOf(h).Pointer()).Name()
 	name = strings.TrimSuffix(name[strings.LastIndexByte(name, '.')+1:], "-fm")
@@ -233,16 +213,13 @@ func snake(s string) string {
 
 type requestKey struct{}
 
-// Request returns the HTTP request a handler or dependency serves. Its body belongs to FastAPI.
 func Request(ctx context.Context) *http.Request {
 	r, _ := ctx.Value(requestKey{}).(*http.Request)
 	return r
 }
 
-// CORS adds Starlette's CORSMiddleware; args are its keyword arguments.
 func (a *App) CORS(args map[string]any) { a.use("cors", args) }
 
-// GZip adds Starlette's GZipMiddleware; args are its keyword arguments.
 func (a *App) GZip(args map[string]any) { a.use("gzip", args) }
 
 func (a *App) use(name string, args map[string]any) {
@@ -256,18 +233,15 @@ func orEmpty(m map[string]any) map[string]any {
 	return m
 }
 
-// Security names a scheme of fastapi.security, used by an input field tagged security:"name".
 func (a *App) Security(name string, s Scheme) { a.schemes[name] = schemeSpec(s) }
 
 type Scheme schemeSpec
 
-// HTTPCredentials is the value of HTTPBearer.
 type HTTPCredentials struct {
 	Scheme      string `json:"scheme"`
 	Credentials string `json:"credentials"`
 }
 
-// BasicCredentials is the value of HTTPBasic.
 type BasicCredentials struct {
 	Username string `json:"username"`
 	Password string `json:"password"`
@@ -282,7 +256,6 @@ func OAuth2PasswordBearer(tokenURL string) Scheme {
 	return Scheme{"OAuth2PasswordBearer", map[string]any{"tokenUrl": tokenURL}}
 }
 
-// Start builds the application in every worker. ServeHTTP does it on the first request.
 func (a *App) Start() error {
 	a.start.Do(func() {
 		funcs := map[string]funcSpec{}
@@ -303,7 +276,6 @@ func (a *App) Start() error {
 	return a.err
 }
 
-// Close stops the workers. Requests in flight are cancelled.
 func (a *App) Close() error {
 	a.start.Do(func() { a.err = errors.New("fastapi: closed") })
 	if a.pool != nil {

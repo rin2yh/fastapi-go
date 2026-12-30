@@ -144,14 +144,13 @@ func (s schema) model(t reflect.Type) (*typeSpec, error) {
 			opts["default"] = reflect.Zero(f.Type).Interface()
 		}
 		if d, ok := opts["default"]; ok && d != nil {
-			opts["validate_default"] = true // it arrives as JSON: a time is a string until then
+			opts["validate_default"] = true
 		}
 		m.Fields = append(m.Fields, fieldSpec{tag, ft, opts})
 	}
 	return &typeSpec{Kind: "model", Name: name}, nil
 }
 
-// The struct tags that become arguments of pydantic's Field, or of Query, Path and their kin.
 var textTags = []string{"title", "description", "pattern"}
 var jsonTags = []string{"gt", "ge", "lt", "le", "multiple_of", "min_length", "max_length", "deprecated", "examples"}
 
@@ -217,7 +216,6 @@ func (s schema) field(f reflect.StructField) (*typeSpec, map[string]any, error) 
 
 var sources = []string{"path", "query", "header", "cookie", "body", "form", "depends", "security"}
 
-// inputs reads a handler's input struct: one parameter for each tagged field.
 func (a *App) inputs(t reflect.Type) ([]paramSpec, [][]int, error) {
 	params, fields := []paramSpec{}, [][]int{}
 	if t.Kind() != reflect.Struct {
@@ -225,7 +223,7 @@ func (a *App) inputs(t reflect.Type) ([]paramSpec, [][]int, error) {
 	}
 	for _, f := range reflect.VisibleFields(t) {
 		if f.Anonymous && f.Type.Kind() == reflect.Struct {
-			continue // its fields follow
+			continue
 		}
 		var in, name string
 		for _, s := range sources {
@@ -277,7 +275,6 @@ func decodeInput(in reflect.Value, fields [][]int, args []byte) error {
 		}
 		field := in.FieldByIndex(index)
 		if err := json.Unmarshal(v, field.Addr().Interface()); err != nil {
-			// pydantic accepted a value the Go type cannot hold, such as an int past 64 bits.
 			return &HTTPError{Status: http.StatusUnprocessableEntity, Detail: err.Error()}
 		}
 	}
