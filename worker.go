@@ -14,9 +14,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/rin2yh/fastapi-go/internal/guest"
-	"github.com/rin2yh/fastapi-go/internal/guest/base"
-	"github.com/rin2yh/fastapi-go/internal/pylib"
+	"github.com/rin2yh/go-fastapi-wasm2go/internal/guest"
+	"github.com/rin2yh/go-fastapi-wasm2go/internal/guest/base"
+	"github.com/rin2yh/go-fastapi-wasm2go/internal/pylib"
 )
 
 // A frame is a kind, a request or call id, a JSON header and raw bytes.

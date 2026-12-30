@@ -3,8 +3,8 @@
 package p115
 
 import (
-	base "github.com/rin2yh/fastapi-go/internal/guest/base"
-	_ "github.com/rin2yh/fastapi-go/internal/guest/p114"
+	base "github.com/rin2yh/go-fastapi-wasm2go/internal/guest/base"
+	_ "github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p114"
 	"math"
 	"unsafe"
 )

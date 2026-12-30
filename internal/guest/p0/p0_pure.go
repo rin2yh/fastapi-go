@@ -3,7 +3,7 @@
 package p0
 
 import (
-	base "github.com/rin2yh/fastapi-go/internal/guest/base"
+	base "github.com/rin2yh/go-fastapi-wasm2go/internal/guest/base"
 	"unsafe"
 )
 

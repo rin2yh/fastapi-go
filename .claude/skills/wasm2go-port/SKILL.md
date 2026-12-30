@@ -7,15 +7,15 @@ description: 既存のライブラリや言語処理系(Python、Rust、C/C++な
 
 本物のライブラリをwasmにし、goccy/wasm2goでGoパッケージへ変換する。範囲は、変換後のパッケージがビルドでき、Goから呼べることを確かめるまで。利用者向けのGo APIの設計は、その後の別の作業として扱う。
 
-実例は https://github.com/rin2yh/fastapi-go の `build/`(CPython + pydantic-core + FastAPI)。特に `build.sh` は、材料の取得から変換までを通しで行う。読める場合は、手を動かす前に読む。
+実例は https://github.com/rin2yh/go-fastapi-wasm2go の `build/`(CPython + pydantic-core + FastAPI)。特に `build.sh` は、材料の取得から変換までを通しで行う。読める場合は、手を動かす前に読む。
 
 ## 進め方の原則
 
-変換は1回に何分もかかり、メモリも数GB使う。fastapi-goでは約1.25万関数のwasmで8分強、約4.3GBだった。だから、**wasmの段階で直せる問題はすべて直してから変換する**。
+変換は1回に何分もかかり、メモリも数GB使う。go-fastapi-wasm2goでは約1.25万関数のwasmで8分強、約4.3GBだった。だから、**wasmの段階で直せる問題はすべて直してから変換する**。
 
 始める前に次を確かめる。会話から分かるものは聞き直さない。
 
-- **利用者が書く言語**。「PythonのアプリをGoに載せる」のか、「Goでアプリを書き、中で本物が動く」のかで、ホスト関数の形が変わる。fastapi-goではここを取り違えて手戻りした。
+- **利用者が書く言語**。「PythonのアプリをGoに載せる」のか、「Goでアプリを書き、中で本物が動く」のかで、ホスト関数の形が変わる。go-fastapi-wasm2goではここを取り違えて手戻りした。
 - **本物を使うこと**。似たものを自作する案に置き換えない。
 - **動かす場所**。サーバーか、ブラウザか。
 
@@ -26,7 +26,7 @@ description: 既存のライブラリや言語処理系(Python、Rust、C/C++な
    - その他の処理系: goccy/go-spidermonkey、goccy/go-perl
 2. goccy/wasm2goのREADMEと `docs/`(`cli.md`、`wasi.md`、`large-modules.md`、`memory-sharing.md`)を読む。更新が速いので、以下の記述と食い違えば現在の資料を優先する。
 3. ncruces/wasm2goは別のツール。小さなCライブラリ向けで、単一ファイルを出力する。
-4. 既製のwasmがあれば、まずそれで対象が動くかを確かめる。不要なものまで入っていて大きい場合は、必要な部分だけで自前ビルドする。fastapi-goでは111MB・約10万関数が12.4MB・約1.25万関数になった。
+4. 既製のwasmがあれば、まずそれで対象が動くかを確かめる。不要なものまで入っていて大きい場合は、必要な部分だけで自前ビルドする。go-fastapi-wasm2goでは111MB・約10万関数が12.4MB・約1.25万関数になった。
 
 材料は版とSHA-256を固定する。取得が拒否された場合は、許可されている公式の配布元で同じものを探し、なければ利用者に伝える。
 
@@ -103,7 +103,7 @@ GOGC=30 GOMEMLIMIT=4500MiB wasm2go -i app.wasm -out-dir internal/guest -pkg gues
 
 ### 途中で止まったとき
 
-- `jump-table ... not followed by indirect JMP` または `indexed load`: 関数をアセンブリに直す処理が、Goコンパイラの出力した形に未対応。まず最新のwasm2goで試す。直らなければ、`internal/gcasm` のamd64側とarm64側の該当エラーを `errUnsupportedJumpTable` で包む。その関数だけがGoの本体のまま残る。fastapi-goの `build/wasm2go-jumptable.patch` が実例。**両方を同時に直す。** 片方だけだと、もう片方で最初からやり直しになる。
+- `jump-table ... not followed by indirect JMP` または `indexed load`: 関数をアセンブリに直す処理が、Goコンパイラの出力した形に未対応。まず最新のwasm2goで試す。直らなければ、`internal/gcasm` のamd64側とarm64側の該当エラーを `errUnsupportedJumpTable` で包む。その関数だけがGoの本体のまま残る。go-fastapi-wasm2goの `build/wasm2go-jumptable.patch` が実例。**両方を同時に直す。** 片方だけだと、もう片方で最初からやり直しになる。
 - その他のアセンブリ化の失敗: 同じように、関数単位でGoの本体へ戻す仕組みがないかを探す。最後の手段は `-pure`(すべてGoの本体)。
 - wasm2goに手を入れたら、関係するテストを通し、差分をパッチとしてリポジトリに残す。元のリポジトリへのIssueやPRは、利用者に頼まれたときだけ出す。
 

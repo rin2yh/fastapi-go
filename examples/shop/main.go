@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"sync"
 
-	fastapi "github.com/rin2yh/fastapi-go"
+	fastapi "github.com/rin2yh/go-fastapi-wasm2go"
 )
 
 type Item struct {

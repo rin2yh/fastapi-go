@@ -1,11 +1,11 @@
 package guest
 
 import (
-	base "github.com/rin2yh/fastapi-go/internal/guest/base"
+	base "github.com/rin2yh/go-fastapi-wasm2go/internal/guest/base"
 	"sync"
 	"sync/atomic"
 	"unsafe"
-	_ "github.com/rin2yh/fastapi-go/internal/guest/p120"
+	_ "github.com/rin2yh/go-fastapi-wasm2go/internal/guest/p120"
 	_ "embed"
 )
 

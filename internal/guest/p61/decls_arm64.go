@@ -7,14 +7,14 @@ package p61
 import (
 	"unsafe"
 
-	base "github.com/rin2yh/fastapi-go/internal/guest/base"
+	base "github.com/rin2yh/go-fastapi-wasm2go/internal/guest/base"
 )
 
 var _ = unsafe.Pointer(nil)
 
 var _ = base.Module{}
 
-//go:linkname gcasmLNgcasmH36 github.com/rin2yh/fastapi-go/internal/guest/base.I64_trunc_sat_f64_s
+//go:linkname gcasmLNgcasmH36 github.com/rin2yh/go-fastapi-wasm2go/internal/guest/base.I64_trunc_sat_f64_s
 func gcasmLNgcasmH36(a0 float64) int64
 
 func gcasmH36(a0 float64) int64 {
