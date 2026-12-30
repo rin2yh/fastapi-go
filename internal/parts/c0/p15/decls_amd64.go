@@ -17,13 +17,13 @@ var _ = base.Module{}
 
 // Jump-table dispatch tables, filled at init by signature scan.
 
-func Fn10978_jtpc() unsafe.Pointer
+func Fn11230_jtpc() unsafe.Pointer
 
-var Fn10978_jt344 [10]uint64
+var Fn11230_jt344 [10]uint64
 
 func init() {
-	gcasmJTInit(Fn10978_jtpc(), []gcasmJTSpec{
-		{tab: Fn10978_jt344[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x9}, sigs: []uint64{0x6edf2c45, 0x6ee79a47, 0x69aebe07, 0x69a34261, 0x5baf55e6, 0x64afa614, 0x5bb8969c, 0x5f73b8ca, 0x5f7fea41, 0x5b903643}},
+	gcasmJTInit(Fn11230_jtpc(), []gcasmJTSpec{
+		{tab: Fn11230_jt344[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x9}, sigs: []uint64{0x3e92cc99, 0x3e84654b, 0x3934a623, 0x39402895, 0x51bc76b2, 0x34072540, 0x51c5a9d0, 0x303da5f6, 0x303177e5, 0x51e2954f}},
 	})
 }
 

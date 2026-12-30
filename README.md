@@ -52,12 +52,12 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 - 変換後のGoコードは `internal/parts` にあり、部品ごとに別のGoモジュールです。
   - `h`: CPython
   - `p`: pydantic-core
-  - `c0`〜`c3`: `build/convert.txt` に挙げたPythonモジュール(FastAPI、Starlette、pydantic、anyio、標準ライブラリなど337個)
+  - `c0`〜`c3`: `build/convert.txt` に挙げたPythonモジュール(FastAPI、Starlette、pydantic、anyio、標準ライブラリなど340個)
 - 部品は1つのメモリを共有します。`internal/link` が部品どうしの呼び出しをつなぎ、`internal/py` がインタプリタを起動します。
   どちらも手書きではなく、`internal/link` はビルド時に生成されます。
-- `build/convert.txt` にないモジュールは、`internal/pylib/python.zip` のバイトコードをCPythonが実行します。
-  FastAPI・Starlette・anyioでは、次の3個だけがこれにあたります。変換すると公式テストの結果が変わるためです。
-  `starlette.concurrency`、`starlette.middleware.base`、`anyio._core._tasks`
+- FastAPI、Starlette、pydantic、anyioのモジュールは、変換できるものをすべて変換しています。`build/convert.txt` にないモジュール
+  (Cythonが変換できないもの、呼び出し元のフレームを調べるもの、標準ライブラリの一部など)は、
+  `internal/pylib/python.zip` のバイトコードをCPythonが実行します。
 - FastAPIの公式テストを変換後のインタプリタで動かす仕組みが `conformance` にあります。結果と、失敗・対象外の理由は
   [conformance/RESULTS.md](conformance/RESULTS.md) にまとめています。
 - プロセスで最初にアプリを起動するとき、FastAPIをインポートしたインタプリタを1つ作り、そのメモリを保存します(約1秒)。
@@ -77,6 +77,9 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 
 - `build/wasm2go-jumptable.patch`: 未対応の形のジャンプテーブルを含む関数を、Goの本体のまま残します。
 - `build/wasm2go-parts.patch`: 取り込んだ変数と関数表を持つwasm(部品)を変換できるようにし、部品をつなぐコードを生成するツールを足します。
+
+Cythonにも修正を1つ当てています(`build/cython-coroutine.patch`)。変換したコルーチンとジェネレーターに、Python 3.15が状態を調べるのに使う
+属性(`cr_state` など)を足し、一度も読まれなかった非同期ジェネレーターで警告を出さないようにします。どちらも通常のPythonと同じ動作です。
 
 変換するPythonモジュールを変えるときは `build/convert.txt` を編集します。
 

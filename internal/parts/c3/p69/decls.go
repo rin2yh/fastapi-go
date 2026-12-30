@@ -14,676 +14,759 @@ var _ = unsafe.Pointer(nil)
 
 var _ = base.Module{}
 
-func Fn10547(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) (r0 int32)
-func Fn10841(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) (r0 int32)
-func Fn12333(m *base.Module, l0 int32, l1 int32) (r0 int32)
-func Fn3071(m *base.Module, l0 int32) (r0 int32)
-func Fn5548(m *base.Module, l0 int32) (r0 int32)
-func Fn558(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) (r0 int32)
-func Fn6070(m *base.Module, l0 int32) (r0 int32)
-func Fn6680(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) (r0 int32)
-func Fn9216(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) (r0 int32)
-func Fn9876(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) (r0 int32)
-//go:linkname gcasmLNgcasmFwdFn10330 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p142.Fn10330
-func gcasmLNgcasmFwdFn10330(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+func Fn10997(m *base.Module) (r0 int32)
+func Fn11925(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) (r0 int32)
+func Fn232(m *base.Module)
+func Fn2991(m *base.Module, l0 int32) (r0 int32)
+func Fn3939(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) (r0 int32)
+func Fn4148(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) (r0 int32)
+func Fn5142(m *base.Module, l0 int32, l1 int32, l2 int32) (r0 int32)
+func Fn5606(m *base.Module, l0 int32) (r0 int32)
+func Fn6714(m *base.Module, l0 int32, l1 int32, l2 int32) (r0 int32)
+func Fn7180(m *base.Module, l0 int32, l1 int32, l2 int32) (r0 int32)
+//go:linkname gcasmLNgcasmFwdFn11021 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p157.Fn11021
+func gcasmLNgcasmFwdFn11021(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32
 
-func gcasmFwdFn10330(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn10330(a0, a1, a2, a3)
+func gcasmFwdFn11021(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32 {
+	return gcasmLNgcasmFwdFn11021(a0, a1, a2, a3, a4, a5, a6)
 }
 
-//go:linkname gcasmLNgcasmFwdFn10340 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p128.Fn10340
-func gcasmLNgcasmFwdFn10340(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+//go:linkname gcasmLNgcasmFwdFn11626 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p130.Fn11626
+func gcasmLNgcasmFwdFn11626(a0 *base.Module, a1 int32, a2 int32, a3 int32)
 
-func gcasmFwdFn10340(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn10340(a0, a1, a2, a3)
+func gcasmFwdFn11626(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmFwdFn11626(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn10347 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p176.Fn10347
-func gcasmLNgcasmFwdFn10347(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn11780 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p164.Fn11780
+func gcasmLNgcasmFwdFn11780(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32
 
-func gcasmFwdFn10347(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn10347(a0, a1)
+func gcasmFwdFn11780(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32 {
+	return gcasmLNgcasmFwdFn11780(a0, a1, a2, a3, a4, a5, a6, a7)
 }
 
-//go:linkname gcasmLNgcasmFwdFn10373 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p148.Fn10373
-func gcasmLNgcasmFwdFn10373(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
+//go:linkname gcasmLNgcasmFwdFn11789 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p162.Fn11789
+func gcasmLNgcasmFwdFn11789(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32) int32
 
-func gcasmFwdFn10373(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
-	gcasmLNgcasmFwdFn10373(a0, a1, a2, a3, a4)
+func gcasmFwdFn11789(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32) int32 {
+	return gcasmLNgcasmFwdFn11789(a0, a1, a2, a3, a4, a5, a6, a7, a8)
 }
 
-//go:linkname gcasmLNgcasmFwdFn10470 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p159.Fn10470
-func gcasmLNgcasmFwdFn10470(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32, a9 int32) int32
+//go:linkname gcasmLNgcasmFwdFn11826 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p168.Fn11826
+func gcasmLNgcasmFwdFn11826(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn10470(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32, a9 int32) int32 {
-	return gcasmLNgcasmFwdFn10470(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9)
+func gcasmFwdFn11826(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn11826(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn10484 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p177.Fn10484
-func gcasmLNgcasmFwdFn10484(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn11827 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p136.Fn11827
+func gcasmLNgcasmFwdFn11827(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn10484(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn10484(a0, a1)
+func gcasmFwdFn11827(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn11827(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn10500 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p169.Fn10500
-func gcasmLNgcasmFwdFn10500(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn11833 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p168.Fn11833
+func gcasmLNgcasmFwdFn11833(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn10500(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn10500(a0, a1, a2)
+func gcasmFwdFn11833(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn11833(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn10502 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p176.Fn10502
-func gcasmLNgcasmFwdFn10502(a0 *base.Module) int32
+//go:linkname gcasmLNgcasmFwdFn11921 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p148.Fn11921
+func gcasmLNgcasmFwdFn11921(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn10502(a0 *base.Module) int32 {
-	return gcasmLNgcasmFwdFn10502(a0)
+func gcasmFwdFn11921(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn11921(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn10635 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p142.Fn10635
-func gcasmLNgcasmFwdFn10635(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn2992 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p155.Fn2992
+func gcasmLNgcasmFwdFn2992(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn10635(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn10635(a0, a1, a2, a3)
+func gcasmFwdFn2992(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn2992(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn10645 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p128.Fn10645
-func gcasmLNgcasmFwdFn10645(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+//go:linkname gcasmLNgcasmFwdFn2993 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p171.Fn2993
+func gcasmLNgcasmFwdFn2993(a0 *base.Module) int32
 
-func gcasmFwdFn10645(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn10645(a0, a1, a2, a3)
+func gcasmFwdFn2993(a0 *base.Module) int32 {
+	return gcasmLNgcasmFwdFn2993(a0)
 }
 
-//go:linkname gcasmLNgcasmFwdFn10651 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p176.Fn10651
-func gcasmLNgcasmFwdFn10651(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn2994 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p158.Fn2994
+func gcasmLNgcasmFwdFn2994(a0 *base.Module) int32
 
-func gcasmFwdFn10651(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn10651(a0, a1)
+func gcasmFwdFn2994(a0 *base.Module) int32 {
+	return gcasmLNgcasmFwdFn2994(a0)
 }
 
-//go:linkname gcasmLNgcasmFwdFn10672 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p176.Fn10672
-func gcasmLNgcasmFwdFn10672(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn2995 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p181.Fn2995
+func gcasmLNgcasmFwdFn2995(a0 *base.Module) int32
 
-func gcasmFwdFn10672(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn10672(a0, a1, a2)
+func gcasmFwdFn2995(a0 *base.Module) int32 {
+	return gcasmLNgcasmFwdFn2995(a0)
 }
 
-//go:linkname gcasmLNgcasmFwdFn10745 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p162.Fn10745
-func gcasmLNgcasmFwdFn10745(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32
+//go:linkname gcasmLNgcasmFwdFn2996 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p148.Fn2996
+func gcasmLNgcasmFwdFn2996(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn10745(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32 {
-	return gcasmLNgcasmFwdFn10745(a0, a1, a2, a3, a4, a5, a6, a7)
+func gcasmFwdFn2996(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn2996(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn10750 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p168.Fn10750
-func gcasmLNgcasmFwdFn10750(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn2997 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p174.Fn2997
+func gcasmLNgcasmFwdFn2997(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn10750(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn10750(a0, a1, a2)
+func gcasmFwdFn2997(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn2997(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn10751 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p168.Fn10751
-func gcasmLNgcasmFwdFn10751(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn2998 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p161.Fn2998
+func gcasmLNgcasmFwdFn2998(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32
 
-func gcasmFwdFn10751(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn10751(a0, a1, a2)
+func gcasmFwdFn2998(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32 {
+	return gcasmLNgcasmFwdFn2998(a0, a1, a2, a3, a4, a5, a6)
 }
 
-//go:linkname gcasmLNgcasmFwdFn10775 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p154.Fn10775
-func gcasmLNgcasmFwdFn10775(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn2999 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p175.Fn2999
+func gcasmLNgcasmFwdFn2999(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
 
-func gcasmFwdFn10775(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn10775(a0, a1, a2)
+func gcasmFwdFn2999(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	return gcasmLNgcasmFwdFn2999(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12341 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p173.Fn12341
-func gcasmLNgcasmFwdFn12341(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn3000 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p179.Fn3000
+func gcasmLNgcasmFwdFn3000(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn12341(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn12341(a0, a1, a2)
+func gcasmFwdFn3000(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn3000(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3072 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p153.Fn3072
-func gcasmLNgcasmFwdFn3072(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn3001 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p160.Fn3001
+func gcasmLNgcasmFwdFn3001(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
 
-func gcasmFwdFn3072(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn3072(a0, a1, a2, a3)
+func gcasmFwdFn3001(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	return gcasmLNgcasmFwdFn3001(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3073 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p169.Fn3073
-func gcasmLNgcasmFwdFn3073(a0 *base.Module) int32
+//go:linkname gcasmLNgcasmFwdFn3002 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p178.Fn3002
+func gcasmLNgcasmFwdFn3002(a0 *base.Module, a1 int32, a2 int32)
 
-func gcasmFwdFn3073(a0 *base.Module) int32 {
-	return gcasmLNgcasmFwdFn3073(a0)
+func gcasmFwdFn3002(a0 *base.Module, a1 int32, a2 int32) {
+	gcasmLNgcasmFwdFn3002(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3074 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p156.Fn3074
-func gcasmLNgcasmFwdFn3074(a0 *base.Module) int32
+//go:linkname gcasmLNgcasmFwdFn3003 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p128.Fn3003
+func gcasmLNgcasmFwdFn3003(a0 *base.Module, a1 int32, a2 int32, a3 int32)
 
-func gcasmFwdFn3074(a0 *base.Module) int32 {
-	return gcasmLNgcasmFwdFn3074(a0)
+func gcasmFwdFn3003(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmFwdFn3003(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3075 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p178.Fn3075
-func gcasmLNgcasmFwdFn3075(a0 *base.Module) int32
+//go:linkname gcasmLNgcasmFwdFn3841 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p182.Fn3841
+func gcasmLNgcasmFwdFn3841(a0 *base.Module, a1 int32)
 
-func gcasmFwdFn3075(a0 *base.Module) int32 {
-	return gcasmLNgcasmFwdFn3075(a0)
+func gcasmFwdFn3841(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn3841(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3076 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p146.Fn3076
-func gcasmLNgcasmFwdFn3076(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn3857 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p143.Fn3857
+func gcasmLNgcasmFwdFn3857(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn3076(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn3076(a0, a1)
+func gcasmFwdFn3857(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn3857(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3077 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p172.Fn3077
-func gcasmLNgcasmFwdFn3077(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn3858 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p129.Fn3858
+func gcasmLNgcasmFwdFn3858(a0 *base.Module, a1 int32, a2 int32, a3 int32)
 
-func gcasmFwdFn3077(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn3077(a0, a1)
+func gcasmFwdFn3858(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmFwdFn3858(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3078 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p159.Fn3078
-func gcasmLNgcasmFwdFn3078(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32
+//go:linkname gcasmLNgcasmFwdFn3913 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p164.Fn3913
+func gcasmLNgcasmFwdFn3913(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32
 
-func gcasmFwdFn3078(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32 {
-	return gcasmLNgcasmFwdFn3078(a0, a1, a2, a3, a4, a5, a6)
+func gcasmFwdFn3913(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32 {
+	return gcasmLNgcasmFwdFn3913(a0, a1, a2, a3, a4, a5, a6, a7)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3079 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p172.Fn3079
-func gcasmLNgcasmFwdFn3079(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
+//go:linkname gcasmLNgcasmFwdFn3922 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p165.Fn3922
+func gcasmLNgcasmFwdFn3922(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
 
-func gcasmFwdFn3079(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	return gcasmLNgcasmFwdFn3079(a0, a1, a2, a3, a4)
+func gcasmFwdFn3922(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
+	gcasmLNgcasmFwdFn3922(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3080 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p176.Fn3080
-func gcasmLNgcasmFwdFn3080(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn3923 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p176.Fn3923
+func gcasmLNgcasmFwdFn3923(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
 
-func gcasmFwdFn3080(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn3080(a0, a1)
+func gcasmFwdFn3923(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
+	gcasmLNgcasmFwdFn3923(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3081 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p158.Fn3081
-func gcasmLNgcasmFwdFn3081(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
+//go:linkname gcasmLNgcasmFwdFn3924 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p172.Fn3924
+func gcasmLNgcasmFwdFn3924(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
 
-func gcasmFwdFn3081(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	return gcasmLNgcasmFwdFn3081(a0, a1, a2, a3, a4)
+func gcasmFwdFn3924(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
+	gcasmLNgcasmFwdFn3924(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3082 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p175.Fn3082
-func gcasmLNgcasmFwdFn3082(a0 *base.Module, a1 int32, a2 int32)
+//go:linkname gcasmLNgcasmFwdFn3925 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p175.Fn3925
+func gcasmLNgcasmFwdFn3925(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
 
-func gcasmFwdFn3082(a0 *base.Module, a1 int32, a2 int32) {
-	gcasmLNgcasmFwdFn3082(a0, a1, a2)
+func gcasmFwdFn3925(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
+	gcasmLNgcasmFwdFn3925(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3083 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p127.Fn3083
-func gcasmLNgcasmFwdFn3083(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+//go:linkname gcasmLNgcasmFwdFn3938 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p179.Fn3938
+func gcasmLNgcasmFwdFn3938(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn3083(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn3083(a0, a1, a2, a3)
+func gcasmFwdFn3938(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn3938(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn345 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p140.Fn345
-func gcasmLNgcasmFwdFn345(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
+//go:linkname gcasmLNgcasmFwdFn3940 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p182.Fn3940
+func gcasmLNgcasmFwdFn3940(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn345(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	return gcasmLNgcasmFwdFn345(a0, a1, a2, a3, a4)
+func gcasmFwdFn3940(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn3940(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn359 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p127.Fn359
-func gcasmLNgcasmFwdFn359(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+//go:linkname gcasmLNgcasmFwdFn3941 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p165.Fn3941
+func gcasmLNgcasmFwdFn3941(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
 
-func gcasmFwdFn359(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn359(a0, a1, a2, a3)
+func gcasmFwdFn3941(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	return gcasmLNgcasmFwdFn3941(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn362 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p176.Fn362
-func gcasmLNgcasmFwdFn362(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn3942 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p125.Fn3942
+func gcasmLNgcasmFwdFn3942(a0 *base.Module, a1 int32, a2 int32)
 
-func gcasmFwdFn362(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn362(a0, a1)
+func gcasmFwdFn3942(a0 *base.Module, a1 int32, a2 int32) {
+	gcasmLNgcasmFwdFn3942(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn490 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p159.Fn490
-func gcasmLNgcasmFwdFn490(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32, a9 int32) int32
+//go:linkname gcasmLNgcasmFwdFn3943 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p150.Fn3943
+func gcasmLNgcasmFwdFn3943(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn490(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32, a9 int32) int32 {
-	return gcasmLNgcasmFwdFn490(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9)
+func gcasmFwdFn3943(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn3943(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn491 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p164.Fn491
-func gcasmLNgcasmFwdFn491(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn3944 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p179.Fn3944
+func gcasmLNgcasmFwdFn3944(a0 *base.Module, a1 int32, a2 int32, a3 int32)
 
-func gcasmFwdFn491(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn491(a0, a1, a2)
+func gcasmFwdFn3944(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmFwdFn3944(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn504 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p173.Fn504
-func gcasmLNgcasmFwdFn504(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn3945 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p178.Fn3945
+func gcasmLNgcasmFwdFn3945(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn504(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn504(a0, a1, a2)
+func gcasmFwdFn3945(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn3945(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn548 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p168.Fn548
-func gcasmLNgcasmFwdFn548(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn4046 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p142.Fn4046
+func gcasmLNgcasmFwdFn4046(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
 
-func gcasmFwdFn548(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn548(a0, a1, a2)
+func gcasmFwdFn4046(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	return gcasmLNgcasmFwdFn4046(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn549 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p168.Fn549
-func gcasmLNgcasmFwdFn549(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn4053 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p129.Fn4053
+func gcasmLNgcasmFwdFn4053(a0 *base.Module, a1 int32, a2 int32, a3 int32)
 
-func gcasmFwdFn549(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn549(a0, a1, a2)
+func gcasmFwdFn4053(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmFwdFn4053(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn5549 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p153.Fn5549
-func gcasmLNgcasmFwdFn5549(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn4059 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p179.Fn4059
+func gcasmLNgcasmFwdFn4059(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn5549(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn5549(a0, a1, a2, a3)
+func gcasmFwdFn4059(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn4059(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn5550 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p151.Fn5550
-func gcasmLNgcasmFwdFn5550(a0 *base.Module) int32
+//go:linkname gcasmLNgcasmFwdFn4093 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p164.Fn4093
+func gcasmLNgcasmFwdFn4093(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32
 
-func gcasmFwdFn5550(a0 *base.Module) int32 {
-	return gcasmLNgcasmFwdFn5550(a0)
+func gcasmFwdFn4093(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32 {
+	return gcasmLNgcasmFwdFn4093(a0, a1, a2, a3, a4, a5, a6, a7)
 }
 
-//go:linkname gcasmLNgcasmFwdFn5551 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p177.Fn5551
-func gcasmLNgcasmFwdFn5551(a0 *base.Module) int32
+//go:linkname gcasmLNgcasmFwdFn4094 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p172.Fn4094
+func gcasmLNgcasmFwdFn4094(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn5551(a0 *base.Module) int32 {
-	return gcasmLNgcasmFwdFn5551(a0)
+func gcasmFwdFn4094(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn4094(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn5552 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p177.Fn5552
-func gcasmLNgcasmFwdFn5552(a0 *base.Module) int32
+//go:linkname gcasmLNgcasmFwdFn4128 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p179.Fn4128
+func gcasmLNgcasmFwdFn4128(a0 *base.Module) int32
 
-func gcasmFwdFn5552(a0 *base.Module) int32 {
-	return gcasmLNgcasmFwdFn5552(a0)
+func gcasmFwdFn4128(a0 *base.Module) int32 {
+	return gcasmLNgcasmFwdFn4128(a0)
 }
 
-//go:linkname gcasmLNgcasmFwdFn5553 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p178.Fn5553
-func gcasmLNgcasmFwdFn5553(a0 *base.Module) int32
+//go:linkname gcasmLNgcasmFwdFn4130 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p171.Fn4130
+func gcasmLNgcasmFwdFn4130(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn5553(a0 *base.Module) int32 {
-	return gcasmLNgcasmFwdFn5553(a0)
+func gcasmFwdFn4130(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn4130(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn5554 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p121.Fn5554
-func gcasmLNgcasmFwdFn5554(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn4132 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p159.Fn4132
+func gcasmLNgcasmFwdFn4132(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn5554(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn5554(a0, a1, a2, a3)
+func gcasmFwdFn4132(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn4132(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn5555 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p167.Fn5555
-func gcasmLNgcasmFwdFn5555(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn4133 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p159.Fn4133
+func gcasmLNgcasmFwdFn4133(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn5555(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn5555(a0, a1, a2)
+func gcasmFwdFn4133(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn4133(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn5556 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p176.Fn5556
-func gcasmLNgcasmFwdFn5556(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn4149 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p168.Fn4149
+func gcasmLNgcasmFwdFn4149(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn5556(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn5556(a0, a1)
+func gcasmFwdFn4149(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn4149(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn5557 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p142.Fn5557
-func gcasmLNgcasmFwdFn5557(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5009 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p182.Fn5009
+func gcasmLNgcasmFwdFn5009(a0 *base.Module, a1 int32)
 
-func gcasmFwdFn5557(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn5557(a0, a1, a2, a3)
+func gcasmFwdFn5009(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn5009(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn5558 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p161.Fn5558
-func gcasmLNgcasmFwdFn5558(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5019 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p179.Fn5019
+func gcasmLNgcasmFwdFn5019(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn5558(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32 {
-	return gcasmLNgcasmFwdFn5558(a0, a1, a2, a3, a4, a5)
+func gcasmFwdFn5019(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn5019(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn5559 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p159.Fn5559
-func gcasmLNgcasmFwdFn5559(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5021 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p159.Fn5021
+func gcasmLNgcasmFwdFn5021(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32
 
-func gcasmFwdFn5559(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32 {
-	return gcasmLNgcasmFwdFn5559(a0, a1, a2, a3, a4, a5, a6)
+func gcasmFwdFn5021(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32 {
+	return gcasmLNgcasmFwdFn5021(a0, a1, a2, a3, a4, a5, a6, a7)
 }
 
-//go:linkname gcasmLNgcasmFwdFn5560 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p172.Fn5560
-func gcasmLNgcasmFwdFn5560(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5022 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p129.Fn5022
+func gcasmLNgcasmFwdFn5022(a0 *base.Module, a1 int32, a2 int32, a3 int32)
 
-func gcasmFwdFn5560(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	return gcasmLNgcasmFwdFn5560(a0, a1, a2, a3, a4)
+func gcasmFwdFn5022(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmFwdFn5022(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn5561 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p146.Fn5561
-func gcasmLNgcasmFwdFn5561(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5035 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p158.Fn5035
+func gcasmLNgcasmFwdFn5035(a0 *base.Module, a1 int32)
 
-func gcasmFwdFn5561(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn5561(a0, a1)
+func gcasmFwdFn5035(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn5035(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn5562 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p172.Fn5562
-func gcasmLNgcasmFwdFn5562(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5051 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p144.Fn5051
+func gcasmLNgcasmFwdFn5051(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn5562(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn5562(a0, a1)
+func gcasmFwdFn5051(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn5051(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn5563 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p128.Fn5563
-func gcasmLNgcasmFwdFn5563(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+//go:linkname gcasmLNgcasmFwdFn5057 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p150.Fn5057
+func gcasmLNgcasmFwdFn5057(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
 
-func gcasmFwdFn5563(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn5563(a0, a1, a2, a3)
+func gcasmFwdFn5057(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
+	gcasmLNgcasmFwdFn5057(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn559 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p170.Fn559
-func gcasmLNgcasmFwdFn559(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5139 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p172.Fn5139
+func gcasmLNgcasmFwdFn5139(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn559(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn559(a0, a1, a2)
+func gcasmFwdFn5139(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn5139(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn560 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p144.Fn560
-func gcasmLNgcasmFwdFn560(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5140 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p165.Fn5140
+func gcasmLNgcasmFwdFn5140(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
 
-func gcasmFwdFn560(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn560(a0, a1, a2)
+func gcasmFwdFn5140(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
+	gcasmLNgcasmFwdFn5140(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6071 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p153.Fn6071
-func gcasmLNgcasmFwdFn6071(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5144 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p139.Fn5144
+func gcasmLNgcasmFwdFn5144(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn6071(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn6071(a0, a1, a2, a3)
+func gcasmFwdFn5144(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn5144(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6072 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p175.Fn6072
-func gcasmLNgcasmFwdFn6072(a0 *base.Module) int32
+//go:linkname gcasmLNgcasmFwdFn5145 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p164.Fn5145
+func gcasmLNgcasmFwdFn5145(a0 *base.Module)
 
-func gcasmFwdFn6072(a0 *base.Module) int32 {
-	return gcasmLNgcasmFwdFn6072(a0)
+func gcasmFwdFn5145(a0 *base.Module) {
+	gcasmLNgcasmFwdFn5145(a0)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6073 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p149.Fn6073
-func gcasmLNgcasmFwdFn6073(a0 *base.Module) int32
+//go:linkname gcasmLNgcasmFwdFn5607 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p155.Fn5607
+func gcasmLNgcasmFwdFn5607(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn6073(a0 *base.Module) int32 {
-	return gcasmLNgcasmFwdFn6073(a0)
+func gcasmFwdFn5607(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn5607(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6074 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p178.Fn6074
-func gcasmLNgcasmFwdFn6074(a0 *base.Module) int32
+//go:linkname gcasmLNgcasmFwdFn5608 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p153.Fn5608
+func gcasmLNgcasmFwdFn5608(a0 *base.Module) int32
 
-func gcasmFwdFn6074(a0 *base.Module) int32 {
-	return gcasmLNgcasmFwdFn6074(a0)
+func gcasmFwdFn5608(a0 *base.Module) int32 {
+	return gcasmLNgcasmFwdFn5608(a0)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6075 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p155.Fn6075
-func gcasmLNgcasmFwdFn6075(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5609 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p179.Fn5609
+func gcasmLNgcasmFwdFn5609(a0 *base.Module) int32
 
-func gcasmFwdFn6075(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn6075(a0, a1, a2, a3)
+func gcasmFwdFn5609(a0 *base.Module) int32 {
+	return gcasmLNgcasmFwdFn5609(a0)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6076 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p167.Fn6076
-func gcasmLNgcasmFwdFn6076(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5610 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p179.Fn5610
+func gcasmLNgcasmFwdFn5610(a0 *base.Module) int32
 
-func gcasmFwdFn6076(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn6076(a0, a1, a2)
+func gcasmFwdFn5610(a0 *base.Module) int32 {
+	return gcasmLNgcasmFwdFn5610(a0)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6077 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p146.Fn6077
-func gcasmLNgcasmFwdFn6077(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5611 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p179.Fn5611
+func gcasmLNgcasmFwdFn5611(a0 *base.Module) int32
 
-func gcasmFwdFn6077(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn6077(a0, a1)
+func gcasmFwdFn5611(a0 *base.Module) int32 {
+	return gcasmLNgcasmFwdFn5611(a0)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6078 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p172.Fn6078
-func gcasmLNgcasmFwdFn6078(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5612 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p179.Fn5612
+func gcasmLNgcasmFwdFn5612(a0 *base.Module) int32
 
-func gcasmFwdFn6078(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn6078(a0, a1)
+func gcasmFwdFn5612(a0 *base.Module) int32 {
+	return gcasmLNgcasmFwdFn5612(a0)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6079 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p159.Fn6079
-func gcasmLNgcasmFwdFn6079(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5613 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p181.Fn5613
+func gcasmLNgcasmFwdFn5613(a0 *base.Module) int32
 
-func gcasmFwdFn6079(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32 {
-	return gcasmLNgcasmFwdFn6079(a0, a1, a2, a3, a4, a5, a6)
+func gcasmFwdFn5613(a0 *base.Module) int32 {
+	return gcasmLNgcasmFwdFn5613(a0)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6080 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p159.Fn6080
-func gcasmLNgcasmFwdFn6080(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5614 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p149.Fn5614
+func gcasmLNgcasmFwdFn5614(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn6080(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32 {
-	return gcasmLNgcasmFwdFn6080(a0, a1, a2, a3, a4, a5)
+func gcasmFwdFn5614(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn5614(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6081 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p172.Fn6081
-func gcasmLNgcasmFwdFn6081(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5615 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p169.Fn5615
+func gcasmLNgcasmFwdFn5615(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn6081(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	return gcasmLNgcasmFwdFn6081(a0, a1, a2, a3, a4)
+func gcasmFwdFn5615(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn5615(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6082 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p128.Fn6082
-func gcasmLNgcasmFwdFn6082(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+//go:linkname gcasmLNgcasmFwdFn5616 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p179.Fn5616
+func gcasmLNgcasmFwdFn5616(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn6082(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn6082(a0, a1, a2, a3)
+func gcasmFwdFn5616(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn5616(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6547 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p180.Fn6547
-func gcasmLNgcasmFwdFn6547(a0 *base.Module, a1 int32)
+//go:linkname gcasmLNgcasmFwdFn5617 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p142.Fn5617
+func gcasmLNgcasmFwdFn5617(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
 
-func gcasmFwdFn6547(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn6547(a0, a1)
+func gcasmFwdFn5617(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	return gcasmLNgcasmFwdFn5617(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6561 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p142.Fn6561
-func gcasmLNgcasmFwdFn6561(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5618 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p159.Fn5618
+func gcasmLNgcasmFwdFn5618(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32
 
-func gcasmFwdFn6561(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn6561(a0, a1, a2, a3)
+func gcasmFwdFn5618(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32 {
+	return gcasmLNgcasmFwdFn5618(a0, a1, a2, a3, a4, a5, a6, a7)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6563 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p128.Fn6563
-func gcasmLNgcasmFwdFn6563(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+//go:linkname gcasmLNgcasmFwdFn5619 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p148.Fn5619
+func gcasmLNgcasmFwdFn5619(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn6563(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn6563(a0, a1, a2, a3)
+func gcasmFwdFn5619(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn5619(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6595 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p176.Fn6595
-func gcasmLNgcasmFwdFn6595(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5620 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p174.Fn5620
+func gcasmLNgcasmFwdFn5620(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn6595(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn6595(a0, a1, a2)
+func gcasmFwdFn5620(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn5620(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6604 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p176.Fn6604
-func gcasmLNgcasmFwdFn6604(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5621 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p163.Fn5621
+func gcasmLNgcasmFwdFn5621(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32
 
-func gcasmFwdFn6604(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn6604(a0, a1)
+func gcasmFwdFn5621(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32 {
+	return gcasmLNgcasmFwdFn5621(a0, a1, a2, a3, a4, a5)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6663 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p162.Fn6663
-func gcasmLNgcasmFwdFn6663(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5622 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p175.Fn5622
+func gcasmLNgcasmFwdFn5622(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
 
-func gcasmFwdFn6663(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32 {
-	return gcasmLNgcasmFwdFn6663(a0, a1, a2, a3, a4, a5, a6, a7)
+func gcasmFwdFn5622(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	return gcasmLNgcasmFwdFn5622(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6673 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p173.Fn6673
-func gcasmLNgcasmFwdFn6673(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn5623 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p129.Fn5623
+func gcasmLNgcasmFwdFn5623(a0 *base.Module, a1 int32, a2 int32, a3 int32)
 
-func gcasmFwdFn6673(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn6673(a0, a1, a2)
+func gcasmFwdFn5623(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmFwdFn5623(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn6681 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p178.Fn6681
-func gcasmLNgcasmFwdFn6681(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn6492 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p182.Fn6492
+func gcasmLNgcasmFwdFn6492(a0 *base.Module, a1 int32)
 
-func gcasmFwdFn6681(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn6681(a0, a1, a2)
+func gcasmFwdFn6492(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn6492(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9127 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p142.Fn9127
-func gcasmLNgcasmFwdFn9127(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn6511 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p179.Fn6511
+func gcasmLNgcasmFwdFn6511(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn9127(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn9127(a0, a1, a2, a3)
+func gcasmFwdFn6511(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn6511(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9135 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p128.Fn9135
-func gcasmLNgcasmFwdFn9135(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+//go:linkname gcasmLNgcasmFwdFn6515 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p144.Fn6515
+func gcasmLNgcasmFwdFn6515(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn9135(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn9135(a0, a1, a2, a3)
+func gcasmFwdFn6515(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn6515(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9137 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p176.Fn9137
-func gcasmLNgcasmFwdFn9137(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn6519 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p159.Fn6519
+func gcasmLNgcasmFwdFn6519(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32
 
-func gcasmFwdFn9137(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn9137(a0, a1)
+func gcasmFwdFn6519(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32 {
+	return gcasmLNgcasmFwdFn6519(a0, a1, a2, a3, a4, a5, a6, a7)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9145 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p168.Fn9145
-func gcasmLNgcasmFwdFn9145(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn6522 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p129.Fn6522
+func gcasmLNgcasmFwdFn6522(a0 *base.Module, a1 int32, a2 int32, a3 int32)
 
-func gcasmFwdFn9145(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn9145(a0, a1, a2)
+func gcasmFwdFn6522(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmFwdFn6522(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9146 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p168.Fn9146
-func gcasmLNgcasmFwdFn9146(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn6535 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p156.Fn6535
+func gcasmLNgcasmFwdFn6535(a0 *base.Module, a1 int32)
 
-func gcasmFwdFn9146(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn9146(a0, a1, a2)
+func gcasmFwdFn6535(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn6535(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9191 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p162.Fn9191
-func gcasmLNgcasmFwdFn9191(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32
+//go:linkname gcasmLNgcasmFwdFn6553 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p175.Fn6553
+func gcasmLNgcasmFwdFn6553(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
 
-func gcasmFwdFn9191(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32 {
-	return gcasmLNgcasmFwdFn9191(a0, a1, a2, a3, a4, a5, a6, a7)
+func gcasmFwdFn6553(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
+	gcasmLNgcasmFwdFn6553(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9211 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p154.Fn9211
-func gcasmLNgcasmFwdFn9211(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32
+//go:linkname gcasmLNgcasmFwdFn6558 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p150.Fn6558
+func gcasmLNgcasmFwdFn6558(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
 
-func gcasmFwdFn9211(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32 {
-	return gcasmLNgcasmFwdFn9211(a0, a1, a2, a3, a4, a5, a6)
+func gcasmFwdFn6558(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
+	gcasmLNgcasmFwdFn6558(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9710 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p128.Fn9710
-func gcasmLNgcasmFwdFn9710(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+//go:linkname gcasmLNgcasmFwdFn6559 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p179.Fn6559
+func gcasmLNgcasmFwdFn6559(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn9710(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn9710(a0, a1, a2, a3)
+func gcasmFwdFn6559(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn6559(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9711 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p163.Fn9711
-func gcasmLNgcasmFwdFn9711(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
+//go:linkname gcasmLNgcasmFwdFn6702 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p136.Fn6702
+func gcasmLNgcasmFwdFn6702(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn9711(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
-	gcasmLNgcasmFwdFn9711(a0, a1, a2, a3, a4)
+func gcasmFwdFn6702(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn6702(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9722 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p142.Fn9722
-func gcasmLNgcasmFwdFn9722(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn6703 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p165.Fn6703
+func gcasmLNgcasmFwdFn6703(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
 
-func gcasmFwdFn9722(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn9722(a0, a1, a2, a3)
+func gcasmFwdFn6703(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
+	gcasmLNgcasmFwdFn6703(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9729 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p176.Fn9729
-func gcasmLNgcasmFwdFn9729(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn6704 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p175.Fn6704
+func gcasmLNgcasmFwdFn6704(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn9729(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn9729(a0, a1)
+func gcasmFwdFn6704(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn6704(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9800 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p173.Fn9800
-func gcasmLNgcasmFwdFn9800(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
+//go:linkname gcasmLNgcasmFwdFn6705 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p158.Fn6705
+func gcasmLNgcasmFwdFn6705(a0 *base.Module, a1 int32)
 
-func gcasmFwdFn9800(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
-	gcasmLNgcasmFwdFn9800(a0, a1, a2, a3, a4)
+func gcasmFwdFn6705(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn6705(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9802 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p159.Fn9802
-func gcasmLNgcasmFwdFn9802(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32, a9 int32) int32
+//go:linkname gcasmLNgcasmFwdFn6707 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p176.Fn6707
+func gcasmLNgcasmFwdFn6707(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
 
-func gcasmFwdFn9802(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32, a9 int32) int32 {
-	return gcasmLNgcasmFwdFn9802(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9)
+func gcasmFwdFn6707(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
+	gcasmLNgcasmFwdFn6707(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9833 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p177.Fn9833
-func gcasmLNgcasmFwdFn9833(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn6715 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p172.Fn6715
+func gcasmLNgcasmFwdFn6715(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn9833(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn9833(a0, a1)
+func gcasmFwdFn6715(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn6715(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9836 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p157.Fn9836
-func gcasmLNgcasmFwdFn9836(a0 *base.Module, a1 int32, a2 int32)
+//go:linkname gcasmLNgcasmFwdFn6716 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p153.Fn6716
+func gcasmLNgcasmFwdFn6716(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn9836(a0 *base.Module, a1 int32, a2 int32) {
-	gcasmLNgcasmFwdFn9836(a0, a1, a2)
+func gcasmFwdFn6716(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn6716(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9863 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p155.Fn9863
-func gcasmLNgcasmFwdFn9863(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn7048 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p182.Fn7048
+func gcasmLNgcasmFwdFn7048(a0 *base.Module, a1 int32)
 
-func gcasmFwdFn9863(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn9863(a0, a1, a2)
+func gcasmFwdFn7048(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn7048(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9866 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p139.Fn9866
-func gcasmLNgcasmFwdFn9866(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn7062 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p159.Fn7062
+func gcasmLNgcasmFwdFn7062(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32
 
-func gcasmFwdFn9866(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn9866(a0, a1, a2)
+func gcasmFwdFn7062(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32 {
+	return gcasmLNgcasmFwdFn7062(a0, a1, a2, a3, a4, a5, a6, a7)
 }
 
-//go:linkname gcasmLNgcasmFwdFn9867 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p135.Fn9867
-func gcasmLNgcasmFwdFn9867(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn7064 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p129.Fn7064
+func gcasmLNgcasmFwdFn7064(a0 *base.Module, a1 int32, a2 int32, a3 int32)
 
-func gcasmFwdFn9867(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn9867(a0, a1, a2, a3)
+func gcasmFwdFn7064(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmFwdFn7064(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmH18 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/base.MemoryCopy
-func gcasmLNgcasmH18(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+//go:linkname gcasmLNgcasmFwdFn7074 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p159.Fn7074
+func gcasmLNgcasmFwdFn7074(a0 *base.Module, a1 int32)
 
-func gcasmH18(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmH18(a0, a1, a2, a3)
+func gcasmFwdFn7074(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn7074(a0, a1)
+}
+
+//go:linkname gcasmLNgcasmFwdFn7084 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p182.Fn7084
+func gcasmLNgcasmFwdFn7084(a0 *base.Module, a1 int32)
+
+func gcasmFwdFn7084(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn7084(a0, a1)
+}
+
+//go:linkname gcasmLNgcasmFwdFn7091 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p144.Fn7091
+func gcasmLNgcasmFwdFn7091(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+
+func gcasmFwdFn7091(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn7091(a0, a1, a2, a3)
+}
+
+//go:linkname gcasmLNgcasmFwdFn7097 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p156.Fn7097
+func gcasmLNgcasmFwdFn7097(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+
+func gcasmFwdFn7097(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmFwdFn7097(a0, a1, a2, a3)
+}
+
+//go:linkname gcasmLNgcasmFwdFn7182 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p175.Fn7182
+func gcasmLNgcasmFwdFn7182(a0 *base.Module, a1 int32, a2 int32) int32
+
+func gcasmFwdFn7182(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn7182(a0, a1, a2)
+}
+
+//go:linkname gcasmLNgcasmFwdFn7183 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p139.Fn7183
+func gcasmLNgcasmFwdFn7183(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+
+func gcasmFwdFn7183(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn7183(a0, a1, a2, a3)
+}
+
+//go:linkname gcasmLNgcasmFwdFn7184 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p176.Fn7184
+func gcasmLNgcasmFwdFn7184(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
+
+func gcasmFwdFn7184(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
+	gcasmLNgcasmFwdFn7184(a0, a1, a2, a3, a4)
+}
+
+//go:linkname gcasmLNgcasmFwdFn7185 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p178.Fn7185
+func gcasmLNgcasmFwdFn7185(a0 *base.Module, a1 int32, a2 int32) int32
+
+func gcasmFwdFn7185(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn7185(a0, a1, a2)
+}
+
+//go:linkname gcasmLNgcasmFwdFn7186 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p165.Fn7186
+func gcasmLNgcasmFwdFn7186(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
+
+func gcasmFwdFn7186(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
+	gcasmLNgcasmFwdFn7186(a0, a1, a2, a3, a4)
+}
+
+//go:linkname gcasmLNgcasmFwdFn7187 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p179.Fn7187
+func gcasmLNgcasmFwdFn7187(a0 *base.Module, a1 int32) int32
+
+func gcasmFwdFn7187(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn7187(a0, a1)
+}
+
+//go:linkname gcasmLNgcasmFwdFn7188 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/p164.Fn7188
+func gcasmLNgcasmFwdFn7188(a0 *base.Module)
+
+func gcasmFwdFn7188(a0 *base.Module) {
+	gcasmLNgcasmFwdFn7188(a0)
+}
+
+//go:linkname gcasmLNgcasmH10 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/base.MemoryCopy
+func gcasmLNgcasmH10(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+
+func gcasmH10(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmH10(a0, a1, a2, a3)
+}
+
+//go:linkname gcasmLNgcasmH8 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/base.MemoryFill
+func gcasmLNgcasmH8(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+
+func gcasmH8(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmH8(a0, a1, a2, a3)
 }
 
 func gcasmTypePtr(v any) uintptr {
 	return *(*uintptr)(unsafe.Pointer(&v))
 }
 
-var gcasmType0 = gcasmTypePtr((func(*base.Module, int32, int32, int32) int32)(nil))
-var gcasmType1 = gcasmTypePtr((func(*base.Module, int32) int32)(nil))
-var gcasmType2 = gcasmTypePtr((func(*base.Module, int32, int32) int32)(nil))
-var gcasmType3 = gcasmTypePtr((interface {})(nil))
-var gcasmType4 = gcasmTypePtr((func(*base.Module, int32, int32, int32, int32) int32)(nil))
+var gcasmType0 = gcasmTypePtr((func(*base.Module, int32, int32) int32)(nil))
+var gcasmType1 = gcasmTypePtr((func(*base.Module, int32, int32, int32) int32)(nil))
+var gcasmType2 = gcasmTypePtr((interface {})(nil))
+var gcasmType3 = gcasmTypePtr((func(*base.Module, int32) int32)(nil))
 //go:noinline
 func gcasmTrapBounds() { panic("wasm: out of bounds access") }
 

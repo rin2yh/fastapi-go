@@ -1,0 +1,68 @@
+Lets Cython's coroutines, generators and async generators pass for CPython 3.15's where anyio and pytest look:
+- cr_state, gi_state and ag_state, which inspect.getcoroutinestate() and its siblings read since Python 3.15
+- no "never awaited" warning for an async generator that was dropped before its first step, as in CPython
+
+--- Cython/Utility/Coroutine.c	2026-12-30 07:18:52.726311323 +0000
++++ Cython/Utility/Coroutine.c	2026-12-30 07:18:52.769859490 +0000
+@@ -513,6 +513,7 @@
+ static void __Pyx_Coroutine_unset_is_running(__pyx_CoroutineObject *gen);
+ static char __Pyx_Coroutine_get_is_running(__pyx_CoroutineObject *gen);
+ static PyObject *__Pyx_Coroutine_get_is_running_getter(PyObject *gen, void *closure);
++static PyObject *__Pyx_Coroutine_get_state(PyObject *gen, void *closure);
+ 
+ #if __PYX_HAS_PY_AM_SEND == 2
+ static void __Pyx_SetBackportTypeAmSend(PyTypeObject *type, __Pyx_PyAsyncMethodsStruct *static_amsend_methods, __Pyx_pyiter_sendfunc am_send); /* proto */
+@@ -1501,6 +1502,10 @@
+     // only warn about (async) coroutines
+     if (!__Pyx_Generator_CheckExact(self))
+ #endif
++#ifdef __Pyx_AsyncGen_USED
++    // as CPython, which does not warn about an async generator that was never iterated
++    if (!__Pyx_AsyncGen_CheckExact(self))
++#endif
+         {
+         // untrack dead object as we are executing Python code (which might trigger GC)
+         PyObject_GC_UnTrack(self);
+@@ -1718,6 +1723,16 @@
+     __Pyx_END_CRITICAL_SECTION();
+     return result;
+ }
++// What inspect.getgeneratorstate(), getcoroutinestate() and getasyncgenstate() read since Python 3.15.
++static PyObject *__Pyx_Coroutine_get_state(PyObject *self, void *closure) {
++    __pyx_CoroutineObject *gen = (__pyx_CoroutineObject*)self;
++    const char *state = "SUSPENDED";
++    if (gen->resume_label == -1) state = "CLOSED";
++    else if (__Pyx_Coroutine_get_is_running(gen)) state = "RUNNING";
++    else if (gen->resume_label == 0) state = "CREATED";
++    return PyUnicode_FromFormat("%s_%s", (const char*)closure, state);
++}
++
+ static PyObject *__Pyx_Coroutine_get_is_running_getter(PyObject *gen, void *closure) {
+     CYTHON_UNUSED_VAR(closure);
+     char result = __Pyx_Coroutine_get_is_running((__pyx_CoroutineObject*)gen);
+@@ -1962,6 +1977,7 @@
+      PyDoc_STR("Frame of the coroutine"), 0},
+     // getter rather than member for thread safety.
+     {"cr_running", __Pyx_Coroutine_get_is_running_getter, NULL, NULL, NULL},
++    {"cr_state", __Pyx_Coroutine_get_state, NULL, NULL, (void*)"CORO"},
+     {0, 0, 0, 0, 0}
+ };
+ 
+@@ -2163,6 +2179,7 @@
+     {"gi_frame", (getter)__Pyx_Coroutine_get_frame, NULL,
+      PyDoc_STR("Frame of the generator"), 0},
+     {"gi_running", __Pyx_Coroutine_get_is_running_getter, NULL, NULL, NULL},
++    {"gi_state", __Pyx_Coroutine_get_state, NULL, NULL, (void*)"GEN"},
+     {0, 0, 0, 0, 0}
+ };
+ 
+--- Cython/Utility/AsyncGen.c	2026-12-30 07:18:52.726362762 +0000
++++ Cython/Utility/AsyncGen.c	2026-12-30 07:18:52.770193640 +0000
+@@ -362,6 +362,7 @@
+      PyDoc_STR("name of the async generator"), 0},
+     {"__qualname__", (getter)__Pyx_Coroutine_get_qualname, (setter)__Pyx_Coroutine_set_qualname,
+      PyDoc_STR("qualified name of the async generator"), 0},
++    {"ag_state", __Pyx_Coroutine_get_state, NULL, NULL, (void*)"AGEN"},
+     {0, 0, 0, 0, 0} /* Sentinel */
+ };
+ 

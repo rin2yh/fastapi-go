@@ -8,7 +8,7 @@ import (
 	"unsafe"
 )
 
-func Fn1175(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn1178(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -45,7 +45,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn1176(m, c)
+	Fn1179(m, c)
 	a = m.M
 	return 0
 b:
@@ -57,13 +57,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -94,13 +94,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -120,13 +120,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -165,7 +165,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -251,7 +251,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -261,7 +261,7 @@ t:
 	k = b
 	goto b
 }
-func Fn1310(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn1313(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -298,7 +298,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn1311(m, c)
+	Fn1314(m, c)
 	a = m.M
 	return 0
 b:
@@ -310,13 +310,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -347,13 +347,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -373,13 +373,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -418,7 +418,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -504,7 +504,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -514,7 +514,7 @@ t:
 	k = b
 	goto b
 }
-func Fn1445(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn1449(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -551,7 +551,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn1446(m, c)
+	Fn1450(m, c)
 	a = m.M
 	return 0
 b:
@@ -563,13 +563,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -600,13 +600,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -626,13 +626,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -671,7 +671,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -757,7 +757,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -767,7 +767,7 @@ t:
 	k = b
 	goto b
 }
-func Fn1521(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn1525(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -804,7 +804,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn1522(m, c)
+	Fn1526(m, c)
 	a = m.M
 	return 0
 b:
@@ -816,13 +816,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -853,13 +853,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -879,13 +879,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -924,7 +924,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -1010,7 +1010,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -1020,7 +1020,7 @@ t:
 	k = b
 	goto b
 }
-func Fn1639(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn1643(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -1057,7 +1057,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn1640(m, c)
+	Fn1644(m, c)
 	a = m.M
 	return 0
 b:
@@ -1069,13 +1069,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -1106,13 +1106,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -1132,13 +1132,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -1177,7 +1177,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -1263,7 +1263,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -1273,7 +1273,7 @@ t:
 	k = b
 	goto b
 }
-func Fn1758(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn1762(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -1310,7 +1310,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn1759(m, c)
+	Fn1763(m, c)
 	a = m.M
 	return 0
 b:
@@ -1322,13 +1322,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -1359,13 +1359,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -1385,13 +1385,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -1430,7 +1430,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -1516,7 +1516,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -1526,7 +1526,7 @@ t:
 	k = b
 	goto b
 }
-func Fn1823(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn1827(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -1563,7 +1563,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn1824(m, c)
+	Fn1828(m, c)
 	a = m.M
 	return 0
 b:
@@ -1575,13 +1575,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -1612,13 +1612,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -1638,13 +1638,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -1683,7 +1683,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -1769,7 +1769,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -1779,7 +1779,7 @@ t:
 	k = b
 	goto b
 }
-func Fn1888(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn1892(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -1816,7 +1816,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn1889(m, c)
+	Fn1893(m, c)
 	a = m.M
 	return 0
 b:
@@ -1828,13 +1828,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -1865,13 +1865,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -1891,13 +1891,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -1936,7 +1936,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -2022,7 +2022,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -2032,7 +2032,7 @@ t:
 	k = b
 	goto b
 }
-func Fn2043(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn2048(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -2069,7 +2069,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn2044(m, c)
+	Fn2049(m, c)
 	a = m.M
 	return 0
 b:
@@ -2081,13 +2081,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -2118,13 +2118,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -2144,13 +2144,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -2189,7 +2189,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -2275,7 +2275,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -2285,7 +2285,7 @@ t:
 	k = b
 	goto b
 }
-func Fn2236(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn2242(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -2322,7 +2322,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn2237(m, c)
+	Fn2243(m, c)
 	a = m.M
 	return 0
 b:
@@ -2334,13 +2334,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -2371,13 +2371,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -2397,13 +2397,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -2442,7 +2442,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -2528,7 +2528,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -2538,7 +2538,7 @@ t:
 	k = b
 	goto b
 }
-func Fn2432(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn2439(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -2575,7 +2575,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn2433(m, c)
+	Fn2440(m, c)
 	a = m.M
 	return 0
 b:
@@ -2587,13 +2587,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -2624,13 +2624,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -2650,13 +2650,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -2695,7 +2695,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -2781,7 +2781,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -2791,7 +2791,7 @@ t:
 	k = b
 	goto b
 }
-func Fn2558(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn2566(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -2828,7 +2828,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn2559(m, c)
+	Fn2567(m, c)
 	a = m.M
 	return 0
 b:
@@ -2840,13 +2840,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -2877,13 +2877,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -2903,13 +2903,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -2948,7 +2948,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -3034,7 +3034,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -3044,7 +3044,7 @@ t:
 	k = b
 	goto b
 }
-func Fn2814(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn2823(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -3081,7 +3081,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn2815(m, c)
+	Fn2824(m, c)
 	a = m.M
 	return 0
 b:
@@ -3093,13 +3093,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -3130,13 +3130,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -3156,13 +3156,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -3201,7 +3201,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -3287,7 +3287,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -3297,7 +3297,7 @@ t:
 	k = b
 	goto b
 }
-func Fn2895(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn2904(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -3334,7 +3334,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn2896(m, c)
+	Fn2905(m, c)
 	a = m.M
 	return 0
 b:
@@ -3346,13 +3346,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -3383,13 +3383,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -3409,13 +3409,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -3454,7 +3454,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -3540,7 +3540,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -3550,7 +3550,7 @@ t:
 	k = b
 	goto b
 }
-func Fn3034(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn3044(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -3587,7 +3587,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn3035(m, c)
+	Fn3045(m, c)
 	a = m.M
 	return 0
 b:
@@ -3599,13 +3599,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -3636,13 +3636,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -3662,13 +3662,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -3707,7 +3707,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -3793,7 +3793,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -3803,7 +3803,7 @@ t:
 	k = b
 	goto b
 }
-func Fn3195(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn3206(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -3840,7 +3840,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn3196(m, c)
+	Fn3207(m, c)
 	a = m.M
 	return 0
 b:
@@ -3852,13 +3852,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -3889,13 +3889,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -3915,13 +3915,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -3960,7 +3960,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -4046,7 +4046,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -4056,7 +4056,7 @@ t:
 	k = b
 	goto b
 }
-func Fn3201(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn3212(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -4093,7 +4093,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn3202(m, c)
+	Fn3213(m, c)
 	a = m.M
 	return 0
 b:
@@ -4105,13 +4105,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -4142,13 +4142,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -4168,13 +4168,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -4213,7 +4213,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -4299,7 +4299,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -4309,7 +4309,7 @@ t:
 	k = b
 	goto b
 }
-func Fn3359(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn3371(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -4346,7 +4346,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn3360(m, c)
+	Fn3372(m, c)
 	a = m.M
 	return 0
 b:
@@ -4358,13 +4358,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -4395,13 +4395,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -4421,13 +4421,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -4466,7 +4466,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -4552,7 +4552,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -4562,7 +4562,7 @@ t:
 	k = b
 	goto b
 }
-func Fn3365(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn3377(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -4599,7 +4599,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn3366(m, c)
+	Fn3378(m, c)
 	a = m.M
 	return 0
 b:
@@ -4611,13 +4611,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -4648,13 +4648,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -4674,13 +4674,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -4719,7 +4719,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -4805,7 +4805,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -4815,7 +4815,7 @@ t:
 	k = b
 	goto b
 }
-func Fn3515(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn3528(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -4852,7 +4852,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn3516(m, c)
+	Fn3529(m, c)
 	a = m.M
 	return 0
 b:
@@ -4864,13 +4864,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -4901,13 +4901,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -4927,13 +4927,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -4972,7 +4972,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -5058,7 +5058,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -5068,7 +5068,7 @@ t:
 	k = b
 	goto b
 }
-func Fn3694(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn3708(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -5105,7 +5105,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn3695(m, c)
+	Fn3709(m, c)
 	a = m.M
 	return 0
 b:
@@ -5117,13 +5117,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -5154,13 +5154,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -5180,13 +5180,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -5225,7 +5225,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -5311,7 +5311,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -5321,7 +5321,7 @@ t:
 	k = b
 	goto b
 }
-func Fn3754(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn3768(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -5358,7 +5358,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn3755(m, c)
+	Fn3769(m, c)
 	a = m.M
 	return 0
 b:
@@ -5370,13 +5370,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -5407,13 +5407,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -5433,13 +5433,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -5478,7 +5478,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -5564,7 +5564,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -5574,7 +5574,7 @@ t:
 	k = b
 	goto b
 }
-func Fn4018(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn4033(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -5611,7 +5611,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn4019(m, c)
+	Fn4034(m, c)
 	a = m.M
 	return 0
 b:
@@ -5623,13 +5623,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -5660,13 +5660,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -5686,13 +5686,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -5731,7 +5731,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -5817,7 +5817,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -5827,7 +5827,7 @@ t:
 	k = b
 	goto b
 }
-func Fn4134(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn4150(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -5864,7 +5864,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn4135(m, c)
+	Fn4151(m, c)
 	a = m.M
 	return 0
 b:
@@ -5876,13 +5876,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -5913,13 +5913,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -5939,13 +5939,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -5984,7 +5984,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -6070,7 +6070,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -6080,7 +6080,7 @@ t:
 	k = b
 	goto b
 }
-func Fn4238(m *base.Module, l0 int32) {
+func Fn4255(m *base.Module, l0 int32) {
 	a := m.M
 	var Q, R, S, T, U, V, W, b, p, q, c, r, s, d, t, u int32
 	var e, v, w, f, x, y, g, z, A, h, B, C, i, D, E, j int32
@@ -6099,7 +6099,7 @@ func Fn4238(m *base.Module, l0 int32) {
 	T = m.G2
 	U = *(*int32)(unsafe.Add(a, uint32(l0)+4))
 	V = *(*int32)(unsafe.Add(a, uint32(U)+24))
-	if V != T+2206 {
+	if V != T+2222 {
 		goto a
 	}
 	W = m.Env.PyObject_CallFinalizerFromDealloc(m, l0)
@@ -6326,7 +6326,7 @@ m:
 	}
 	P = m.G1
 	*(*int32)(unsafe.Add(a, uint32(P)+uint32(_consts[48]))) = o + 1
-	*(*int32)(unsafe.Add(a, uint32(P+937460+o<<2+608))) = l0
+	*(*int32)(unsafe.Add(a, uint32(P+938484+o<<2+608))) = l0
 	return
 n:
 	return
@@ -6336,7 +6336,7 @@ o:
 	a = m.M
 	goto n
 }
-func Fn4304(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn4321(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -6373,7 +6373,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn4305(m, c)
+	Fn4322(m, c)
 	a = m.M
 	return 0
 b:
@@ -6385,13 +6385,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -6422,13 +6422,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -6448,13 +6448,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -6493,7 +6493,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -6579,7 +6579,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -6589,7 +6589,7 @@ t:
 	k = b
 	goto b
 }
-func Fn4460(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn4478(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -6626,7 +6626,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn4461(m, c)
+	Fn4479(m, c)
 	a = m.M
 	return 0
 b:
@@ -6638,13 +6638,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -6675,13 +6675,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -6701,13 +6701,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -6746,7 +6746,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -6832,7 +6832,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -6842,7 +6842,7 @@ t:
 	k = b
 	goto b
 }
-func Fn4596(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn4615(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -6879,7 +6879,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn4597(m, c)
+	Fn4616(m, c)
 	a = m.M
 	return 0
 b:
@@ -6891,13 +6891,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -6928,13 +6928,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -6954,13 +6954,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -6999,7 +6999,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -7085,7 +7085,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -7095,7 +7095,7 @@ t:
 	k = b
 	goto b
 }
-func Fn5039(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5059(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -7132,7 +7132,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn5040(m, c)
+	Fn5060(m, c)
 	a = m.M
 	return 0
 b:
@@ -7144,13 +7144,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -7181,13 +7181,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -7207,13 +7207,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -7252,7 +7252,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -7338,7 +7338,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -7348,7 +7348,7 @@ t:
 	k = b
 	goto b
 }
-func Fn5139(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5159(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -7385,7 +7385,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn5140(m, c)
+	Fn5160(m, c)
 	a = m.M
 	return 0
 b:
@@ -7397,13 +7397,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -7434,13 +7434,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -7460,13 +7460,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -7505,7 +7505,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -7591,7 +7591,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -7601,7 +7601,7 @@ t:
 	k = b
 	goto b
 }
-func Fn5267(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5288(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -7638,7 +7638,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn5268(m, c)
+	Fn5289(m, c)
 	a = m.M
 	return 0
 b:
@@ -7650,13 +7650,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -7687,13 +7687,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -7713,13 +7713,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -7758,7 +7758,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -7844,7 +7844,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -7854,7 +7854,7 @@ t:
 	k = b
 	goto b
 }
-func Fn5345(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5366(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -7891,7 +7891,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn5346(m, c)
+	Fn5367(m, c)
 	a = m.M
 	return 0
 b:
@@ -7903,13 +7903,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -7940,13 +7940,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -7966,13 +7966,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -8011,7 +8011,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -8097,7 +8097,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -8107,7 +8107,7 @@ t:
 	k = b
 	goto b
 }
-func Fn5352(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5373(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -8144,7 +8144,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn5353(m, c)
+	Fn5374(m, c)
 	a = m.M
 	return 0
 b:
@@ -8156,13 +8156,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -8193,13 +8193,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -8219,13 +8219,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -8264,7 +8264,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -8350,7 +8350,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -8360,7 +8360,7 @@ t:
 	k = b
 	goto b
 }
-func Fn5357(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5378(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -8397,7 +8397,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn5358(m, c)
+	Fn5379(m, c)
 	a = m.M
 	return 0
 b:
@@ -8409,13 +8409,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -8446,13 +8446,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -8472,13 +8472,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -8517,7 +8517,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -8603,7 +8603,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -8613,7 +8613,7 @@ t:
 	k = b
 	goto b
 }
-func Fn5468(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5490(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -8650,7 +8650,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn5469(m, c)
+	Fn5491(m, c)
 	a = m.M
 	return 0
 b:
@@ -8662,13 +8662,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -8699,13 +8699,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -8725,13 +8725,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -8770,7 +8770,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -8856,7 +8856,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -8866,7 +8866,7 @@ t:
 	k = b
 	goto b
 }
-func Fn5473(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5495(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -8903,7 +8903,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn5474(m, c)
+	Fn5496(m, c)
 	a = m.M
 	return 0
 b:
@@ -8915,13 +8915,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -8952,13 +8952,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -8978,13 +8978,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -9023,7 +9023,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -9109,7 +9109,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -9119,7 +9119,7 @@ t:
 	k = b
 	goto b
 }
-func Fn5478(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5500(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -9156,7 +9156,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn5479(m, c)
+	Fn5501(m, c)
 	a = m.M
 	return 0
 b:
@@ -9168,13 +9168,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -9205,13 +9205,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -9231,13 +9231,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -9276,7 +9276,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -9362,7 +9362,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -9372,7 +9372,7 @@ t:
 	k = b
 	goto b
 }
-func Fn5483(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5505(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -9409,7 +9409,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn5484(m, c)
+	Fn5506(m, c)
 	a = m.M
 	return 0
 b:
@@ -9421,13 +9421,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -9458,13 +9458,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -9484,13 +9484,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -9529,7 +9529,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -9615,7 +9615,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -9625,7 +9625,7 @@ t:
 	k = b
 	goto b
 }
-func Fn5488(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5510(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -9662,7 +9662,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn5489(m, c)
+	Fn5511(m, c)
 	a = m.M
 	return 0
 b:
@@ -9674,13 +9674,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -9711,13 +9711,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -9737,13 +9737,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -9782,7 +9782,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -9868,7 +9868,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -9878,7 +9878,7 @@ t:
 	k = b
 	goto b
 }
-func Fn5492(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5514(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -9915,7 +9915,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn5493(m, c)
+	Fn5515(m, c)
 	a = m.M
 	return 0
 b:
@@ -9927,13 +9927,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -9964,13 +9964,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -9990,13 +9990,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -10035,7 +10035,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -10121,7 +10121,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -10131,7 +10131,7 @@ t:
 	k = b
 	goto b
 }
-func Fn5560(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5582(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -10168,7 +10168,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn5561(m, c)
+	Fn5583(m, c)
 	a = m.M
 	return 0
 b:
@@ -10180,13 +10180,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -10217,13 +10217,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -10243,13 +10243,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -10288,7 +10288,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -10374,7 +10374,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -10384,7 +10384,7 @@ t:
 	k = b
 	goto b
 }
-func Fn5677(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5700(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -10421,7 +10421,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn5678(m, c)
+	Fn5701(m, c)
 	a = m.M
 	return 0
 b:
@@ -10433,13 +10433,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -10470,13 +10470,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -10496,13 +10496,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -10541,7 +10541,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -10627,7 +10627,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -10637,7 +10637,7 @@ t:
 	k = b
 	goto b
 }
-func Fn5838(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5862(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -10674,7 +10674,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn5839(m, c)
+	Fn5863(m, c)
 	a = m.M
 	return 0
 b:
@@ -10686,13 +10686,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -10723,13 +10723,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -10749,13 +10749,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -10794,7 +10794,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -10880,7 +10880,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -10890,7 +10890,7 @@ t:
 	k = b
 	goto b
 }
-func Fn5927(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5951(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -10927,7 +10927,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn5928(m, c)
+	Fn5952(m, c)
 	a = m.M
 	return 0
 b:
@@ -10939,13 +10939,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -10976,13 +10976,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -11002,13 +11002,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -11047,7 +11047,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -11133,7 +11133,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -11143,7 +11143,7 @@ t:
 	k = b
 	goto b
 }
-func Fn6056(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn6080(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -11180,7 +11180,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn6057(m, c)
+	Fn6081(m, c)
 	a = m.M
 	return 0
 b:
@@ -11192,13 +11192,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -11229,13 +11229,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -11255,13 +11255,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -11300,7 +11300,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -11386,7 +11386,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -11396,7 +11396,7 @@ t:
 	k = b
 	goto b
 }
-func Fn6062(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn6086(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -11433,7 +11433,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn6063(m, c)
+	Fn6087(m, c)
 	a = m.M
 	return 0
 b:
@@ -11445,13 +11445,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -11482,13 +11482,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -11508,13 +11508,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -11553,7 +11553,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -11639,7 +11639,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -11649,7 +11649,7 @@ t:
 	k = b
 	goto b
 }
-func Fn6135(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn6159(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -11686,7 +11686,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn6136(m, c)
+	Fn6160(m, c)
 	a = m.M
 	return 0
 b:
@@ -11698,13 +11698,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -11735,13 +11735,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -11761,13 +11761,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -11806,7 +11806,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -11892,7 +11892,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -11902,14 +11902,14 @@ t:
 	k = b
 	goto b
 }
-func Fn6298(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn6323(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var j, k, l, c, d, e, f, n, o, g, b, h, i int32
 	j = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+68)))
 	if j != 0 {
 		goto c
 	}
-	k = Fn6295(m, l0)
+	k = Fn6320(m, l0)
 	a = m.M
 	if k != 0 {
 		goto a
@@ -11923,7 +11923,7 @@ c:
 	d = m.G1
 	e = c + -1
 	*(*int32)(unsafe.Add(a, uint32(d)+uint32(_consts[93]))) = e
-	f = *(*int32)(unsafe.Add(a, uint32(d+956260+e<<2)+uint32(_consts[95])))
+	f = *(*int32)(unsafe.Add(a, uint32(d+957284+e<<2)+uint32(_consts[95])))
 	m.Env.X_Py_NewReference(m, f)
 	a = m.M
 	b = f
@@ -11963,7 +11963,7 @@ d:
 	goto a
 	goto a
 }
-func Fn6471(m *base.Module, l0 int32) {
+func Fn6496(m *base.Module, l0 int32) {
 	a := m.M
 	var Q, R, S, T, U, V, W, b, p, q, c, r, s, d, t, u int32
 	var e, v, w, f, x, y, g, z, A, h, B, C, i, D, E, j int32
@@ -11982,7 +11982,7 @@ func Fn6471(m *base.Module, l0 int32) {
 	T = m.G2
 	U = *(*int32)(unsafe.Add(a, uint32(l0)+4))
 	V = *(*int32)(unsafe.Add(a, uint32(U)+24))
-	if V != T+3422 {
+	if V != T+3446 {
 		goto a
 	}
 	W = m.Env.PyObject_CallFinalizerFromDealloc(m, l0)
@@ -12209,7 +12209,7 @@ m:
 	}
 	P = m.G1
 	*(*int32)(unsafe.Add(a, uint32(P)+uint32(_consts[96]))) = o + 1
-	*(*int32)(unsafe.Add(a, uint32(P+956260+o<<2)+uint32(_consts[97]))) = l0
+	*(*int32)(unsafe.Add(a, uint32(P+957284+o<<2)+uint32(_consts[97]))) = l0
 	return
 n:
 	return
@@ -12219,7 +12219,7 @@ o:
 	a = m.M
 	goto n
 }
-func Fn6957(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn6982(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -12256,7 +12256,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn6958(m, c)
+	Fn6983(m, c)
 	a = m.M
 	return 0
 b:
@@ -12268,13 +12268,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -12305,13 +12305,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -12331,13 +12331,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -12376,7 +12376,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -12462,7 +12462,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -12472,7 +12472,7 @@ t:
 	k = b
 	goto b
 }
-func Fn6963(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn6988(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -12509,7 +12509,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn6964(m, c)
+	Fn6989(m, c)
 	a = m.M
 	return 0
 b:
@@ -12521,13 +12521,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -12558,13 +12558,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -12584,13 +12584,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -12629,7 +12629,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -12715,7 +12715,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -12725,7 +12725,7 @@ t:
 	k = b
 	goto b
 }
-func Fn7103(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn7129(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -12762,7 +12762,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn7104(m, c)
+	Fn7130(m, c)
 	a = m.M
 	return 0
 b:
@@ -12774,13 +12774,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -12811,13 +12811,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -12837,13 +12837,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -12882,7 +12882,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -12968,7 +12968,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -12978,7 +12978,7 @@ t:
 	k = b
 	goto b
 }
-func Fn7110(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn7136(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -13015,7 +13015,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn7111(m, c)
+	Fn7137(m, c)
 	a = m.M
 	return 0
 b:
@@ -13027,13 +13027,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -13064,13 +13064,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -13090,13 +13090,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -13135,7 +13135,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -13221,7 +13221,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -13231,7 +13231,7 @@ t:
 	k = b
 	goto b
 }
-func Fn7262(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn7289(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -13268,7 +13268,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn7263(m, c)
+	Fn7290(m, c)
 	a = m.M
 	return 0
 b:
@@ -13280,13 +13280,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -13317,13 +13317,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -13343,13 +13343,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -13388,7 +13388,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -13474,7 +13474,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -13484,7 +13484,7 @@ t:
 	k = b
 	goto b
 }
-func Fn7413(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn7441(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -13521,7 +13521,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn7414(m, c)
+	Fn7442(m, c)
 	a = m.M
 	return 0
 b:
@@ -13533,13 +13533,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -13570,13 +13570,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -13596,13 +13596,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -13641,7 +13641,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -13727,7 +13727,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -13737,7 +13737,7 @@ t:
 	k = b
 	goto b
 }
-func Fn7525(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn7554(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -13774,7 +13774,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn7526(m, c)
+	Fn7555(m, c)
 	a = m.M
 	return 0
 b:
@@ -13786,13 +13786,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -13823,13 +13823,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -13849,13 +13849,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -13894,7 +13894,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -13980,7 +13980,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -13990,7 +13990,7 @@ t:
 	k = b
 	goto b
 }
-func Fn7580(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn7609(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -14027,7 +14027,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn7581(m, c)
+	Fn7610(m, c)
 	a = m.M
 	return 0
 b:
@@ -14039,13 +14039,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -14076,13 +14076,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -14102,13 +14102,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -14147,7 +14147,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -14233,7 +14233,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -14243,7 +14243,7 @@ t:
 	k = b
 	goto b
 }
-func Fn7651(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn7680(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -14280,7 +14280,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn7652(m, c)
+	Fn7681(m, c)
 	a = m.M
 	return 0
 b:
@@ -14292,13 +14292,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -14329,13 +14329,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -14355,13 +14355,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -14400,7 +14400,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -14486,7 +14486,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -14496,7 +14496,7 @@ t:
 	k = b
 	goto b
 }
-func Fn7657(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn7686(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -14533,7 +14533,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn7658(m, c)
+	Fn7687(m, c)
 	a = m.M
 	return 0
 b:
@@ -14545,13 +14545,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -14582,13 +14582,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -14608,13 +14608,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -14653,7 +14653,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -14739,7 +14739,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -14749,7 +14749,7 @@ t:
 	k = b
 	goto b
 }
-func Fn7775(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn7805(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -14786,7 +14786,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn7776(m, c)
+	Fn7806(m, c)
 	a = m.M
 	return 0
 b:
@@ -14798,13 +14798,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -14835,13 +14835,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -14861,13 +14861,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -14906,7 +14906,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -14992,7 +14992,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -15002,7 +15002,7 @@ t:
 	k = b
 	goto b
 }
-func Fn7982(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn8013(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -15039,7 +15039,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn7983(m, c)
+	Fn8014(m, c)
 	a = m.M
 	return 0
 b:
@@ -15051,13 +15051,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -15088,13 +15088,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -15114,13 +15114,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -15159,7 +15159,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -15245,7 +15245,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -15255,7 +15255,7 @@ t:
 	k = b
 	goto b
 }
-func Fn7998(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn8029(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -15292,7 +15292,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn7999(m, c)
+	Fn8030(m, c)
 	a = m.M
 	return 0
 b:
@@ -15304,13 +15304,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -15341,13 +15341,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -15367,13 +15367,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -15412,7 +15412,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -15498,7 +15498,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -15508,7 +15508,7 @@ t:
 	k = b
 	goto b
 }
-func Fn8089(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn8120(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -15545,7 +15545,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn8090(m, c)
+	Fn8121(m, c)
 	a = m.M
 	return 0
 b:
@@ -15557,13 +15557,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -15594,13 +15594,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -15620,13 +15620,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -15665,7 +15665,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -15751,7 +15751,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -15761,7 +15761,7 @@ t:
 	k = b
 	goto b
 }
-func Fn8095(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn8126(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -15798,7 +15798,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn8096(m, c)
+	Fn8127(m, c)
 	a = m.M
 	return 0
 b:
@@ -15810,13 +15810,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -15847,13 +15847,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -15873,13 +15873,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -15918,7 +15918,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -16004,7 +16004,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -16014,7 +16014,7 @@ t:
 	k = b
 	goto b
 }
-func Fn8364(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn8396(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -16051,7 +16051,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn8365(m, c)
+	Fn8397(m, c)
 	a = m.M
 	return 0
 b:
@@ -16063,13 +16063,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -16100,13 +16100,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -16126,13 +16126,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -16171,7 +16171,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -16257,7 +16257,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -16267,7 +16267,7 @@ t:
 	k = b
 	goto b
 }
-func Fn8485(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn8518(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -16304,7 +16304,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn8486(m, c)
+	Fn8519(m, c)
 	a = m.M
 	return 0
 b:
@@ -16316,13 +16316,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -16353,13 +16353,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -16379,13 +16379,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -16424,7 +16424,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -16510,7 +16510,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -16520,7 +16520,7 @@ t:
 	k = b
 	goto b
 }
-func Fn8748(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn8782(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -16557,7 +16557,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn8749(m, c)
+	Fn8783(m, c)
 	a = m.M
 	return 0
 b:
@@ -16569,13 +16569,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -16606,13 +16606,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -16632,13 +16632,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -16677,7 +16677,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -16763,7 +16763,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -16773,7 +16773,7 @@ t:
 	k = b
 	goto b
 }
-func Fn9100(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn9135(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -16810,7 +16810,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn9101(m, c)
+	Fn9136(m, c)
 	a = m.M
 	return 0
 b:
@@ -16822,13 +16822,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -16859,13 +16859,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -16885,13 +16885,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -16930,7 +16930,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -17016,7 +17016,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -17026,7 +17026,7 @@ t:
 	k = b
 	goto b
 }
-func Fn9368(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn9404(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -17063,7 +17063,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn9369(m, c)
+	Fn9405(m, c)
 	a = m.M
 	return 0
 b:
@@ -17075,13 +17075,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -17112,13 +17112,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -17138,13 +17138,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -17183,7 +17183,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -17269,7 +17269,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -17279,7 +17279,7 @@ t:
 	k = b
 	goto b
 }
-func Fn9453(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn9489(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -17316,7 +17316,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn9454(m, c)
+	Fn9490(m, c)
 	a = m.M
 	return 0
 b:
@@ -17328,13 +17328,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -17365,13 +17365,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -17391,13 +17391,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -17436,7 +17436,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -17522,7 +17522,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -17532,7 +17532,7 @@ t:
 	k = b
 	goto b
 }
-func Fn9612(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn9649(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -17569,7 +17569,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn9613(m, c)
+	Fn9650(m, c)
 	a = m.M
 	return 0
 b:
@@ -17581,13 +17581,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -17618,13 +17618,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -17644,13 +17644,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -17689,7 +17689,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -17775,7 +17775,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -17785,7 +17785,7 @@ t:
 	k = b
 	goto b
 }
-func Fn9757(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn9795(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -17822,7 +17822,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn9758(m, c)
+	Fn9796(m, c)
 	a = m.M
 	return 0
 b:
@@ -17834,13 +17834,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -17871,13 +17871,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -17897,13 +17897,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -17942,7 +17942,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -18028,7 +18028,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
@@ -18038,7 +18038,7 @@ t:
 	k = b
 	goto b
 }
-func Fn9829(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn9867(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.M
 	var B, C, D, E, F, G, H, I, e, o, l, J, f, b, p, q int32
 	var g, K, h, L, N, r, s, O, P, Q, R, i, S, T, t, u int32
@@ -18075,7 +18075,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(e))) = o + 1
 	return e
 a:
-	Fn9830(m, c)
+	Fn9868(m, c)
 	a = m.M
 	return 0
 b:
@@ -18087,13 +18087,13 @@ j:
 	F = m.G1
 	G = m.G3
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
-	m.Env.PyErr_SetString(m, H, F+97781)
+	m.Env.PyErr_SetString(m, H, F+97857)
 	a = m.M
 	return 0
 l:
 	l = 0
 	J = m.G1
-	f = m.Env.PyObject_GetAttrString(m, l0, J+69612)
+	f = m.Env.PyObject_GetAttrString(m, l0, J+69645)
 	a = m.M
 	if f == l {
 		c = l
@@ -18124,13 +18124,13 @@ c:
 		goto a
 	}
 	K = m.G1
-	h = m.Env.PyObject_GetAttrString(m, l0, K+43528)
+	h = m.Env.PyObject_GetAttrString(m, l0, K+43534)
 	a = m.M
 	if h == 0 {
 		goto m
 	}
 	L = m.G1
-	N = m.Env.PyDict_SetItemString(m, g, L+90733, h)
+	N = m.Env.PyDict_SetItemString(m, g, L+90766, h)
 	a = m.M
 	r = *(*int32)(unsafe.Add(a, uint32(h)))
 	if 1073741823 < r {
@@ -18150,13 +18150,13 @@ d:
 	}
 n:
 	R = m.G1
-	i = m.Env.PyObject_GetAttrString(m, l0, R+49680)
+	i = m.Env.PyObject_GetAttrString(m, l0, R+49686)
 	a = m.M
 	if i == 0 {
 		goto o
 	}
 	S = m.G1
-	T = m.Env.PyDict_SetItemString(m, g, S+94962, i)
+	T = m.Env.PyDict_SetItemString(m, g, S+94995, i)
 	a = m.M
 	t = *(*int32)(unsafe.Add(a, uint32(i)))
 	if 1073741823 < t {
@@ -18195,7 +18195,7 @@ f:
 		goto p
 	}
 	Y = m.G1
-	Z = m.Env.PyDict_SetItemString(m, g, Y+95027, j)
+	Z = m.Env.PyDict_SetItemString(m, g, Y+95060, j)
 	a = m.M
 	v = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < v {
@@ -18281,7 +18281,7 @@ q:
 	goto a
 r:
 	af = m.G1
-	ag = m.Env.PyDict_SetItemString(m, g, af+94208, d)
+	ag = m.Env.PyDict_SetItemString(m, g, af+94241, d)
 	a = m.M
 	x = int32(uint32(ag) >> 31)
 	goto s
