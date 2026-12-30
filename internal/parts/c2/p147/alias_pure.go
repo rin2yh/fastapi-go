@@ -6,91 +6,209 @@ import (
 	base "github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/base"
 	_ "unsafe"
 )
-//go:linkname Fn1097 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p124.Fn1097
-func Fn1097(*base.Module, int32, int32, int32)
-//go:linkname Fn1145 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p158.Fn1145
-func Fn1145(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn1256 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p124.Fn1256
-func Fn1256(*base.Module, int32, int32, int32)
-//go:linkname Fn1307 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p158.Fn1307
-func Fn1307(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn1351 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p124.Fn1351
-func Fn1351(*base.Module, int32, int32, int32)
-//go:linkname Fn1453 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p156.Fn1453
-func Fn1453(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn1574 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p124.Fn1574
-func Fn1574(*base.Module, int32, int32, int32)
-//go:linkname Fn1707 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p124.Fn1707
-func Fn1707(*base.Module, int32, int32, int32)
-//go:linkname Fn1792 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p158.Fn1792
-func Fn1792(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn3186 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p124.Fn3186
-func Fn3186(*base.Module, int32, int32, int32)
-//go:linkname Fn3269 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p156.Fn3269
-func Fn3269(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn3914 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p146.Fn3914
-func Fn3914(*base.Module, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn4137 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p125.Fn4137
-func Fn4137(*base.Module, int32, int32, int32)
-//go:linkname Fn4214 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p156.Fn4214
-func Fn4214(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn4840 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p125.Fn4840
-func Fn4840(*base.Module, int32, int32, int32)
-//go:linkname Fn4880 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p158.Fn4880
-func Fn4880(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn6420 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p125.Fn6420
-func Fn6420(*base.Module, int32, int32, int32)
-//go:linkname Fn6460 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p158.Fn6460
-func Fn6460(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn7968 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p175.Fn7968
-func Fn7968(*base.Module, int32)
-//go:linkname Fn8000 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p125.Fn8000
-func Fn8000(*base.Module, int32, int32, int32)
-//go:linkname Fn8013 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p153.Fn8013
-func Fn8013(*base.Module, int32)
-//go:linkname Fn8151 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p159.Fn8151
-func Fn8151(*base.Module)
-//go:linkname Fn8301 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p169.Fn8301
-func Fn8301(*base.Module, int32, int32, int32) int32
-//go:linkname Fn8382 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p139.Fn8382
-func Fn8382(*base.Module, int32, int32, int32) int32
-//go:linkname Fn8389 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p125.Fn8389
-func Fn8389(*base.Module, int32, int32, int32)
-//go:linkname Fn8550 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p164.Fn8550
-func Fn8550(*base.Module, int32)
-//go:linkname Fn8890 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p125.Fn8890
-func Fn8890(*base.Module, int32, int32, int32)
-//go:linkname Fn8994 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p158.Fn8994
-func Fn8994(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn9173 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p125.Fn9173
-func Fn9173(*base.Module, int32, int32, int32)
-//go:linkname Fn9174 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p152.Fn9174
-func Fn9174(*base.Module, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn9249 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p156.Fn9249
-func Fn9249(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn9291 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p125.Fn9291
-func Fn9291(*base.Module, int32, int32, int32)
-//go:linkname Fn9411 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p158.Fn9411
-func Fn9411(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn9830 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p125.Fn9830
-func Fn9830(*base.Module, int32, int32, int32)
-//go:linkname Fn9948 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p156.Fn9948
-func Fn9948(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn10133 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p126.Fn10133
-func Fn10133(*base.Module, int32, int32, int32)
-//go:linkname Fn10199 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p156.Fn10199
-func Fn10199(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn10771 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p126.Fn10771
-func Fn10771(*base.Module, int32, int32, int32)
-//go:linkname Fn10889 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p156.Fn10889
-func Fn10889(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn11121 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p126.Fn11121
-func Fn11121(*base.Module, int32, int32, int32)
-//go:linkname Fn11132 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p153.Fn11132
-func Fn11132(*base.Module, int32)
-//go:linkname Fn11252 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p156.Fn11252
-func Fn11252(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32) int32
-//go:linkname Fn11292 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p159.Fn11292
-func Fn11292(*base.Module)
-//go:linkname Fn11343 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p165.Fn11343
-func Fn11343(*base.Module, int32, int32, int32) int32
+//go:linkname Fn754 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn754
+func Fn754(*base.Module, int32, int32, int32) int32
+//go:linkname Fn882 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p165.Fn882
+func Fn882(*base.Module, int32, int32)
+//go:linkname Fn982 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn982
+func Fn982(*base.Module, int32, int32, int32) int32
+//go:linkname Fn992 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p126.Fn992
+func Fn992(*base.Module, int32, int32, int32)
+//go:linkname Fn1090 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p162.Fn1090
+func Fn1090(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn1149 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p149.Fn1149
+func Fn1149(*base.Module, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn1221 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn1221
+func Fn1221(*base.Module, int32, int32, int32) int32
+//go:linkname Fn1303 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn1303
+func Fn1303(*base.Module, int32, int32, int32) int32
+//go:linkname Fn1375 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn1375
+func Fn1375(*base.Module, int32, int32, int32) int32
+//go:linkname Fn1588 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p179.Fn1588
+func Fn1588(*base.Module, int32)
+//go:linkname Fn1610 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p126.Fn1610
+func Fn1610(*base.Module, int32, int32, int32)
+//go:linkname Fn1623 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p157.Fn1623
+func Fn1623(*base.Module, int32)
+//go:linkname Fn1634 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p176.Fn1634
+func Fn1634(*base.Module, int32, int32) int32
+//go:linkname Fn1703 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p163.Fn1703
+func Fn1703(*base.Module)
+//go:linkname Fn1906 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn1906
+func Fn1906(*base.Module, int32, int32, int32) int32
+//go:linkname Fn1983 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn1983
+func Fn1983(*base.Module, int32, int32, int32) int32
+//go:linkname Fn2073 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn2073
+func Fn2073(*base.Module, int32, int32, int32) int32
+//go:linkname Fn2302 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn2302
+func Fn2302(*base.Module, int32, int32, int32) int32
+//go:linkname Fn2409 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p177.Fn2409
+func Fn2409(*base.Module, int32, int32)
+//go:linkname Fn2432 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn2432
+func Fn2432(*base.Module, int32, int32, int32) int32
+//go:linkname Fn2629 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn2629
+func Fn2629(*base.Module, int32, int32, int32) int32
+//go:linkname Fn2706 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn2706
+func Fn2706(*base.Module, int32, int32, int32) int32
+//go:linkname Fn2831 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p179.Fn2831
+func Fn2831(*base.Module, int32)
+//go:linkname Fn2843 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn2843
+func Fn2843(*base.Module, int32, int32, int32) int32
+//go:linkname Fn2851 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p127.Fn2851
+func Fn2851(*base.Module, int32, int32, int32)
+//go:linkname Fn2854 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p176.Fn2854
+func Fn2854(*base.Module, int32) int32
+//go:linkname Fn2868 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p138.Fn2868
+func Fn2868(*base.Module, int32, int32) int32
+//go:linkname Fn2880 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p173.Fn2880
+func Fn2880(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn2886 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p176.Fn2886
+func Fn2886(*base.Module, int32, int32) int32
+//go:linkname Fn3163 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p179.Fn3163
+func Fn3163(*base.Module, int32)
+//go:linkname Fn3188 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p127.Fn3188
+func Fn3188(*base.Module, int32, int32, int32)
+//go:linkname Fn3302 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p160.Fn3302
+func Fn3302(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn3373 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p141.Fn3373
+func Fn3373(*base.Module, int32, int32) int32
+//go:linkname Fn3374 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p169.Fn3374
+func Fn3374(*base.Module, int32, int32) int32
+//go:linkname Fn3426 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p179.Fn3426
+func Fn3426(*base.Module, int32)
+//go:linkname Fn3445 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p127.Fn3445
+func Fn3445(*base.Module, int32, int32, int32)
+//go:linkname Fn3571 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p160.Fn3571
+func Fn3571(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn3764 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p179.Fn3764
+func Fn3764(*base.Module, int32)
+//go:linkname Fn3777 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p127.Fn3777
+func Fn3777(*base.Module, int32, int32, int32)
+//go:linkname Fn3793 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p157.Fn3793
+func Fn3793(*base.Module, int32)
+//go:linkname Fn3804 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p176.Fn3804
+func Fn3804(*base.Module, int32, int32) int32
+//go:linkname Fn3895 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p163.Fn3895
+func Fn3895(*base.Module)
+//go:linkname Fn3922 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p127.Fn3922
+func Fn3922(*base.Module, int32, int32, int32)
+//go:linkname Fn3955 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p154.Fn3955
+func Fn3955(*base.Module, int32, int32, int32)
+//go:linkname Fn4005 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p160.Fn4005
+func Fn4005(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn4106 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p127.Fn4106
+func Fn4106(*base.Module, int32, int32, int32)
+//go:linkname Fn4115 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn4115
+func Fn4115(*base.Module, int32, int32, int32) int32
+//go:linkname Fn4198 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p162.Fn4198
+func Fn4198(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn4642 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn4642
+func Fn4642(*base.Module, int32, int32, int32) int32
+//go:linkname Fn4872 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn4872
+func Fn4872(*base.Module, int32, int32, int32) int32
+//go:linkname Fn4980 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p179.Fn4980
+func Fn4980(*base.Module, int32)
+//go:linkname Fn4996 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn4996
+func Fn4996(*base.Module, int32, int32, int32) int32
+//go:linkname Fn5002 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p127.Fn5002
+func Fn5002(*base.Module, int32, int32, int32)
+//go:linkname Fn5183 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn5183
+func Fn5183(*base.Module, int32, int32, int32) int32
+//go:linkname Fn5300 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn5300
+func Fn5300(*base.Module, int32, int32, int32) int32
+//go:linkname Fn5388 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn5388
+func Fn5388(*base.Module, int32, int32, int32) int32
+//go:linkname Fn5667 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn5667
+func Fn5667(*base.Module, int32, int32, int32) int32
+//go:linkname Fn5680 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p127.Fn5680
+func Fn5680(*base.Module, int32, int32, int32)
+//go:linkname Fn5882 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p162.Fn5882
+func Fn5882(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn6204 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p179.Fn6204
+func Fn6204(*base.Module, int32)
+//go:linkname Fn6219 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p176.Fn6219
+func Fn6219(*base.Module, int32, int32) int32
+//go:linkname Fn6253 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p173.Fn6253
+func Fn6253(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn6370 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn6370
+func Fn6370(*base.Module, int32, int32, int32) int32
+//go:linkname Fn6726 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn6726
+func Fn6726(*base.Module, int32, int32, int32) int32
+//go:linkname Fn6867 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn6867
+func Fn6867(*base.Module, int32, int32, int32) int32
+//go:linkname Fn7013 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn7013
+func Fn7013(*base.Module, int32, int32, int32) int32
+//go:linkname Fn7078 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn7078
+func Fn7078(*base.Module, int32, int32, int32) int32
+//go:linkname Fn7307 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p179.Fn7307
+func Fn7307(*base.Module, int32)
+//go:linkname Fn7321 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn7321
+func Fn7321(*base.Module, int32, int32, int32) int32
+//go:linkname Fn7328 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p127.Fn7328
+func Fn7328(*base.Module, int32, int32, int32)
+//go:linkname Fn7379 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p160.Fn7379
+func Fn7379(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn7807 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p158.Fn7807
+func Fn7807(*base.Module, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn7888 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn7888
+func Fn7888(*base.Module, int32, int32, int32) int32
+//go:linkname Fn7895 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p128.Fn7895
+func Fn7895(*base.Module, int32, int32, int32)
+//go:linkname Fn7911 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p157.Fn7911
+func Fn7911(*base.Module, int32)
+//go:linkname Fn8043 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p163.Fn8043
+func Fn8043(*base.Module)
+//go:linkname Fn8184 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn8184
+func Fn8184(*base.Module, int32, int32, int32) int32
+//go:linkname Fn8538 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn8538
+func Fn8538(*base.Module, int32, int32, int32) int32
+//go:linkname Fn8729 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn8729
+func Fn8729(*base.Module, int32, int32, int32) int32
+//go:linkname Fn9103 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p179.Fn9103
+func Fn9103(*base.Module, int32)
+//go:linkname Fn9118 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn9118
+func Fn9118(*base.Module, int32, int32, int32) int32
+//go:linkname Fn9125 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p128.Fn9125
+func Fn9125(*base.Module, int32, int32, int32)
+//go:linkname Fn9182 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p163.Fn9182
+func Fn9182(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn9328 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn9328
+func Fn9328(*base.Module, int32, int32, int32) int32
+//go:linkname Fn9612 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn9612
+func Fn9612(*base.Module, int32, int32, int32) int32
+//go:linkname Fn10241 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn10241
+func Fn10241(*base.Module, int32, int32, int32) int32
+//go:linkname Fn10248 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p128.Fn10248
+func Fn10248(*base.Module, int32, int32, int32)
+//go:linkname Fn10264 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p157.Fn10264
+func Fn10264(*base.Module, int32)
+//go:linkname Fn10401 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p163.Fn10401
+func Fn10401(*base.Module)
+//go:linkname Fn10462 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p140.Fn10462
+func Fn10462(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn10537 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p179.Fn10537
+func Fn10537(*base.Module, int32)
+//go:linkname Fn10571 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p173.Fn10571
+func Fn10571(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn10594 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p176.Fn10594
+func Fn10594(*base.Module, int32, int32) int32
+//go:linkname Fn10866 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p140.Fn10866
+func Fn10866(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn11003 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn11003
+func Fn11003(*base.Module, int32, int32, int32) int32
+//go:linkname Fn11178 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p179.Fn11178
+func Fn11178(*base.Module, int32)
+//go:linkname Fn11204 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p140.Fn11204
+func Fn11204(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn11225 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p176.Fn11225
+func Fn11225(*base.Module, int32, int32) int32
+//go:linkname Fn11226 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p173.Fn11226
+func Fn11226(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn11354 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p128.Fn11354
+func Fn11354(*base.Module, int32, int32, int32)
+//go:linkname Fn11362 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p142.Fn11362
+func Fn11362(*base.Module, int32, int32, int32) int32
+//go:linkname Fn11437 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p160.Fn11437
+func Fn11437(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn11494 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2/p140.Fn11494
+func Fn11494(*base.Module, int32, int32, int32, int32) int32

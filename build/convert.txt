@@ -104,6 +104,7 @@ fastapi._compat
 fastapi._compat.shared
 fastapi._compat.v2
 fastapi._form_limits
+fastapi.applications
 fastapi.background
 fastapi.concurrency
 fastapi.datastructures
@@ -127,6 +128,7 @@ fastapi.param_functions
 fastapi.params
 fastapi.requests
 fastapi.responses
+fastapi.routing
 fastapi.security
 fastapi.security.api_key
 fastapi.security.base

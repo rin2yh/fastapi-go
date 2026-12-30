@@ -5,7 +5,6 @@
 package p86
 
 import (
-	"math"
 	"unsafe"
 
 	base "github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3/base"
@@ -15,4 +14,75 @@ var _ = unsafe.Pointer(nil)
 
 var _ = base.Module{}
 
-func gcasmMathTrunc(x float64) float64 { return math.Trunc(x) }
+
+// Jump-table dispatch tables, filled at init by signature scan.
+
+func Fn9624_jtpc() unsafe.Pointer
+
+var Fn9624_jt394 [11]uint64
+var Fn9624_jt1568 [12]uint64
+
+func init() {
+	gcasmJTInit(Fn9624_jtpc(), []gcasmJTSpec{
+		{tab: Fn9624_jt394[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x9, 0xa}, sigs: []uint64{0x53e9966a, 0x53ef8c50, 0x53eca40e, 0x53f4dbb0, 0x53fb1aa7, 0x53f7ff6b, 0x53d2b1cf, 0x53cfa42b, 0x4ebc106e, 0x4e99d3dc, 0x4ea53cd1}},
+		{tab: Fn9624_jt1568[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x9, 0xa, 0xb}, sigs: []uint64{0xfa78c44a, 0xfa567f39, 0xfa61e82e, 0xf5376e23, 0xf51547a8, 0xf522fe3e, 0xc962f6e6, 0xc960c475, 0xc9548f98, 0xc3ff8629, 0xc40b0a4e, 0xc040a59f}},
+	})
+}
+
+type gcasmJTSpec struct {
+	tab     []uint64
+	entries []uint16
+	sigs    []uint64
+}
+
+func gcasmJTInit(pc unsafe.Pointer, specs []gcasmJTSpec) {
+	need := 0
+	for _, s := range specs {
+		need += len(s.sigs)
+	}
+	expected := make(map[uint64]bool, need)
+	for _, s := range specs {
+		for _, sig := range s.sigs {
+			expected[sig] = true
+		}
+	}
+	found := make(map[uint64]unsafe.Pointer, need)
+	const maxScan = 1 << 26
+	for off, n := 0, 0; n < need; off++ {
+		if off >= maxScan {
+			panic("gcasm: jump-table signature scan overflow")
+		}
+		p := (*[14]byte)(unsafe.Add(pc, off))
+		if p[0] != 0x0F || p[1] != 0x1F || p[2] != 0x80 || p[7] != 0x0F || p[8] != 0x1F || p[9] != 0x80 {
+			continue
+		}
+		sig := uint32(p[3]) | uint32(p[4])<<8 | uint32(p[5])<<16 | uint32(p[6])<<24
+		inv := uint32(p[10]) | uint32(p[11])<<8 | uint32(p[12])<<16 | uint32(p[13])<<24
+		if inv != ^sig || !expected[uint64(sig)] {
+			continue
+		}
+		if _, dup := found[uint64(sig)]; !dup {
+			// The stub is entered past its signature, and past the jump
+			// that follows: the table then leads straight to the target.
+			at := off + 14
+			switch *(*byte)(unsafe.Add(pc, at)) {
+			case 0xEB:
+				at += 2 + int(*(*int8)(unsafe.Add(pc, at+1)))
+			case 0xE9:
+				d := (*[4]byte)(unsafe.Add(pc, at+1))
+				at += 5 + int(int32(uint32(d[0])|uint32(d[1])<<8|uint32(d[2])<<16|uint32(d[3])<<24))
+			}
+			found[uint64(sig)] = unsafe.Add(pc, at)
+			n++
+		}
+	}
+	for _, s := range specs {
+		for k, ti := range s.entries {
+			target, ok := found[s.sigs[ti]]
+			if !ok {
+				panic("gcasm: jump-table signature missing")
+			}
+			s.tab[k] = uint64(uintptr(target))
+		}
+	}
+}
