@@ -155,7 +155,8 @@ func (r *Router) Handle[In, Out any](method, path string, h Handler[In, Out], op
 	for _, opt := range append(append([]RouteOption{}, r.opts...), opts...) {
 		opt(o)
 	}
-	f := register(a, h, method+" "+path)
+	label := method + " " + path
+	f := register(a, h, funcName(h, label), label)
 	route := routeSpec{Method: method, Path: path, Fn: f.id, Opts: o.args, Dependencies: []string{}}
 	for _, name := range o.deps {
 		route.Dependencies = append(route.Dependencies, a.dependency(name).id)
@@ -173,10 +174,29 @@ func (r *Router) Handle[In, Out any](method, path string, h Handler[In, Out], op
 }
 
 func (a *App) Depends[In, Out any](name string, h Handler[In, Out]) {
+	depend(a, name, h, funcName(h, name))
+}
+
+func (a *App) DependsCleanup[In, Out any](name string, h func(ctx context.Context, in In) (Out, func(err error), error)) {
+	f := depend(a, name, func(ctx context.Context, in In) (deferred, error) {
+		out, cleanup, err := h(ctx, in)
+		return deferred{out, cleanup}, err
+	}, funcName(h, name))
+	f.spec.Cleanup = true
+}
+
+type deferred struct {
+	value   any
+	cleanup func(err error)
+}
+
+func depend[In, Out any](a *App, name string, h Handler[In, Out], fn string) *function {
 	if _, ok := a.deps[name]; ok {
 		panic("fastapi: dependency " + name + " registered twice")
 	}
-	a.deps[name] = register(a, h, name)
+	f := register(a, h, fn, name)
+	a.deps[name] = f
+	return f
 }
 
 func (a *App) Validator[T any](name string, fn func(T) (T, error)) {
@@ -213,12 +233,12 @@ func (a *App) dependency(name string) *function {
 	return f
 }
 
-func register[In, Out any](a *App, h Handler[In, Out], label string) *function {
+func register[In, Out any](a *App, h Handler[In, Out], name, label string) *function {
 	params, fields, locs, err := a.inputs(reflect.TypeFor[In]())
 	if err != nil {
 		panic(fmt.Sprintf("fastapi: %s: %v", label, err))
 	}
-	f := a.add(funcName(h, label), params)
+	f := a.add(name, params)
 	f.errs = a.errors
 	f.call = func(ctx context.Context, args []byte) (any, error) {
 		var in In

@@ -35665,7 +35665,7 @@ f:
 	}
 	*(*int32)(unsafe.Add(a, uint32(e)+8)) = 18219088
 	*(*int32)(unsafe.Add(a, uint32(e)+4)) = 18183632
-	*(*int32)(unsafe.Add(a, uint32(e))) = 16981210
+	*(*int32)(unsafe.Add(a, uint32(e))) = 16981219
 	*(*int32)(unsafe.Add(a, uint32(e+20))) = 18224800
 	*(*int32)(unsafe.Add(a, uint32(e+16))) = 18222304
 	v = 12
@@ -35688,7 +35688,7 @@ f:
 	*(*int64)(unsafe.Add(a, uint32(d)+4)) = j
 	n = 0
 	*(*int32)(unsafe.Add(a, uint32(d)+36)) = n
-	*(*int32)(unsafe.Add(a, uint32(d))) = 16981210
+	*(*int32)(unsafe.Add(a, uint32(d))) = 16981219
 	y = b + 12
 	g = *(*int32)(unsafe.Add(a, uint32(y)))
 	*(*int64)(unsafe.Add(a, uint32(g+68))) = j

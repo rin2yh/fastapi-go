@@ -1847,7 +1847,7 @@ func Fn579(m *base.Module, l0 int32, l1 int32) int32 {
 b:
 	j = 0
 	k = *(*int32)(unsafe.Add(a, _consts[8]))
-	Fn4467(m, k, 16981075)
+	Fn4467(m, k, 16981084)
 	a = m.M
 	return j
 c:
@@ -18354,11 +18354,11 @@ func Fn4641(m *base.Module) int32 {
 		} else {
 			k = 1
 			*(*uint8)(unsafe.Add(a, _consts[87])) = uint8(k)
-			*(*int32)(unsafe.Add(a, uint32(b+16))) = 16981958
+			*(*int32)(unsafe.Add(a, uint32(b+16))) = 16980930
 			*(*int32)(unsafe.Add(a, uint32(b))) = 16982798
 			*(*int32)(unsafe.Add(a, uint32(b)+4)) = 16980213
 			*(*int32)(unsafe.Add(a, uint32(b)+8)) = 16939955
-			*(*int32)(unsafe.Add(a, uint32(b)+12)) = 16980965
+			*(*int32)(unsafe.Add(a, uint32(b)+12)) = 16980974
 			l = Fn5146(m, 19926480, 73, 16823214, b)
 			a = m.M
 		}

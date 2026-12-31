@@ -37,8 +37,9 @@ type paramSpec struct {
 	Scheme string         `json:"scheme,omitempty"`
 }
 type funcSpec struct {
-	Name   string      `json:"name"`
-	Params []paramSpec `json:"params"`
+	Name    string      `json:"name"`
+	Params  []paramSpec `json:"params"`
+	Cleanup bool        `json:"cleanup,omitempty"`
 }
 type routeSpec struct {
 	Method       string         `json:"method"`

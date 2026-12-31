@@ -4,9 +4,11 @@ import (
 	"bytes"
 	"compress/gzip"
 	"context"
+	"encoding/json/v2"
 	"errors"
 	"fmt"
 	"io"
+	"math"
 	"net/http"
 	"net/http/httptest"
 	"strings"
@@ -435,6 +437,241 @@ func TestApp_Middleware(t *testing.T) {
 				t.Errorf("%s: body %q", c.path, body)
 			}
 		}
+	})
+}
+
+type tCleanups struct {
+	mu      sync.Mutex
+	seen    []string
+	waiting chan struct{}
+	release chan struct{}
+}
+
+func (c *tCleanups) add(s string) {
+	c.mu.Lock()
+	defer c.mu.Unlock()
+	c.seen = append(c.seen, s)
+}
+
+func (c *tCleanups) take() string {
+	c.mu.Lock()
+	defer c.mu.Unlock()
+	seen := strings.Join(c.seen, " ")
+	c.seen = nil
+	return seen
+}
+
+func (c *tCleanups) outcome(err error) string {
+	switch {
+	case err == nil:
+		return "ok"
+	case errors.Is(err, errBoom):
+		return "boom"
+	case errors.Is(err, context.Canceled):
+		return "canceled"
+	case errors.Is(err, errEnded):
+		return "ended"
+	}
+	if e, ok := errors.AsType[*HTTPError](err); ok {
+		return fmt.Sprint(e.Status)
+	}
+	if e, ok := errors.AsType[*RequestValidationError](err); ok {
+		return fmt.Sprint(e.Errors[0].Loc...)
+	}
+	if _, ok := errors.AsType[*json.SemanticError](err); ok {
+		return "unsendable"
+	}
+	return err.Error()
+}
+
+func (c *tCleanups) await(t *testing.T, want string) {
+	t.Helper()
+	for deadline := time.Now().Add(patience); ; time.Sleep(time.Millisecond) {
+		c.mu.Lock()
+		got := strings.Join(c.seen, " ")
+		c.mu.Unlock()
+		if got == want {
+			return
+		}
+		if time.Now().After(deadline) {
+			t.Fatalf("cleanups %q, want %q", got, want)
+		}
+	}
+}
+
+func (c *tCleanups) app() *App {
+	app := oneWorker()
+	note := func(name string) func(error) {
+		return func(err error) { c.add(name + ":" + c.outcome(err)) }
+	}
+	app.DependsCleanup("outer", func(context.Context, None) (string, func(error), error) {
+		return "outer", note("outer"), nil
+	})
+	app.DependsCleanup("inner", func(_ context.Context, in struct {
+		Outer string `depends:"outer"`
+	}) (string, func(error), error) {
+		return in.Outer + "/inner", note("inner"), nil
+	})
+	app.DependsCleanup("refused", func(context.Context, None) (None, func(error), error) {
+		return None{}, note("refused"), errBoom
+	})
+	app.DependsCleanup("careless", func(context.Context, None) (None, func(error), error) {
+		return None{}, func(error) { panic("oh") }, nil
+	})
+	app.DependsCleanup("nothing", func(context.Context, None) (None, func(error), error) {
+		return None{}, nil, nil
+	})
+	app.DependsCleanup("unsendable", func(context.Context, None) (float64, func(error), error) {
+		return math.NaN(), note("unsendable"), nil
+	})
+	app.DependsCleanup("slow", func(context.Context, None) (None, func(error), error) {
+		close(c.waiting)
+		<-c.release
+		return None{}, note("slow"), nil
+	})
+	type nested struct {
+		Inner string `depends:"inner"`
+		Outer string `depends:"outer"`
+	}
+	app.Get("/ok", reply("ok"))
+	app.Get("/nested", func(_ context.Context, in nested) (string, error) {
+		c.add("handler")
+		return in.Inner, nil
+	})
+	app.Get("/boom", func(context.Context, nested) (None, error) { return None{}, errBoom })
+	app.Get("/http", func(context.Context, nested) (None, error) {
+		return None{}, &HTTPError{Status: 409, Detail: "taken"}
+	})
+	app.Get("/typed", func(_ context.Context, in struct {
+		Outer string `depends:"outer"`
+		N     int    `query:"n"`
+	}) (int, error) {
+		return in.N, nil
+	})
+	app.Get("/refused", reply("unreachable"), Require("outer", "refused"))
+	app.Get("/careless", reply("served"), Require("outer", "careless", "nothing"))
+	app.Get("/unsendable", reply("unreachable"), Require("outer", "unsendable"))
+	app.Get("/slow", reply("late"), Require("slow"))
+	app.Get("/wait", func(ctx context.Context, _ nested) (None, error) {
+		close(c.waiting)
+		<-ctx.Done()
+		return None{}, ctx.Err()
+	})
+	return app
+}
+
+func (c *tCleanups) serve(t *testing.T, app *App) (url string, served chan struct{}) {
+	served = make(chan struct{}, 1)
+	if err := app.Start(); err != nil {
+		t.Fatal(err)
+	}
+	srv := httptest.NewServer(http.HandlerFunc(func(rw http.ResponseWriter, r *http.Request) {
+		defer func() { served <- struct{}{} }()
+		app.ServeHTTP(rw, r)
+	}))
+	t.Cleanup(func() { app.Close(); srv.Close() })
+	return srv.URL, served
+}
+
+func TestApp_DependsCleanup(t *testing.T) {
+	c := &tCleanups{}
+	url, served := c.serve(t, c.app())
+	for _, tc := range []struct {
+		name, path string
+		status     int
+		body, want string
+	}{
+		{"after the response, the last made first", "/nested", 200, `"outer/inner"`, "handler inner:ok outer:ok"},
+		{"the handler's error", "/boom", 500, "Internal Server Error", "inner:boom outer:boom"},
+		{"the handler's HTTPError", "/http", 409, `{"detail":"taken"}`, "inner:409 outer:409"},
+		{"FastAPI's error", "/typed?n=x", 422, "int_parsing", "outer:queryn"},
+		{"a dependency that failed leaves none", "/refused", 500, "Internal Server Error", "outer:boom"},
+		{"a panic, and no cleanup", "/careless", 200, `"served"`, "outer:ok"},
+		{"a value that cannot be sent", "/unsendable", 500, "Internal Server Error", "unsendable:unsendable outer:unsendable"},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			status, body, _ := do(t, "GET", url+tc.path, "")
+			await(t, "ServeHTTP", served)
+			if got := c.take(); status != tc.status || !strings.Contains(body, tc.body) || got != tc.want {
+				t.Errorf("got %d %s, cleanups %q\nwant %d %s, cleanups %q", status, body, got, tc.status, tc.body, tc.want)
+			}
+		})
+	}
+	t.Run("the client left", func(t *testing.T) {
+		c.waiting = make(chan struct{})
+		ctx, cancel := context.WithCancel(t.Context())
+		req, err := http.NewRequestWithContext(ctx, "GET", url+"/wait", nil)
+		if err != nil {
+			t.Fatal(err)
+		}
+		go func() {
+			if res, err := http.DefaultClient.Do(req); err == nil {
+				res.Body.Close()
+			}
+		}()
+		await(t, "the handler's start", c.waiting)
+		cancel()
+		await(t, "ServeHTTP", served)
+		if got, want := c.take(), "inner:canceled outer:canceled"; got != want {
+			t.Errorf("cleanups %q, want %q", got, want)
+		}
+	})
+	t.Run("the worker ended", func(t *testing.T) {
+		c := &tCleanups{waiting: make(chan struct{})}
+		app := c.app()
+		url, served := c.serve(t, app)
+		go func() {
+			if res, err := http.Get(url + "/wait"); err == nil {
+				res.Body.Close()
+			}
+		}()
+		await(t, "the handler's start", c.waiting)
+		crash(t, app.pool.workers[0].Load())
+		await(t, "ServeHTTP", served)
+		if got, want := c.take(), "inner:ended outer:ended"; got != want {
+			t.Errorf("cleanups %q, want %q", got, want)
+		}
+	})
+	t.Run("inside a middleware", func(t *testing.T) {
+		c := &tCleanups{}
+		app := c.app()
+		app.Middleware(func(ctx context.Context, next Next) (*Response, error) {
+			res, err := next(ctx)
+			c.add("middleware")
+			return res, err
+		})
+		url, served := c.serve(t, app)
+		status, body, _ := do(t, "GET", url+"/nested", "")
+		await(t, "ServeHTTP", served)
+		if got, want := c.take(), "handler middleware inner:ok outer:ok"; status != 200 || got != want {
+			t.Errorf("got %d %s, cleanups %q, want %q", status, body, got, want)
+		}
+	})
+	t.Run("a middleware that answered before the dependency did", func(t *testing.T) {
+		c := &tCleanups{waiting: make(chan struct{}), release: make(chan struct{})}
+		app := c.app()
+		app.Middleware(func(ctx context.Context, next Next) (*Response, error) {
+			go next(ctx)
+			<-c.waiting
+			return &Response{Status: 504}, nil
+		})
+		url, served := c.serve(t, app)
+		status, _, _ := do(t, "GET", url+"/slow", "")
+		await(t, "ServeHTTP", served)
+		if got := c.take(); status != 504 || got != "" {
+			t.Errorf("got %d, cleanups %q", status, got)
+		}
+		close(c.release)
+		c.await(t, "slow:ended")
+	})
+	t.Run("registered twice", func(t *testing.T) {
+		defer func() {
+			if r := recover(); r == nil {
+				t.Error("no panic")
+			}
+		}()
+		app := c.app()
+		app.Depends("outer", reply(""))
 	})
 }
 
