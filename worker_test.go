@@ -1,9 +1,12 @@
 package fastapi
 
 import (
+	"bytes"
 	"context"
 	"encoding/json/v2"
+	"log/slog"
 	"net/http/httptest"
+	"strings"
 	"testing"
 	"time"
 )
@@ -144,4 +147,15 @@ func Test_pool_close(t *testing.T) {
 			}
 		}
 	})
+}
+
+func Test_respond(t *testing.T) {
+	var buf bytes.Buffer
+	old := slog.Default()
+	slog.SetDefault(slog.New(slog.NewTextHandler(&buf, nil)))
+	defer slog.SetDefault(old)
+	out, err := respond(1, &function{name: "forgetful"}, nil)
+	if err == nil || out.kind != 'V' || !strings.Contains(buf.String(), "forgetful") {
+		t.Error(err, buf.String())
+	}
 }

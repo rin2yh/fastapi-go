@@ -14,6 +14,20 @@ var _ = unsafe.Pointer(nil)
 
 var _ = base.Module{}
 
+func Fn10517(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) (r0 int32)
+func Fn1193(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn1332(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn1463(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn1541(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn1659(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn1773(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn1841(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn1914(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn2071(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn2266(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn2454(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn2591(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn277(m *base.Module, l0 int32, l1 int32, l2 int32)
 func Fn2841(m *base.Module, l0 int32, l1 int32, l2 int32)
 func Fn2925(m *base.Module, l0 int32, l1 int32, l2 int32)
 func Fn3061(m *base.Module, l0 int32, l1 int32, l2 int32)
@@ -32,29 +46,43 @@ func Fn5071(m *base.Module, l0 int32, l1 int32, l2 int32)
 func Fn5172(m *base.Module, l0 int32, l1 int32, l2 int32)
 func Fn5307(m *base.Module, l0 int32, l1 int32, l2 int32)
 func Fn5391(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn548(m *base.Module, l0 int32, l1 int32, l2 int32)
 func Fn5524(m *base.Module, l0 int32, l1 int32, l2 int32)
 func Fn5594(m *base.Module, l0 int32, l1 int32, l2 int32)
 func Fn5720(m *base.Module, l0 int32, l1 int32, l2 int32)
 func Fn5882(m *base.Module, l0 int32, l1 int32, l2 int32)
 func Fn5981(m *base.Module, l0 int32, l1 int32, l2 int32)
 func Fn6104(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn6255(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn7008(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn7155(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn7312(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn7457(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn7561(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn7625(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn7703(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn7830(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn8042(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn8163(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn8467(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn8606(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn8882(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn9226(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn9476(m *base.Module, l0 int32, l1 int32, l2 int32)
-func Fn9566(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn619(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn780(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname gcasmLNgcasmFwdFn10355 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p144.Fn10355
+func gcasmLNgcasmFwdFn10355(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+
+func gcasmFwdFn10355(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn10355(a0, a1, a2, a3)
+}
+
+//go:linkname gcasmLNgcasmFwdFn10356 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p180.Fn10356
+func gcasmLNgcasmFwdFn10356(a0 *base.Module, a1 int32) int32
+
+func gcasmFwdFn10356(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn10356(a0, a1)
+}
+
+//go:linkname gcasmLNgcasmFwdFn10363 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p129.Fn10363
+func gcasmLNgcasmFwdFn10363(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+
+func gcasmFwdFn10363(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmFwdFn10363(a0, a1, a2, a3)
+}
+
+//go:linkname gcasmLNgcasmFwdFn10455 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p165.Fn10455
+func gcasmLNgcasmFwdFn10455(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32
+
+func gcasmFwdFn10455(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32 {
+	return gcasmLNgcasmFwdFn10455(a0, a1, a2, a3, a4, a5, a6, a7)
+}
+
 func gcasmTypePtr(v any) uintptr {
 	return *(*uintptr)(unsafe.Pointer(&v))
 }

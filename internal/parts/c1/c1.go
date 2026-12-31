@@ -2,7 +2,7 @@ package c1
 
 import (
 	base "github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/base"
-	_ "github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p183"
+	_ "github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p184"
 )
 
 const InitialMemoryBytes = 1048576
@@ -599,7 +599,7 @@ func X_PyInit_fnmatch(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn8453(m)
+	return Fn8485(m)
 }
 func X_PyInit_fractions(m *base.Module) int32 {
 	defer func(old bool) {
@@ -608,7 +608,7 @@ func X_PyInit_fractions(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn8575(m)
+	return Fn8607(m)
 }
 func X_PyInit_functools(m *base.Module) int32 {
 	defer func(old bool) {
@@ -617,7 +617,7 @@ func X_PyInit_functools(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn8839(m)
+	return Fn8871(m)
 }
 func X_PyInit_glob(m *base.Module) int32 {
 	defer func(old bool) {
@@ -626,7 +626,7 @@ func X_PyInit_glob(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn9192(m)
+	return Fn9224(m)
 }
 func X_PyInit_hashlib(m *base.Module) int32 {
 	defer func(old bool) {
@@ -635,7 +635,7 @@ func X_PyInit_hashlib(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn9461(m)
+	return Fn9493(m)
 }
 func X_PyInit_heapq(m *base.Module) int32 {
 	defer func(old bool) {
@@ -644,7 +644,7 @@ func X_PyInit_heapq(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn9546(m)
+	return Fn9578(m)
 }
 func X_PyInit_hmac(m *base.Module) int32 {
 	defer func(old bool) {
@@ -653,7 +653,7 @@ func X_PyInit_hmac(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn9706(m)
+	return Fn9738(m)
 }
 func X_PyInit_html(m *base.Module) int32 {
 	defer func(old bool) {
@@ -662,7 +662,7 @@ func X_PyInit_html(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn9852(m)
+	return Fn9884(m)
 }
 func X_PyInit_html_entities(m *base.Module) int32 {
 	defer func(old bool) {
@@ -671,7 +671,7 @@ func X_PyInit_html_entities(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn9924(m)
+	return Fn9956(m)
 }
 func X_PyInit_http(m *base.Module) int32 {
 	defer func(old bool) {
@@ -680,7 +680,7 @@ func X_PyInit_http(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn9942(m)
+	return Fn9974(m)
 }
 func X_PyInit_http_client(m *base.Module) int32 {
 	defer func(old bool) {
@@ -689,7 +689,7 @@ func X_PyInit_http_client(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn10015(m)
+	return Fn10047(m)
 }
 func X_PyInit_http_cookies(m *base.Module) int32 {
 	defer func(old bool) {
@@ -698,7 +698,7 @@ func X_PyInit_http_cookies(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn10303(m)
+	return Fn10335(m)
 }
 func X_PyInit_importlib(m *base.Module) int32 {
 	defer func(old bool) {
@@ -707,7 +707,7 @@ func X_PyInit_importlib(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn10487(m)
+	return Fn10519(m)
 }
 func X_PyInit_importlib__abc(m *base.Module) int32 {
 	defer func(old bool) {
@@ -716,7 +716,7 @@ func X_PyInit_importlib__abc(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn10570(m)
+	return Fn10602(m)
 }
 func X_PyInit_importlib_abc(m *base.Module) int32 {
 	defer func(old bool) {
@@ -725,7 +725,7 @@ func X_PyInit_importlib_abc(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn10627(m)
+	return Fn10659(m)
 }
 func X_PyInit_importlib_metadata(m *base.Module) int32 {
 	defer func(old bool) {
@@ -734,7 +734,7 @@ func X_PyInit_importlib_metadata(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn10717(m)
+	return Fn10749(m)
 }
 func X_PyInit_importlib_metadata__adapters(m *base.Module) int32 {
 	defer func(old bool) {
@@ -743,7 +743,7 @@ func X_PyInit_importlib_metadata__adapters(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn11108(m)
+	return Fn11140(m)
 }
 func X_PyInit_importlib_metadata__collections(m *base.Module) int32 {
 	defer func(old bool) {
@@ -752,7 +752,7 @@ func X_PyInit_importlib_metadata__collections(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn11203(m)
+	return Fn11235(m)
 }
 func X_PyInit_importlib_metadata__context(m *base.Module) int32 {
 	defer func(old bool) {
@@ -761,7 +761,7 @@ func X_PyInit_importlib_metadata__context(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn11277(m)
+	return Fn11309(m)
 }
 func X_PyInit_importlib_metadata__functools(m *base.Module) int32 {
 	defer func(old bool) {
@@ -770,7 +770,7 @@ func X_PyInit_importlib_metadata__functools(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn11371(m)
+	return Fn11403(m)
 }
 func X_PyInit_importlib_metadata__itertools(m *base.Module) int32 {
 	defer func(old bool) {
@@ -779,7 +779,7 @@ func X_PyInit_importlib_metadata__itertools(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn11460(m)
+	return Fn11492(m)
 }
 func X_PyInit_importlib_metadata__meta(m *base.Module) int32 {
 	defer func(old bool) {
@@ -788,7 +788,7 @@ func X_PyInit_importlib_metadata__meta(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn11602(m)
+	return Fn11634(m)
 }
 func X_PyInit_importlib_metadata__text(m *base.Module) int32 {
 	defer func(old bool) {
@@ -797,7 +797,7 @@ func X_PyInit_importlib_metadata__text(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn11678(m)
+	return Fn11710(m)
 }
 func X_PyInit_importlib_metadata__typing(m *base.Module) int32 {
 	defer func(old bool) {
@@ -806,7 +806,7 @@ func X_PyInit_importlib_metadata__typing(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn11767(m)
+	return Fn11799(m)
 }
 func X_PyInit_ipaddress(m *base.Module) int32 {
 	defer func(old bool) {
@@ -815,7 +815,7 @@ func X_PyInit_ipaddress(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn11776(m)
+	return Fn11808(m)
 }
 func X_PyInit_json(m *base.Module) int32 {
 	defer func(old bool) {
@@ -824,7 +824,7 @@ func X_PyInit_json(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn12273(m)
+	return Fn12305(m)
 }
 func X_PyInit_json_decoder(m *base.Module) int32 {
 	defer func(old bool) {
@@ -833,7 +833,7 @@ func X_PyInit_json_decoder(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn12352(m)
+	return Fn12384(m)
 }
 func X_PyInit_json_scanner(m *base.Module) int32 {
 	defer func(old bool) {
@@ -842,7 +842,7 @@ func X_PyInit_json_scanner(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn12478(m)
+	return Fn12510(m)
 }
 func X_PyInit_keyword(m *base.Module) int32 {
 	defer func(old bool) {
@@ -851,7 +851,7 @@ func X_PyInit_keyword(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn12570(m)
+	return Fn12602(m)
 }
 func X___wasm_apply_data_relocs(m *base.Module) {
 	defer func(old bool) {

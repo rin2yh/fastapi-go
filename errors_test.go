@@ -4,6 +4,7 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"strconv"
 	"strings"
 	"testing"
 )
@@ -79,6 +80,13 @@ func handled() *App {
 	errs["to-panic"] = plainError("panic")
 	app := failing(errs)
 	app.CORS(map[string]any{"allow_origins": []string{"*"}})
+	app.Middleware(func(ctx context.Context, next Next) (*Response, error) {
+		res, err := next(ctx)
+		if err == nil {
+			res.Header.Set("X-Status", strconv.Itoa(res.Status))
+		}
+		return res, err
+	})
 	app.ExceptionHandler(func(_ context.Context, err error) (Response, error) {
 		return JSONResponse(503, "any: "+err.Error())
 	})
@@ -176,7 +184,7 @@ func TestApp_ExceptionHandler(t *testing.T) {
 	}
 	t.Run("the middleware sees the answer", func(t *testing.T) {
 		_, _, h := do(t, "GET", srv.URL+"/stock", "", "Origin", "http://a")
-		if h.Get("Access-Control-Allow-Origin") != "*" || h.Get("Content-Type") != "application/json" {
+		if h.Get("Access-Control-Allow-Origin") != "*" || h.Get("Content-Type") != "application/json" || h.Get("X-Status") != "409" {
 			t.Error(h)
 		}
 	})

@@ -66,13 +66,15 @@ func (a *App) ExceptionHandler[E error](h func(ctx context.Context, err E) (Resp
 	name := "exception handler for " + t.String()
 	kind := raised[t]
 	if kind != "" {
-		hs.spec[kind] = a.add(&function{name: name, call: func(ctx context.Context, args []byte) (any, error) {
+		f := a.add(name, nil)
+		f.call = func(ctx context.Context, args []byte) (any, error) {
 			var e E
 			if err := json.Unmarshal(args, &e); err != nil {
 				return nil, err
 			}
 			return h(ctx, e)
-		}}).id
+		}
+		hs.spec[kind] = f.id
 	}
 	hs.spec["go"] = goErrorFn
 	match := func(err error) *function {
