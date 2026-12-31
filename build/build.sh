@@ -5,7 +5,7 @@
 #   c0..c3   the Python modules of convert.txt (FastAPI, Starlette, pydantic, the standard library), converted
 #            to C by Cython
 # Each part is a wasm module of its own and a Go module of its own; internal/link joins them in one memory.
-# Needs git, curl, make, a C compiler, Go 1.27, and rustc 1.100.1. Linux x86-64, 16 GB. About 90 minutes on four cores.
+# Needs git, curl, make, a C compiler, Go 1.27, rustc 1.100.1, and wasmtime. Linux x86-64, 16 GB. About 90 minutes on four cores.
 #   build/build.sh          everything
 #   build/build.sh wasm     only the wasm modules
 set -euo pipefail
@@ -110,7 +110,7 @@ rm -rf obj; mkdir obj; (cd obj && $AR x "$RLIB" && rm -f ./*compiler_builtins*)
 $SO -Wl,--export=PyInit__pydantic_core -o parts/p.so obj/*.o
 
 # The host: CPython with its own link command, its main replaced, exporting its API, its table, and what the parts import.
-cd "$X"; LINK=$(make -n python.wasm | grep -- '-o python.wasm' | tail -1)
+cd "$X"; LINK=$(make -n -W Programs/python.o python.wasm | grep -- '-o python.wasm' | tail -1)
 $CC -I. -I../../Include -c "$HERE/main.c" -o "$W/main.o"
 EXPORTS="-Wl,--export-dynamic -Wl,--export-table -Wl,--growable-table -Wl,--export=__stack_pointer -Wl,--export=calloc"
 # shellcheck disable=SC2046
