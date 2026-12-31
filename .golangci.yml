@@ -43,7 +43,7 @@ linters:
       - path: ^fastapi\.go$
         linters:
           - funcname
-        text: ^(Depends|CORS|GZip|Security) は
+        text: ^(Depends|CORS|GZip|Security|Validator) は
 issues:
   max-issues-per-linter: 0
   max-same-issues: 0
