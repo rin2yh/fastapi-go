@@ -62,7 +62,7 @@ func Release(m *base.Module) {
 	h.ReleaseMemory(m)
 }
 
-func boot(wasi *base.WasiStubs, host base.HostImports, setup []string) (*base.Module, *link.Linked) {
+func boot(wasi *base.WasiStubs, host base.HostImports) (*base.Module, *link.Linked) {
 	m := h.NewWithWASI(wasi, host)
 	h.X__initialize(m)
 	l := link.Link(m)
@@ -79,10 +79,8 @@ func boot(wasi *base.WasiStubs, host base.HostImports, setup []string) (*base.Mo
 	for _, p := range link.Packages {
 		fmt.Fprintf(&names, "%q, ", p)
 	}
-	for _, source := range append(append([]string{fmt.Sprintf(prelude, names.String())}, setup...), settle) {
-		if Exec(m, source) != 0 {
-			panic("fastapi: FastAPI did not load")
-		}
+	if Exec(m, fmt.Sprintf(prelude, names.String())) != 0 || Exec(m, settle) != 0 {
+		panic("fastapi: FastAPI did not load")
 	}
 	return m, l
 }
@@ -94,11 +92,11 @@ type Image struct {
 	bases []int32
 }
 
-func NewImage(fsys base.FS, host base.HostImports, setup ...string) (*Image, error) {
+func NewImage(fsys base.FS, host base.HostImports) (*Image, error) {
 	s := &Image{}
 	s.image = base.NewSharedSnapshot(func() (*base.Module, error) {
 		wasi := base.NewWASI(base.WASIConfig{FS: fsys})
-		m, l := boot(wasi, host, setup)
+		m, l := boot(wasi, host)
 		s.bases = l.Bases
 		return m, wasi.CloseAll()
 	})

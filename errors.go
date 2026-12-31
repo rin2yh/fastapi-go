@@ -2,7 +2,6 @@ package fastapi
 
 import (
 	"context"
-	_ "embed"
 	"encoding/json/jsontext"
 	"encoding/json/v2"
 	"errors"
@@ -10,9 +9,6 @@ import (
 	"net/http"
 	"reflect"
 )
-
-//go:embed errors.py
-var errorsPy string
 
 type ValidationError struct {
 	Errors []ValidationDetail `json:"errors"`
