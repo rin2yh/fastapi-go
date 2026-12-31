@@ -181,7 +181,7 @@ Cythonにも修正を1つ当てています(`build/cython-coroutine.patch`)。�
 
 リポジトリの中では、`go.mod` の `replace` によって `internal/parts` のフォルダがそのまま使われます。外から `go get` したときは
 `replace` は読まれず、`go.mod` の `require` に書いた版の部品が使われます。部品を作り直したPRがmainに入ると、
-ワークフロー `Require rebuilt parts` が `require` の版をそのコミットのものに書き直してmainにコミットします。
+ワークフロー `Require rebuilt parts` が `require` の版をそのコミットのものに書き直すPRを作ります。そのPRをマージしてください。
 手で書き直すときは `build/require.sh` を使います。
 
 材料の版を変えたときは、`THIRD_PARTY_LICENSES.txt` も更新してください。
