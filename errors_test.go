@@ -1,0 +1,252 @@
+package fastapi
+
+import (
+	"context"
+	"errors"
+	"fmt"
+	"strings"
+	"testing"
+)
+
+type outOfStock struct{ SKU string }
+
+func (e *outOfStock) Error() string { return "out of stock: " + e.SKU }
+
+type plainError string
+
+func (e plainError) Error() string { return string(e) }
+
+type reason struct {
+	ID int64 `json:"id"`
+}
+
+type kindInput struct {
+	Kind string `path:"kind"`
+}
+
+func failing(errs map[string]error) *App {
+	app := oneWorker()
+	fail := func(_ context.Context, in kindInput) (string, error) { return "", errs[in.Kind] }
+	app.Depends("fail", fail)
+	app.Get("/dep/{kind}", reply("unreachable"), Require("fail"))
+	app.Get("/int/{n}", func(_ context.Context, in struct {
+		N int `path:"n"`
+	}) (int, error) {
+		return in.N, nil
+	})
+	app.Get("/{kind}", fail)
+	return app
+}
+
+func answerOutOfStock(ctx context.Context, err *outOfStock) (Response, error) {
+	if err.SKU == "\xff" {
+		return Response{Status: 409}, nil
+	}
+	return JSONResponse(409, map[string]any{"sku": err.SKU, "path": Request(ctx).URL.Path})
+}
+
+func answerPlainError(_ context.Context, err plainError) (Response, error) {
+	switch err {
+	case "http":
+		return Response{}, &HTTPError{Status: 410, Detail: "gone"}
+	case "stock":
+		return Response{}, &outOfStock{"again"}
+	case "panic":
+		panic("oh")
+	}
+	return Response{}, errors.New("failed")
+}
+
+func answerHTTPError(_ context.Context, err *HTTPError) (Response, error) {
+	if r, ok := err.Detail.(reason); ok {
+		return JSONResponse(err.Status, r)
+	}
+	return JSONResponse(err.Status, map[string]any{"message": err.Detail, "why": err.Header["X-Why"]})
+}
+
+func handled() *App {
+	errs := map[string]error{}
+	errs["stock"] = &outOfStock{"a1"}
+	errs["not-utf8"] = &outOfStock{"\xff"}
+	errs["typed"] = &HTTPError{Status: 403, Detail: reason{9007199254740993}}
+	errs["wrapped"] = fmt.Errorf("order: %w", &outOfStock{"a2"})
+	errs["http"] = &HTTPError{Status: 403, Detail: "no", Header: map[string]string{"X-Why": "z"}}
+	errs["wrapped-http"] = fmt.Errorf("order: %w", &HTTPError{Status: 403, Detail: "no"})
+	errs["other"] = errors.New("other")
+	errs["to-http"] = plainError("http")
+	errs["to-error"] = plainError("error")
+	errs["to-stock"] = plainError("stock")
+	errs["to-panic"] = plainError("panic")
+	app := failing(errs)
+	app.CORS(map[string]any{"allow_origins": []string{"*"}})
+	app.ExceptionHandler(func(_ context.Context, err error) (Response, error) {
+		return JSONResponse(503, "any: "+err.Error())
+	})
+	app.ExceptionHandler(answerOutOfStock)
+	app.ExceptionHandler(answerPlainError)
+	app.ExceptionHandler(answerHTTPError)
+	app.ExceptionHandler(func(_ context.Context, err *ValidationError) (Response, error) {
+		return JSONResponse(400, err.Errors)
+	})
+	return app
+}
+
+func unhandled() *App {
+	errs := map[string]error{}
+	errs["http"] = &HTTPError{Status: 403, Detail: "no"}
+	errs["other"] = errors.New("other")
+	app := failing(errs)
+	app.ExceptionHandler(func(context.Context, *outOfStock) (Response, error) { return Response{Status: 409}, nil })
+	return app
+}
+
+func rejecting() *App {
+	app := oneWorker()
+	app.Post("/body", func(context.Context, struct {
+		V tItem `body:""`
+	}) (None, error) {
+		return None{}, nil
+	})
+	app.Post("/int", func(context.Context, struct {
+		V int `body:""`
+	}) (None, error) {
+		return None{}, nil
+	})
+	app.Post("/form", func(context.Context, struct {
+		N int `form:"n"`
+	}) (None, error) {
+		return None{}, nil
+	})
+	app.ExceptionHandler(func(_ context.Context, err *ValidationError) (Response, error) {
+		return JSONResponse(400, []any{err.Errors[0].Loc, err.Errors[0].Input})
+	})
+	return app
+}
+
+type tAnswer struct {
+	name, path string
+	status     int
+	want       string
+}
+
+func (c tAnswer) check(t *testing.T, url string) {
+	t.Helper()
+	status, body, _ := do(t, "GET", url+c.path, "")
+	body = strings.ReplaceAll(strings.TrimSpace(body), "unable to unmarshal", "cannot unmarshal")
+	if status != c.status || body != c.want {
+		t.Errorf("got %d %s\nwant %d %s", status, body, c.status, c.want)
+	}
+}
+
+func TestApp_ExceptionHandler(t *testing.T) {
+	const tooLarge = "json: cannot unmarshal JSON number 99999999999999999999 into Go int: value out of range"
+	const notInt = `{"type":"int_parsing","loc":["path","n"],"msg":"Input should be a valid integer, unable to parse string as an integer","input":"x"}`
+	srv := startApp(t, handled())
+	for _, c := range []tAnswer{
+		{"own type", "/stock", 409, `{"path":"/stock","sku":"a1"}`},
+		{"own type, wrapped", "/wrapped", 409, `{"path":"/wrapped","sku":"a2"}`},
+		{"own type, from a dependency", "/dep/stock", 409, `{"path":"/dep/stock","sku":"a1"}`},
+		{"own type, empty answer", "/not-utf8", 409, ""},
+		{"HTTPError", "/http", 403, `{"message":"no","why":"z"}`},
+		{"HTTPError, wrapped", "/wrapped-http", 403, `{"message":"no","why":""}`},
+		{"HTTPError, from a dependency", "/dep/http", 403, `{"message":"no","why":"z"}`},
+		{"HTTPError keeps the Go value of its detail", "/typed", 403, `{"id":9007199254740993}`},
+		{"404 of FastAPI", "/no/such/path", 404, `{"message":"Not Found","why":""}`},
+		{"422 of FastAPI", "/int/x", 400, "[" + notInt + "]"},
+		{"422 of Go", "/int/99999999999999999999", 400, `[{"type":"value_error","loc":["path","n"],"msg":"` + tooLarge + `","input":99999999999999999999}]`},
+		{"interface, after the concrete types", "/other", 503, `"any: other"`},
+		{"handler returns an HTTPError", "/to-http", 410, `{"detail":"gone"}`},
+		{"handler returns an error", "/to-error", 500, "Internal Server Error"},
+		{"handler returns a handled type", "/to-stock", 500, "Internal Server Error"},
+		{"handler panics", "/to-panic", 500, "Internal Server Error"},
+	} {
+		t.Run(c.name, func(t *testing.T) { c.check(t, srv.URL) })
+	}
+	t.Run("the middleware sees the answer", func(t *testing.T) {
+		_, _, h := do(t, "GET", srv.URL+"/stock", "", "Origin", "http://a")
+		if h.Get("Access-Control-Allow-Origin") != "*" || h.Get("Content-Type") != "application/json" {
+			t.Error(h)
+		}
+	})
+
+	plain := startApp(t, unhandled())
+	for _, c := range []tAnswer{
+		{"unhandled HTTPError", "/http", 403, `{"detail":"no"}`},
+		{"unhandled error", "/other", 500, "Internal Server Error"},
+		{"unhandled 404", "/no/such/path", 404, `{"detail":"Not Found"}`},
+		{"unhandled 422 of FastAPI", "/int/x", 422, `{"detail":[` + notInt + `]}`},
+		{"unhandled 422 of Go", "/int/99999999999999999999", 422, `{"detail":"` + tooLarge + `"}`},
+	} {
+		t.Run(c.name, func(t *testing.T) { c.check(t, plain.URL) })
+	}
+
+	inputs := startApp(t, rejecting())
+	const form = "application/x-www-form-urlencoded"
+	for _, c := range []struct{ name, path, contentType, body, want string }{
+		{"input NaN", "/body", "application/json", `{"name":"a","price":NaN,"tags":[]}`, `[["body","price"],"nan"]`},
+		{"input lone surrogate", "/body", "application/json", `{"name":["\ud800"],"price":1,"tags":[]}`, `[["body","name"],["?"]]`},
+		{"input not UTF-8", "/body", "text/plain", "\xff", `[["body"],"` + "\ufffd" + `"]`},
+		{"input past 64 bits", "/int", "application/json", "99999999999999999999", `[["body"],99999999999999999999]`},
+		{"input form", "/form", form, "n=x", `[["body","n"],"x"]`},
+		{"input form past 64 bits", "/form", form, "n=99999999999999999999", `[["body","n"],99999999999999999999]`},
+	} {
+		t.Run(c.name, func(t *testing.T) {
+			status, body, _ := do(t, "POST", inputs.URL+c.path, c.body, "Content-Type", c.contentType)
+			if status != 400 || body != c.want {
+				t.Errorf("got %d %s\nwant 400 %s", status, body, c.want)
+			}
+		})
+	}
+
+	t.Run("registered twice", func(t *testing.T) {
+		app := New()
+		app.ExceptionHandler(answerOutOfStock)
+		defer func() {
+			if recover() == nil {
+				t.Error("no panic")
+			}
+		}()
+		app.ExceptionHandler(answerOutOfStock)
+	})
+}
+
+func TestJSONResponse(t *testing.T) {
+	for _, c := range []struct {
+		name string
+		v    any
+		want string
+	}{
+		{"object, keys in order", map[string]int{"b": 1, "a": 2}, `{"a":2,"b":1}`},
+		{"string", "x", `"x"`},
+	} {
+		t.Run(c.name, func(t *testing.T) {
+			r, err := JSONResponse(418, c.v)
+			if err != nil || r.Status != 418 || string(r.Body) != c.want || r.Header.Get("Content-Type") != "application/json" {
+				t.Errorf("got %v %d %s %v", err, r.Status, r.Body, r.Header)
+			}
+		})
+	}
+	t.Run("not encodable", func(t *testing.T) {
+		if _, err := JSONResponse(200, make(chan int)); err == nil {
+			t.Error("no error")
+		}
+	})
+}
+
+func TestValidationError_Error(t *testing.T) {
+	one := ValidationDetail{Type: "missing", Loc: []any{"query", "q"}, Msg: "Field required"}
+	for _, c := range []struct {
+		name string
+		errs []ValidationDetail
+		want string
+	}{
+		{"one", []ValidationDetail{one}, "validation error: [query q]: Field required"},
+		{"several", []ValidationDetail{one, one}, "2 validation errors"},
+	} {
+		t.Run(c.name, func(t *testing.T) {
+			if got := (&ValidationError{c.errs}).Error(); got != c.want {
+				t.Errorf("got %s, want %s", got, c.want)
+			}
+		})
+	}
+}

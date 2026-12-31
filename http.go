@@ -55,7 +55,7 @@ func (a *App) ServeHTTP(rw http.ResponseWriter, r *http.Request) {
 	ctx, cancel := context.WithCancel(context.WithValue(r.Context(), requestKey{}, r))
 	defer cancel()
 	id := requestIDs.Add(1)
-	x := &exchange{ctx, newQueue()}
+	x := &exchange{ctx: ctx, out: newQueue()}
 	if err := w.add(id, x); err != nil {
 		fail(http.StatusServiceUnavailable, err)
 		return

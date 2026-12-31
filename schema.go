@@ -3,6 +3,7 @@ package fastapi
 import (
 	jsonv1 "encoding/json"
 	"encoding/json/v2"
+	"errors"
 	"fmt"
 	"net/http"
 	"reflect"
@@ -59,6 +60,7 @@ type appSpec struct {
 	Functions  map[string]funcSpec   `json:"functions"`
 	Routes     []routeSpec           `json:"routes"`
 	Middleware []middlewareSpec      `json:"middleware"`
+	Errors     map[string]string     `json:"errors"`
 }
 
 type schema struct {
@@ -263,7 +265,7 @@ func (a *App) inputs(t reflect.Type) ([]paramSpec, [][]int, error) {
 	return params, fields, nil
 }
 
-func decodeInput(in reflect.Value, fields [][]int, args []byte) error {
+func decodeInput(in reflect.Value, params []paramSpec, fields [][]int, args []byte) error {
 	var raw map[string]jsonv1.RawMessage
 	if err := json.Unmarshal(args, &raw); err != nil {
 		return err
@@ -275,7 +277,19 @@ func decodeInput(in reflect.Value, fields [][]int, args []byte) error {
 		}
 		field := in.FieldByIndex(index)
 		if err := json.Unmarshal(v, field.Addr().Interface()); err != nil {
-			return &HTTPError{Status: http.StatusUnprocessableEntity, Detail: err.Error()}
+			answer := &HTTPError{Status: http.StatusUnprocessableEntity, Detail: err.Error()}
+			p := params[i]
+			loc := []any{p.In, p.Name}
+			switch p.In {
+			case "depends", "security":
+				return answer
+			case "form":
+				loc[0] = "body"
+			case "body":
+				loc = loc[:1]
+			}
+			return errors.Join(
+				&ValidationError{[]ValidationDetail{{Type: "value_error", Loc: loc, Msg: err.Error(), Input: v}}}, answer)
 		}
 	}
 	return nil

@@ -70,8 +70,9 @@ func (q *queue) pop() (frame, bool) {
 }
 
 type exchange struct {
-	ctx context.Context
-	out *queue
+	ctx     context.Context
+	out     *queue
+	onError *function
 }
 
 type worker struct {
@@ -139,7 +140,7 @@ func (w *worker) run(fsys base.FS) {
 	if mod, err = image.Start(wasi, w); err != nil {
 		panic(err)
 	}
-	if exec(mod, "fastapigo_guest.build()") == 0 {
+	if exec(mod, errorsPy) == 0 && exec(mod, "fastapigo_guest.build()") == 0 {
 		exec(mod, "fastapigo_guest.serve()")
 	}
 }
@@ -219,10 +220,14 @@ func (w *worker) call(f frame) {
 	if x == nil {
 		return
 	}
-	w.in.push(result(f.id, w.funcs[c.Fn], x.ctx, f.body))
+	fn := w.funcs[c.Fn]
+	if c.Fn == goErrorFn {
+		fn = x.onError
+	}
+	w.in.push(result(f.id, fn, x, f.body))
 }
 
-func result(id uint32, fn *function, ctx context.Context, args []byte) (out frame) {
+func result(id uint32, fn *function, x *exchange, args []byte) (out frame) {
 	fail := func(meta any) frame {
 		b, err := json.Marshal(meta)
 		if err != nil {
@@ -236,8 +241,12 @@ func result(id uint32, fn *function, ctx context.Context, args []byte) (out fram
 			out = fail(map[string]any{"error": "panic"})
 		}
 	}()
-	v, err := fn.call(ctx, args)
+	v, err := fn.call(x.ctx, args)
 	if err != nil {
+		if f := fn.errs.match(err); f != nil {
+			x.onError = f
+			return fail(map[string]any{"error": map[string]bool{"handled": true}})
+		}
 		if he, ok := errors.AsType[*HTTPError](err); ok {
 			return fail(map[string]any{"http": he})
 		}
