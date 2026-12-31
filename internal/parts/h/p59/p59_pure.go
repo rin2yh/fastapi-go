@@ -22,8 +22,8 @@ func Fn51(m *base.Module) int32 {
 		g = 1
 		*(*uint8)(unsafe.Add(a, _consts[0])) = uint8(g)
 		d = 16
-		*(*int32)(unsafe.Add(a, uint32(b+d))) = 16983200
-		*(*int32)(unsafe.Add(a, uint32(b))) = 16982789
+		*(*int32)(unsafe.Add(a, uint32(b+d))) = 16981958
+		*(*int32)(unsafe.Add(a, uint32(b))) = 16982798
 		*(*int32)(unsafe.Add(a, uint32(b)+4)) = 16980213
 		*(*int32)(unsafe.Add(a, uint32(b)+8)) = 16939955
 		*(*int32)(unsafe.Add(a, uint32(b)+12)) = 16980965

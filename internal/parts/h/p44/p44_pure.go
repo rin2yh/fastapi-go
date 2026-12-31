@@ -4387,7 +4387,7 @@ q:
 	*(*int32)(unsafe.Add(a, uint32(b)+8)) = T
 	*(*int32)(unsafe.Add(a, uint32(b)+4)) = 16977880
 	*(*int32)(unsafe.Add(a, uint32(b))) = z
-	U = Fn4454(m, Q, 16982855, b)
+	U = Fn4454(m, Q, 16982864, b)
 	a = m.M
 	c = o
 	goto a
@@ -27834,7 +27834,7 @@ n:
 s:
 	*(*int32)(unsafe.Add(a, uint32(e)+12)) = J
 	*(*int32)(unsafe.Add(a, uint32(e)+8)) = 16895562
-	*(*int32)(unsafe.Add(a, uint32(e)+4)) = 16982844
+	*(*int32)(unsafe.Add(a, uint32(e)+4)) = 16982853
 	*(*int32)(unsafe.Add(a, uint32(e))) = 16911241
 	an = Fn4454(m, ak, 16823403, e)
 	a = m.M
@@ -28100,7 +28100,7 @@ n:
 s:
 	*(*int32)(unsafe.Add(a, uint32(e)+12)) = I
 	*(*int32)(unsafe.Add(a, uint32(e)+8)) = 16895562
-	*(*int32)(unsafe.Add(a, uint32(e)+4)) = 16982844
+	*(*int32)(unsafe.Add(a, uint32(e)+4)) = 16982853
 	*(*int32)(unsafe.Add(a, uint32(e))) = 16911254
 	an = Fn4454(m, ak, 16823403, e)
 	a = m.M

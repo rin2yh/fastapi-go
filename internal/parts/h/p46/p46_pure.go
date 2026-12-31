@@ -24637,7 +24637,7 @@ func Fn5917(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	if uint32(l2+-1) < 2 {
 		goto g
 	}
-	W = Fn4626(m, 16982557, l2, 1, 2)
+	W = Fn4626(m, 16982566, l2, 1, 2)
 	a = m.M
 	if W == 0 {
 		e = r
@@ -30446,7 +30446,7 @@ g:
 l:
 	*(*int32)(unsafe.Add(a, uint32(e)+12)) = J
 	*(*int32)(unsafe.Add(a, uint32(e)+8)) = 16835469
-	*(*int32)(unsafe.Add(a, uint32(e)+4)) = 16982844
+	*(*int32)(unsafe.Add(a, uint32(e)+4)) = 16982853
 	*(*int32)(unsafe.Add(a, uint32(e))) = 16883931
 	bk = Fn4454(m, bh, 16823403, e)
 	a = m.M
@@ -31945,7 +31945,7 @@ n:
 r:
 	*(*int32)(unsafe.Add(a, uint32(e)+12)) = N
 	*(*int32)(unsafe.Add(a, uint32(e)+8)) = 16895562
-	*(*int32)(unsafe.Add(a, uint32(e)+4)) = 16982844
+	*(*int32)(unsafe.Add(a, uint32(e)+4)) = 16982853
 	*(*int32)(unsafe.Add(a, uint32(e))) = 16911119
 	ai = Fn4454(m, af, 16823403, e)
 	a = m.M

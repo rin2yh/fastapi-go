@@ -29368,7 +29368,7 @@ f:
 	*(*int32)(unsafe.Add(a, uint32(c)+8)) = 17596544
 	o = 0
 	*(*int32)(unsafe.Add(a, uint32(c)+4)) = o
-	*(*int32)(unsafe.Add(a, uint32(c))) = 16982755
+	*(*int32)(unsafe.Add(a, uint32(c))) = 16982764
 	*(*int32)(unsafe.Add(a, uint32(c+44))) = 17692208
 	A = 40
 	*(*int32)(unsafe.Add(a, uint32(c+A))) = 17684688
@@ -29397,7 +29397,7 @@ f:
 	*(*int64)(unsafe.Add(a, uint32(f)+4)) = e
 	p = 0
 	*(*int32)(unsafe.Add(a, uint32(f)+36)) = p
-	*(*int32)(unsafe.Add(a, uint32(f))) = 16982755
+	*(*int32)(unsafe.Add(a, uint32(f))) = 16982764
 	q = b + 12
 	i = *(*int32)(unsafe.Add(a, uint32(q)))
 	*(*int64)(unsafe.Add(a, uint32(i+68))) = e

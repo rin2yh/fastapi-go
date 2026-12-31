@@ -28285,7 +28285,7 @@ ac:
 		a = m.M
 		m.G0 = af + cm
 	}
-	cn = 16982980
+	cn = 16982989
 	he = m.G0
 	H = he - 16
 	m.G0 = H
@@ -28301,7 +28301,7 @@ ad:
 	a = m.M
 	m.G0 = H + 16
 	if !(-1 < hg>>31) {
-		*(*int32)(unsafe.Add(a, uint32(b)+416)) = 16982980
+		*(*int32)(unsafe.Add(a, uint32(b)+416)) = 16982989
 		co = b + 416
 		hh = m.G0
 		cp = 16
@@ -28312,7 +28312,7 @@ ad:
 		a = m.M
 		m.G0 = ag + cp
 	}
-	cq = 16982304
+	cq = 16982313
 	hi = m.G0
 	I = hi - 16
 	m.G0 = I
@@ -28328,7 +28328,7 @@ ae:
 	a = m.M
 	m.G0 = I + 16
 	if !(-1 < hk>>31) {
-		*(*int32)(unsafe.Add(a, uint32(b)+400)) = 16982304
+		*(*int32)(unsafe.Add(a, uint32(b)+400)) = 16982313
 		cr = b + 400
 		hl = m.G0
 		cs = 16

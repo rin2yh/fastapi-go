@@ -23989,8 +23989,8 @@ func Fn4640(m *base.Module) {
 		} else {
 			k = 1
 			*(*uint8)(unsafe.Add(a, _consts[58])) = uint8(k)
-			*(*int32)(unsafe.Add(a, uint32(b+16))) = 16983200
-			*(*int32)(unsafe.Add(a, uint32(b))) = 16982789
+			*(*int32)(unsafe.Add(a, uint32(b+16))) = 16981958
+			*(*int32)(unsafe.Add(a, uint32(b))) = 16982798
 			*(*int32)(unsafe.Add(a, uint32(b)+4)) = 16980213
 			*(*int32)(unsafe.Add(a, uint32(b)+8)) = 16939955
 			*(*int32)(unsafe.Add(a, uint32(b)+12)) = 16980965
@@ -24000,7 +24000,7 @@ func Fn4640(m *base.Module) {
 		m.G0 = b + 32
 		*(*int32)(unsafe.Add(a, uint32(c)+8)) = 16944292
 		*(*int32)(unsafe.Add(a, uint32(c)+4)) = 19926480
-		*(*int32)(unsafe.Add(a, uint32(c))) = 16982795
+		*(*int32)(unsafe.Add(a, uint32(c))) = 16982804
 		n = m.G0
 		d = n - 16
 		m.G0 = d
@@ -26507,7 +26507,7 @@ L:
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(u)+8)) = eA
 	*(*int32)(unsafe.Add(a, uint32(u)+4)) = ez
-	*(*int32)(unsafe.Add(a, uint32(u))) = 16982795
+	*(*int32)(unsafe.Add(a, uint32(u))) = 16982804
 	eB = Fn5146(m, 19947808, 300, 16823383, u)
 	a = m.M
 aK:
@@ -30315,7 +30315,7 @@ bi:
 	f7 = *(*int32)(unsafe.Add(a, uint32(cg)))
 	f8 = base.I32_div_s(f-ed, int32(3))
 	*(*int32)(unsafe.Add(a, uint32(b))) = f8<<2 | 1
-	f9 = Fn4454(m, f7, 16982002, b)
+	f9 = Fn4454(m, f7, 16982011, b)
 	a = m.M
 	goto b
 aP:
