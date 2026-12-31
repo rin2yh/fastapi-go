@@ -112,6 +112,12 @@ func rejecting() *App {
 	}) (None, error) {
 		return None{}, nil
 	})
+	app.Post("/two", func(context.Context, struct {
+		A int `body:"a"`
+		B int `body:"b"`
+	}) (None, error) {
+		return None{}, nil
+	})
 	app.Post("/form", func(context.Context, struct {
 		N int `form:"n"`
 	}) (None, error) {
@@ -187,6 +193,7 @@ func TestApp_ExceptionHandler(t *testing.T) {
 		{"input lone surrogate", "/body", "application/json", `{"name":["\ud800"],"price":1,"tags":[]}`, `[["body","name"],["?"]]`},
 		{"input not UTF-8", "/body", "text/plain", "\xff", `[["body"],"` + "\ufffd" + `"]`},
 		{"input past 64 bits", "/int", "application/json", "99999999999999999999", `[["body"],99999999999999999999]`},
+		{"input of two bodies", "/two", "application/json", `{"a":1,"b":99999999999999999999}`, `[["body","b"],99999999999999999999]`},
 		{"input form", "/form", form, "n=x", `[["body","n"],"x"]`},
 		{"input form past 64 bits", "/form", form, "n=99999999999999999999", `[["body","n"],99999999999999999999]`},
 	} {

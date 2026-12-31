@@ -265,6 +265,16 @@ func (a *App) inputs(t reflect.Type) ([]paramSpec, [][]int, error) {
 	return params, fields, nil
 }
 
+func embedded(params []paramSpec) bool {
+	n := 0
+	for _, p := range params {
+		if p.In == "body" {
+			n++
+		}
+	}
+	return n > 1
+}
+
 func decodeInput(in reflect.Value, params []paramSpec, fields [][]int, args []byte) error {
 	var raw map[string]jsonv1.RawMessage
 	if err := json.Unmarshal(args, &raw); err != nil {
@@ -286,7 +296,9 @@ func decodeInput(in reflect.Value, params []paramSpec, fields [][]int, args []by
 			case "form":
 				loc[0] = "body"
 			case "body":
-				loc = loc[:1]
+				if !embedded(params) {
+					loc = loc[:1]
+				}
 			}
 			return errors.Join(
 				&ValidationError{[]ValidationDetail{{Type: "value_error", Loc: loc, Msg: err.Error(), Input: v}}}, answer)
