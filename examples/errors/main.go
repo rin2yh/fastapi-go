@@ -54,7 +54,14 @@ func reportInvalid(_ context.Context, err *fastapi.ValidationError) (fastapi.Res
 }
 
 func reportHTTPError(_ context.Context, err *fastapi.HTTPError) (fastapi.Response, error) {
-	return reportProblem(err.Status, http.StatusText(err.Status), err.Detail)
+	r, rerr := reportProblem(err.Status, http.StatusText(err.Status), err.Detail)
+	if rerr != nil {
+		return r, rerr
+	}
+	for k, v := range err.Header {
+		r.Header.Set(k, v)
+	}
+	return r, nil
 }
 
 func main() {
