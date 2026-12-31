@@ -64,7 +64,7 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 - **`fastapi.Request(ctx)`**: 処理中の `*http.Request` を返します。ボディはFastAPIが読むので、ハンドラーでは読まないでください。
 - **ハンドラーの関数名**: `createItem` は `create_item` としてFastAPIに渡り、OpenAPIの要約とoperation IDになります。
 - **Goの型に収まらない値**: 64ビットを超える整数のように、pydanticが受け付けてもGoの型に入らない値は422になります。
-- **`app.ExceptionHandler`**: 関数の引数のエラー型で、対象が決まります。同じ型は1回だけ登録できます。
+- **`app.ExceptionHandler`**: 関数の引数のエラー型で、対象が決まります。同じ型は1回だけ登録できます。登録はアプリを起動する前に済ませます。起動のあとに登録するとpanicします。
   - `*fastapi.ValidationError`: 422の応答を差し替えます。
   - `*fastapi.HTTPError`: すべての `HTTPException` の応答を差し替えます。Goの関数が返したものも、ルートがないときの404のようにFastAPIが出したものも対象です。
   - そのほかの型: ハンドラーと依存性が返したエラーを、`errors.As` と同じ方法で照らし合わせます。

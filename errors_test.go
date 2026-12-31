@@ -181,7 +181,8 @@ func TestApp_ExceptionHandler(t *testing.T) {
 		}
 	})
 
-	plain := startApp(t, unhandled())
+	unhandledApp := unhandled()
+	plain := startApp(t, unhandledApp)
 	for _, c := range []tAnswer{
 		{"unhandled HTTPError", "/http", 403, `{"detail":"no"}`, "", nil},
 		{"unhandled error", "/other", 500, "Internal Server Error", "", nil},
@@ -206,16 +207,24 @@ func TestApp_ExceptionHandler(t *testing.T) {
 		t.Run(c.name, func(t *testing.T) { c.check(t, inputs.URL) })
 	}
 
-	t.Run("registered twice", func(t *testing.T) {
-		app := New()
-		app.ExceptionHandler(answerOutOfStock)
-		defer func() {
-			if recover() == nil {
-				t.Error("no panic")
-			}
-		}()
-		app.ExceptionHandler(answerOutOfStock)
-	})
+	twice := New()
+	twice.ExceptionHandler(answerOutOfStock)
+	for _, c := range []struct {
+		name string
+		app  *App
+	}{
+		{"registered twice", twice},
+		{"registered after the start", unhandledApp},
+	} {
+		t.Run(c.name, func(t *testing.T) {
+			defer func() {
+				if recover() == nil {
+					t.Error("no panic")
+				}
+			}()
+			c.app.ExceptionHandler(answerOutOfStock)
+		})
+	}
 }
 
 func TestJSONResponse(t *testing.T) {

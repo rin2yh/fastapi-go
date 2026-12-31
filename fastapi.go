@@ -266,6 +266,7 @@ func OAuth2PasswordBearer(tokenURL string) Scheme {
 
 func (a *App) Start() error {
 	a.start.Do(func() {
+		a.errors.started.Store(true)
 		funcs := map[string]funcSpec{}
 		for id, f := range a.funcs {
 			funcs[id] = f.spec
