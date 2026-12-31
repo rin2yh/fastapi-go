@@ -20,16 +20,16 @@ var _ = base.Module{}
 func Fn6712_jtpc() unsafe.Pointer
 
 var Fn6712_jt172 [8]uint64
-func Fn9071_jtpc() unsafe.Pointer
+func Fn9109_jtpc() unsafe.Pointer
 
-var Fn9071_jt340 [9]uint64
+var Fn9109_jt340 [9]uint64
 
 func init() {
 	gcasmJTInit(Fn6712_jtpc(), []gcasmJTSpec{
 		{tab: Fn6712_jt172[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7}, sigs: []uint64{0xef7b0f43f01d, 0x5002fb9ef0a0, 0x350be97baee1, 0x7a0be43205e8, 0xdb0be07b7317, 0x7d0bd64132f6, 0x560bd0e24098, 0x40bc7dfdc8f}},
 	})
-	gcasmJTInit(Fn9071_jtpc(), []gcasmJTSpec{
-		{tab: Fn9071_jt340[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8}, sigs: []uint64{0x9b832a3faac8, 0x7483251230b1, 0x648324ecda96, 0xe08324f837a6, 0x458321310297, 0xc9832125a587, 0xa6831befddb7, 0x92831be14888, 0xaf833d726e82}},
+	gcasmJTInit(Fn9109_jtpc(), []gcasmJTSpec{
+		{tab: Fn9109_jt340[:], entries: []uint16{0x0, 0x1, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8}, sigs: []uint64{0xb44131af04, 0x59b43bd5cbfd, 0xd9b43bf5c1ba, 0x5db43bea64aa, 0xa2b4369a9d03, 0x1eb436a5fa13, 0x73b431588373, 0xffb43161c5dc, 0xdcb42d9773de}},
 	})
 }
 
