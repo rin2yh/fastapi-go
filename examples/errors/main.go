@@ -49,7 +49,7 @@ func reportOutOfStock(_ context.Context, err *OutOfStock) (fastapi.Response, err
 	return reportProblem(http.StatusConflict, "Out of stock", err.SKU)
 }
 
-func reportInvalid(_ context.Context, err *fastapi.ValidationError) (fastapi.Response, error) {
+func reportInvalid(_ context.Context, err *fastapi.RequestValidationError) (fastapi.Response, error) {
 	return reportProblem(http.StatusUnprocessableEntity, "Invalid request", err.Errors)
 }
 
