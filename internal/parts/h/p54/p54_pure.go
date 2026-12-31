@@ -30035,7 +30035,7 @@ e:
 h:
 	*(*int32)(unsafe.Add(a, uint32(d)+12)) = w
 	*(*int32)(unsafe.Add(a, uint32(d)+8)) = 16795654
-	*(*int32)(unsafe.Add(a, uint32(d)+4)) = 16982844
+	*(*int32)(unsafe.Add(a, uint32(d)+4)) = 16982853
 	*(*int32)(unsafe.Add(a, uint32(d))) = 16791158
 	Y = Fn4454(m, V, 16823403, d)
 	a = m.M
@@ -36394,7 +36394,7 @@ b:
 g:
 	*(*int32)(unsafe.Add(a, uint32(c)+12)) = l
 	*(*int32)(unsafe.Add(a, uint32(c)+8)) = 16835469
-	*(*int32)(unsafe.Add(a, uint32(c)+4)) = 16982844
+	*(*int32)(unsafe.Add(a, uint32(c)+4)) = 16982853
 	*(*int32)(unsafe.Add(a, uint32(c))) = 16868467
 	F = Fn4454(m, C, 16823403, c)
 	a = m.M

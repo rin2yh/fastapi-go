@@ -22135,7 +22135,7 @@ q:
 A:
 	*(*int32)(unsafe.Add(a, uint32(h)+12)) = N
 	*(*int32)(unsafe.Add(a, uint32(h)+8)) = 16817289
-	*(*int32)(unsafe.Add(a, uint32(h)+4)) = 16982844
+	*(*int32)(unsafe.Add(a, uint32(h)+4)) = 16982853
 	*(*int32)(unsafe.Add(a, uint32(h))) = 16795881
 	aO = Fn4454(m, aL, 16823403, h)
 	a = m.M
@@ -26650,7 +26650,7 @@ func Fn6673(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	if uint32(l2+-1) < 2 {
 		goto g
 	}
-	at = Fn4626(m, 16982557, l2, 1, 2)
+	at = Fn4626(m, 16982566, l2, 1, 2)
 	a = m.M
 	if at == 0 {
 		g = v
@@ -29648,7 +29648,7 @@ r:
 v:
 	*(*int32)(unsafe.Add(a, uint32(j)+12)) = X
 	*(*int32)(unsafe.Add(a, uint32(j)+8)) = 16895562
-	*(*int32)(unsafe.Add(a, uint32(j)+4)) = 16982844
+	*(*int32)(unsafe.Add(a, uint32(j)+4)) = 16982853
 	*(*int32)(unsafe.Add(a, uint32(j))) = 16910815
 	aL = Fn4454(m, aI, 16823403, j)
 	a = m.M

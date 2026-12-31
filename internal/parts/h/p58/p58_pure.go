@@ -17402,7 +17402,7 @@ func Fn3302(m *base.Module, l0 int32) int32 {
 	case 0:
 		goto c
 	case 1:
-		a = 16982409
+		a = 16982418
 		goto a
 	default:
 	case 3:
@@ -17416,7 +17416,7 @@ b:
 	case 0:
 		goto e
 	case 1:
-		a = 16982416
+		a = 16982425
 		goto a
 	default:
 	case 3:
@@ -17430,7 +17430,7 @@ c:
 	if l0&64 != 0 {
 		goto g
 	}
-	c = 16982994
+	c = 16983003
 h:
 	return c
 g:
@@ -17442,7 +17442,7 @@ e:
 	if l0&64 != 0 {
 		goto i
 	}
-	d = 16983001
+	d = 16983010
 j:
 	return d
 i:
@@ -35855,7 +35855,7 @@ c:
 	t = *(*int32)(unsafe.Add(a, uint32(l1+448)))
 	u = *(*int32)(unsafe.Add(a, uint32(t+12)))
 	v = *(*int32)(unsafe.Add(a, uint32(u+4)))
-	Fn4467(m, v, 16983014)
+	Fn4467(m, v, 16983023)
 	a = m.M
 b:
 	m.G0 = d + 16
@@ -36106,7 +36106,7 @@ func Fn8000(m *base.Module, l0 int32, l1 int32) int32 {
 		*(*int32)(unsafe.Add(a, uint32(d)+12)) = k
 		*(*int32)(unsafe.Add(a, uint32(d)+8)) = 16798012
 		*(*int32)(unsafe.Add(a, uint32(d)+4)) = 16789738
-		*(*int32)(unsafe.Add(a, uint32(d))) = 16982984
+		*(*int32)(unsafe.Add(a, uint32(d))) = 16982993
 		B = Fn4454(m, y, 16823403, d)
 		a = m.M
 		m.G0 = d + 16
@@ -36479,7 +36479,7 @@ func Fn8030(m *base.Module, l0 int32, l1 int32) int32 {
 		*(*int32)(unsafe.Add(a, uint32(c)+12)) = f
 		*(*int32)(unsafe.Add(a, uint32(c)+8)) = 16798012
 		*(*int32)(unsafe.Add(a, uint32(c)+4)) = 16789738
-		*(*int32)(unsafe.Add(a, uint32(c))) = 16982984
+		*(*int32)(unsafe.Add(a, uint32(c))) = 16982993
 		o = Fn4454(m, k, 16823403, c)
 		a = m.M
 		m.G0 = c + 16

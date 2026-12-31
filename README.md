@@ -62,6 +62,9 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 | 省略できる項目 | ポインタ、`default`、`omitempty` / `omitzero` |
 | `APIRouter` | `app.Group(prefix, opts...)` |
 | `HTTPException` | `*fastapi.HTTPError` を返す |
+| `exception_handler` | `app.ExceptionHandler(fn)` |
+| `RequestValidationError` | `*fastapi.RequestValidationError` |
+| `JSONResponse` | `fastapi.JSONResponse(status, v)` |
 | `Response` | `fastapi.Response` を返す |
 | `FastAPI(...)` とルートのその他の引数 | `fastapi.Arg(name, value)`、`fastapi.RouteArg(name, value)` |
 | `@app.middleware("http")` | `app.Middleware(fn)` |
@@ -132,6 +135,12 @@ Starletteに付属するその他のミドルウェアは、次のように扱�
 - **`fastapi.Request(ctx)`**: 処理中の `*http.Request` を返します。ボディはFastAPIが読むので、ハンドラーでは読まないでください。
 - **ハンドラーの関数名**: `createItem` は `create_item` としてFastAPIに渡り、OpenAPIの要約とoperation IDになります。
 - **Goの型に収まらない値**: 64ビットを超える整数のように、pydanticが受け付けてもGoの型に入らない値は422になります。
+- **`app.ExceptionHandler`**: 関数の引数のエラー型で、対象が決まります。同じ型は1回だけ登録できます。登録はアプリを起動する前に済ませます。起動のあとに登録するとpanicします。
+  - `*fastapi.RequestValidationError`: 422の応答を差し替えます。
+  - `*fastapi.HTTPError`: すべての `HTTPException` の応答を差し替えます。Goの関数が返したものも、ルートがないときの404のようにFastAPIが出したものも対象です。
+  - そのほかの型: ハンドラーと依存性が返したエラーを、`errors.As` と同じ方法で照らし合わせます。
+    具体的な型、`*fastapi.HTTPError`、インターフェースの順に探し、同じ種類の中では登録した順です。
+  - 登録した関数が `*fastapi.HTTPError` を返すと、FastAPIの既定の応答になります。ほかのエラーを返すと500です。
 
 ## しくみ
 

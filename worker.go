@@ -75,6 +75,8 @@ type exchange struct {
 	ctx context.Context
 	out *queue
 
+	onError *function
+
 	mu     sync.Mutex
 	inner  map[uint32]*inner
 	failed map[uint32]error
@@ -311,11 +313,14 @@ func (w *worker) call(f frame) {
 		}
 	}
 	fn := w.funcs[c.Fn]
+	if c.Fn == goErrorFn {
+		fn = x.onError
+	}
 	out, err := result(f.id, fn, func() (frame, error) {
 		if fn.wrap != nil {
 			return wrapped(f.id, fn, ctx, x, w)
 		}
-		return called(f.id, fn, ctx, f.body)
+		return called(f.id, fn, ctx, x, f.body)
 	})
 	if err != nil && c.Middleware != 0 {
 		x.fail(f.id, err)
@@ -417,9 +422,13 @@ func wrapped(id uint32, fn *function, ctx context.Context, x *exchange, w *worke
 	return respond(id, fn, res)
 }
 
-func called(id uint32, fn *function, ctx context.Context, args []byte) (frame, error) {
+func called(id uint32, fn *function, ctx context.Context, x *exchange, args []byte) (frame, error) {
 	v, err := fn.call(ctx, args)
 	if err != nil {
+		if f := fn.errs.match(err); f != nil {
+			x.onError = f
+			return answer(id, map[string]any{"error": map[string]bool{"handled": true}}), err
+		}
 		if he, ok := errors.AsType[*HTTPError](err); ok {
 			sent := *he
 			sent.Header = make(map[string]string, len(he.Header))

@@ -317,7 +317,7 @@ aJ:
 	*(*int32)(unsafe.Add(a, uint32(V)+12)) = dR
 	*(*int32)(unsafe.Add(a, uint32(V)+8)) = 16817289
 	*(*int32)(unsafe.Add(a, uint32(V)+4)) = 17022604
-	*(*int32)(unsafe.Add(a, uint32(V))) = 16982510
+	*(*int32)(unsafe.Add(a, uint32(V))) = 16982519
 	hg = Fn4454(m, hd, 16823403, V)
 	a = m.M
 	m.G0 = V + 16

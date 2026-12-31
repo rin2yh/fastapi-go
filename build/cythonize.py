@@ -27,13 +27,15 @@ def source(mod):
 def convert(mod):
     sym = mod.replace(".", "_")
     obj = OUT + "/" + sym + ".o"
-    if os.path.exists(obj):
-        return
     src, rel = source(mod)
     copy = OUT + "/src/" + rel
     os.makedirs(os.path.dirname(copy), exist_ok=True)
-    text = open(src, encoding="utf-8").read()
-    open(copy, "w", encoding="utf-8").write(re.sub(r"(?m)^(\s*)lazy (import|from) ", r"\1\2 ", text))
+    text = re.sub(r"(?m)^(\s*)lazy (import|from) ", r"\1\2 ", open(src, encoding="utf-8").read())
+    if os.path.exists(obj) and os.path.exists(copy) and open(copy, encoding="utf-8").read() == text:
+        return
+    if os.path.exists(obj):
+        os.remove(obj)
+    open(copy, "w", encoding="utf-8").write(text)
     c = OUT + "/" + sym + ".c"
     env = dict(os.environ, PYTHONPATH=W + "/cytool")
     r = subprocess.run([sys.executable, "-c", RUN, "-3", "-X", "binding=True", "-X", "annotation_typing=False", "--module-name", mod, copy, "-o", c],

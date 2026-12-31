@@ -17,6 +17,7 @@ import inspect
 import itertools
 import json
 import keyword
+import math
 import struct
 import sys
 import time
@@ -26,6 +27,9 @@ from typing import Annotated, Any, ForwardRef, Literal
 
 import _fastapigo
 import fastapi
+import fastapi.encoders
+import fastapi.exception_handlers
+import fastapi.exceptions
 import fastapi.security
 import fastapi.middleware.cors
 import fastapi.middleware.gzip
@@ -33,6 +37,7 @@ import fastapi.middleware.httpsredirect
 import fastapi.middleware.trustedhost
 import pydantic
 import pydantic_core
+import starlette.exceptions
 import starlette.middleware.errors
 
 _HEAD = struct.Struct("<cII")
@@ -341,6 +346,53 @@ def _dispatch(fn):
     return dispatch
 
 
+def _http(exc):
+    return {"status": exc.status_code, "detail": exc.detail, "headers": exc.headers and dict(exc.headers)}
+
+
+def _encodable(value):
+    """The rejected input may hold what JSON cannot: NaN, lone surrogates, bytes that are not UTF-8."""
+    if isinstance(value, dict):
+        return {_encodable(k): _encodable(v) for k, v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [_encodable(v) for v in value]
+    if isinstance(value, float) and not math.isfinite(value):
+        return str(value)
+    if isinstance(value, str):
+        return value.encode("utf-8", "replace").decode()
+    if isinstance(value, bytes):
+        return value.decode("utf-8", "replace")
+    return value
+
+
+def _validation(exc):
+    return {"errors": fastapi.encoders.jsonable_encoder(_encodable(exc.errors()))}
+
+
+def _go(exc):
+    if not isinstance(exc.args[0], dict):
+        raise exc  # no handler in Go takes it
+    return {}
+
+
+# The exceptions Go functions answer, and what each passes to its function.
+_EXCEPTIONS = {
+    "http": (starlette.exceptions.HTTPException, _http),
+    "validation": (fastapi.exceptions.RequestValidationError, _validation),
+    "go": (GoError, _go),
+}
+
+
+def _exception_handler(fn, describe):
+    async def handler(request, exc):
+        try:
+            return await _call_go(fn, describe(exc))
+        except fastapi.HTTPException as answer:
+            return await fastapi.exception_handlers.http_exception_handler(request, answer)
+
+    return handler
+
+
 def _check_go(fn, value):
     """Runs a Go validator. Returns whether it left the value as it was, and the JSON of the new value."""
     _emit(b"K", 0, {"fn": fn}, pydantic_core.to_json(value, by_alias=True))
@@ -510,6 +562,9 @@ class _Builder:
                 "httpsredirect": fastapi.middleware.httpsredirect.HTTPSRedirectMiddleware,
             }[m["name"]]
             app.add_middleware(cls, **m["args"])
+        for kind, fn in self.spec["errors"].items():
+            cls, describe = _EXCEPTIONS[kind]
+            app.add_exception_handler(cls, _exception_handler(fn, describe))
         return app
 
 

@@ -44,6 +44,10 @@ linters:
         linters:
           - funcname
         text: ^(Depends|Middleware|CORS|GZip|TrustedHost|HTTPSRedirect|Security|Validator) は
+      - path: ^errors\.go$
+        linters:
+          - funcname
+        text: ^ExceptionHandler は
 issues:
   max-issues-per-linter: 0
   max-same-issues: 0

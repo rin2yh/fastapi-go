@@ -35495,7 +35495,7 @@ N:
 	goto O
 S:
 	r = *(*int32)(unsafe.Add(a, uint32(b)+8))
-	aD = 16982627
+	aD = 16982636
 	K = 0
 	aE = *(*int32)(unsafe.Add(a, uint32(r+16)))
 	if aE&64 == K {
@@ -36192,7 +36192,7 @@ r:
 u:
 	*(*int32)(unsafe.Add(a, uint32(h)+12)) = aB
 	*(*int32)(unsafe.Add(a, uint32(h)+8)) = 16835469
-	*(*int32)(unsafe.Add(a, uint32(h)+4)) = 16982284
+	*(*int32)(unsafe.Add(a, uint32(h)+4)) = 16982293
 	*(*int32)(unsafe.Add(a, uint32(h))) = 16903470
 	bq = Fn4454(m, bn, 16823403, h)
 	a = m.M

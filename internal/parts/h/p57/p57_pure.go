@@ -20014,7 +20014,7 @@ b:
 e:
 	*(*int32)(unsafe.Add(a, uint32(b)+12)) = h
 	*(*int32)(unsafe.Add(a, uint32(b)+8)) = 16835469
-	*(*int32)(unsafe.Add(a, uint32(b)+4)) = 16982844
+	*(*int32)(unsafe.Add(a, uint32(b)+4)) = 16982853
 	*(*int32)(unsafe.Add(a, uint32(b))) = 16817303
 	v = Fn4454(m, s, 16823403, b)
 	a = m.M
@@ -29023,7 +29023,7 @@ func Fn6778(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		goto b
 	}
 	j = 2
-	x = Fn4626(m, 16983020, l2, j, j)
+	x = Fn4626(m, 16983029, l2, j, j)
 	a = m.M
 	if x != 0 {
 		goto b
@@ -29679,7 +29679,7 @@ func Fn6782(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		goto b
 	}
 	j = 2
-	x = Fn4626(m, 16982693, l2, j, j)
+	x = Fn4626(m, 16982702, l2, j, j)
 	a = m.M
 	if x != 0 {
 		goto b
@@ -30335,7 +30335,7 @@ func Fn6786(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		goto b
 	}
 	j = 2
-	x = Fn4626(m, 16982708, l2, j, j)
+	x = Fn4626(m, 16982717, l2, j, j)
 	a = m.M
 	if x != 0 {
 		goto b
@@ -30499,7 +30499,7 @@ func Fn6787(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		goto b
 	}
 	j = 2
-	x = Fn4626(m, 16982563, l2, j, j)
+	x = Fn4626(m, 16982572, l2, j, j)
 	a = m.M
 	if x != 0 {
 		goto b
@@ -30663,7 +30663,7 @@ func Fn6788(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		goto b
 	}
 	j = 2
-	x = Fn4626(m, 16982582, l2, j, j)
+	x = Fn4626(m, 16982591, l2, j, j)
 	a = m.M
 	if x != 0 {
 		goto b

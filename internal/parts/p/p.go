@@ -14,7 +14,7 @@ func X_PyInit__pydantic_core(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn2630(m)
+	return Fn2628(m)
 }
 func X_PyModExport__pydantic_core(m *base.Module) int32 {
 	defer func(old bool) {
@@ -23,7 +23,7 @@ func X_PyModExport__pydantic_core(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn2631(m)
+	return Fn2629(m)
 }
 func X_rust_eh_personality(m *base.Module) {
 	defer func(old bool) {
