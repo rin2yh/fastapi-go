@@ -371,7 +371,7 @@ func wrapped(id uint32, fn *function, ctx context.Context, x *exchange, w *worke
 		slog.Error("fastapi: middleware error", "func", fn.name, "err", err)
 		return answer(id, map[string]any{"error": err.Error()}), err
 	case res != nil && res == got.res && res.Body == nil:
-		return answer(id, map[string]any{"keep": map[string]any{"status": res.Status, "headers": pairs(res.Header)}}), nil
+		return answer(id, map[string]any{"keep": map[string]any{"status": statusOf(res), "headers": pairs(res.Header)}}), nil
 	case res != nil && res == got.res && got.encoding != "" && res.Header.Get("Content-Encoding") == got.encoding:
 		plain := *res
 		plain.Header = maps.Clone(res.Header)
@@ -419,13 +419,16 @@ func respond(id uint32, fn *function, r *Response) (frame, error) {
 	}
 	h := maps.Clone(r.Header)
 	maps.DeleteFunc(h, func(k string, _ []string) bool { return http.CanonicalHeaderKey(k) == "Content-Length" })
-	status := r.Status
-	if status == 0 {
-		status = http.StatusOK
-	}
-	f := answer(id, map[string]any{"raw": map[string]any{"status": status, "headers": pairs(h)}})
+	f := answer(id, map[string]any{"raw": map[string]any{"status": statusOf(r), "headers": pairs(h)}})
 	f.body = r.Body
 	return f, nil
+}
+
+func statusOf(r *Response) int {
+	if r.Status == 0 {
+		return http.StatusOK
+	}
+	return r.Status
 }
 
 func pairs(h http.Header) [][2]string {
