@@ -14,8 +14,8 @@
   FastAPIには処理済みの印だけを返します。`fastapigo_guest` が `GoError` の例外ハンドラーからその関数を呼びます。
   依存性が返したエラーでも応答になり、CORSなどのミドルウェアも応答を見られます。
 - 探す順は、具体的な型、`*HTTPError`、インターフェースです。`error` を受ける関数を登録しても、`*HTTPError` と独自の型の関数が先に選ばれます。
-- pydanticが受け付けてGoの型に入らない値は、`*ValidationError` と422の `*HTTPError` をまとめて返します。
-  `*ValidationError` の関数があればそれが、なければ今までと同じ422が応答になります。
+- pydanticが受け付けてGoの型に入らない値は、`*RequestValidationError` と422の `*HTTPError` をまとめて返します。
+  `*RequestValidationError` の関数があればそれが、なければ今までと同じ422が応答になります。
 - 拒まれた入力には、JSONにできない値(NaN、UTF-8ではないバイト列など)が入ることがあります。`fastapigo_guest` がGoに渡す前に文字列へ直します。
 
 ## 結果

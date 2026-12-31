@@ -4,7 +4,10 @@ whose select() waits in the Go host. Handlers and dependencies are Go functions.
 Frames: kind (1 byte), request id (u32 LE), JSON length (u32 LE), JSON, raw body.
 Host -> guest: A application, R request, B body chunk, X client disconnected, V function result.
 Guest -> host: U startup done, S response start, D response data, E response end, F failure,
-C call of a Go function.
+C call of a Go function, K call of a Go validator.
+
+pydantic validates synchronously, so a validator cannot await its result as C does: the host runs it inside
+the send of K, and the next poll returns its V before any other frame.
 """
 
 import asyncio
@@ -317,6 +320,44 @@ def _exception_handler(fn, describe):
     return handler
 
 
+def _check_go(fn, value):
+    """Runs a Go validator. Returns whether it left the value as it was, and the JSON of the new value."""
+    _emit(b"K", 0, {"fn": fn}, pydantic_core.to_json(value, by_alias=True))
+    frame = _fastapigo.poll(0)
+    n = _HEAD.unpack_from(frame)[2]
+    meta = json.loads(frame[9 : 9 + n])
+    if (error := meta.get("error")) is not None:
+        raise GoError(error)
+    if (errors := meta.get("errors")) is not None:
+        lines = []
+        for e in errors:
+            line = {"loc": tuple(e["loc"]), "input": _at(value, e["loc"])}
+            if kind := e.get("type"):
+                line["type"] = pydantic_core.PydanticCustomError(kind, e["msg"])
+            else:
+                line["type"], line["ctx"] = "value_error", {"error": ValueError(e["msg"])}
+            lines.append(line)
+        raise pydantic_core.ValidationError.from_exception_data(fn, lines)
+    return meta.get("same", False), frame[9 + n :]
+
+
+def _at(value, loc):
+    """The part of the value an error points at, or the whole value when the location leads nowhere."""
+    part = value
+    for key in loc:
+        if isinstance(part, pydantic.BaseModel):
+            names = {f.alias or name: name for name, f in type(part).model_fields.items()}
+            if key not in names:
+                return value
+            part = getattr(part, names[key])
+        else:
+            try:
+                part = part[key]
+            except (KeyError, IndexError, TypeError):
+                return value
+    return part
+
+
 _SCALARS = {
     "str": str, "int": int, "float": float, "bool": bool, "any": Any,
     "datetime": pydantic.AwareDatetime,
@@ -334,6 +375,33 @@ class _Builder:
         self.functions = {}
 
     def type(self, t):
+        plain = self.plain(t)
+        if not t.get("w"):
+            return plain
+        return Annotated[(plain, *(pydantic.AfterValidator(self.field_check(fn, t)) for fn in t["w"]))]
+
+    def field_check(self, fn, t):
+        adapter = None
+
+        def check(value):
+            nonlocal adapter
+            same, body = _check_go(fn, value)
+            if same:
+                return value
+            if adapter is None:
+                adapter = pydantic.TypeAdapter(self.plain(t))
+            return adapter.validate_json(body)
+
+        return check
+
+    def model_check(self, fn):
+        def check(self):
+            _check_go(fn, self)
+            return self
+
+        return pydantic.model_validator(mode="after")(check)
+
+    def plain(self, t):
         kind = t["k"]
         if kind == "list":
             return list[self.type(t["e"])]
@@ -357,7 +425,10 @@ class _Builder:
                     opts["alias"] = key
                     key = f"field_{len(fields)}"
                 fields[key] = (self.type(f["type"]), pydantic.Field(**opts))
-            self.models[name] = pydantic.create_model(name, __doc__=model.get("doc"), **fields)
+            checks = {"go_validate": self.model_check(model["check"])} if model.get("check") else None
+            self.models[name] = pydantic.create_model(
+                name, __doc__=model.get("doc"), __validators__=checks, **fields
+            )
         for model in self.models.values():
             model.model_rebuild(force=True, _types_namespace=self.models)
 

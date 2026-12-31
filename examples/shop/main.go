@@ -2,18 +2,36 @@ package main
 
 import (
 	"context"
+	"errors"
 	"log"
 	"net/http"
+	"strings"
 	"sync"
 
 	fastapi "github.com/rin2yh/go-fastapi-wasm2go"
 )
 
 type Item struct {
-	Name  string   `json:"name" min_length:"1" description:"The item's name"`
-	Price float64  `json:"price" gt:"0"`
-	Size  string   `json:"size" enum:"S,M,L" default:"M"`
-	Tags  []string `json:"tags,omitempty"`
+	Name      string   `json:"name" min_length:"1" description:"The item's name" validate:"trimmed"`
+	Price     float64  `json:"price" gt:"0"`
+	SalePrice *float64 `json:"sale_price" gt:"0"`
+	Size      string   `json:"size" enum:"S,M,L" default:"M"`
+	Tags      []string `json:"tags,omitempty"`
+}
+
+func (i *Item) Validate() error {
+	if i.SalePrice != nil && *i.SalePrice >= i.Price {
+		return &fastapi.ValidationError{Loc: []any{"sale_price"}, Msg: "sale_price must be below price", Type: "sale_price_too_high"}
+	}
+	return nil
+}
+
+func trimmed(s string) (string, error) {
+	s = strings.TrimSpace(s)
+	if s == "" {
+		return "", errors.New("must not be blank")
+	}
+	return s, nil
 }
 
 type User struct {
@@ -66,6 +84,7 @@ func main() {
 	app := fastapi.New(fastapi.Title("shop"), fastapi.Version("1.0.0"))
 	app.Security("bearer", fastapi.HTTPBearer())
 	app.Depends("current_user", currentUser)
+	app.Validator("trimmed", trimmed)
 
 	s := &store{}
 	items := app.Group("/items", fastapi.Tags("items"))
