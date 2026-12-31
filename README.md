@@ -47,6 +47,7 @@ app.Validator("trimmed", func(s string) (string, error) { return strings.TrimSpa
 ```
 
 Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動し、http://localhost:8000/docs で確認できます。
+エラーの応答を差し替える例は `go run ./examples/errors` です。
 
 ## 対応表
 
