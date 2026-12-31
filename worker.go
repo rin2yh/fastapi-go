@@ -166,7 +166,7 @@ func (x *exchange) settle(dead <-chan struct{}, flush func()) {
 		case ended:
 			return
 		case over && left > 0:
-			for c, ok := x.take(0); ok; c, ok = x.take(0) {
+			if c, ok := x.take(0); ok {
 				x.run(c, errEnded)
 			}
 			continue
@@ -252,12 +252,7 @@ func (x *exchange) next(ctx context.Context, w *worker, middleware uint32) (res 
 		return nil, false, err
 	}
 	if r.Error != nil {
-		x.mu.Lock()
-		defer x.mu.Unlock()
-		if err := x.failed[r.Call]; err != nil {
-			return nil, true, err
-		}
-		return nil, true, errors.New(*r.Error)
+		return nil, true, x.resolve(&thrown{Call: r.Call, Error: *r.Error})
 	}
 	res = &Response{Status: r.Status, Header: headerOf(r.Headers), from: middleware}
 	res.encoding = res.Header.Get("Content-Encoding")
@@ -568,16 +563,15 @@ func called(id uint32, fn *function, ctx context.Context, x *exchange, args []by
 			for k, v := range he.Header {
 				sent.Header[k] = latin1(v)
 			}
-			x.fail(id, err)
-			return answer(id, map[string]any{"http": sent}), nil
+			return answer(id, map[string]any{"http": sent}), err
 		}
 		return failed(id, fn, "handler error", err)
 	}
-	made, deferring := v.(deferred)
-	if deferring {
-		v = made.value
+	made, ok := v.(deferred)
+	if !ok {
+		return encode(id, fn, v)
 	}
-	out, err := encode(id, fn, v)
+	out, err := encode(id, fn, made.value)
 	switch {
 	case made.cleanup == nil:
 	case err != nil:
