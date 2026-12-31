@@ -290,6 +290,9 @@ func (m *tMiddleware) run(ctx context.Context, next Next) (*Response, error) {
 		res.Status = 299
 	case "zero":
 		res.Status = 0
+	case "copy":
+		out := *res
+		res = &out
 	}
 	res.Header.Set("X-Status", fmt.Sprint(res.Status))
 	res.Header.Set("X-Type", res.Header.Get("Content-Type"))
@@ -354,6 +357,7 @@ func TestApp_Middleware(t *testing.T) {
 		{"context reaches handler and dependency", "GET", "/value", "", 200, `"v/v"`, "200"},
 		{"status", "GET", "/value?mw=status", "", 299, `"v/v"`, "299"},
 		{"status 0 means 200", "GET", "/value?mw=zero", "", 200, `"v/v"`, "0"},
+		{"copy of the response keeps the body", "GET", "/value?mw=copy", "", 200, `"v/v"`, "200"},
 		{"not found", "GET", "/nope", "", 404, `Not Found`, "404"},
 		{"invalid", "POST", "/len", `1`, 422, `string_type`, "422"},
 		{"HTTPError of a handler", "GET", "/http", "", 409, `taken`, "409"},

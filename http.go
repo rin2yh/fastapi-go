@@ -6,6 +6,7 @@ import (
 	"errors"
 	"io"
 	"log/slog"
+	"maps"
 	"net"
 	"net/http"
 	"strconv"
@@ -104,9 +105,7 @@ func (a *App) ServeHTTP(rw http.ResponseWriter, r *http.Request) {
 				fail(http.StatusInternalServerError, err)
 				return
 			}
-			for _, h := range s.Headers {
-				rw.Header().Add(h[0], fromLatin1(h[1]))
-			}
+			maps.Copy(rw.Header(), headerOf(s.Headers))
 			rw.WriteHeader(s.Status)
 			started = true
 		case 'D':
@@ -184,7 +183,18 @@ func latin1(s string) string {
 	return s
 }
 
+func headerOf(pairs [][2]string) http.Header {
+	h := http.Header{}
+	for _, p := range pairs {
+		h.Add(p[0], fromLatin1(p[1]))
+	}
+	return h
+}
+
 func fromLatin1(s string) string {
+	if strings.IndexFunc(s, func(r rune) bool { return r >= 0x80 }) < 0 {
+		return s
+	}
 	b := make([]byte, 0, len(s))
 	for _, r := range s {
 		b = append(b, byte(r))

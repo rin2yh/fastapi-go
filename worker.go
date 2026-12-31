@@ -7,10 +7,10 @@ import (
 	"errors"
 	"fmt"
 	"log/slog"
-	"maps"
 	"net/http"
 	"os"
 	"runtime/debug"
+	"slices"
 	"sync"
 	"sync/atomic"
 	"time"
@@ -137,10 +137,8 @@ func (x *exchange) next(ctx context.Context, w *worker, middleware uint32) (res 
 		}
 		return nil, true, errors.New(*r.Error)
 	}
-	res = &Response{Status: r.Status, Header: http.Header{}}
-	for _, h := range r.Headers {
-		res.Header.Add(h[0], fromLatin1(h[1]))
-	}
+	res = &Response{Status: r.Status, Header: headerOf(r.Headers), from: middleware}
+	res.encoding = res.Header.Get("Content-Encoding")
 	return res, false, nil
 }
 
@@ -272,20 +270,13 @@ func (w *worker) Send(m *base.Module, p, n int32) {
 		if err := json.Unmarshal(f.meta, &n); err != nil {
 			panic(err)
 		}
-		w.mu.Lock()
-		x := w.open[f.id]
-		w.mu.Unlock()
-		if x == nil {
-			return
-		}
-		if in := x.inside(n.Middleware); in != nil {
-			in.reply <- f
+		if x := w.find(f.id); x != nil {
+			if in := x.inside(n.Middleware); in != nil {
+				in.reply <- f
+			}
 		}
 	default:
-		w.mu.Lock()
-		x := w.open[f.id]
-		w.mu.Unlock()
-		if x != nil {
+		if x := w.find(f.id); x != nil {
 			x.out.push(f)
 		}
 	}
@@ -300,16 +291,16 @@ func (w *worker) call(f frame) {
 	if err := json.Unmarshal(f.meta, &c); err != nil {
 		panic(err)
 	}
-	w.mu.Lock()
-	x := w.open[c.RID]
-	w.mu.Unlock()
+	x := w.find(c.RID)
 	if x == nil {
 		w.in.push(answer(f.id, map[string]any{"error": "the request ended"}))
 		return
 	}
 	ctx := x.ctx
-	if in := x.inside(c.Middleware); in != nil {
-		ctx = in.ctx
+	if c.Middleware != 0 {
+		if in := x.inside(c.Middleware); in != nil {
+			ctx = in.ctx
+		}
 	}
 	fn := w.funcs[c.Fn]
 	out, err := result(f.id, fn, func() (frame, error) {
@@ -318,7 +309,7 @@ func (w *worker) call(f frame) {
 		}
 		return called(f.id, fn, ctx, f.body)
 	})
-	if err != nil {
+	if err != nil && c.Middleware != 0 {
 		x.fail(f.id, err)
 	}
 	w.in.push(out)
@@ -342,41 +333,35 @@ func result(id uint32, fn *function, run func() (frame, error)) (out frame, err 
 	return run()
 }
 
+func failed(id uint32, fn *function, what string, err error) (frame, error) {
+	slog.Error("fastapi: "+what, "func", fn.name, "err", err)
+	return answer(id, map[string]any{"error": err.Error()}), err
+}
+
 func wrapped(id uint32, fn *function, ctx context.Context, x *exchange, w *worker) (frame, error) {
 	type outcome struct {
-		res      *Response
-		encoding string
-		raised   bool
-		err      error
+		raised bool
+		err    error
 	}
 	var inside atomic.Pointer[outcome]
 	res, err := fn.wrap(ctx, func(ctx context.Context) (*Response, error) {
 		res, raised, err := x.next(ctx, w, id)
-		o := &outcome{res: res, raised: raised, err: err}
-		if res != nil {
-			o.encoding = res.Header.Get("Content-Encoding")
-		}
-		inside.CompareAndSwap(nil, o)
+		inside.CompareAndSwap(nil, &outcome{raised, err})
 		return res, err
 	})
-	got := inside.Load()
-	if got == nil {
-		got = &outcome{}
-	}
-	switch {
-	case err != nil:
-		if got.raised && errors.Is(err, got.err) && err.Error() == got.err.Error() {
+	if err != nil {
+		if got := inside.Load(); got != nil && got.raised && errors.Is(err, got.err) && err.Error() == got.err.Error() {
 			return answer(id, map[string]any{"reraise": true}), err
 		}
-		slog.Error("fastapi: middleware error", "func", fn.name, "err", err)
-		return answer(id, map[string]any{"error": err.Error()}), err
-	case res != nil && res == got.res && res.Body == nil:
-		return answer(id, map[string]any{"keep": map[string]any{"status": statusOf(res), "headers": pairs(res.Header)}}), nil
-	case res != nil && res == got.res && got.encoding != "" && res.Header.Get("Content-Encoding") == got.encoding:
-		plain := *res
-		plain.Header = maps.Clone(res.Header)
-		plain.Header.Del("Content-Encoding")
-		return respond(id, fn, &plain)
+		return failed(id, fn, "middleware error", err)
+	}
+	if res != nil && res.from == id {
+		if res.Body == nil {
+			return answer(id, map[string]any{"keep": map[string]any{"status": statusOf(res), "headers": pairs(res.Header)}}), nil
+		}
+		if res.encoding != "" && res.Header.Get("Content-Encoding") == res.encoding {
+			return respond(id, fn, res, "Content-Encoding")
+		}
 	}
 	return respond(id, fn, res)
 }
@@ -386,18 +371,17 @@ func called(id uint32, fn *function, ctx context.Context, args []byte) (frame, e
 	if err != nil {
 		if he, ok := errors.AsType[*HTTPError](err); ok {
 			sent := *he
-			sent.Header = maps.Clone(he.Header)
-			for k, v := range sent.Header {
+			sent.Header = make(map[string]string, len(he.Header))
+			for k, v := range he.Header {
 				sent.Header[k] = latin1(v)
 			}
 			return answer(id, map[string]any{"http": sent}), nil
 		}
-		slog.Error("fastapi: handler error", "func", fn.name, "err", err)
-		return answer(id, map[string]any{"error": err.Error()}), err
+		return failed(id, fn, "handler error", err)
 	}
 	switch v := v.(type) {
 	case None:
-		return answer(id, map[string]any{}), nil
+		return frame{kind: 'V', id: id, meta: []byte("{}")}, nil
 	case Response:
 		return respond(id, fn, &v)
 	case *Response:
@@ -405,21 +389,17 @@ func called(id uint32, fn *function, ctx context.Context, args []byte) (frame, e
 	}
 	body, err := json.Marshal(v, json.Deterministic(true))
 	if err != nil {
-		slog.Error("fastapi: encoding the result", "func", fn.name, "err", err)
-		return answer(id, map[string]any{"error": err.Error()}), err
+		return failed(id, fn, "encoding the result", err)
 	}
 	return frame{kind: 'V', id: id, meta: []byte("{}"), body: body}, nil
 }
 
-func respond(id uint32, fn *function, r *Response) (frame, error) {
+func respond(id uint32, fn *function, r *Response, drop ...string) (frame, error) {
 	if r == nil {
-		err := errors.New("nil Response")
-		slog.Error("fastapi: no response", "func", fn.name, "err", err)
-		return answer(id, map[string]any{"error": err.Error()}), err
+		return failed(id, fn, "no response", errors.New("nil Response"))
 	}
-	h := maps.Clone(r.Header)
-	maps.DeleteFunc(h, func(k string, _ []string) bool { return http.CanonicalHeaderKey(k) == "Content-Length" })
-	f := answer(id, map[string]any{"raw": map[string]any{"status": statusOf(r), "headers": pairs(h)}})
+	headers := pairs(r.Header, append(drop, "Content-Length")...)
+	f := answer(id, map[string]any{"raw": map[string]any{"status": statusOf(r), "headers": headers}})
 	f.body = r.Body
 	return f, nil
 }
@@ -431,9 +411,12 @@ func statusOf(r *Response) int {
 	return r.Status
 }
 
-func pairs(h http.Header) [][2]string {
+func pairs(h http.Header, drop ...string) [][2]string {
 	out := [][2]string{}
 	for k, vs := range h {
+		if slices.Contains(drop, http.CanonicalHeaderKey(k)) {
+			continue
+		}
 		for _, v := range vs {
 			out = append(out, [2]string{k, latin1(v)})
 		}
@@ -521,6 +504,12 @@ func (w *worker) add(id uint32, x *exchange) error {
 	}
 	w.open[id] = x
 	return nil
+}
+
+func (w *worker) find(id uint32) *exchange {
+	w.mu.Lock()
+	defer w.mu.Unlock()
+	return w.open[id]
 }
 
 func (w *worker) remove(id uint32) {

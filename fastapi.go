@@ -28,6 +28,9 @@ type Response struct {
 	Status int
 	Header http.Header
 	Body   []byte
+
+	from     uint32
+	encoding string
 }
 
 type function struct {
@@ -172,8 +175,7 @@ func register[In, Out any](a *App, h Handler[In, Out], label string) *function {
 	if err != nil {
 		panic(fmt.Sprintf("fastapi: %s: %v", label, err))
 	}
-	f := &function{id: fmt.Sprintf("f%d", len(a.funcs)+1), name: funcName(h, label)}
-	f.spec = funcSpec{Name: f.name, Params: params}
+	f := a.add(funcName(h, label), params)
 	f.call = func(ctx context.Context, args []byte) (any, error) {
 		var in In
 		if err := decodeInput(reflect.ValueOf(&in).Elem(), fields, args); err != nil {
@@ -181,6 +183,12 @@ func register[In, Out any](a *App, h Handler[In, Out], label string) *function {
 		}
 		return h(ctx, in)
 	}
+	return f
+}
+
+func (a *App) add(name string, params []paramSpec) *function {
+	f := &function{id: fmt.Sprintf("f%d", len(a.funcs)+1), name: name}
+	f.spec = funcSpec{Name: name, Params: params}
 	a.funcs[f.id] = f
 	return f
 }
@@ -224,9 +232,8 @@ type Next func(ctx context.Context) (*Response, error)
 type Middleware func(ctx context.Context, next Next) (*Response, error)
 
 func (a *App) Middleware(m Middleware) {
-	f := &function{id: fmt.Sprintf("f%d", len(a.funcs)+1), name: funcName(m, "middleware"), wrap: m}
-	f.spec = funcSpec{Name: f.name, Params: []paramSpec{}}
-	a.funcs[f.id] = f
+	f := a.add(funcName(m, "middleware"), []paramSpec{})
+	f.wrap = m
 	a.middle = append(a.middle, middlewareSpec{Name: "http", Args: map[string]any{}, Fn: f.id})
 }
 
