@@ -110,7 +110,7 @@ rm -rf obj; mkdir obj; (cd obj && $AR x "$RLIB" && rm -f ./*compiler_builtins*)
 $SO -Wl,--export=PyInit__pydantic_core -o parts/p.so obj/*.o
 
 # The host: CPython with its own link command, its main replaced, exporting its API, its table, and what the parts import.
-cd "$X"; LINK=$(make -n python.wasm | grep -- '-o python.wasm' | tail -1)
+cd "$X"; LINK=$(make -n -W Programs/python.o python.wasm | grep -- '-o python.wasm' | tail -1)
 $CC -I. -I../../Include -c "$HERE/main.c" -o "$W/main.o"
 EXPORTS="-Wl,--export-dynamic -Wl,--export-table -Wl,--growable-table -Wl,--export=__stack_pointer -Wl,--export=calloc"
 # shellcheck disable=SC2046

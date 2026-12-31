@@ -34,6 +34,7 @@ type function struct {
 	id   string
 	name string
 	call func(ctx context.Context, args []byte) (any, error)
+	wrap Middleware
 	spec funcSpec
 }
 
@@ -218,12 +219,27 @@ func Request(ctx context.Context) *http.Request {
 	return r
 }
 
+type Next func(ctx context.Context) (*Response, error)
+
+type Middleware func(ctx context.Context, next Next) (*Response, error)
+
+func (a *App) Middleware(m Middleware) {
+	f := &function{id: fmt.Sprintf("f%d", len(a.funcs)+1), name: funcName(m, "middleware"), wrap: m}
+	f.spec = funcSpec{Name: f.name, Params: []paramSpec{}}
+	a.funcs[f.id] = f
+	a.middle = append(a.middle, middlewareSpec{Name: "http", Args: map[string]any{}, Fn: f.id})
+}
+
 func (a *App) CORS(args map[string]any) { a.use("cors", args) }
 
 func (a *App) GZip(args map[string]any) { a.use("gzip", args) }
 
+func (a *App) TrustedHost(args map[string]any) { a.use("trustedhost", args) }
+
+func (a *App) HTTPSRedirect() { a.use("httpsredirect", nil) }
+
 func (a *App) use(name string, args map[string]any) {
-	a.middle = append(a.middle, middlewareSpec{name, maps.Clone(orEmpty(args))})
+	a.middle = append(a.middle, middlewareSpec{Name: name, Args: maps.Clone(orEmpty(args))})
 }
 
 func orEmpty(m map[string]any) map[string]any {
