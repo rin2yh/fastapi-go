@@ -68,9 +68,47 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 | `JSONResponse` | `fastapi.JSONResponse(status, v)` |
 | `Response` | `fastapi.Response` を返す |
 | `FastAPI(...)` とルートのその他の引数 | `fastapi.Arg(name, value)`、`fastapi.RouteArg(name, value)` |
+| `@app.middleware("http")` | `app.Middleware(fn)` |
 | `CORSMiddleware` `GZipMiddleware` | `app.CORS(args)`、`app.GZip(args)` |
+| `TrustedHostMiddleware` `HTTPSRedirectMiddleware` | `app.TrustedHost(args)`、`app.HTTPSRedirect()` |
 
 `time.Time` はタイムゾーンつきの日時だけを受け付けます。
+
+## ミドルウェア
+
+```go
+app.Middleware(func(ctx context.Context, next fastapi.Next) (*fastapi.Response, error) {
+	if fastapi.Request(ctx).Header.Get("X-Api-Key") == "" {
+		return &fastapi.Response{Status: 401, Body: []byte("missing key")}, nil
+	}
+	start := time.Now()
+	res, err := next(ctx)
+	if err != nil {
+		return nil, err
+	}
+	res.Header.Set("X-Process-Time", time.Since(start).String())
+	return res, nil
+})
+```
+
+- **実行順**: FastAPIと同じです。`app.CORS` なども含めて、後に登録したものほど外側で動きます。
+- **`next`**: 渡した `ctx` は、内側のハンドラー、依存性、ミドルウェアに届きます。呼べるのは1回です。
+- **`next` が返す応答**: `Body` は `nil` です。本文はFastAPIが持ち、そのまま送ります。`Status` と `Header` は書き換えられます。
+  `Body` に値を入れると本文が差し替わり、元の本文の `Content-Encoding` は外れます。
+- **`next` が返すエラー**: ハンドラーや依存性が返したエラーです。`*fastapi.HTTPError` はすでに応答になっているので、エラーにはなりません。
+- **ミドルウェアが返すエラー**: 500になります。`*fastapi.HTTPError` も同じです(FastAPIでも、例外ハンドラーはミドルウェアの内側で動きます)。
+  拒否するときは `Response` を返してください。
+- **`app.HTTPSRedirect()`**: TLSなしで届いたリクエストをすべてリダイレクトします。TLSを手前のプロキシが受け持つ構成では、リダイレクトもプロキシに任せてください。
+
+動く例は `go run ./examples/middleware` で起動できます。リクエストIDの付与、APIキーの確認、処理時間の計測を、`app.GZip` と `app.TrustedHost` に重ねています。
+
+Starletteに付属するその他のミドルウェアは、次のように扱います。
+
+| ミドルウェア | 扱い |
+|---|---|
+| `RequestBodyLimitMiddleware` | FastAPIの引数を使います: `fastapi.Arg("max_body_size", n)` |
+| `SessionMiddleware` `AuthenticationMiddleware` | 値を読むのがPythonのコードなので、対象外です。`app.Middleware` か `app.Depends` で書けます |
+| `WSGIMiddleware` `OpenTelemetryMiddleware` | Pythonのアプリや設定が前提なので、対象外です。`App` は `http.Handler` なので、Goのもので包めます |
 
 ## APIの決まり
 
@@ -92,7 +130,7 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 - **バリデーターの実行**: pydanticの検証の途中で、そのワーカーのインタプリタを止めて実行します。待ち時間のある処理は書かないでください。
   レスポンスモデルの検証でも呼ばれます。
 - **`fastapi.Require`**: 依存性を実行しますが、その値はハンドラーに渡しません。
-- **`fastapi.Arg` `fastapi.RouteArg`**: 値はJSONで表せるものに限ります。`app.CORS` と `app.GZip` の引数は、Starletteのミドルウェアのキーワード引数です。
+- **`fastapi.Arg` `fastapi.RouteArg`**: 値はJSONで表せるものに限ります。`app.CORS`、`app.GZip`、`app.TrustedHost` の引数は、Starletteのミドルウェアのキーワード引数です。
 - **`fastapi.Response`**: レスポンスモデルを通さず、そのまま送ります。
 - **`security` タグの型**: `HTTPBearer` は `fastapi.HTTPCredentials`、`HTTPBasic` は `fastapi.BasicCredentials`、ほかは文字列です。
 - **`fastapi.Request(ctx)`**: 処理中の `*http.Request` を返します。ボディはFastAPIが読むので、ハンドラーでは読まないでください。
@@ -126,7 +164,7 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 
 ## 未対応
 
-- WebSocket、ストリーミング応答、ファイルのアップロード（`UploadFile`）、独自のミドルウェア
+- WebSocket、ストリーミング応答、ファイルのアップロード（`UploadFile`）
 
 ## wasmの作り直し
 
