@@ -27,6 +27,25 @@ app.Post("/items", func(ctx context.Context, in CreateItem) (Item, error) {
 http.ListenAndServe(":8000", app)
 ```
 
+独自の検証もGoで書きます。
+
+```go
+type Booking struct {
+	Name  string    `json:"name" validate:"trimmed"`
+	Start time.Time `json:"start"`
+	End   time.Time `json:"end"`
+}
+
+func (b *Booking) Validate() error {
+	if !b.End.After(b.Start) {
+		return &fastapi.ValidationError{Loc: []any{"end"}, Msg: "endはstartより後にしてください"}
+	}
+	return nil
+}
+
+app.Validator("trimmed", func(s string) (string, error) { return strings.TrimSpace(s), nil })
+```
+
 Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動し、http://localhost:8000/docs で確認できます。
 
 ## 対応表
@@ -38,6 +57,8 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 | `fastapi.security` | `app.Security(name, scheme)` とタグ `security:"name"` |
 | pydanticの `BaseModel` | `json` タグつきの構造体 |
 | `Field(gt=..., min_length=...)` | タグ `gt` `ge` `lt` `le` `multiple_of` `min_length` `max_length` `pattern` `enum` `default` `title` `description` `examples` `deprecated` |
+| `AfterValidator`、`@field_validator` | `app.Validator(name, fn)` とタグ `validate:"name"` |
+| `@model_validator(mode="after")` | 構造体のメソッド `Validate() error` |
 | 省略できる項目 | ポインタ、`default`、`omitempty` / `omitzero` |
 | `APIRouter` | `app.Group(prefix, opts...)` |
 | `HTTPException` | `*fastapi.HTTPError` を返す |
@@ -92,6 +113,18 @@ Starletteに付属するその他のミドルウェアは、次のように扱�
 - **`fastapi.None`**: 入力のないハンドラーの入力型、または値を返さないハンドラーの出力型です。
 - **ルートの登録**: FastAPIに対応するものがない型を入力や出力に使うと、登録時にpanicします。
 - **`app.Depends`**: 使うルートより先に登録します。1つのリクエストにつき1回だけ実行されます。
+- **`app.Validator`**: 項目の値を確かめる `func(T) (T, error)` を登録します。使うモデルやルートより先に登録します。
+  - `T` は項目の型です。ポインタの項目には、指す先の型の関数も使えます。そのとき `null` では呼ばれません。
+  - 返した値が、検証後の値になります。
+  - タグにはカンマで区切って複数書けます。左から順に実行します。`query` などのパラメータにも使えます。
+- **`Validate() error`**: モデルの構造体がこのメソッドを持つと、すべての項目の検証のあとに呼ばれます。
+  複数の項目にまたがる検証はここに書きます。メソッドの中で値を書き換えても、検証後の値には反映されません。
+- **バリデーターのエラー**: 422の `detail` に入ります。
+  - ふつうの `error` は `type` が `value_error` になり、`loc` はその項目(`Validate` ではモデル)を指します。
+  - `*fastapi.ValidationError` を返すと、`Type` と、そこからの相対位置 `Loc` を指定できます。`Loc` の名前は `json` タグの名前です。
+  - `errors.Join` でまとめると、それぞれが `detail` の1件になります。
+- **バリデーターの実行**: pydanticの検証の途中で、そのワーカーのインタプリタを止めて実行します。待ち時間のある処理は書かないでください。
+  レスポンスモデルの検証でも呼ばれます。
 - **`fastapi.Require`**: 依存性を実行しますが、その値はハンドラーに渡しません。
 - **`fastapi.Arg` `fastapi.RouteArg`**: 値はJSONで表せるものに限ります。`app.CORS`、`app.GZip`、`app.TrustedHost` の引数は、Starletteのミドルウェアのキーワード引数です。
 - **`fastapi.Response`**: レスポンスモデルを通さず、そのまま送ります。

@@ -1,7 +1,9 @@
 package fastapi
 
 import (
+	"bytes"
 	"context"
+	"encoding/json/jsontext"
 	"encoding/json/v2"
 	"errors"
 	"fmt"
@@ -23,6 +25,16 @@ type HTTPError struct {
 }
 
 func (e *HTTPError) Error() string { return fmt.Sprintf("%d: %v", e.Status, e.Detail) }
+
+type ValidationError struct {
+	Loc  []any  `json:"loc"`
+	Msg  string `json:"msg"`
+	Type string `json:"type,omitempty"`
+}
+
+func (e *ValidationError) Error() string { return e.Msg }
+
+type unchanged struct{}
 
 type Response struct {
 	Status int
@@ -162,6 +174,32 @@ func (a *App) Depends[In, Out any](name string, h Handler[In, Out]) {
 	a.deps[name] = register(a, h, name)
 }
 
+func (a *App) Validator[T any](name string, fn func(T) (T, error)) {
+	if _, ok := a.types.named[name]; ok {
+		panic("fastapi: validator " + name + " registered twice")
+	}
+	f := a.types.add("v", name, func(args []byte) (any, error) {
+		var in T
+		if err := json.Unmarshal(args, &in); err != nil {
+			return nil, err
+		}
+		before, err := json.Marshal(in, json.Deterministic(true))
+		if err != nil {
+			return nil, err
+		}
+		out, err := fn(in)
+		if err != nil {
+			return nil, err
+		}
+		after, err := json.Marshal(out, json.Deterministic(true))
+		if err != nil || bytes.Equal(before, after) {
+			return unchanged{}, err
+		}
+		return jsontext.Value(after), nil
+	})
+	a.types.named[name] = &check{f, reflect.TypeFor[T]()}
+}
+
 func (a *App) dependency(name string) *function {
 	f, ok := a.deps[name]
 	if !ok {
@@ -294,7 +332,9 @@ func (a *App) Start() error {
 		if n <= 0 {
 			n = runtime.GOMAXPROCS(0)
 		}
-		a.pool, a.err = newPool(n, spec, a.funcs)
+		all := maps.Clone(a.funcs)
+		maps.Copy(all, a.types.checks)
+		a.pool, a.err = newPool(n, spec, all)
 	})
 	return a.err
 }
