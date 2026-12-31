@@ -96,6 +96,8 @@ app.Middleware(func(ctx context.Context, next fastapi.Next) (*fastapi.Response, 
   拒否するときは `Response` を返してください。
 - **`app.HTTPSRedirect()`**: TLSなしで届いたリクエストをすべてリダイレクトします。TLSを手前のプロキシが受け持つ構成では、リダイレクトもプロキシに任せてください。
 
+動く例は `go run ./examples/middleware` で起動できます。リクエストIDの付与、APIキーの確認、処理時間の計測を、`app.GZip` と `app.TrustedHost` に重ねています。
+
 Starletteに付属するその他のミドルウェアは、次のように扱います。
 
 | ミドルウェア | 扱い |
