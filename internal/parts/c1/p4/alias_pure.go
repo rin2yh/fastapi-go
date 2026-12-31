@@ -6,43 +6,43 @@ import (
 	base "github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/base"
 	_ "unsafe"
 )
-//go:linkname Fn5583 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p181.Fn5583
+//go:linkname Fn5583 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p182.Fn5583
 func Fn5583(*base.Module, int32)
 //go:linkname Fn5585 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p154.Fn5585
 func Fn5585(*base.Module, int32, int32, int32) int32
-//go:linkname Fn5586 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p165.Fn5586
+//go:linkname Fn5586 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p166.Fn5586
 func Fn5586(*base.Module) int32
-//go:linkname Fn5587 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p113.Fn5587
+//go:linkname Fn5587 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p127.Fn5587
 func Fn5587(*base.Module) int32
 //go:linkname Fn5588 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p158.Fn5588
 func Fn5588(*base.Module) int32
-//go:linkname Fn5589 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p180.Fn5589
+//go:linkname Fn5589 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p181.Fn5589
 func Fn5589(*base.Module) int32
-//go:linkname Fn5590 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p148.Fn5590
+//go:linkname Fn5590 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p149.Fn5590
 func Fn5590(*base.Module, int32, int32, int32) int32
-//go:linkname Fn5591 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p168.Fn5591
+//go:linkname Fn5591 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p169.Fn5591
 func Fn5591(*base.Module, int32, int32) int32
-//go:linkname Fn5592 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p175.Fn5592
+//go:linkname Fn5592 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p176.Fn5592
 func Fn5592(*base.Module, int32, int32, int32, int32)
-//go:linkname Fn5593 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p177.Fn5593
+//go:linkname Fn5593 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p178.Fn5593
 func Fn5593(*base.Module, int32, int32) int32
-//go:linkname Fn5594 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p127.Fn5594
+//go:linkname Fn5594 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p128.Fn5594
 func Fn5594(*base.Module, int32, int32, int32)
-//go:linkname Fn5595 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p164.Fn5595
+//go:linkname Fn5595 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p165.Fn5595
 func Fn5595(*base.Module, int32, int32, int32, int32)
 //go:linkname Fn5596 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p147.Fn5596
 func Fn5596(*base.Module, int32) int32
-//go:linkname Fn5597 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p174.Fn5597
+//go:linkname Fn5597 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p175.Fn5597
 func Fn5597(*base.Module, int32, int32) int32
-//go:linkname Fn5598 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p162.Fn5598
+//go:linkname Fn5598 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p163.Fn5598
 func Fn5598(*base.Module, int32, int32, int32, int32, int32, int32) int32
 //go:linkname Fn5599 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p160.Fn5599
 func Fn5599(*base.Module, int32, int32, int32, int32, int32) int32
 //go:linkname Fn5600 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p175.Fn5600
 func Fn5600(*base.Module, int32) int32
-//go:linkname Fn5601 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p173.Fn5601
+//go:linkname Fn5601 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p174.Fn5601
 func Fn5601(*base.Module, int32, int32, int32, int32, int32) int32
-//go:linkname Fn5602 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p175.Fn5602
+//go:linkname Fn5602 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p176.Fn5602
 func Fn5602(*base.Module, int32, int32, int32, int32)
 //go:linkname Fn5603 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p178.Fn5603
 func Fn5603(*base.Module, int32) int32
