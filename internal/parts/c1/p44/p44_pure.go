@@ -8,11413 +8,12280 @@ import (
 	"unsafe"
 )
 
-func Fn1645(m *base.Module, l0 int32) int32 {
+func Fn347(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	a := m.M
-	var jb, b, jc, c7, jd, je, jf, c8, c9, bE, b7, da, db, dc, dd, de int32
-	var df, b8, jg, jh, ji, jj, b9, ca, dg, jk, dh, cb, jl, di, jm, dj int32
-	var dk, dl, dm, dn, do, dp, cc, p, cd, aQ, dq, dr, ce, jn, jo, aC int32
-	var bF, ah, jp, jq, ds, dt, jr, du, dv, cf, aR, js, jt, cg, bG, ch int32
-	var ci, bH, bI, cj, ck, bJ, cl, ju, jv, dw, dx, bK, jw, bL, dy, dz int32
-	var jx, dA, dB, cm, bM, dC, jy, dD, dE, cn, co, dF, dG, dH, dI, dJ int32
-	var cp, cq, jz, jA, jB, dK, bN, jC, dL, jD, dM, jE, jF, dN, aS, dO int32
-	var dP, dQ, dR, jG, jH, dS, jI, jJ, jK, jL, cr, jM, jN, jO, jP, cs int32
-	var jQ, jR, dT, jS, jT, jU, jV, jW, jX, jY, jZ, j0, ct, aD, dU, dV int32
-	var j1, j2, j3, dW, dX, bO, cu, j4, j5, aE, dY, j6, j7, j8, dZ, d0 int32
-	var cv, j9, ka, aF, d1, kb, kc, kd, d2, d3, cw, ke, kf, aG, d4, kg int32
-	var kh, ki, d5, d6, bP, kj, kk, aH, d7, kl, km, kn, d8, d9, ea, ko int32
-	var u, kp, ai, eb, kq, ec, aI, ed, kr, ks, kt, ee, ef, eg, eh, ei int32
-	var ku, kv, f, ej, cx, aT, kw, kx, ky, kz, L, kA, kB, kC, kD, ek int32
-	var kE, kF, el, em, en, eo, ep, cy, aU, kG, kH, kI, kJ, N, kK, kL int32
-	var kM, kN, eq, kO, kP, er, es, et, eu, ev, cz, aV, kQ, kR, kS, kT int32
-	var O, kU, kV, kW, kX, ew, kY, kZ, ex, ey, ez, eA, eB, cA, aW, k0 int32
-	var k1, k2, k3, P, k4, k5, k6, k7, eC, k8, k9, eD, eE, eF, eG, eH int32
-	var cB, aX, la, lb, lc, ld, Q, le, lf, lg, lh, eI, li, lj, eJ, eK int32
-	var eL, eM, eN, cC, aY, lk, ll, lm, ln, R, lo, lp, lq, lr, eO, ls int32
-	var lt, eP, eQ, eR, eS, eT, eU, lu, lv, aj, eV, lw, eW, eX, lx, ly int32
-	var lz, eY, eZ, e0, e1, e2, lA, lB, aZ, aJ, e3, e4, e5, e6, lC, lD int32
-	var lE, e7, e8, a0, lF, lG, lH, lI, S, lJ, lK, cD, e9, fa, fb, lL int32
-	var lM, lN, fc, fd, lO, lP, T, lQ, fe, lR, ff, lS, lT, ak, cE, fg int32
-	var fh, lU, lV, a1, lW, lX, bQ, fi, fj, fk, fl, fm, fn, fo, a2, lY int32
-	var lZ, l1, l2, al, l3, fp, l4, l5, l6, fq, fr, fs, l7, l8, l, l9 int32
-	var ft, fu, ma, a3, mb, fv, fw, cF, mc, v, fx, fy, md, me, mf, fz int32
-	var fA, mg, mh, mi, fB, fC, fD, mj, mk, U, ml, fE, mm, fF, mn, mo int32
-	var r, fG, fH, fI, mp, mq, aK, mr, ms, a4, mt, mu, cG, cH, fJ, fK int32
-	var fL, fM, a5, fN, cI, fO, bR, fP, fQ, fR, fS, fT, fU, fV, fW, fX int32
-	var mv, fY, fZ, f0, f1, cJ, mw, f2, mx, my, f3, cK, a6, mz, mA, mB int32
-	var mC, am, mD, f4, f5, mE, mF, mG, f6, f7, mH, mI, k, f8, mJ, f9 int32
-	var mK, mL, mM, mN, a7, mO, ga, cL, gb, mP, w, gc, gd, mQ, mR, mS int32
-	var ge, gf, mT, mU, mV, gg, gh, gi, aL, cM, mW, mX, V, mY, gj, mZ int32
-	var gk, m0, m1, q, cN, gl, gm, m2, m3, aM, gn, m4, m5, aN, gp, gq int32
-	var gr, m6, m7, a8, m8, m9, cO, cP, gs, gt, gu, gv, gw, gx, a9, cQ int32
-	var bS, gy, gz, gA, gB, gC, gD, gE, gF, gG, gH, na, gI, gJ, gK, gL int32
-	var cR, nb, gM, nc, nd, gN, o, ba, ne, nf, ng, nh, an, ni, gO, gP int32
-	var nj, nk, nl, gQ, gR, nm, nn, W, no, gS, np, gT, nq, nr, ao, gU int32
-	var gV, ns, nt, bb, nu, nv, bT, gW, gX, gY, gZ, g0, g1, g2, bc, nw int32
-	var nx, ny, nz, ap, nA, g3, nB, nC, nD, g4, g5, g6, bd, nE, nF, nG int32
-	var nH, aq, nI, g7, nJ, nK, nL, g8, g9, ha, be, nM, nN, nO, nP, ar int32
-	var nQ, hb, nR, nS, nT, hc, hd, bf, nU, nV, nW, nX, X, nY, nZ, cS int32
-	var he, hf, hg, n0, n1, n2, hh, hi, n3, n4, Y, n5, hj, n6, hk, n7 int32
-	var n8, as, hl, hm, n9, oa, bg, ob, bU, hn, ho, hp, hq, hr, hs, bh int32
-	var oc, od, oe, of, Z, og, oh, cT, ht, hu, hv, oi, oj, ok, hw, hx int32
-	var ol, om, aa, on, hy, oo, hz, op, oq, x, hA, hB, hC, or, os, ab int32
-	var ot, hD, ou, hE, ov, ow, E, hF, hG, ox, hH, oy, hI, oz, oA, at int32
-	var hJ, hK, hL, oB, oC, bi, bV, hM, hN, hO, hP, hQ, hR, hS, hT, bj int32
-	var oD, oE, oF, oG, ac, oH, oI, cU, hU, hV, hW, oJ, oK, oL, hX, hY int32
-	var hZ, oM, n, bk, cV, y, h0, h1, oN, oO, oP, h2, h3, oQ, oR, oS int32
-	var h4, h5, oT, oU, ad, oV, h6, oW, h7, oX, oY, s, h8, h9, oZ, o0 int32
-	var aO, o1, o2, bl, o3, o4, cW, cX, ia, ib, ic, id, ie, cY, ig, bm int32
-	var bW, ih, ii, ij, ik, il, im, in, io, ip, iq, ir, is, it, cZ, o5 int32
-	var iu, o6, o7, iv, aP, iw, o8, o9, pa, ix, iy, iz, iA, iB, iC, iD int32
-	var iE, iF, iG, iH, iI, iJ, iK, iL, iM, iN, bX, bY, bZ, iO, b0, b1 int32
-	var b2, b3, b4, b5, pb, pc, pd, pe, pf, iP, au, av, aw, g, h, i int32
-	var j, iQ, z, t, A, B, C, D, iR, iS, bn, bo, bp, bq, br, iT int32
-	var iU, bs, bt, bu, bv, c0, F, G, H, I, J, iV, iW, ax, ay, az int32
-	var aA, bw, bx, by, bz, bA, iX, iY, aB, bB, bC, bD, iZ, i0, ae, af int32
-	var ag, c1, i1, i2, i3, pg, ph, pi, c2, c3, i4, i5, d, c, e, pj int32
-	var i6, pk, pl, c4, i7, b6, pm, i8, i9, pn, po, pp, pq, K, pr, ps int32
-	var ja, c5, c6 int32
-	var pt int64
-	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = jk, kA, kK, kU, k4, le, lo, lw, lJ, l3, mD, mN, ni, nA, nI, nQ
-	_, _, _, _ = nY, og, oH, pf
-	jb = m.G0
-	b = jb - 288
-	m.G0 = b
-	jc = m.G1
-	c7 = *(*int32)(unsafe.Add(a, uint32(jc)+uint32(_consts[0])))
-	if c7 == 0 {
-		goto a3
+	var i, d, j, e, f, b, k, c, l, g, h int32
+	_ = k
+	i = m.G1
+	d = *(*int32)(unsafe.Add(a, uint32(i)+uint32(_consts[0])))
+	if d < 1 {
+		goto a
 	}
-	if c7 != l0 {
-		goto a4
+	j = *(*int32)(unsafe.Add(a, uint32(l0)+16))
+	if j == 120 {
+		e = m.G1
+		f = d + -1
+		*(*int32)(unsafe.Add(a, uint32(e)+uint32(_consts[0]))) = f
+		b = *(*int32)(unsafe.Add(a, uint32(e+905156+f<<2)+3088))
+		base.MemoryFill(m, b, int32(0), int32(120))
+		k = m.Env.PyObject_Init(m, b, l0)
+		a = m.M
+		m.Env.PyObject_GC_Track(m, b)
+		a = m.M
+		return b
 	}
-	c5 = 0
-	c6 = b
-t:
-	m.G0 = c6 + 288
-	return c5
-a3:
-	c8 = *(*int32)(unsafe.Add(a, uint32(l0)))
-	if 1073741823 < c8 {
-		goto a5
-	}
-	*(*int32)(unsafe.Add(a, uint32(l0))) = c8 + 1
-a5:
-	c9 = m.G1
-	*(*int32)(unsafe.Add(a, uint32(c9)+uint32(_consts[0]))) = l0
-	bE = m.Env.PyModule_GetDict(m, l0)
-	a = m.M
-	*(*int32)(unsafe.Add(a, uint32(c9)+uint32(_consts[1]))) = bE
-	b7 = 0
-	if bE != 0 {
-		goto a6
-	}
-	d = b7
-	c = b
-	e = 1
 a:
-	pj = m.G1
-	i6 = *(*int32)(unsafe.Add(a, uint32(pj)+uint32(_consts[0])))
-	if i6 == 0 {
-		goto a7
-	}
-	pk = m.G1
-	pl = *(*int32)(unsafe.Add(a, uint32(pk)+uint32(_consts[1])))
-	if d^1|base.B2i32(pl == 0) != 0 {
-		b6 = i6
-		goto a8
-	}
-	c4 = m.G1
-	Fn1659(m, c4+43279, e, c4+2352)
+	c = 0
+	l = *(*int32)(unsafe.Add(a, uint32(l0)+152))
+	g = m.T0[l].(func(*base.Module, int32, int32) int32)(m, l0, c)
 	a = m.M
-	i7 = *(*int32)(unsafe.Add(a, uint32(c4)+uint32(_consts[0])))
-	if i7 == 0 {
-		K = c
-		goto e
+	if g == c {
+		h = c
+		goto b
 	}
-	b6 = i7
-a8:
-	pm = m.G1
-	*(*int32)(unsafe.Add(a, uint32(pm)+uint32(_consts[0]))) = 0
-	i8 = *(*int32)(unsafe.Add(a, uint32(b6)))
-	if 1073741823 < i8 {
-		K = c
-		goto e
-	}
-	i9 = i8 + -1
-	*(*int32)(unsafe.Add(a, uint32(b6))) = i9
-	if i9 != 0 {
-		K = c
-		goto e
-	}
-	m.Env.X_Py_Dealloc(m, b6)
-	a = m.M
-	K = c
-e:
-	pr = m.G1
-	ps = *(*int32)(unsafe.Add(a, uint32(pr)+uint32(_consts[0])))
-	if ps != 0 {
-		goto a9
-	}
-	ja = -1
-ba:
-	c5 = ja
-	c6 = K
-	goto t
-a4:
-	jd = m.G1
-	je = m.G6
-	jf = *(*int32)(unsafe.Add(a, uint32(je)))
-	m.Env.PyErr_SetString(m, jf, jd+103002)
-	a = m.M
-	c5 = -1
-	c6 = b
-	goto t
-a6:
-	da = *(*int32)(unsafe.Add(a, uint32(bE)))
-	if 1073741823 < da {
-		goto bb
-	}
-	*(*int32)(unsafe.Add(a, uint32(bE))) = da + 1
-bb:
-	db = m.G1
-	dc = m.Env.PyImport_AddModuleRef(m, db+20925)
-	a = m.M
-	*(*int32)(unsafe.Add(a, uint32(db)+uint32(_consts[2]))) = dc
-	if dc == 0 {
-		d = b7
-		c = b
-		e = 1
-		goto a
-	}
-	dd = m.G1
-	de = m.Env.PyImport_AddModuleRef(m, dd+68205)
-	a = m.M
-	*(*int32)(unsafe.Add(a, uint32(dd)+uint32(_consts[3]))) = de
-	if de == 0 {
-		d = b7
-		c = b
-		e = 1
-		goto a
-	}
-	df = 0
-	b8 = m.G1
-	jg = *(*int32)(unsafe.Add(a, uint32(b8)+uint32(_consts[0])))
-	jh = *(*int32)(unsafe.Add(a, uint32(b8)+uint32(_consts[2])))
-	ji = m.Env.PyObject_SetAttrString(m, jg, b8+87812, jh)
-	a = m.M
-	if !(df <= ji) {
-		d = df
-		c = b
-		e = 1
-		goto a
-	}
-	jj = m.G7
-	b9 = *(*int32)(unsafe.Add(a, uint32(jj)))
-	if b9&-65536 == 51314688 {
-		goto bc
-	}
-	*(*int32)(unsafe.Add(a, uint32(b+64))) = int32(uint32(b9) >> 24)
-	*(*int32)(unsafe.Add(a, uint32(b+68))) = int32(uint32(b9)>>16) & 255
-	*(*int64)(unsafe.Add(a, uint32(b)+48)) = 64424509443
-	ca = m.G1
-	*(*int32)(unsafe.Add(a, uint32(b)+56)) = ca + 43284
-	*(*int32)(unsafe.Add(a, uint32(b)+60)) = ca + 57452
-	dg = b + 80
-	jk = m.Env.PyOS_snprintf(m, dg, int32(200), ca+78831, b+48)
-	a = m.M
-	dh = 1
-	cb = 0
-	jl = m.Env.PyErr_WarnEx(m, cb, dg, dh)
-	a = m.M
-	if jl < cb {
-		d = cb
-		c = b
-		e = dh
-		goto a
-	}
-bc:
-	di = 0
-	jm = m.G1
-	dj = m.Env.PyTuple_New(m, di)
-	a = m.M
-	*(*int32)(unsafe.Add(a, uint32(jm)+uint32(_consts[4]))) = dj
-	if dj == 0 {
-		d = di
-		c = b
-		e = 1
-		goto a
-	}
-	dk = 0
-	dl = m.G1
-	dm = m.Env.PyBytes_FromStringAndSize(m, dl+106664, dk)
-	a = m.M
-	*(*int32)(unsafe.Add(a, uint32(dl)+uint32(_consts[5]))) = dm
-	if dm == 0 {
-		d = dk
-		c = b
-		e = 1
-		goto a
-	}
-	dn = 0
-	do = m.G1
-	dp = m.Env.PyUnicode_FromStringAndSize(m, do+106664, dn)
-	a = m.M
-	*(*int32)(unsafe.Add(a, uint32(do)+uint32(_consts[6]))) = dp
-	if dp == 0 {
-		d = dn
-		c = b
-		e = 1
-		goto a
-	}
-	cc = 0
-	p = m.Env.PyBytes_FromStringAndSize(m, cc, int32(3672))
-	a = m.M
-	if p == cc {
-		d = cc
-		c = b
-		e = 1
-		goto a
-	}
-	cd = b + 84
-	aQ = p + 16
+	h = g
+b:
+	return h
+}
+func Fn1113(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+	a := m.M
+	var dq, j4, b, j5, ct, cu, dr, cv, j6, j7, ak, bJ, j8, j9, ka, bK int32
+	var ds, d, dt, du, kb, cw, kc, a2, dv, bL, kd, ke, kf, dw, dx, dy int32
+	var kg, kh, ki, dz, L, kj, kk, cx, cy, dA, dB, dC, dD, aB, a3, dE int32
+	var dF, dG, l, dH, dI, dJ, dK, kl, dL, km, kn, ko, kp, kq, dM, dN int32
+	var kr, dO, dP, ks, kt, ku, U, kv, dQ, kw, dR, kx, ky, C, kz, dS int32
+	var dT, kA, aC, dU, kB, kC, dV, V, dW, dX, kD, dY, kE, kF, dZ, kG int32
+	var kH, kI, kJ, d0, kK, kL, kM, cz, cA, d1, d2, d3, d4, cB, a4, d5 int32
+	var d6, a5, d7, d8, d9, ea, eb, kN, cC, ec, ed, kO, ee, ef, cD, eg int32
+	var cE, kP, al, eh, kQ, cF, kR, a6, ei, ej, kS, kT, kU, kV, kW, ek int32
+	var am, el, em, kX, en, eo, ep, eq, kY, er, kZ, cG, k0, a7, es, et int32
+	var k1, k2, k3, k4, k5, eu, N, k6, k7, cH, cI, ev, ew, ex, ey, a8 int32
+	var ez, aD, eA, p, eB, eC, eD, eE, eF, k8, eG, k9, la, eH, eI, bM int32
+	var eJ, lb, eK, cJ, eL, eM, a9, lc, ld, le, lf, lg, cK, lh, eN, eO int32
+	var eP, li, lj, lk, ll, bN, eQ, cL, eR, cM, eS, eT, ba, bb, eU, eV int32
+	var lm, y, eW, eX, eY, ln, cN, W, bc, eZ, lo, lp, lq, e0, e1, e2 int32
+	var e3, e4, r, x, lr, e5, ls, e6, lt, e7, e8, lu, lv, lw, lx, e9 int32
+	var fa, g, c, cO, s, ly, lz, X, lA, fb, lB, fc, lC, lD, D, cP int32
+	var fd, fe, lE, aE, ff, lF, lG, fg, Y, fh, fi, fj, lH, lI, fk, lJ int32
+	var lK, lL, lM, fl, lN, lO, cQ, cR, fm, fn, fo, fp, fq, cS, fr, bd int32
+	var be, fs, ft, fu, fv, fw, cT, fx, fy, cU, cV, fz, lP, fA, lQ, lR int32
+	var lS, lT, bf, cW, fB, fC, lU, fD, lV, lW, lX, lY, lZ, fE, l4, fF int32
+	var l5, bg, fG, l6, fH, bh, fI, fJ, cX, an, fK, l7, cY, l8, bi, fL int32
+	var fM, l9, ma, mb, fN, ao, fO, fP, fQ, fR, fS, fT, mc, md, Z, me int32
+	var fU, mf, fV, mg, mh, E, fW, fX, mi, aF, fY, mj, mk, cZ, aa, fZ int32
+	var f0, f1, f2, ml, mm, f3, mn, mo, mp, mq, mr, ms, c0, c1, f4, f5 int32
+	var f6, f7, bj, c2, f8, f9, bk, ga, gb, gc, gd, ge, c3, gf, gg, gh int32
+	var gi, c4, gj, mt, c5, mu, bl, gk, gl, mv, mw, mx, gm, O, my, mz int32
+	var c6, c7, gn, gp, gq, gr, aG, bm, gs, gt, q, gu, gv, gw, gx, gy int32
+	var mA, mB, gz, gA, bO, gB, mC, gC, c8, gD, gE, bn, mD, mE, mF, mG int32
+	var c9, gF, gG, gH, mH, mI, mJ, bP, gI, da, gJ, db, gK, gL, bo, bp int32
+	var gM, gN, z, gO, gP, mK, dc, ab, bq, gQ, mL, mM, gR, gS, gT, gU int32
+	var gV, f, e, gW, gX, mN, mO, mP, mQ, gY, gZ, g0, g1, g2, mR, mS int32
+	var ac, mT, g3, mU, g4, mV, mW, F, g5, g6, g7, mX, aH, g8, mY, mZ int32
+	var ad, g9, ha, hb, m0, m1, hc, m2, m3, m4, m5, m6, m7, dd, de, hd int32
+	var he, hf, hg, df, br, hh, hi, bs, hj, hk, hl, hm, hn, ho, hp, hq int32
+	var hr, m8, hs, ap, ht, m9, dg, na, bt, hu, hv, nb, nc, nd, hw, aq int32
+	var hx, hy, hz, hA, hB, t, hC, ne, hD, ae, hE, hF, hG, nf, ng, nh int32
+	var ni, nj, nk, nl, nm, hH, hI, hJ, hK, hL, nn, hM, hN, hO, no, np int32
+	var nq, nr, ns, nt, nu, nv, hP, hQ, nw, hR, nx, hS, hT, ny, nz, hU int32
+	var bQ, hV, nA, nB, hW, nC, nD, hX, bR, nE, hY, nF, hZ, nG, nH, v int32
+	var n, w, h0, nI, dh, nJ, bu, h1, h2, nK, nL, nM, h3, P, nN, nO int32
+	var di, dj, h4, h5, h6, h7, bv, h8, aI, h9, o, ia, ib, ic, id, ie int32
+	var nP, nQ, ig, ih, bS, ii, nR, ij, dk, ik, il, bw, nS, nT, nU, nV int32
+	var im, in, io, nW, nX, nY, bT, ip, dl, iq, dm, ir, is, bx, by, it int32
+	var iu, A, iv, iw, nZ, dn, ar, bz, ix, n0, n1, iy, iz, iA, iB, iC int32
+	var B, u, iD, iE, iF, iG, n2, as, iH, n3, iI, iJ, iK, n4, n5, n6 int32
+	var n7, n8, n9, oa, ob, iL, iM, oc, od, iN, bU, iO, oe, of, og, oh int32
+	var iP, bV, iQ, iR, bW, iS, iT, bX, bY, bZ, b0, b1, iU, iV, iW, oi int32
+	var iX, iY, oj, ok, ol, af, ag, ah, ai, aj, iZ, b2, b3, b4, Q, R int32
+	var S, T, i0, i1, i2, i3, i4, om, i5, i6, on, oo, op, b5, b6, b7 int32
+	var b8, b9, i7, i8, i9, ja, jb, oq, or, jc, jd, os, ot, ou, ov, ca int32
+	var cb, cc, cd, ce, je, jf, h, i, j, k, jg, jh, ji, jj, jk, jl int32
+	var jm, jn, jo, jp, jq, jr, js, jt, ju, jv, jw, jx, jy, jz, jA, aJ int32
+	var cf, cg, ch, ci, cj, ck, cl, jB, jC, at, au, av, aw, ax, ay, az int32
+	var jD, jE, jF, jG, jH, jI, aK, aL, aM, aN, aO, aP, aQ, jJ, jK, bA int32
+	var bB, bC, bD, bE, bF, aR, aS, aT, aU, aV, aW, jL, jM, aX, aY, aZ int32
+	var a0, a1, G, H, I, J, K, jN, jO, cm, cn, co, cp, jP, jQ, jR int32
+	var jS, do, dp, bG, bH, jT, jU, jV, jW, jX, jY, cq, cr, jZ, j0, aA int32
+	var cs, j1, j2, j3, bI int32
+	var ow int64
+	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = ka, kf, kJ, lf, lk, lM, mq, mG, mJ, m5, nj, ns, nV, nY, n8, ol
+	_, _ = op, ou
 	dq = 0
-	dr = dq
-	ce = dq
-bd:
-	jn = m.G1
-	jo = int32(*(*uint8)(unsafe.Add(a, uint32(jn+194672+ce))))
-	aC = dr
-	bF = jo | 65280
-	ah = ce + 1
-be:
-	if bF&1 == 0 {
-		goto bf
+	j4 = m.G0
+	b = j4 - 320
+	m.G0 = b
+	*(*int32)(unsafe.Add(a, uint32(b)+308)) = dq
+	j5 = m.G1
+	ow = *(*int64)(unsafe.Add(a, uint32(j5)+uint32(_consts[1])))
+	*(*int64)(unsafe.Add(a, uint32(b)+312)) = ow
+	if l3 == dq {
+		goto O
 	}
-	jp = m.G1
-	jq = int32(*(*uint8)(unsafe.Add(a, uint32(jp+194672+ah))))
-	*(*uint8)(unsafe.Add(a, uint32(aQ+aC))) = uint8(jq)
-	ds = 1
-	bH = aC + ds
-	bI = ah + ds
-bg:
-	if 3672 <= uint32(bH) {
-		goto bh
+	ct = *(*int32)(unsafe.Add(a, uint32(l3)+8))
+	if ct < 0 {
+		goto e
 	}
-	if bF&512 == 0 {
-		dr = bH
-		ce = bI
-		goto bd
+	if ct == 0 {
+		goto O
 	}
-	aC = bH
-	bF = int32(uint32(bF) >> 1)
-	ah = bI
-	goto be
-bh:
-	if bI != 2632 {
-		goto bi
+	switch l2 {
+	case 0:
+		goto P
+	case 1:
+		goto bw
+	default:
 	}
-	cj = 0
-	ck = cj
-	bJ = cj
-	cl = cj
-bj:
-	ju = m.G1
-	jv = int32(*(*uint8)(unsafe.Add(a, uint32(ju+193888+bJ))))
-	dw = jv & 63
-	dx = 0
-	bK = m.Env.PyUnicode_DecodeUTF8(m, aQ+ck, dw, dx)
+bx:
+	*(*int32)(unsafe.Add(a, uint32(b+272))) = l2
+	*(*int32)(unsafe.Add(a, uint32(b)+264)) = 1
+	bL = m.G1
+	*(*int32)(unsafe.Add(a, uint32(b)+256)) = bL + 44592
+	*(*int32)(unsafe.Add(a, uint32(b)+260)) = bL + 3522
+	*(*int32)(unsafe.Add(a, uint32(b)+268)) = bL + 107070
+	kd = m.G16
+	ke = *(*int32)(unsafe.Add(a, uint32(kd)))
+	kf = m.Env.PyErr_Format(m, ke, bL+106450, b+256)
 	a = m.M
-	*(*int32)(unsafe.Add(a, uint32(b)+80)) = bK
-	if bK == dx {
-		bL = bK
-		goto u
-	}
-	if uint32(cl) < 28 {
-		bL = bK
-		goto u
-	}
-	m.Env.PyUnicode_InternInPlace(m, b+80)
+e:
+	j3 = m.G1
+	Fn780(m, j3+44565, 1806, j3+2244)
 	a = m.M
-	jw = *(*int32)(unsafe.Add(a, uint32(b)+80))
-	bL = jw
-u:
-	if bL != 0 {
-		goto bk
-	}
-	dy = *(*int32)(unsafe.Add(a, uint32(p)))
-	if 1073741823 < dy {
-		goto v
-	}
-	dz = dy + -1
-	*(*int32)(unsafe.Add(a, uint32(p))) = dz
-	if dz != 0 {
-		goto v
-	}
-	m.Env.X_Py_Dealloc(m, p)
-	a = m.M
-v:
-	d = 0
-	c = b
-	e = 1
-	goto a
-bf:
-	dt = ah + 2
-	jr = m.G1
-	du = jr + 194672 + ah
-	dv = int32(*(*int8)(unsafe.Add(a, uint32(du))))
-	cf = dv & 255
-	aR = int32(*(*uint8)(unsafe.Add(a, uint32(du+1))))
-	if dv <= -1 {
-		goto bl
-	}
-	cg = dt
-	bG = aR
-	ch = cf
-w:
-	ci = bG + 3
-	if ci == 0 {
-		goto bm
-	}
-	base.MemoryCopy(m, aQ+aC, aQ+(aC-(ch+bG))+-3, ci)
-bm:
-	bH = ci + aC
-	bI = cg
-	goto bg
-bl:
-	if !(base.I32_extend8_s(aR) < 0) {
-		cg = dt
-		bG = aR & 31
-		ch = aR<<2&384 + cf
-		goto w
-	}
-	js = m.G1
-	jt = int32(*(*uint8)(unsafe.Add(a, uint32(js+194672+ah+2))))
-	cg = ah + 3
-	bG = jt
-	ch = aR<<7&16256 + cf
-	goto w
-bi:
-	pg = m.G1
-	ph = m.G6
-	pi = *(*int32)(unsafe.Add(a, uint32(ph)))
-	m.Env.PyErr_SetString(m, pi, pg+77335)
-	a = m.M
-	c2 = 0
-	c3 = 1
-	i4 = *(*int32)(unsafe.Add(a, uint32(p)))
-	if 1073741823 < i4 {
-		d = c2
-		c = b
-		e = c3
-		goto a
-	}
-	i5 = i4 + -1
-	*(*int32)(unsafe.Add(a, uint32(p))) = i5
-	if i5 != 0 {
-		d = c2
-		c = b
-		e = c3
-		goto a
-	}
-	m.Env.X_Py_Dealloc(m, p)
-	a = m.M
-	d = c2
-	c = b
-	e = c3
-	goto a
-bn:
-	cm = dA
-	bM = -76
-bo:
-	dC = m.G1
-	jy = int32(*(*uint16)(unsafe.Add(a, uint32(dC+194592+bM+76))))
-	dD = jy & 511
-	dE = m.Env.PyBytes_FromStringAndSize(m, aQ+cm, dD)
-	a = m.M
-	*(*int32)(unsafe.Add(a, uint32(dC+917700+bM+988))) = dE
-	if dE != 0 {
-		goto bp
-	}
-	cn = 0
-	co = 1
-	dF = *(*int32)(unsafe.Add(a, uint32(p)))
-	if 1073741823 < dF {
-		d = cn
-		c = b
-		e = co
-		goto a
-	}
-	dG = dF + -1
-	*(*int32)(unsafe.Add(a, uint32(p))) = dG
-	if dG != 0 {
-		d = cn
-		c = b
-		e = co
-		goto a
-	}
-	m.Env.X_Py_Dealloc(m, p)
-	a = m.M
-	d = cn
-	c = b
-	e = co
-	goto a
-bk:
-	jx = m.G1
-	*(*int32)(unsafe.Add(a, uint32(jx+917700+bJ+220))) = bL
-	dA = ck + dw
-	dB = cl + 1
-	if dB != 173 {
-		ck = dA
-		bJ = bJ + 4
-		cl = dB
-		goto bj
-	}
-	goto bn
-bq:
-	dI = *(*int32)(unsafe.Add(a, uint32(p)))
-	if 1073741823 < dI {
-		goto x
-	}
-	dJ = dI + -1
-	*(*int32)(unsafe.Add(a, uint32(p))) = dJ
-	if dJ != 0 {
-		goto x
-	}
-	m.Env.X_Py_Dealloc(m, p)
-	a = m.M
-x:
-	cp = 220
-br:
-	cq = 1
-	jz = m.G1
-	jA = *(*int32)(unsafe.Add(a, uint32(jz+917700+cp)))
-	jB = m.Env.PyObject_Hash(m, jA)
-	a = m.M
-	if jB == -1 {
-		goto bs
-	}
-	dK = cp + 4
-	if dK != 988 {
-		cp = dK
-		goto br
-	}
-	bN = 0
-	jC = m.G1
-	dL = m.Env.PyLong_FromLong(m, bN)
-	a = m.M
-	*(*int32)(unsafe.Add(a, uint32(jC)+uint32(_consts[7]))) = dL
-	if dL == bN {
-		d = bN
-		c = b
-		e = cq
-		goto a
-	}
-	jD = m.G1
-	dM = m.Env.PyLong_FromLong(m, int32(10))
-	a = m.M
-	*(*int32)(unsafe.Add(a, uint32(jD)+uint32(_consts[8]))) = dM
-	if dM == 0 {
-		d = bN
-		c = b
-		e = cq
-		goto a
-	}
-	jE = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if jE != 0 {
-		goto c
-	}
-	jF = m.G8
-	*(*int32)(unsafe.Add(a, uint32(b)+32)) = jF
-	dN = 1
-	aS = m.Env.PyTuple_Pack(m, dN, b+32)
-	a = m.M
-	if aS == 0 {
-		goto bt
-	}
-	dO = m.G1
-	dP = Fn1646(m, 0, dO+724860, aS)
-	a = m.M
-	*(*int32)(unsafe.Add(a, uint32(dO)+uint32(_consts[9]))) = dP
-	dQ = *(*int32)(unsafe.Add(a, uint32(aS)))
-	if 1073741823 < dQ {
-		dS = dP
-		goto bu
-	}
-	dR = dQ + -1
-	*(*int32)(unsafe.Add(a, uint32(aS))) = dR
-	if dR != 0 {
-		goto bv
-	}
-	m.Env.X_Py_Dealloc(m, aS)
-	a = m.M
-bv:
-	jG = m.G1
-	jH = *(*int32)(unsafe.Add(a, uint32(jG)+uint32(_consts[9])))
-	dS = jH
-bu:
-	if dS != 0 {
-		goto y
-	}
-bt:
-	jI = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if jI == 0 {
-		goto y
-	}
-	d = 1
-	c = b
-	e = dN
-	goto a
-bp:
-	dH = bM + 4
-	if dH != 0 {
-		cm = cm + dD
-		bM = dH
-		goto bo
-	}
-	goto bq
-c:
-	i3 = 1
-	d = i3
-	c = b
-	e = i3
-	goto a
-h:
-	c1 = 1
-	i1 = *(*int32)(unsafe.Add(a, uint32(ag)))
-	if 1073741823 < i1 {
-		d = c1
-		c = ae
-		e = af
-		goto a
-	}
-	i2 = i1 + -1
-	*(*int32)(unsafe.Add(a, uint32(ag))) = i2
-	if i2 != 0 {
-		d = c1
-		c = ae
-		e = af
-		goto a
-	}
-	m.Env.X_Py_Dealloc(m, ag)
-	a = m.M
-	d = c1
-	c = ae
-	e = af
-	goto a
+	bI = 0
 j:
-	if aB == 0 {
-		goto n
-	}
-	iZ = *(*int32)(unsafe.Add(a, uint32(aB)))
-	if 1073741823 < iZ {
-		goto n
-	}
-	i0 = iZ + -1
-	*(*int32)(unsafe.Add(a, uint32(aB))) = i0
-	if i0 != 0 {
-		goto n
-	}
-	m.Env.X_Py_Dealloc(m, aB)
-	a = m.M
-n:
-	if bD != 0 {
-		ae = bB
-		af = bC
-		ag = bD
-		goto h
-	}
-	d = 1
-	c = bB
-	e = bC
-	goto a
-o:
-	iX = *(*int32)(unsafe.Add(a, uint32(bz)))
-	if 1073741823 < iX {
-		aB = bw
-		bB = bx
-		bC = by
-		bD = bA
+	m.G0 = b + 320
+	return bI
+k:
+	cs = *(*int32)(unsafe.Add(a, uint32(b)+308))
+	if cs == 0 {
+		bI = aA
 		goto j
 	}
-	iY = iX + -1
-	*(*int32)(unsafe.Add(a, uint32(bz))) = iY
-	if iY != 0 {
-		aB = bw
-		bB = bx
-		bC = by
-		bD = bA
+	j1 = *(*int32)(unsafe.Add(a, uint32(cs)))
+	if 1073741823 < j1 {
+		bI = aA
 		goto j
 	}
-	m.Env.X_Py_Dealloc(m, bz)
+	j2 = j1 + -1
+	*(*int32)(unsafe.Add(a, uint32(cs))) = j2
+	if j2 != 0 {
+		bI = aA
+		goto j
+	}
+	m.Env.X_Py_Dealloc(m, cs)
 	a = m.M
-	aB = bw
-	bB = bx
-	bC = by
-	bD = bA
+	bI = aA
 	goto j
-i:
-	if az == 0 {
-		aB = ax
-		bB = b
-		bC = ay
-		bD = aA
-		goto j
+Q:
+	jZ = *(*int32)(unsafe.Add(a, uint32(cq)))
+	if 1073741823 < jZ {
+		aA = cr
+		goto k
 	}
-	bw = ax
-	bx = b
-	by = ay
-	bz = az
-	bA = aA
-	goto o
-f:
-	iV = *(*int32)(unsafe.Add(a, uint32(H)))
-	if 1073741823 < iV {
-		ax = F
-		ay = G
-		az = I
-		aA = J
-		goto i
+	j0 = jZ + -1
+	*(*int32)(unsafe.Add(a, uint32(cq))) = j0
+	if j0 != 0 {
+		aA = cr
+		goto k
 	}
-	iW = iV + -1
-	*(*int32)(unsafe.Add(a, uint32(H))) = iW
-	if iW != 0 {
-		ax = F
-		ay = G
-		az = I
-		aA = J
-		goto i
+	m.Env.X_Py_Dealloc(m, cq)
+	a = m.M
+	aA = cr
+	goto k
+R:
+	jT = *(*int32)(unsafe.Add(a, uint32(l)))
+	if 1073741823 < jT {
+		goto S
+	}
+	jU = jT + -1
+	*(*int32)(unsafe.Add(a, uint32(l))) = jU
+	if jU != 0 {
+		goto S
+	}
+	m.Env.X_Py_Dealloc(m, l)
+	a = m.M
+S:
+	if bG == 0 {
+		goto C
+	}
+	jV = *(*int32)(unsafe.Add(a, uint32(bG)))
+	if 1073741823 < jV {
+		goto C
+	}
+	jW = jV + -1
+	*(*int32)(unsafe.Add(a, uint32(bG))) = jW
+	if jW != 0 {
+		goto C
+	}
+	m.Env.X_Py_Dealloc(m, bG)
+	a = m.M
+C:
+	if bH == 0 {
+		goto D
+	}
+	jX = *(*int32)(unsafe.Add(a, uint32(bH)))
+	if 1073741823 < jX {
+		goto D
+	}
+	jY = jX + -1
+	*(*int32)(unsafe.Add(a, uint32(bH))) = jY
+	if jY != 0 {
+		goto D
+	}
+	m.Env.X_Py_Dealloc(m, bH)
+	a = m.M
+D:
+	if do == 0 {
+		aA = dp
+		goto k
+	}
+	cq = do
+	cr = dp
+	goto Q
+T:
+	do = jQ
+	dp = 0
+	bG = jR
+	bH = jS
+	goto R
+l:
+	jP = m.G1
+	Fn780(m, jP+44565, cp, jP+2244)
+	a = m.M
+	jQ = cm
+	jR = cn
+	jS = co
+	goto T
+c:
+	jN = *(*int32)(unsafe.Add(a, uint32(H)))
+	if 1073741823 < jN {
+		cm = G
+		cn = I
+		co = J
+		cp = K
+		goto l
+	}
+	jO = jN + -1
+	*(*int32)(unsafe.Add(a, uint32(H))) = jO
+	if jO != 0 {
+		cm = G
+		cn = I
+		co = J
+		cp = K
+		goto l
 	}
 	m.Env.X_Py_Dealloc(m, H)
 	a = m.M
-	ax = F
-	ay = G
-	az = I
-	aA = J
-	goto i
-k:
-	c0 = 0
-	if bt == c0 {
-		ax = c0
-		ay = bs
-		az = bu
-		aA = bv
-		goto i
-	}
-	F = c0
-	G = bs
-	H = bt
-	I = bu
-	J = bv
-	goto f
-p:
-	iT = *(*int32)(unsafe.Add(a, uint32(bo)))
-	if 1073741823 < iT {
-		bs = bn
-		bt = bp
-		bu = bq
-		bv = br
-		goto k
-	}
-	iU = iT + -1
-	*(*int32)(unsafe.Add(a, uint32(bo))) = iU
-	if iU != 0 {
-		bs = bn
-		bt = bp
-		bu = bq
-		bv = br
-		goto k
-	}
-	m.Env.X_Py_Dealloc(m, bo)
-	a = m.M
-	bs = bn
-	bt = bp
-	bu = bq
-	bv = br
-	goto k
-d:
-	iR = *(*int32)(unsafe.Add(a, uint32(t)))
-	if 1073741823 < iR {
-		goto z
-	}
-	iS = iR + -1
-	*(*int32)(unsafe.Add(a, uint32(t))) = iS
-	if iS != 0 {
-		goto z
-	}
-	m.Env.X_Py_Dealloc(m, t)
-	a = m.M
-z:
-	if A == 0 {
-		bs = z
-		bt = B
-		bu = C
-		bv = D
-		goto k
-	}
-	bn = z
-	bo = A
-	bp = B
-	bq = C
-	br = D
-	goto p
-b:
-	iQ = 0
-	z = g
-	t = h
-	A = i
-	B = j
-	C = iQ
-	D = iQ
-	goto d
+	cm = G
+	cn = I
+	co = J
+	cp = K
+	goto l
 g:
-	g = au
-	h = av
-	i = aw
-	j = 0
-	goto b
-l:
-	pb = *(*int32)(unsafe.Add(a, uint32(b0)+12))
-	*(*int32)(unsafe.Add(a, uint32(b))) = b3
-	*(*int32)(unsafe.Add(a, uint32(b)+4)) = pb
-	pc = m.G1
-	pd = m.G16
-	pe = *(*int32)(unsafe.Add(a, uint32(pd)))
-	pf = m.Env.PyErr_Format(m, pe, pc+28805, b)
-	a = m.M
-	iP = 0
-	z = b1
-	t = b2
-	A = iP
-	B = iP
-	C = b4
-	D = b5
-	goto d
-A:
-	iO = 0
-	ax = iO
-	ay = 75
-	az = l
-	aA = iO
-	goto i
+	if aY == 0 {
+		cm = aX
+		cn = aZ
+		co = a0
+		cp = a1
+		goto l
+	}
+	G = aX
+	H = aY
+	I = aZ
+	J = a0
+	K = a1
+	goto c
 m:
-	bw = 0
-	bx = b
-	by = bX
-	bz = bY
-	bA = bZ
-	goto o
-B:
-	iN = 0
-	F = iN
-	G = iK
-	H = iL
-	I = iM
-	J = iN
-	goto f
-C:
-	iK = iI
-	iL = iJ
-	iM = 0
-	goto B
-D:
-	iH = 0
-	F = iH
-	G = iE
-	H = iF
-	I = iH
-	J = iG
-	goto f
-E:
-	iD = 0
-	z = iz
-	t = iA
-	A = iB
-	B = iD
-	C = iD
-	D = iC
-	goto d
-bs:
-	d = 0
-	c = b
-	e = cq
-	goto a
-y:
-	jJ = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if jJ != 0 {
-		goto c
-	}
-	jK = m.G1
-	jL = *(*int32)(unsafe.Add(a, uint32(jK)+uint32(_consts[10])))
-	if jL == 0 {
-		goto bw
-	}
-	cr = m.G1
-	jM = *(*int32)(unsafe.Add(a, uint32(cr)+uint32(_consts[0])))
-	jN = *(*int32)(unsafe.Add(a, uint32(cr)+uint32(_consts[11])))
-	jO = *(*int32)(unsafe.Add(a, uint32(cr)+uint32(_consts[12])))
-	jP = m.Env.PyObject_SetAttr(m, jM, jN, jO)
-	a = m.M
-	if jP < 0 {
-		goto c
-	}
-bw:
-	cs = m.Env.PyImport_GetModuleDict(m)
-	a = m.M
-	if cs == 0 {
-		goto c
-	}
-	jQ = m.G1
-	jR = m.Env.PyDict_GetItemString(m, cs, jQ+43284)
-	a = m.M
-	if jR != 0 {
-		goto bx
-	}
-	dT = m.G1
-	jS = *(*int32)(unsafe.Add(a, uint32(dT)+uint32(_consts[0])))
-	jT = m.Env.PyDict_SetItemString(m, cs, dT+43284, jS)
-	a = m.M
-	if jT < 0 {
-		goto c
-	}
-bx:
-	jU = Fn1647(m)
-	a = m.M
-	if jU < 0 {
-		goto c
-	}
-	jV = Fn1648(m)
-	a = m.M
-	if jV < 0 {
-		goto c
-	}
-	jW = Fn1649(m)
-	a = m.M
-	if jW < 0 {
-		goto c
-	}
-	jX = Fn1650(m)
-	a = m.M
-	if jX < 0 {
-		goto c
-	}
-	jY = Fn1651(m)
-	a = m.M
-	if jY < 0 {
-		goto c
-	}
-	jZ = m.G1
-	j0 = *(*int32)(unsafe.Add(a, uint32(jZ)+uint32(_consts[13])))
-	ct = 0
-	aD = Fn1652(m, j0, ct, ct)
-	a = m.M
-	if aD == ct {
-		goto c
-	}
-	dU = 0
-	dV = m.G1
-	j1 = *(*int32)(unsafe.Add(a, uint32(dV)+uint32(_consts[1])))
-	j2 = *(*int32)(unsafe.Add(a, uint32(dV)+uint32(_consts[13])))
-	j3 = m.Env.PyDict_SetItem(m, j1, j2, aD)
-	a = m.M
-	if !(dU <= j3) {
-		g = 1
-		h = aD
-		i = dU
-		j = 0
-		goto b
-	}
-	dW = *(*int32)(unsafe.Add(a, uint32(aD)))
-	if 1073741823 < dW {
-		goto F
-	}
-	dX = dW + -1
-	*(*int32)(unsafe.Add(a, uint32(aD))) = dX
-	if dX != 0 {
-		goto F
-	}
-	m.Env.X_Py_Dealloc(m, aD)
-	a = m.M
-F:
-	bO = 1
-	cu = 0
-	j4 = m.G1
-	j5 = *(*int32)(unsafe.Add(a, uint32(j4)+uint32(_consts[14])))
-	aE = Fn1652(m, j5, cu, cu)
-	a = m.M
-	if aE == 0 {
-		d = bO
-		c = b
-		e = 2
-		goto a
-	}
-	dY = m.G1
-	j6 = *(*int32)(unsafe.Add(a, uint32(dY)+uint32(_consts[1])))
-	j7 = *(*int32)(unsafe.Add(a, uint32(dY)+uint32(_consts[15])))
-	j8 = m.Env.PyDict_SetItem(m, j6, j7, aE)
-	a = m.M
-	if !(0 <= j8) {
-		g = 2
-		h = aE
-		i = cu
-		j = 0
-		goto b
-	}
-	dZ = *(*int32)(unsafe.Add(a, uint32(aE)))
-	if 1073741823 < dZ {
-		goto G
-	}
-	d0 = dZ + -1
-	*(*int32)(unsafe.Add(a, uint32(aE))) = d0
-	if d0 != 0 {
-		goto G
-	}
-	m.Env.X_Py_Dealloc(m, aE)
-	a = m.M
-G:
-	cv = 0
-	j9 = m.G1
-	ka = *(*int32)(unsafe.Add(a, uint32(j9)+uint32(_consts[16])))
-	aF = Fn1652(m, ka, cv, cv)
-	a = m.M
-	if aF == 0 {
-		d = bO
-		c = b
-		e = 3
-		goto a
-	}
-	d1 = m.G1
-	kb = *(*int32)(unsafe.Add(a, uint32(d1)+uint32(_consts[1])))
-	kc = *(*int32)(unsafe.Add(a, uint32(d1)+uint32(_consts[15])))
-	kd = m.Env.PyDict_SetItem(m, kb, kc, aF)
-	a = m.M
-	if !(0 <= kd) {
-		g = 3
-		h = aF
-		i = cv
-		j = 0
-		goto b
-	}
-	d2 = *(*int32)(unsafe.Add(a, uint32(aF)))
-	if 1073741823 < d2 {
-		goto H
-	}
-	d3 = d2 + -1
-	*(*int32)(unsafe.Add(a, uint32(aF))) = d3
-	if d3 != 0 {
-		goto H
-	}
-	m.Env.X_Py_Dealloc(m, aF)
-	a = m.M
-H:
-	cw = 0
-	ke = m.G1
-	kf = *(*int32)(unsafe.Add(a, uint32(ke)+uint32(_consts[17])))
-	aG = Fn1652(m, kf, cw, cw)
-	a = m.M
-	if aG == 0 {
-		d = bO
-		c = b
-		e = 4
-		goto a
-	}
-	d4 = m.G1
-	kg = *(*int32)(unsafe.Add(a, uint32(d4)+uint32(_consts[1])))
-	kh = *(*int32)(unsafe.Add(a, uint32(d4)+uint32(_consts[15])))
-	ki = m.Env.PyDict_SetItem(m, kg, kh, aG)
-	a = m.M
-	if !(0 <= ki) {
-		g = 4
-		h = aG
-		i = cw
-		j = 0
-		goto b
-	}
-	d5 = *(*int32)(unsafe.Add(a, uint32(aG)))
-	if 1073741823 < d5 {
-		goto I
-	}
-	d6 = d5 + -1
-	*(*int32)(unsafe.Add(a, uint32(aG))) = d6
-	if d6 != 0 {
-		goto I
-	}
-	m.Env.X_Py_Dealloc(m, aG)
-	a = m.M
-I:
-	bP = 0
-	kj = m.G1
-	kk = *(*int32)(unsafe.Add(a, uint32(kj)+uint32(_consts[18])))
-	aH = Fn1652(m, kk, bP, bP)
-	a = m.M
-	if aH == 0 {
-		d = bO
-		c = b
-		e = 5
-		goto a
-	}
-	d7 = m.G1
-	kl = *(*int32)(unsafe.Add(a, uint32(d7)+uint32(_consts[1])))
-	km = *(*int32)(unsafe.Add(a, uint32(d7)+uint32(_consts[18])))
-	kn = m.Env.PyDict_SetItem(m, kl, km, aH)
-	a = m.M
-	if !(0 <= kn) {
-		g = 5
-		h = aH
-		i = bP
-		j = 0
-		goto b
-	}
-	d8 = *(*int32)(unsafe.Add(a, uint32(aH)))
-	if 1073741823 < d8 {
-		goto J
-	}
-	d9 = d8 + -1
-	*(*int32)(unsafe.Add(a, uint32(aH))) = d9
-	if d9 != 0 {
-		goto J
-	}
-	m.Env.X_Py_Dealloc(m, aH)
-	a = m.M
-J:
-	ea = m.G1
-	ko = *(*int32)(unsafe.Add(a, uint32(ea)+uint32(_consts[19])))
-	*(*int32)(unsafe.Add(a, uint32(b)+80)) = ko
-	u = 1
-	kp = *(*int32)(unsafe.Add(a, uint32(ea)+uint32(_consts[15])))
-	ai = Fn1652(m, kp, b+80, u)
-	a = m.M
-	if ai == 0 {
-		d = u
-		c = b
-		e = 6
-		goto a
-	}
-	eb = 6
-	kq = m.G1
-	ec = *(*int32)(unsafe.Add(a, uint32(kq)+uint32(_consts[19])))
-	aI = Fn1653(m, ai, ec)
-	a = m.M
-	if aI == 0 {
-		au = eb
-		av = ai
-		aw = bP
+	jL = *(*int32)(unsafe.Add(a, uint32(aU)))
+	if 1073741823 < jL {
+		aX = aR
+		aY = aS
+		aZ = aT
+		a0 = aV
+		a1 = aW
 		goto g
 	}
-	ed = 0
-	kr = m.G1
-	ks = *(*int32)(unsafe.Add(a, uint32(kr)+uint32(_consts[1])))
-	kt = m.Env.PyDict_SetItem(m, ks, ec, aI)
-	a = m.M
-	if !(ed <= kt) {
-		g = eb
-		h = ai
-		i = aI
-		j = ed
-		goto b
-	}
-	ee = *(*int32)(unsafe.Add(a, uint32(aI)))
-	if 1073741823 < ee {
-		goto K
-	}
-	ef = ee + -1
-	*(*int32)(unsafe.Add(a, uint32(aI))) = ef
-	if ef != 0 {
-		goto K
-	}
-	m.Env.X_Py_Dealloc(m, aI)
-	a = m.M
-K:
-	eg = *(*int32)(unsafe.Add(a, uint32(ai)))
-	if 1073741823 < eg {
-		goto L
-	}
-	eh = eg + -1
-	*(*int32)(unsafe.Add(a, uint32(ai))) = eh
-	if eh != 0 {
-		goto L
-	}
-	m.Env.X_Py_Dealloc(m, ai)
-	a = m.M
-L:
-	ei = m.G1
-	ku = *(*int32)(unsafe.Add(a, uint32(ei)+uint32(_consts[20])))
-	kv = *(*int32)(unsafe.Add(a, uint32(ei)+uint32(_consts[21])))
-	f = Fn1654(m, ku, kv)
-	a = m.M
-	if f == 0 {
-		d = u
-		c = b
-		e = 8
-		goto a
-	}
-	ej = 10
-	cx = 0
-	aT = m.G1
-	kw = *(*int32)(unsafe.Add(a, uint32(aT)+uint32(_consts[22])))
-	kx = *(*int32)(unsafe.Add(a, uint32(aT)+uint32(_consts[21])))
-	ky = *(*int32)(unsafe.Add(a, uint32(aT)+uint32(_consts[1])))
-	kz = *(*int32)(unsafe.Add(a, uint32(aT)+uint32(_consts[23])))
-	L = Fn1655(m, aT+724592, kw, cx, kx, ky, kz)
-	a = m.M
-	if L == cx {
-		au = ej
-		av = f
-		aw = cx
+	jM = jL + -1
+	*(*int32)(unsafe.Add(a, uint32(aU))) = jM
+	if jM != 0 {
+		aX = aR
+		aY = aS
+		aZ = aT
+		a0 = aV
+		a1 = aW
 		goto g
 	}
-	kA = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, L)
+	m.Env.X_Py_Dealloc(m, aU)
 	a = m.M
-	kB = *(*int32)(unsafe.Add(a, uint32(f)+4))
-	kC = m.G9
-	kD = m.G1
-	ek = *(*int32)(unsafe.Add(a, uint32(kD)+uint32(_consts[24])))
-	if kB != kC {
-		goto by
-	}
-	kE = m.Env.PyDict_SetItem(m, f, ek, L)
-	a = m.M
-	el = kE
-bz:
-	em = 0
-	if em <= el {
-		goto bA
-	}
-	g = ej
-	h = f
-	i = L
-	j = em
-	goto b
-by:
-	kF = m.Env.PyObject_SetItem(m, f, ek, L)
-	a = m.M
-	el = kF
-	goto bz
-bA:
-	en = *(*int32)(unsafe.Add(a, uint32(L)))
-	if 1073741823 < en {
-		goto M
-	}
-	eo = en + -1
-	*(*int32)(unsafe.Add(a, uint32(L))) = eo
-	if eo != 0 {
-		goto M
-	}
-	m.Env.X_Py_Dealloc(m, L)
-	a = m.M
-M:
-	ep = 14
-	cy = 0
-	aU = m.G1
-	kG = *(*int32)(unsafe.Add(a, uint32(aU)+uint32(_consts[25])))
-	kH = *(*int32)(unsafe.Add(a, uint32(aU)+uint32(_consts[21])))
-	kI = *(*int32)(unsafe.Add(a, uint32(aU)+uint32(_consts[1])))
-	kJ = *(*int32)(unsafe.Add(a, uint32(aU)+uint32(_consts[26])))
-	N = Fn1655(m, aU+724608, kG, cy, kH, kI, kJ)
-	a = m.M
-	if N == cy {
-		au = ep
-		av = f
-		aw = cy
+	aX = aR
+	aY = aS
+	aZ = aT
+	a0 = aV
+	a1 = aW
+	goto g
+n:
+	if bD == 0 {
+		aX = bA
+		aY = bB
+		aZ = bC
+		a0 = bE
+		a1 = bF
 		goto g
 	}
-	kK = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, N)
+	aR = bA
+	aS = bB
+	aT = bC
+	aU = bD
+	aV = bE
+	aW = bF
+	goto m
+o:
+	jJ = *(*int32)(unsafe.Add(a, uint32(aP)))
+	if 1073741823 < jJ {
+		bA = aK
+		bB = aL
+		bC = aM
+		bD = aN
+		bE = aO
+		bF = aQ
+		goto n
+	}
+	jK = jJ + -1
+	*(*int32)(unsafe.Add(a, uint32(aP))) = jK
+	if jK != 0 {
+		bA = aK
+		bB = aL
+		bC = aM
+		bD = aN
+		bE = aO
+		bF = aQ
+		goto n
+	}
+	m.Env.X_Py_Dealloc(m, aP)
 	a = m.M
-	kL = *(*int32)(unsafe.Add(a, uint32(f)+4))
-	kM = m.G9
-	kN = m.G1
-	eq = *(*int32)(unsafe.Add(a, uint32(kN)+uint32(_consts[27])))
-	if kL != kM {
-		goto bB
-	}
-	kO = m.Env.PyDict_SetItem(m, f, eq, N)
-	a = m.M
-	er = kO
-bC:
-	es = 0
-	if es <= er {
-		goto bD
-	}
-	g = ep
-	h = f
-	i = N
-	j = es
-	goto b
-bB:
-	kP = m.Env.PyObject_SetItem(m, f, eq, N)
-	a = m.M
-	er = kP
-	goto bC
-bD:
-	et = *(*int32)(unsafe.Add(a, uint32(N)))
-	if 1073741823 < et {
-		goto N
-	}
-	eu = et + -1
-	*(*int32)(unsafe.Add(a, uint32(N))) = eu
-	if eu != 0 {
-		goto N
-	}
-	m.Env.X_Py_Dealloc(m, N)
-	a = m.M
-N:
-	ev = 17
-	cz = 0
-	aV = m.G1
-	kQ = *(*int32)(unsafe.Add(a, uint32(aV)+uint32(_consts[28])))
-	kR = *(*int32)(unsafe.Add(a, uint32(aV)+uint32(_consts[21])))
-	kS = *(*int32)(unsafe.Add(a, uint32(aV)+uint32(_consts[1])))
-	kT = *(*int32)(unsafe.Add(a, uint32(aV)+uint32(_consts[29])))
-	O = Fn1655(m, aV+724624, kQ, cz, kR, kS, kT)
-	a = m.M
-	if O == cz {
-		au = ev
-		av = f
-		aw = cz
-		goto g
-	}
-	kU = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, O)
-	a = m.M
-	kV = *(*int32)(unsafe.Add(a, uint32(f)+4))
-	kW = m.G9
-	kX = m.G1
-	ew = *(*int32)(unsafe.Add(a, uint32(kX)+uint32(_consts[30])))
-	if kV != kW {
-		goto bE
-	}
-	kY = m.Env.PyDict_SetItem(m, f, ew, O)
-	a = m.M
-	ex = kY
-bF:
-	ey = 0
-	if ey <= ex {
-		goto bG
-	}
-	g = ev
-	h = f
-	i = O
-	j = ey
-	goto b
-bE:
-	kZ = m.Env.PyObject_SetItem(m, f, ew, O)
-	a = m.M
-	ex = kZ
-	goto bF
-bG:
-	ez = *(*int32)(unsafe.Add(a, uint32(O)))
-	if 1073741823 < ez {
-		goto O
-	}
-	eA = ez + -1
-	*(*int32)(unsafe.Add(a, uint32(O))) = eA
-	if eA != 0 {
-		goto O
-	}
-	m.Env.X_Py_Dealloc(m, O)
-	a = m.M
-O:
-	eB = 28
-	cA = 0
-	aW = m.G1
-	k0 = *(*int32)(unsafe.Add(a, uint32(aW)+uint32(_consts[31])))
-	k1 = *(*int32)(unsafe.Add(a, uint32(aW)+uint32(_consts[21])))
-	k2 = *(*int32)(unsafe.Add(a, uint32(aW)+uint32(_consts[1])))
-	k3 = *(*int32)(unsafe.Add(a, uint32(aW)+uint32(_consts[32])))
-	P = Fn1655(m, aW+724640, k0, cA, k1, k2, k3)
-	a = m.M
-	if P == cA {
-		au = eB
-		av = f
-		aw = cA
-		goto g
-	}
-	k4 = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, P)
-	a = m.M
-	k5 = *(*int32)(unsafe.Add(a, uint32(f)+4))
-	k6 = m.G9
-	k7 = m.G1
-	eC = *(*int32)(unsafe.Add(a, uint32(k7)+uint32(_consts[33])))
-	if k5 != k6 {
-		goto bH
-	}
-	k8 = m.Env.PyDict_SetItem(m, f, eC, P)
-	a = m.M
-	eD = k8
-bI:
-	eE = 0
-	if eE <= eD {
-		goto bJ
-	}
-	g = eB
-	h = f
-	i = P
-	j = eE
-	goto b
-bH:
-	k9 = m.Env.PyObject_SetItem(m, f, eC, P)
-	a = m.M
-	eD = k9
-	goto bI
-bJ:
-	eF = *(*int32)(unsafe.Add(a, uint32(P)))
-	if 1073741823 < eF {
-		goto P
-	}
-	eG = eF + -1
-	*(*int32)(unsafe.Add(a, uint32(P))) = eG
-	if eG != 0 {
-		goto P
-	}
-	m.Env.X_Py_Dealloc(m, P)
-	a = m.M
-P:
-	eH = 31
-	cB = 0
-	aX = m.G1
-	la = *(*int32)(unsafe.Add(a, uint32(aX)+uint32(_consts[34])))
-	lb = *(*int32)(unsafe.Add(a, uint32(aX)+uint32(_consts[21])))
-	lc = *(*int32)(unsafe.Add(a, uint32(aX)+uint32(_consts[1])))
-	ld = *(*int32)(unsafe.Add(a, uint32(aX)+uint32(_consts[35])))
-	Q = Fn1655(m, aX+724656, la, cB, lb, lc, ld)
-	a = m.M
-	if Q == cB {
-		au = eH
-		av = f
-		aw = cB
-		goto g
-	}
-	le = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, Q)
-	a = m.M
-	lf = *(*int32)(unsafe.Add(a, uint32(f)+4))
-	lg = m.G9
-	lh = m.G1
-	eI = *(*int32)(unsafe.Add(a, uint32(lh)+uint32(_consts[36])))
-	if lf != lg {
-		goto bK
-	}
-	li = m.Env.PyDict_SetItem(m, f, eI, Q)
-	a = m.M
-	eJ = li
-bL:
-	eK = 0
-	if eK <= eJ {
-		goto bM
-	}
-	g = eH
-	h = f
-	i = Q
-	j = eK
-	goto b
-bK:
-	lj = m.Env.PyObject_SetItem(m, f, eI, Q)
-	a = m.M
-	eJ = lj
-	goto bL
-bM:
-	eL = *(*int32)(unsafe.Add(a, uint32(Q)))
-	if 1073741823 < eL {
-		goto Q
-	}
-	eM = eL + -1
-	*(*int32)(unsafe.Add(a, uint32(Q))) = eM
-	if eM != 0 {
-		goto Q
-	}
-	m.Env.X_Py_Dealloc(m, Q)
-	a = m.M
-Q:
-	eN = 40
-	cC = 0
-	aY = m.G1
-	lk = *(*int32)(unsafe.Add(a, uint32(aY)+uint32(_consts[37])))
-	ll = *(*int32)(unsafe.Add(a, uint32(aY)+uint32(_consts[21])))
-	lm = *(*int32)(unsafe.Add(a, uint32(aY)+uint32(_consts[1])))
-	ln = *(*int32)(unsafe.Add(a, uint32(aY)+uint32(_consts[38])))
-	R = Fn1655(m, aY+724672, lk, cC, ll, lm, ln)
-	a = m.M
-	if R == cC {
-		au = eN
-		av = f
-		aw = cC
-		goto g
-	}
-	lo = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, R)
-	a = m.M
-	lp = *(*int32)(unsafe.Add(a, uint32(f)+4))
-	lq = m.G9
-	lr = m.G1
-	eO = *(*int32)(unsafe.Add(a, uint32(lr)+uint32(_consts[39])))
-	if lp != lq {
-		goto bN
-	}
-	ls = m.Env.PyDict_SetItem(m, f, eO, R)
-	a = m.M
-	eP = ls
-bO:
-	eQ = 0
-	if eQ <= eP {
-		goto bP
-	}
-	g = eN
-	h = f
-	i = R
-	j = eQ
-	goto b
-bN:
-	lt = m.Env.PyObject_SetItem(m, f, eO, R)
-	a = m.M
-	eP = lt
-	goto bO
-bP:
-	eR = *(*int32)(unsafe.Add(a, uint32(R)))
-	if 1073741823 < eR {
-		goto R
-	}
-	eS = eR + -1
-	*(*int32)(unsafe.Add(a, uint32(R))) = eS
-	if eS != 0 {
-		goto R
-	}
-	m.Env.X_Py_Dealloc(m, R)
-	a = m.M
-R:
-	eT = 8
-	eU = m.G1
-	lu = *(*int32)(unsafe.Add(a, uint32(eU)+uint32(_consts[20])))
-	lv = *(*int32)(unsafe.Add(a, uint32(eU)+uint32(_consts[4])))
-	aj = Fn1656(m, lu, lv, f)
-	a = m.M
-	if aj == 0 {
-		eV = 0
-		g = eT
-		h = f
-		i = eV
-		j = eV
-		goto b
-	}
-	lw = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, aj)
-	a = m.M
-	eW = 0
-	eX = m.G1
-	lx = *(*int32)(unsafe.Add(a, uint32(eX)+uint32(_consts[1])))
-	ly = *(*int32)(unsafe.Add(a, uint32(eX)+uint32(_consts[20])))
-	lz = m.Env.PyDict_SetItem(m, lx, ly, aj)
-	a = m.M
-	if lz < eW {
-		g = eT
-		h = f
-		i = aj
-		j = eW
-		goto b
-	}
-	eY = *(*int32)(unsafe.Add(a, uint32(aj)))
-	if 1073741823 < eY {
-		goto S
-	}
-	eZ = eY + -1
-	*(*int32)(unsafe.Add(a, uint32(aj))) = eZ
-	if eZ != 0 {
-		goto S
-	}
-	m.Env.X_Py_Dealloc(m, aj)
-	a = m.M
-S:
-	e0 = *(*int32)(unsafe.Add(a, uint32(f)))
-	if 1073741823 < e0 {
-		goto T
-	}
-	e1 = e0 + -1
-	*(*int32)(unsafe.Add(a, uint32(f))) = e1
-	if e1 != 0 {
-		goto T
-	}
-	m.Env.X_Py_Dealloc(m, f)
-	a = m.M
-T:
-	e2 = 62
-	lA = m.G1
-	lB = *(*int32)(unsafe.Add(a, uint32(lA)+uint32(_consts[20])))
-	aZ = Fn1657(m, lB)
-	a = m.M
-	if aZ == 0 {
-		d = u
-		c = b
-		e = e2
-		goto a
-	}
-	*(*int64)(unsafe.Add(a, uint32(b)+80)) = 0
-	aJ = Fn1658(m, aZ, b+84, -2147483648)
-	a = m.M
-	e3 = *(*int32)(unsafe.Add(a, uint32(aZ)))
-	if 1073741823 < e3 {
-		goto U
-	}
-	e4 = e3 + -1
-	*(*int32)(unsafe.Add(a, uint32(aZ))) = e4
-	if e4 != 0 {
-		goto U
-	}
-	m.Env.X_Py_Dealloc(m, aZ)
-	a = m.M
+	bA = aK
+	bB = aL
+	bC = aM
+	bD = aN
+	bE = aO
+	bF = aQ
+	goto n
 U:
-	if aJ == 0 {
-		d = u
-		c = b
-		e = e2
-		goto a
+	jI = 0
+	aK = jD
+	aL = jE
+	aM = jF
+	aN = jI
+	aO = jI
+	aP = jG
+	aQ = jH
+	goto o
+f:
+	if ay == 0 {
+		bA = at
+		bB = au
+		bC = av
+		bD = aw
+		bE = ax
+		bF = az
+		goto n
 	}
-	e5 = 0
-	e6 = m.G1
-	lC = *(*int32)(unsafe.Add(a, uint32(e6)+uint32(_consts[1])))
-	lD = *(*int32)(unsafe.Add(a, uint32(e6)+uint32(_consts[40])))
-	lE = m.Env.PyDict_SetItem(m, lC, lD, aJ)
-	a = m.M
-	if !(e5 <= lE) {
-		g = 62
-		h = aJ
-		i = e5
-		j = 0
-		goto b
-	}
-	e7 = *(*int32)(unsafe.Add(a, uint32(aJ)))
-	if 1073741823 < e7 {
+	aK = at
+	aL = au
+	aM = av
+	aN = aw
+	aO = ax
+	aP = ay
+	aQ = az
+	goto o
+p:
+	jB = *(*int32)(unsafe.Add(a, uint32(aJ)))
+	if 1073741823 < jB {
 		goto V
 	}
-	e8 = e7 + -1
-	*(*int32)(unsafe.Add(a, uint32(aJ))) = e8
-	if e8 != 0 {
+	jC = jB + -1
+	*(*int32)(unsafe.Add(a, uint32(aJ))) = jC
+	if jC != 0 {
 		goto V
 	}
 	m.Env.X_Py_Dealloc(m, aJ)
 	a = m.M
 V:
-	a0 = m.G1
-	lF = *(*int32)(unsafe.Add(a, uint32(a0)+uint32(_consts[41])))
-	lG = *(*int32)(unsafe.Add(a, uint32(a0)+uint32(_consts[21])))
-	lH = *(*int32)(unsafe.Add(a, uint32(a0)+uint32(_consts[1])))
-	lI = *(*int32)(unsafe.Add(a, uint32(a0)+uint32(_consts[42])))
-	S = Fn1655(m, a0+724688, lF, 0, lG, lH, lI)
-	a = m.M
-	if S == 0 {
-		d = u
-		c = b
-		e = 65
-		goto a
-	}
-	lJ = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, S)
-	a = m.M
-	lK = m.G1
-	cD = *(*int32)(unsafe.Add(a, uint32(lK)+uint32(_consts[43])))
-	*(*int32)(unsafe.Add(a, uint32(S)+64)) = cD
-	e9 = *(*int32)(unsafe.Add(a, uint32(cD)))
-	if 1073741823 < e9 {
-		goto bQ
-	}
-	*(*int32)(unsafe.Add(a, uint32(cD))) = e9 + 1
-bQ:
-	fa = 0
-	fb = m.G1
-	lL = *(*int32)(unsafe.Add(a, uint32(fb)+uint32(_consts[1])))
-	lM = *(*int32)(unsafe.Add(a, uint32(fb)+uint32(_consts[41])))
-	lN = m.Env.PyDict_SetItem(m, lL, lM, S)
-	a = m.M
-	if !(fa <= lN) {
-		g = 65
-		h = S
-		i = fa
-		j = 0
-		goto b
-	}
-	fc = *(*int32)(unsafe.Add(a, uint32(S)))
-	if 1073741823 < fc {
-		goto W
-	}
-	fd = fc + -1
-	*(*int32)(unsafe.Add(a, uint32(S))) = fd
-	if fd != 0 {
-		goto W
-	}
-	m.Env.X_Py_Dealloc(m, S)
-	a = m.M
+	at = ci
+	au = cf
+	av = cg
+	aw = ch
+	ax = cl
+	ay = ck
+	az = cj
+	goto f
 W:
-	lO = m.G1
-	lP = *(*int32)(unsafe.Add(a, uint32(lO)+uint32(_consts[40])))
-	T = Fn1657(m, lP)
-	a = m.M
-	if T == 0 {
-		d = u
-		c = b
-		e = 69
-		goto a
-	}
-	lQ = m.G1
-	fe = *(*int32)(unsafe.Add(a, uint32(lQ)+uint32(_consts[27])))
-	lR = *(*int32)(unsafe.Add(a, uint32(T)+4))
-	ff = *(*int32)(unsafe.Add(a, uint32(lR)+72))
-	if ff == 0 {
-		goto bR
-	}
-	lS = m.T0[ff].(func(*base.Module, int32, int32) int32)(m, T, fe)
-	a = m.M
-	ak = lS
-bS:
-	if ak != 0 {
-		goto bT
-	}
-	cE = 0
-	bn = 69
-	bo = T
-	bp = cE
-	bq = cE
-	br = cE
+	jA = 0
+	aJ = ju
+	cf = jA
+	cg = jv
+	ch = jA
+	ci = jw
+	cj = jx
+	ck = jy
+	cl = jz
 	goto p
-bR:
-	lT = m.Env.PyObject_GetAttr(m, T, fe)
-	a = m.M
-	ak = lT
-	goto bS
-bT:
-	fg = *(*int32)(unsafe.Add(a, uint32(T)))
-	if 1073741823 < fg {
-		goto X
-	}
-	fh = fg + -1
-	*(*int32)(unsafe.Add(a, uint32(T))) = fh
-	if fh != 0 {
-		goto X
-	}
-	m.Env.X_Py_Dealloc(m, T)
-	a = m.M
 X:
-	lU = m.G1
-	lV = *(*int32)(unsafe.Add(a, uint32(lU)+uint32(_consts[41])))
-	a1 = Fn1657(m, lV)
-	a = m.M
-	if a1 == 0 {
-		bX = 69
-		bY = ak
-		bZ = 0
-		goto m
-	}
-	*(*int32)(unsafe.Add(a, uint32(b)+80)) = 0
-	lW = m.G1
-	lX = *(*int32)(unsafe.Add(a, uint32(lW)+uint32(_consts[44])))
-	*(*int32)(unsafe.Add(a, uint32(b)+84)) = lX
-	*(*int32)(unsafe.Add(a, uint32(b)+88)) = a1
-	bQ = Fn1658(m, ak, b+84, -2147483646)
-	a = m.M
-	fi = *(*int32)(unsafe.Add(a, uint32(a1)))
-	if 1073741823 < fi {
-		goto Y
-	}
-	fj = fi + -1
-	*(*int32)(unsafe.Add(a, uint32(a1))) = fj
-	if fj != 0 {
-		goto Y
-	}
-	m.Env.X_Py_Dealloc(m, a1)
-	a = m.M
+	ju = jq
+	jv = jr
+	jw = jp
+	jx = js
+	jy = 0
+	jz = jt
+	goto W
 Y:
-	fk = *(*int32)(unsafe.Add(a, uint32(ak)))
-	if 1073741823 < fk {
-		goto Z
+	jp = d
+	jq = al
+	jr = jo
+	js = 1816
+	jt = 0
+	goto X
+Z:
+	aJ = jh
+	cf = ji
+	cg = jj
+	ch = 0
+	ci = jk
+	cj = jl
+	ck = jm
+	cl = jn
+	goto p
+a:
+	jg = m.G1
+	Fn780(m, jg+44565, i, jg+2244)
+	a = m.M
+	jQ = h
+	jR = j
+	jS = k
+	goto T
+aa:
+	if dP != 0 {
+		goto by
 	}
-	fl = fk + -1
-	*(*int32)(unsafe.Add(a, uint32(ak))) = fl
-	if fl != 0 {
-		goto Z
+	ks = m.G1
+	kt = *(*int32)(unsafe.Add(a, uint32(ks)+uint32(_consts[4])))
+	ku = m.G5
+	U = Fn769(m, kt)
+	a = m.M
+	if U != 0 {
+		goto bz
+	}
+	h = d
+	i = 1814
+	j = ku
+	k = 0
+	goto a
+E:
+	dO = m.G1
+	Fn780(m, dO+44565, 1810, dO+2244)
+	a = m.M
+	cq = d
+	cr = 0
+	goto Q
+F:
+	kj = *(*int32)(unsafe.Add(a, uint32(L)+4))
+	kk = m.G32
+	if kj == kk {
+		goto bA
+	}
+	aB = 0
+	a3 = L
+	dE = b + 316
+	dF = -2147483648
+bB:
+	dG = 0
+	*(*int32)(unsafe.Add(a, uint32(b)+316)) = dG
+	*(*int32)(unsafe.Add(a, uint32(b)+312)) = aB
+	l = Fn772(m, a3, dE, dF)
+	a = m.M
+	if aB == dG {
+		goto G
+	}
+	dH = *(*int32)(unsafe.Add(a, uint32(aB)))
+	if 1073741823 < dH {
+		goto G
+	}
+	dI = dH + -1
+	*(*int32)(unsafe.Add(a, uint32(aB))) = dI
+	if dI != 0 {
+		goto G
+	}
+	m.Env.X_Py_Dealloc(m, aB)
+	a = m.M
+G:
+	dJ = *(*int32)(unsafe.Add(a, uint32(a3)))
+	if 1073741823 < dJ {
+		goto ab
+	}
+	dK = dJ + -1
+	*(*int32)(unsafe.Add(a, uint32(a3))) = dK
+	if dK != 0 {
+		goto ab
+	}
+	m.Env.X_Py_Dealloc(m, a3)
+	a = m.M
+ab:
+	if l == 0 {
+		goto E
+	}
+	kl = m.G5
+	dL = *(*int32)(unsafe.Add(a, uint32(kl)))
+	if 1073741823 < dL {
+		goto bC
+	}
+	km = m.G5
+	*(*int32)(unsafe.Add(a, uint32(km))) = dL + 1
+bC:
+	kn = m.G26
+	if d == kn {
+		goto ac
+	}
+	ko = m.G14
+	if d == ko {
+		goto ac
+	}
+	kp = m.G5
+	if d != kp {
+		goto bD
+	}
+ac:
+	kq = m.G26
+	dP = base.B2i32(d == kq)
+	goto aa
+bE:
+	dy = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if dy == 0 {
+		goto bF
+	}
+	kg = m.G20
+	kh = *(*int32)(unsafe.Add(a, uint32(kg)))
+	ki = m.Env.PyErr_GivenExceptionMatches(m, dy, kh)
+	a = m.M
+	if ki == 0 {
+		goto E
+	}
+	m.Env.PyErr_Clear(m)
+	a = m.M
+bF:
+	dz = Fn783(m, cw)
+	a = m.M
+	if dz == 0 {
+		goto E
+	}
+	L = dz
+	goto F
+bG:
+	if ak == 0 {
+		goto e
+	}
+	dw = *(*int32)(unsafe.Add(a, uint32(ak)))
+	if 1073741823 < dw {
+		goto e
+	}
+	dx = dw + -1
+	*(*int32)(unsafe.Add(a, uint32(ak))) = dx
+	if dx != 0 {
+		goto e
 	}
 	m.Env.X_Py_Dealloc(m, ak)
 	a = m.M
-Z:
-	if bQ == 0 {
-		d = u
-		c = b
-		e = 69
-		goto a
+	goto e
+H:
+	dt = *(*int32)(unsafe.Add(a, uint32(d)))
+	if 1073741823 < dt {
+		goto bH
 	}
-	fm = *(*int32)(unsafe.Add(a, uint32(bQ)))
-	if 1073741823 < fm {
-		goto aa
-	}
-	fn = fm + -1
-	*(*int32)(unsafe.Add(a, uint32(bQ))) = fn
-	if fn != 0 {
-		goto aa
-	}
-	m.Env.X_Py_Dealloc(m, bQ)
+	*(*int32)(unsafe.Add(a, uint32(d))) = dt + 1
+bH:
+	du = m.G1
+	kb = *(*int32)(unsafe.Add(a, uint32(du)+uint32(_consts[2])))
+	cw = *(*int32)(unsafe.Add(a, uint32(du)+uint32(_consts[3])))
+	kc = *(*int32)(unsafe.Add(a, uint32(cw)+12))
+	a2 = m.Env.X_PyDict_GetItem_KnownHash(m, kb, cw, kc)
 	a = m.M
-aa:
-	fo = 0
-	a2 = m.G1
-	lY = *(*int32)(unsafe.Add(a, uint32(a2)+uint32(_consts[45])))
-	lZ = *(*int32)(unsafe.Add(a, uint32(a2)+uint32(_consts[21])))
-	l1 = *(*int32)(unsafe.Add(a, uint32(a2)+uint32(_consts[1])))
-	l2 = *(*int32)(unsafe.Add(a, uint32(a2)+uint32(_consts[46])))
-	al = Fn1655(m, a2+724704, lY, fo, lZ, l1, l2)
+	if a2 == 0 {
+		goto bE
+	}
+	dv = *(*int32)(unsafe.Add(a, uint32(a2)))
+	if 1073741823 < dv {
+		L = a2
+		goto F
+	}
+	*(*int32)(unsafe.Add(a, uint32(a2))) = dv + 1
+	L = a2
+	goto F
+O:
+	if l2 != 1 {
+		goto bx
+	}
+	bK = *(*int32)(unsafe.Add(a, uint32(l1)))
+	ds = *(*int32)(unsafe.Add(a, uint32(bK)))
+	if 1073741823 < ds {
+		goto bI
+	}
+	*(*int32)(unsafe.Add(a, uint32(bK))) = ds + 1
+bI:
+	*(*int32)(unsafe.Add(a, uint32(b)+308)) = bK
+	d = bK
+	goto H
+P:
+	cv = 0
+	j6 = m.G1
+	j7 = Fn927(m, l3, l1+l2<<2, b+312, cv, b+308, l2, ct, j6+44592, cv)
 	a = m.M
-	if al == 0 {
-		d = u
-		c = b
-		e = 72
-		goto a
+	ak = *(*int32)(unsafe.Add(a, uint32(b)+308))
+	if j7 < cv {
+		goto bG
 	}
-	l3 = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, al)
+	if l2 != 0 {
+		d = ak
+		goto H
+	}
+	if ak != 0 {
+		d = ak
+		goto H
+	}
+	*(*int32)(unsafe.Add(a, uint32(b+304))) = l2
+	*(*int32)(unsafe.Add(a, uint32(b)+296)) = 1
+	bJ = m.G1
+	*(*int32)(unsafe.Add(a, uint32(b)+288)) = bJ + 44592
+	*(*int32)(unsafe.Add(a, uint32(b)+292)) = bJ + 3522
+	*(*int32)(unsafe.Add(a, uint32(b)+300)) = bJ + 107070
+	j8 = m.G16
+	j9 = *(*int32)(unsafe.Add(a, uint32(j8)))
+	ka = m.Env.PyErr_Format(m, j9, bJ+106450, b+288)
 	a = m.M
-	fp = m.G1
-	l4 = *(*int32)(unsafe.Add(a, uint32(fp)+uint32(_consts[1])))
-	l5 = *(*int32)(unsafe.Add(a, uint32(fp)+uint32(_consts[45])))
-	l6 = m.Env.PyDict_SetItem(m, l4, l5, al)
-	a = m.M
-	if !(0 <= l6) {
-		g = 72
-		h = al
-		i = fo
-		j = 0
-		goto b
+	goto e
+bw:
+	cu = *(*int32)(unsafe.Add(a, uint32(l1)))
+	dr = *(*int32)(unsafe.Add(a, uint32(cu)))
+	if 1073741823 < dr {
+		goto bJ
 	}
-	fq = *(*int32)(unsafe.Add(a, uint32(al)))
-	if 1073741823 < fq {
-		goto ab
+	*(*int32)(unsafe.Add(a, uint32(cu))) = dr + 1
+bJ:
+	*(*int32)(unsafe.Add(a, uint32(b)+308)) = cu
+	goto P
+bA:
+	cx = *(*int32)(unsafe.Add(a, uint32(L)+8))
+	cy = *(*int32)(unsafe.Add(a, uint32(L)+12))
+	dA = *(*int32)(unsafe.Add(a, uint32(cy)))
+	if 1073741823 < dA {
+		goto bK
 	}
-	fr = fq + -1
-	*(*int32)(unsafe.Add(a, uint32(al))) = fr
-	if fr != 0 {
-		goto ab
+	*(*int32)(unsafe.Add(a, uint32(cy))) = dA + 1
+bK:
+	dB = *(*int32)(unsafe.Add(a, uint32(cx)))
+	if 1073741823 < dB {
+		goto bL
 	}
-	m.Env.X_Py_Dealloc(m, al)
-	a = m.M
-ab:
-	fs = 0
-	l7 = m.G1
-	l8 = *(*int32)(unsafe.Add(a, uint32(l7)+uint32(_consts[47])))
-	l = m.Env.PyUnicode_Split(m, l8, fs, int32(-1))
-	a = m.M
-	if l == 0 {
-		d = u
-		c = b
-		e = 74
-		goto a
-	}
-	l9 = m.G1
-	ft = 74
-	fu = *(*int32)(unsafe.Add(a, uint32(l)+4))
-	ma = m.G11
-	if fu != ma {
-		b0 = fu
-		b1 = ft
-		b2 = l
-		b3 = l9 + 7995
-		b4 = fs
-		b5 = 0
-		goto l
-	}
-	a3 = *(*int32)(unsafe.Add(a, uint32(l)))
-	if 1073741823 < a3 {
-		goto q
-	}
-	*(*int32)(unsafe.Add(a, uint32(l))) = a3 + 1
-	if a3 == 1073741823 {
-		goto q
-	}
-	*(*int32)(unsafe.Add(a, uint32(l))) = a3
-	if a3 != 0 {
-		goto q
-	}
-	m.Env.X_Py_Dealloc(m, l)
-	a = m.M
-q:
-	mb = *(*int32)(unsafe.Add(a, uint32(l)+8))
-	if mb < 1 {
-		goto ac
-	}
-	fv = 0
-	fw = fv
-	cF = fv
-bU:
-	mc = *(*int32)(unsafe.Add(a, uint32(l)+12))
-	v = *(*int32)(unsafe.Add(a, uint32(mc+cF)))
-	fx = *(*int32)(unsafe.Add(a, uint32(v)))
-	if 1073741823 < fx {
-		goto bV
-	}
-	*(*int32)(unsafe.Add(a, uint32(v))) = fx + 1
-bV:
-	fy = *(*int32)(unsafe.Add(a, uint32(v)+4))
-	md = m.G33
-	if fy == md {
+	*(*int32)(unsafe.Add(a, uint32(cx))) = dB + 1
+bL:
+	dC = *(*int32)(unsafe.Add(a, uint32(L)))
+	if 1073741823 < dC {
 		goto ad
 	}
-	me = m.G1
-	mf = m.G5
-	if v == mf {
+	dD = dC + -1
+	*(*int32)(unsafe.Add(a, uint32(L))) = dD
+	if dD != 0 {
 		goto ad
 	}
-	b0 = fy
-	b1 = ft
-	b2 = v
-	b3 = me + 29314
-	b4 = l
-	b5 = 0
-	goto l
-ac:
-	fY = *(*int32)(unsafe.Add(a, uint32(l)))
-	if 1073741823 < fY {
-		goto ae
-	}
-	fZ = fY + -1
-	*(*int32)(unsafe.Add(a, uint32(l))) = fZ
-	if fZ != 0 {
-		goto ae
-	}
-	m.Env.X_Py_Dealloc(m, l)
+	m.Env.X_Py_Dealloc(m, L)
 	a = m.M
-ae:
-	f0 = m.G1
-	f1 = *(*int32)(unsafe.Add(a, uint32(f0)+uint32(_consts[48])))
-	cJ = *(*int32)(unsafe.Add(a, uint32(f0)+uint32(_consts[0])))
-	mw = *(*int32)(unsafe.Add(a, uint32(cJ)+4))
-	f2 = *(*int32)(unsafe.Add(a, uint32(mw)+76))
-	if f2 == 0 {
-		goto bW
-	}
-	mx = m.T0[f2].(func(*base.Module, int32, int32, int32) int32)(m, cJ, f1, 0)
-	a = m.M
-	f3 = mx
-bX:
-	cK = 1
-	if 0 <= f3 {
-		goto bY
-	}
-	d = cK
-	c = b
-	e = 76
-	goto a
 ad:
-	fz = 0
-	fA = m.G1
-	mg = *(*int32)(unsafe.Add(a, uint32(fA)+uint32(_consts[1])))
-	mh = *(*int32)(unsafe.Add(a, uint32(fA)+uint32(_consts[48])))
-	mi = m.Env.PyDict_SetItem(m, mg, mh, v)
+	aB = cy
+	a3 = cx
+	dE = b + 312
+	dF = 1
+	goto bB
+bD:
+	dM = 0
+	dN = m.Env.PyObject_IsTrue(m, d)
 	a = m.M
-	if !(fz <= mi) {
-		fB = 0
-		z = 74
-		t = v
-		A = fz
-		B = fB
-		C = l
-		D = fB
-		goto d
+	kr = m.G5
+	if dM <= dN {
+		dP = dN
+		goto aa
 	}
-	fC = *(*int32)(unsafe.Add(a, uint32(v)))
-	if 1073741823 < fC {
-		goto af
-	}
-	fD = fC + -1
-	*(*int32)(unsafe.Add(a, uint32(v))) = fD
-	if fD != 0 {
-		goto af
-	}
-	m.Env.X_Py_Dealloc(m, v)
-	a = m.M
+	h = d
+	i = 1813
+	j = kr
+	k = dM
+	goto a
+ae:
+	h = d
+	i = 1817
+	j = jf
+	k = 0
+	goto a
+q:
+	je = 0
+	at = ca
+	au = je
+	av = cb
+	aw = je
+	ax = cc
+	ay = ce
+	az = cd
+	goto f
 af:
-	mj = m.G1
-	mk = *(*int32)(unsafe.Add(a, uint32(mj)+uint32(_consts[40])))
-	U = Fn1657(m, mk)
-	a = m.M
-	if U == 0 {
-		goto A
-	}
-	ml = m.G1
-	fE = *(*int32)(unsafe.Add(a, uint32(ml)+uint32(_consts[27])))
-	mm = *(*int32)(unsafe.Add(a, uint32(U)+4))
-	fF = *(*int32)(unsafe.Add(a, uint32(mm)+72))
-	if fF == 0 {
-		goto bZ
-	}
-	mn = m.T0[fF].(func(*base.Module, int32, int32) int32)(m, U, fE)
-	a = m.M
-	r = mn
-b0:
-	if r != 0 {
-		goto b1
-	}
-	fG = 0
-	F = fG
-	G = 75
-	H = U
-	I = l
-	J = fG
-	goto f
-bZ:
-	mo = m.Env.PyObject_GetAttr(m, U, fE)
-	a = m.M
-	r = mo
-	goto b0
-b1:
-	fH = *(*int32)(unsafe.Add(a, uint32(U)))
-	if 1073741823 < fH {
+	i8 = *(*int32)(unsafe.Add(a, uint32(y)))
+	if 1073741823 < i8 {
 		goto ag
 	}
-	fI = fH + -1
-	*(*int32)(unsafe.Add(a, uint32(U))) = fI
-	if fI != 0 {
+	i9 = i8 + -1
+	*(*int32)(unsafe.Add(a, uint32(y))) = i9
+	if i9 != 0 {
 		goto ag
-	}
-	m.Env.X_Py_Dealloc(m, U)
-	a = m.M
-ag:
-	mp = m.G1
-	mq = *(*int32)(unsafe.Add(a, uint32(mp)+uint32(_consts[48])))
-	aK = Fn1657(m, mq)
-	a = m.M
-	if aK == 0 {
-		ax = r
-		ay = 75
-		az = l
-		aA = 0
-		goto i
-	}
-	mr = m.G1
-	ms = *(*int32)(unsafe.Add(a, uint32(mr)+uint32(_consts[45])))
-	a4 = Fn1657(m, ms)
-	a = m.M
-	if a4 == 0 {
-		F = r
-		G = 75
-		H = aK
-		I = l
-		J = 0
-		goto f
-	}
-	mt = *(*int32)(unsafe.Add(a, uint32(r)+4))
-	mu = m.G32
-	if mt == mu {
-		goto b2
-	}
-	a5 = r
-	fN = -2147483646
-	cI = 0
-	fO = cd
-b3:
-	*(*int32)(unsafe.Add(a, uint32(b)+88)) = a4
-	*(*int32)(unsafe.Add(a, uint32(b)+80)) = cI
-	*(*int32)(unsafe.Add(a, uint32(b)+84)) = aK
-	bR = Fn1658(m, a5, fO, fN)
-	a = m.M
-	Fn1644(m, cI)
-	a = m.M
-	fP = *(*int32)(unsafe.Add(a, uint32(aK)))
-	if 1073741823 < fP {
-		goto ah
-	}
-	fQ = fP + -1
-	*(*int32)(unsafe.Add(a, uint32(aK))) = fQ
-	if fQ != 0 {
-		goto ah
-	}
-	m.Env.X_Py_Dealloc(m, aK)
-	a = m.M
-ah:
-	fR = *(*int32)(unsafe.Add(a, uint32(a4)))
-	if 1073741823 < fR {
-		goto ai
-	}
-	fS = fR + -1
-	*(*int32)(unsafe.Add(a, uint32(a4))) = fS
-	if fS != 0 {
-		goto ai
-	}
-	m.Env.X_Py_Dealloc(m, a4)
-	a = m.M
-ai:
-	fT = *(*int32)(unsafe.Add(a, uint32(a5)))
-	if 1073741823 < fT {
-		goto aj
-	}
-	fU = fT + -1
-	*(*int32)(unsafe.Add(a, uint32(a5))) = fU
-	if fU != 0 {
-		goto aj
-	}
-	m.Env.X_Py_Dealloc(m, a5)
-	a = m.M
-aj:
-	if bR == 0 {
-		goto A
-	}
-	fV = *(*int32)(unsafe.Add(a, uint32(bR)))
-	if 1073741823 < fV {
-		goto ak
-	}
-	fW = fV + -1
-	*(*int32)(unsafe.Add(a, uint32(bR))) = fW
-	if fW != 0 {
-		goto ak
-	}
-	m.Env.X_Py_Dealloc(m, bR)
-	a = m.M
-ak:
-	fX = fw + 1
-	mv = *(*int32)(unsafe.Add(a, uint32(l)+8))
-	if fX < mv {
-		fw = fX
-		cF = cF + 4
-		goto bU
-	}
-	goto ac
-b2:
-	cG = *(*int32)(unsafe.Add(a, uint32(r)+8))
-	cH = *(*int32)(unsafe.Add(a, uint32(r)+12))
-	fJ = *(*int32)(unsafe.Add(a, uint32(cH)))
-	if 1073741823 < fJ {
-		goto b4
-	}
-	*(*int32)(unsafe.Add(a, uint32(cH))) = fJ + 1
-b4:
-	fK = *(*int32)(unsafe.Add(a, uint32(cG)))
-	if 1073741823 < fK {
-		goto b5
-	}
-	*(*int32)(unsafe.Add(a, uint32(cG))) = fK + 1
-b5:
-	fL = *(*int32)(unsafe.Add(a, uint32(r)))
-	if 1073741823 < fL {
-		goto al
-	}
-	fM = fL + -1
-	*(*int32)(unsafe.Add(a, uint32(r))) = fM
-	if fM != 0 {
-		goto al
-	}
-	m.Env.X_Py_Dealloc(m, r)
-	a = m.M
-al:
-	a5 = cG
-	fN = 3
-	cI = cH
-	fO = b + 80
-	goto b3
-bW:
-	my = m.Env.PyObject_SetAttr(m, cJ, f1, int32(0))
-	a = m.M
-	f3 = my
-	goto bX
-bY:
-	a6 = m.G1
-	mz = *(*int32)(unsafe.Add(a, uint32(a6)+uint32(_consts[49])))
-	mA = *(*int32)(unsafe.Add(a, uint32(a6)+uint32(_consts[21])))
-	mB = *(*int32)(unsafe.Add(a, uint32(a6)+uint32(_consts[1])))
-	mC = *(*int32)(unsafe.Add(a, uint32(a6)+uint32(_consts[50])))
-	am = Fn1655(m, a6+724720, mz, 0, mA, mB, mC)
-	a = m.M
-	if am == 0 {
-		d = cK
-		c = b
-		e = 79
-		goto a
-	}
-	mD = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, am)
-	a = m.M
-	f4 = 0
-	f5 = m.G1
-	mE = *(*int32)(unsafe.Add(a, uint32(f5)+uint32(_consts[1])))
-	mF = *(*int32)(unsafe.Add(a, uint32(f5)+uint32(_consts[49])))
-	mG = m.Env.PyDict_SetItem(m, mE, mF, am)
-	a = m.M
-	if !(f4 <= mG) {
-		bX = 79
-		bY = am
-		bZ = f4
-		goto m
-	}
-	f6 = *(*int32)(unsafe.Add(a, uint32(am)))
-	if 1073741823 < f6 {
-		goto am
-	}
-	f7 = f6 + -1
-	*(*int32)(unsafe.Add(a, uint32(am))) = f7
-	if f7 != 0 {
-		goto am
-	}
-	m.Env.X_Py_Dealloc(m, am)
-	a = m.M
-am:
-	mH = m.G1
-	mI = *(*int32)(unsafe.Add(a, uint32(mH)+uint32(_consts[51])))
-	k = m.Env.PyUnicode_Split(m, mI, int32(0), int32(-1))
-	a = m.M
-	if k == 0 {
-		d = cK
-		c = b
-		e = 81
-		goto a
-	}
-	f8 = *(*int32)(unsafe.Add(a, uint32(k)+4))
-	mJ = m.G11
-	if f8 != mJ {
-		f9 = m.G1
-		mK = *(*int32)(unsafe.Add(a, uint32(f8)+12))
-		*(*int32)(unsafe.Add(a, uint32(b)+16)) = f9 + 7995
-		*(*int32)(unsafe.Add(a, uint32(b)+20)) = mK
-		mL = m.G16
-		mM = *(*int32)(unsafe.Add(a, uint32(mL)))
-		mN = m.Env.PyErr_Format(m, mM, f9+28805, b+16)
-		a = m.M
-		bX = 81
-		bY = k
-		bZ = 0
-		goto m
-	}
-	a7 = *(*int32)(unsafe.Add(a, uint32(k)))
-	if 1073741823 < a7 {
-		goto r
-	}
-	*(*int32)(unsafe.Add(a, uint32(k))) = a7 + 1
-	if a7 == 1073741823 {
-		goto r
-	}
-	*(*int32)(unsafe.Add(a, uint32(k))) = a7
-	if a7 != 0 {
-		goto r
-	}
-	m.Env.X_Py_Dealloc(m, k)
-	a = m.M
-r:
-	mO = *(*int32)(unsafe.Add(a, uint32(k)+8))
-	if mO < 1 {
-		goto an
-	}
-	ga = 0
-	cL = ga
-	gb = ga
-b6:
-	mP = *(*int32)(unsafe.Add(a, uint32(k)+12))
-	w = *(*int32)(unsafe.Add(a, uint32(mP+cL)))
-	gc = *(*int32)(unsafe.Add(a, uint32(w)))
-	if 1073741823 < gc {
-		goto b7
-	}
-	*(*int32)(unsafe.Add(a, uint32(w))) = gc + 1
-b7:
-	gd = *(*int32)(unsafe.Add(a, uint32(w)+4))
-	mQ = m.G33
-	if gd == mQ {
-		goto ao
-	}
-	mR = m.G1
-	mS = m.G5
-	if w == mS {
-		goto ao
-	}
-	b0 = gd
-	b1 = 81
-	b2 = k
-	b3 = mR + 29314
-	b4 = w
-	b5 = 0
-	goto l
-an:
-	gI = *(*int32)(unsafe.Add(a, uint32(k)))
-	if 1073741823 < gI {
-		goto ap
-	}
-	gJ = gI + -1
-	*(*int32)(unsafe.Add(a, uint32(k))) = gJ
-	if gJ != 0 {
-		goto ap
-	}
-	m.Env.X_Py_Dealloc(m, k)
-	a = m.M
-ap:
-	gK = m.G1
-	gL = *(*int32)(unsafe.Add(a, uint32(gK)+uint32(_consts[52])))
-	cR = *(*int32)(unsafe.Add(a, uint32(gK)+uint32(_consts[0])))
-	nb = *(*int32)(unsafe.Add(a, uint32(cR)+4))
-	gM = *(*int32)(unsafe.Add(a, uint32(nb)+76))
-	if gM == 0 {
-		goto b8
-	}
-	nc = m.T0[gM].(func(*base.Module, int32, int32, int32) int32)(m, cR, gL, 0)
-	a = m.M
-	gN = nc
-b9:
-	o = 1
-	if 0 <= gN {
-		goto ca
-	}
-	d = o
-	c = b
-	e = 83
-	goto a
-ao:
-	ge = 0
-	gf = m.G1
-	mT = *(*int32)(unsafe.Add(a, uint32(gf)+uint32(_consts[1])))
-	mU = *(*int32)(unsafe.Add(a, uint32(gf)+uint32(_consts[52])))
-	mV = m.Env.PyDict_SetItem(m, mT, mU, w)
-	a = m.M
-	if !(ge <= mV) {
-		gg = 0
-		z = 81
-		t = k
-		A = ge
-		B = gg
-		C = w
-		D = gg
-		goto d
-	}
-	gh = *(*int32)(unsafe.Add(a, uint32(w)))
-	if 1073741823 < gh {
-		goto aq
-	}
-	gi = gh + -1
-	*(*int32)(unsafe.Add(a, uint32(w))) = gi
-	if gi != 0 {
-		goto aq
-	}
-	m.Env.X_Py_Dealloc(m, w)
-	a = m.M
-aq:
-	aL = 82
-	cM = 0
-	mW = m.G1
-	mX = *(*int32)(unsafe.Add(a, uint32(mW)+uint32(_consts[40])))
-	V = Fn1657(m, mX)
-	a = m.M
-	if V == 0 {
-		iz = aL
-		iA = k
-		iB = 0
-		iC = cM
-		goto E
-	}
-	mY = m.G1
-	gj = *(*int32)(unsafe.Add(a, uint32(mY)+uint32(_consts[27])))
-	mZ = *(*int32)(unsafe.Add(a, uint32(V)+4))
-	gk = *(*int32)(unsafe.Add(a, uint32(mZ)+72))
-	if gk == 0 {
-		goto cb
-	}
-	m0 = m.T0[gk].(func(*base.Module, int32, int32) int32)(m, V, gj)
-	a = m.M
-	q = m0
-cc:
-	if q != 0 {
-		goto cd
-	}
-	cN = 0
-	z = aL
-	t = k
-	A = cN
-	B = cN
-	C = cN
-	D = V
-	goto d
-cb:
-	m1 = m.Env.PyObject_GetAttr(m, V, gj)
-	a = m.M
-	q = m1
-	goto cc
-cd:
-	gl = *(*int32)(unsafe.Add(a, uint32(V)))
-	if 1073741823 < gl {
-		goto ar
-	}
-	gm = gl + -1
-	*(*int32)(unsafe.Add(a, uint32(V))) = gm
-	if gm != 0 {
-		goto ar
-	}
-	m.Env.X_Py_Dealloc(m, V)
-	a = m.M
-ar:
-	m2 = m.G1
-	m3 = *(*int32)(unsafe.Add(a, uint32(m2)+uint32(_consts[52])))
-	aM = Fn1657(m, m3)
-	a = m.M
-	if aM == 0 {
-		gn = 0
-		z = aL
-		t = k
-		A = gn
-		B = q
-		C = gn
-		D = cM
-		goto d
-	}
-	m4 = m.G1
-	m5 = *(*int32)(unsafe.Add(a, uint32(m4)+uint32(_consts[53])))
-	aN = m.Env.PyNumber_Add(m, m5, aM)
-	a = m.M
-	if aN == 0 {
-		gp = 0
-		z = aL
-		t = k
-		A = gp
-		B = q
-		C = gp
-		D = aM
-		goto d
-	}
-	gq = *(*int32)(unsafe.Add(a, uint32(aM)))
-	if 1073741823 < gq {
-		goto as
-	}
-	gr = gq + -1
-	*(*int32)(unsafe.Add(a, uint32(aM))) = gr
-	if gr != 0 {
-		goto as
-	}
-	m.Env.X_Py_Dealloc(m, aM)
-	a = m.M
-as:
-	m6 = m.G1
-	m7 = *(*int32)(unsafe.Add(a, uint32(m6)+uint32(_consts[49])))
-	a8 = Fn1657(m, m7)
-	a = m.M
-	if a8 == 0 {
-		z = aL
-		t = k
-		A = aN
-		B = q
-		C = 0
-		D = cM
-		goto d
-	}
-	m8 = *(*int32)(unsafe.Add(a, uint32(q)+4))
-	m9 = m.G32
-	if m8 == m9 {
-		goto ce
-	}
-	gw = -2147483646
-	gx = cd
-	a9 = q
-	cQ = 0
-cf:
-	*(*int32)(unsafe.Add(a, uint32(b)+88)) = a8
-	*(*int32)(unsafe.Add(a, uint32(b)+80)) = cQ
-	*(*int32)(unsafe.Add(a, uint32(b)+84)) = aN
-	bS = Fn1658(m, a9, gx, gw)
-	a = m.M
-	Fn1644(m, cQ)
-	a = m.M
-	gy = *(*int32)(unsafe.Add(a, uint32(aN)))
-	if 1073741823 < gy {
-		goto at
-	}
-	gz = gy + -1
-	*(*int32)(unsafe.Add(a, uint32(aN))) = gz
-	if gz != 0 {
-		goto at
-	}
-	m.Env.X_Py_Dealloc(m, aN)
-	a = m.M
-at:
-	gA = *(*int32)(unsafe.Add(a, uint32(a8)))
-	if 1073741823 < gA {
-		goto au
-	}
-	gB = gA + -1
-	*(*int32)(unsafe.Add(a, uint32(a8))) = gB
-	if gB != 0 {
-		goto au
-	}
-	m.Env.X_Py_Dealloc(m, a8)
-	a = m.M
-au:
-	gC = *(*int32)(unsafe.Add(a, uint32(a9)))
-	if 1073741823 < gC {
-		goto av
-	}
-	gD = gC + -1
-	*(*int32)(unsafe.Add(a, uint32(a9))) = gD
-	if gD != 0 {
-		goto av
-	}
-	m.Env.X_Py_Dealloc(m, a9)
-	a = m.M
-av:
-	if bS != 0 {
-		goto cg
-	}
-	gE = 0
-	g = aL
-	h = k
-	i = gE
-	j = gE
-	goto b
-ce:
-	cO = *(*int32)(unsafe.Add(a, uint32(q)+8))
-	cP = *(*int32)(unsafe.Add(a, uint32(q)+12))
-	gs = *(*int32)(unsafe.Add(a, uint32(cP)))
-	if 1073741823 < gs {
-		goto ch
-	}
-	*(*int32)(unsafe.Add(a, uint32(cP))) = gs + 1
-ch:
-	gt = *(*int32)(unsafe.Add(a, uint32(cO)))
-	if 1073741823 < gt {
-		goto ci
-	}
-	*(*int32)(unsafe.Add(a, uint32(cO))) = gt + 1
-ci:
-	gu = *(*int32)(unsafe.Add(a, uint32(q)))
-	if 1073741823 < gu {
-		goto aw
-	}
-	gv = gu + -1
-	*(*int32)(unsafe.Add(a, uint32(q))) = gv
-	if gv != 0 {
-		goto aw
-	}
-	m.Env.X_Py_Dealloc(m, q)
-	a = m.M
-aw:
-	gw = 3
-	gx = b + 80
-	a9 = cO
-	cQ = cP
-	goto cf
-cg:
-	gF = *(*int32)(unsafe.Add(a, uint32(bS)))
-	if 1073741823 < gF {
-		goto ax
-	}
-	gG = gF + -1
-	*(*int32)(unsafe.Add(a, uint32(bS))) = gG
-	if gG != 0 {
-		goto ax
-	}
-	m.Env.X_Py_Dealloc(m, bS)
-	a = m.M
-ax:
-	gH = gb + 1
-	na = *(*int32)(unsafe.Add(a, uint32(k)+8))
-	if gH < na {
-		cL = cL + 4
-		gb = gH
-		goto b6
-	}
-	goto an
-b8:
-	nd = m.Env.PyObject_SetAttr(m, cR, gL, int32(0))
-	a = m.M
-	gN = nd
-	goto b9
-ca:
-	ba = m.G1
-	ne = *(*int32)(unsafe.Add(a, uint32(ba)+uint32(_consts[54])))
-	nf = *(*int32)(unsafe.Add(a, uint32(ba)+uint32(_consts[21])))
-	ng = *(*int32)(unsafe.Add(a, uint32(ba)+uint32(_consts[1])))
-	nh = *(*int32)(unsafe.Add(a, uint32(ba)+uint32(_consts[55])))
-	an = Fn1655(m, ba+724736, ne, 0, nf, ng, nh)
-	a = m.M
-	if an == 0 {
-		d = o
-		c = b
-		e = 86
-		goto a
-	}
-	ni = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, an)
-	a = m.M
-	gO = 0
-	gP = m.G1
-	nj = *(*int32)(unsafe.Add(a, uint32(gP)+uint32(_consts[1])))
-	nk = *(*int32)(unsafe.Add(a, uint32(gP)+uint32(_consts[54])))
-	nl = m.Env.PyDict_SetItem(m, nj, nk, an)
-	a = m.M
-	if !(gO <= nl) {
-		g = 86
-		h = an
-		i = gO
-		j = 0
-		goto b
-	}
-	gQ = *(*int32)(unsafe.Add(a, uint32(an)))
-	if 1073741823 < gQ {
-		goto ay
-	}
-	gR = gQ + -1
-	*(*int32)(unsafe.Add(a, uint32(an))) = gR
-	if gR != 0 {
-		goto ay
-	}
-	m.Env.X_Py_Dealloc(m, an)
-	a = m.M
-ay:
-	nm = m.G1
-	nn = *(*int32)(unsafe.Add(a, uint32(nm)+uint32(_consts[40])))
-	W = Fn1657(m, nn)
-	a = m.M
-	if W == 0 {
-		d = o
-		c = b
-		e = 94
-		goto a
-	}
-	no = m.G1
-	gS = *(*int32)(unsafe.Add(a, uint32(no)+uint32(_consts[27])))
-	np = *(*int32)(unsafe.Add(a, uint32(W)+4))
-	gT = *(*int32)(unsafe.Add(a, uint32(np)+72))
-	if gT == 0 {
-		goto cj
-	}
-	nq = m.T0[gT].(func(*base.Module, int32, int32) int32)(m, W, gS)
-	a = m.M
-	ao = nq
-ck:
-	if ao != 0 {
-		goto cl
-	}
-	iI = 94
-	iJ = W
-	goto C
-cj:
-	nr = m.Env.PyObject_GetAttr(m, W, gS)
-	a = m.M
-	ao = nr
-	goto ck
-cl:
-	gU = *(*int32)(unsafe.Add(a, uint32(W)))
-	if 1073741823 < gU {
-		goto az
-	}
-	gV = gU + -1
-	*(*int32)(unsafe.Add(a, uint32(W))) = gV
-	if gV != 0 {
-		goto az
-	}
-	m.Env.X_Py_Dealloc(m, W)
-	a = m.M
-az:
-	ns = m.G1
-	nt = *(*int32)(unsafe.Add(a, uint32(ns)+uint32(_consts[54])))
-	bb = Fn1657(m, nt)
-	a = m.M
-	if bb == 0 {
-		ae = b
-		af = 95
-		ag = ao
-		goto h
-	}
-	*(*int32)(unsafe.Add(a, uint32(b)+80)) = 0
-	nu = m.G1
-	nv = *(*int32)(unsafe.Add(a, uint32(nu)+uint32(_consts[56])))
-	*(*int32)(unsafe.Add(a, uint32(b)+84)) = nv
-	*(*int32)(unsafe.Add(a, uint32(b)+88)) = bb
-	bT = Fn1658(m, ao, b+84, -2147483646)
-	a = m.M
-	gW = *(*int32)(unsafe.Add(a, uint32(bb)))
-	if 1073741823 < gW {
-		goto aA
-	}
-	gX = gW + -1
-	*(*int32)(unsafe.Add(a, uint32(bb))) = gX
-	if gX != 0 {
-		goto aA
-	}
-	m.Env.X_Py_Dealloc(m, bb)
-	a = m.M
-aA:
-	gY = *(*int32)(unsafe.Add(a, uint32(ao)))
-	if 1073741823 < gY {
-		goto aB
-	}
-	gZ = gY + -1
-	*(*int32)(unsafe.Add(a, uint32(ao))) = gZ
-	if gZ != 0 {
-		goto aB
-	}
-	m.Env.X_Py_Dealloc(m, ao)
-	a = m.M
-aB:
-	if bT == 0 {
-		d = o
-		c = b
-		e = 94
-		goto a
-	}
-	g0 = *(*int32)(unsafe.Add(a, uint32(bT)))
-	if 1073741823 < g0 {
-		goto aC
-	}
-	g1 = g0 + -1
-	*(*int32)(unsafe.Add(a, uint32(bT))) = g1
-	if g1 != 0 {
-		goto aC
-	}
-	m.Env.X_Py_Dealloc(m, bT)
-	a = m.M
-aC:
-	g2 = 0
-	bc = m.G1
-	nw = *(*int32)(unsafe.Add(a, uint32(bc)+uint32(_consts[57])))
-	nx = *(*int32)(unsafe.Add(a, uint32(bc)+uint32(_consts[21])))
-	ny = *(*int32)(unsafe.Add(a, uint32(bc)+uint32(_consts[1])))
-	nz = *(*int32)(unsafe.Add(a, uint32(bc)+uint32(_consts[58])))
-	ap = Fn1655(m, bc+724752, nw, g2, nx, ny, nz)
-	a = m.M
-	if ap == 0 {
-		d = o
-		c = b
-		e = 98
-		goto a
-	}
-	nA = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, ap)
-	a = m.M
-	g3 = m.G1
-	nB = *(*int32)(unsafe.Add(a, uint32(g3)+uint32(_consts[1])))
-	nC = *(*int32)(unsafe.Add(a, uint32(g3)+uint32(_consts[57])))
-	nD = m.Env.PyDict_SetItem(m, nB, nC, ap)
-	a = m.M
-	if !(0 <= nD) {
-		g = 98
-		h = ap
-		i = g2
-		j = 0
-		goto b
-	}
-	g4 = *(*int32)(unsafe.Add(a, uint32(ap)))
-	if 1073741823 < g4 {
-		goto aD
-	}
-	g5 = g4 + -1
-	*(*int32)(unsafe.Add(a, uint32(ap))) = g5
-	if g5 != 0 {
-		goto aD
-	}
-	m.Env.X_Py_Dealloc(m, ap)
-	a = m.M
-aD:
-	g6 = 0
-	bd = m.G1
-	nE = *(*int32)(unsafe.Add(a, uint32(bd)+uint32(_consts[59])))
-	nF = *(*int32)(unsafe.Add(a, uint32(bd)+uint32(_consts[21])))
-	nG = *(*int32)(unsafe.Add(a, uint32(bd)+uint32(_consts[1])))
-	nH = *(*int32)(unsafe.Add(a, uint32(bd)+uint32(_consts[60])))
-	aq = Fn1655(m, bd+724768, nE, g6, nF, nG, nH)
-	a = m.M
-	if aq == 0 {
-		d = o
-		c = b
-		e = 115
-		goto a
-	}
-	nI = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, aq)
-	a = m.M
-	g7 = m.G1
-	nJ = *(*int32)(unsafe.Add(a, uint32(g7)+uint32(_consts[1])))
-	nK = *(*int32)(unsafe.Add(a, uint32(g7)+uint32(_consts[59])))
-	nL = m.Env.PyDict_SetItem(m, nJ, nK, aq)
-	a = m.M
-	if !(0 <= nL) {
-		g = 115
-		h = aq
-		i = g6
-		j = 0
-		goto b
-	}
-	g8 = *(*int32)(unsafe.Add(a, uint32(aq)))
-	if 1073741823 < g8 {
-		goto aE
-	}
-	g9 = g8 + -1
-	*(*int32)(unsafe.Add(a, uint32(aq))) = g9
-	if g9 != 0 {
-		goto aE
-	}
-	m.Env.X_Py_Dealloc(m, aq)
-	a = m.M
-aE:
-	ha = 0
-	be = m.G1
-	nM = *(*int32)(unsafe.Add(a, uint32(be)+uint32(_consts[61])))
-	nN = *(*int32)(unsafe.Add(a, uint32(be)+uint32(_consts[21])))
-	nO = *(*int32)(unsafe.Add(a, uint32(be)+uint32(_consts[1])))
-	nP = *(*int32)(unsafe.Add(a, uint32(be)+uint32(_consts[62])))
-	ar = Fn1655(m, be+724784, nM, ha, nN, nO, nP)
-	a = m.M
-	if ar == 0 {
-		d = o
-		c = b
-		e = 132
-		goto a
-	}
-	nQ = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, ar)
-	a = m.M
-	hb = m.G1
-	nR = *(*int32)(unsafe.Add(a, uint32(hb)+uint32(_consts[1])))
-	nS = *(*int32)(unsafe.Add(a, uint32(hb)+uint32(_consts[61])))
-	nT = m.Env.PyDict_SetItem(m, nR, nS, ar)
-	a = m.M
-	if !(0 <= nT) {
-		g = 132
-		h = ar
-		i = ha
-		j = 0
-		goto b
-	}
-	hc = *(*int32)(unsafe.Add(a, uint32(ar)))
-	if 1073741823 < hc {
-		goto aF
-	}
-	hd = hc + -1
-	*(*int32)(unsafe.Add(a, uint32(ar))) = hd
-	if hd != 0 {
-		goto aF
-	}
-	m.Env.X_Py_Dealloc(m, ar)
-	a = m.M
-aF:
-	bf = m.G1
-	nU = *(*int32)(unsafe.Add(a, uint32(bf)+uint32(_consts[63])))
-	nV = *(*int32)(unsafe.Add(a, uint32(bf)+uint32(_consts[21])))
-	nW = *(*int32)(unsafe.Add(a, uint32(bf)+uint32(_consts[1])))
-	nX = *(*int32)(unsafe.Add(a, uint32(bf)+uint32(_consts[64])))
-	X = Fn1655(m, bf+724800, nU, 0, nV, nW, nX)
-	a = m.M
-	if X == 0 {
-		d = o
-		c = b
-		e = 172
-		goto a
-	}
-	nY = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, X)
-	a = m.M
-	nZ = m.G1
-	cS = *(*int32)(unsafe.Add(a, uint32(nZ)+uint32(_consts[65])))
-	*(*int32)(unsafe.Add(a, uint32(X)+64)) = cS
-	he = *(*int32)(unsafe.Add(a, uint32(cS)))
-	if 1073741823 < he {
-		goto cm
-	}
-	*(*int32)(unsafe.Add(a, uint32(cS))) = he + 1
-cm:
-	hf = 0
-	hg = m.G1
-	n0 = *(*int32)(unsafe.Add(a, uint32(hg)+uint32(_consts[1])))
-	n1 = *(*int32)(unsafe.Add(a, uint32(hg)+uint32(_consts[63])))
-	n2 = m.Env.PyDict_SetItem(m, n0, n1, X)
-	a = m.M
-	if !(hf <= n2) {
-		g = 172
-		h = X
-		i = hf
-		j = 0
-		goto b
-	}
-	hh = *(*int32)(unsafe.Add(a, uint32(X)))
-	if 1073741823 < hh {
-		goto aG
-	}
-	hi = hh + -1
-	*(*int32)(unsafe.Add(a, uint32(X))) = hi
-	if hi != 0 {
-		goto aG
-	}
-	m.Env.X_Py_Dealloc(m, X)
-	a = m.M
-aG:
-	n3 = m.G1
-	n4 = *(*int32)(unsafe.Add(a, uint32(n3)+uint32(_consts[40])))
-	Y = Fn1657(m, n4)
-	a = m.M
-	if Y == 0 {
-		d = o
-		c = b
-		e = 184
-		goto a
-	}
-	n5 = m.G1
-	hj = *(*int32)(unsafe.Add(a, uint32(n5)+uint32(_consts[33])))
-	n6 = *(*int32)(unsafe.Add(a, uint32(Y)+4))
-	hk = *(*int32)(unsafe.Add(a, uint32(n6)+72))
-	if hk == 0 {
-		goto cn
-	}
-	n7 = m.T0[hk].(func(*base.Module, int32, int32) int32)(m, Y, hj)
-	a = m.M
-	as = n7
-co:
-	if as != 0 {
-		goto cp
-	}
-	iI = 184
-	iJ = Y
-	goto C
-cn:
-	n8 = m.Env.PyObject_GetAttr(m, Y, hj)
-	a = m.M
-	as = n8
-	goto co
-cp:
-	hl = *(*int32)(unsafe.Add(a, uint32(Y)))
-	if 1073741823 < hl {
-		goto aH
-	}
-	hm = hl + -1
-	*(*int32)(unsafe.Add(a, uint32(Y))) = hm
-	if hm != 0 {
-		goto aH
-	}
-	m.Env.X_Py_Dealloc(m, Y)
-	a = m.M
-aH:
-	n9 = m.G1
-	oa = *(*int32)(unsafe.Add(a, uint32(n9)+uint32(_consts[63])))
-	bg = Fn1657(m, oa)
-	a = m.M
-	if bg == 0 {
-		bX = 184
-		bY = as
-		bZ = 0
-		goto m
-	}
-	ob = m.G33
-	*(*int32)(unsafe.Add(a, uint32(b)+84)) = ob
-	*(*int32)(unsafe.Add(a, uint32(b)+80)) = 0
-	*(*int32)(unsafe.Add(a, uint32(b)+88)) = bg
-	bU = Fn1658(m, as, b+84, -2147483646)
-	a = m.M
-	hn = *(*int32)(unsafe.Add(a, uint32(bg)))
-	if 1073741823 < hn {
-		goto aI
-	}
-	ho = hn + -1
-	*(*int32)(unsafe.Add(a, uint32(bg))) = ho
-	if ho != 0 {
-		goto aI
-	}
-	m.Env.X_Py_Dealloc(m, bg)
-	a = m.M
-aI:
-	hp = *(*int32)(unsafe.Add(a, uint32(as)))
-	if 1073741823 < hp {
-		goto aJ
-	}
-	hq = hp + -1
-	*(*int32)(unsafe.Add(a, uint32(as))) = hq
-	if hq != 0 {
-		goto aJ
-	}
-	m.Env.X_Py_Dealloc(m, as)
-	a = m.M
-aJ:
-	if bU == 0 {
-		d = o
-		c = b
-		e = 184
-		goto a
-	}
-	hr = *(*int32)(unsafe.Add(a, uint32(bU)))
-	if 1073741823 < hr {
-		goto aK
-	}
-	hs = hr + -1
-	*(*int32)(unsafe.Add(a, uint32(bU))) = hs
-	if hs != 0 {
-		goto aK
-	}
-	m.Env.X_Py_Dealloc(m, bU)
-	a = m.M
-aK:
-	bh = m.G1
-	oc = *(*int32)(unsafe.Add(a, uint32(bh)+uint32(_consts[66])))
-	od = *(*int32)(unsafe.Add(a, uint32(bh)+uint32(_consts[21])))
-	oe = *(*int32)(unsafe.Add(a, uint32(bh)+uint32(_consts[1])))
-	of = *(*int32)(unsafe.Add(a, uint32(bh)+uint32(_consts[67])))
-	Z = Fn1655(m, bh+724816, oc, 0, od, oe, of)
-	a = m.M
-	if Z == 0 {
-		d = o
-		c = b
-		e = 187
-		goto a
-	}
-	og = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, Z)
-	a = m.M
-	oh = m.G1
-	cT = *(*int32)(unsafe.Add(a, uint32(oh)+uint32(_consts[68])))
-	*(*int32)(unsafe.Add(a, uint32(Z)+64)) = cT
-	ht = *(*int32)(unsafe.Add(a, uint32(cT)))
-	if 1073741823 < ht {
-		goto cq
-	}
-	*(*int32)(unsafe.Add(a, uint32(cT))) = ht + 1
-cq:
-	hu = 0
-	hv = m.G1
-	oi = *(*int32)(unsafe.Add(a, uint32(hv)+uint32(_consts[1])))
-	oj = *(*int32)(unsafe.Add(a, uint32(hv)+uint32(_consts[66])))
-	ok = m.Env.PyDict_SetItem(m, oi, oj, Z)
-	a = m.M
-	if !(hu <= ok) {
-		g = 187
-		h = Z
-		i = hu
-		j = 0
-		goto b
-	}
-	hw = *(*int32)(unsafe.Add(a, uint32(Z)))
-	if 1073741823 < hw {
-		goto aL
-	}
-	hx = hw + -1
-	*(*int32)(unsafe.Add(a, uint32(Z))) = hx
-	if hx != 0 {
-		goto aL
-	}
-	m.Env.X_Py_Dealloc(m, Z)
-	a = m.M
-aL:
-	ol = m.G1
-	om = *(*int32)(unsafe.Add(a, uint32(ol)+uint32(_consts[40])))
-	aa = Fn1657(m, om)
-	a = m.M
-	if aa == 0 {
-		d = o
-		c = b
-		e = 217
-		goto a
-	}
-	on = m.G1
-	hy = *(*int32)(unsafe.Add(a, uint32(on)+uint32(_consts[33])))
-	oo = *(*int32)(unsafe.Add(a, uint32(aa)+4))
-	hz = *(*int32)(unsafe.Add(a, uint32(oo)+72))
-	if hz == 0 {
-		goto cr
-	}
-	op = m.T0[hz].(func(*base.Module, int32, int32) int32)(m, aa, hy)
-	a = m.M
-	x = op
-cs:
-	hA = 0
-	if x != 0 {
-		goto ct
-	}
-	iK = 217
-	iL = aa
-	iM = hA
-	goto B
-cr:
-	oq = m.Env.PyObject_GetAttr(m, aa, hy)
-	a = m.M
-	x = oq
-	goto cs
-ct:
-	hB = *(*int32)(unsafe.Add(a, uint32(aa)))
-	if 1073741823 < hB {
-		goto aM
-	}
-	hC = hB + -1
-	*(*int32)(unsafe.Add(a, uint32(aa))) = hC
-	if hC != 0 {
-		goto aM
-	}
-	m.Env.X_Py_Dealloc(m, aa)
-	a = m.M
-aM:
-	or = m.G1
-	os = *(*int32)(unsafe.Add(a, uint32(or)+uint32(_consts[15])))
-	ab = Fn1657(m, os)
-	a = m.M
-	if ab == 0 {
-		ae = b
-		af = 217
-		ag = x
-		goto h
-	}
-	ot = m.G1
-	hD = *(*int32)(unsafe.Add(a, uint32(ot)+uint32(_consts[56])))
-	ou = *(*int32)(unsafe.Add(a, uint32(ab)+4))
-	hE = *(*int32)(unsafe.Add(a, uint32(ou)+72))
-	if hE == 0 {
-		goto cu
-	}
-	ov = m.T0[hE].(func(*base.Module, int32, int32) int32)(m, ab, hD)
-	a = m.M
-	E = ov
-cv:
-	if E != 0 {
-		goto cw
-	}
-	F = 0
-	G = 217
-	H = ab
-	I = hA
-	J = x
-	goto f
-cu:
-	ow = m.Env.PyObject_GetAttr(m, ab, hD)
-	a = m.M
-	E = ow
-	goto cv
-cw:
-	hF = *(*int32)(unsafe.Add(a, uint32(ab)))
-	if 1073741823 < hF {
-		goto aN
-	}
-	hG = hF + -1
-	*(*int32)(unsafe.Add(a, uint32(ab))) = hG
-	if hG != 0 {
-		goto aN
-	}
-	m.Env.X_Py_Dealloc(m, ab)
-	a = m.M
-aN:
-	ox = m.G1
-	hH = *(*int32)(unsafe.Add(a, uint32(ox)+uint32(_consts[69])))
-	oy = *(*int32)(unsafe.Add(a, uint32(E)+4))
-	hI = *(*int32)(unsafe.Add(a, uint32(oy)+72))
-	if hI == 0 {
-		goto cx
-	}
-	oz = m.T0[hI].(func(*base.Module, int32, int32) int32)(m, E, hH)
-	a = m.M
-	at = oz
-cy:
-	if at != 0 {
-		goto cz
-	}
-	hJ = 0
-	bn = 217
-	bo = E
-	bp = hJ
-	bq = hJ
-	br = x
-	goto p
-cx:
-	oA = m.Env.PyObject_GetAttr(m, E, hH)
-	a = m.M
-	at = oA
-	goto cy
-cz:
-	hK = *(*int32)(unsafe.Add(a, uint32(E)))
-	if 1073741823 < hK {
-		goto aO
-	}
-	hL = hK + -1
-	*(*int32)(unsafe.Add(a, uint32(E))) = hL
-	if hL != 0 {
-		goto aO
-	}
-	m.Env.X_Py_Dealloc(m, E)
-	a = m.M
-aO:
-	oB = m.G1
-	oC = *(*int32)(unsafe.Add(a, uint32(oB)+uint32(_consts[66])))
-	bi = Fn1657(m, oC)
-	a = m.M
-	if bi == 0 {
-		iE = 217
-		iF = at
-		iG = x
-		goto D
-	}
-	*(*int32)(unsafe.Add(a, uint32(b)+88)) = bi
-	*(*int32)(unsafe.Add(a, uint32(b)+80)) = 0
-	*(*int32)(unsafe.Add(a, uint32(b)+84)) = at
-	bV = Fn1658(m, x, b+84, -2147483646)
-	a = m.M
-	hM = *(*int32)(unsafe.Add(a, uint32(at)))
-	if 1073741823 < hM {
-		goto aP
-	}
-	hN = hM + -1
-	*(*int32)(unsafe.Add(a, uint32(at))) = hN
-	if hN != 0 {
-		goto aP
-	}
-	m.Env.X_Py_Dealloc(m, at)
-	a = m.M
-aP:
-	hO = *(*int32)(unsafe.Add(a, uint32(bi)))
-	if 1073741823 < hO {
-		goto aQ
-	}
-	hP = hO + -1
-	*(*int32)(unsafe.Add(a, uint32(bi))) = hP
-	if hP != 0 {
-		goto aQ
-	}
-	m.Env.X_Py_Dealloc(m, bi)
-	a = m.M
-aQ:
-	hQ = *(*int32)(unsafe.Add(a, uint32(x)))
-	if 1073741823 < hQ {
-		goto aR
-	}
-	hR = hQ + -1
-	*(*int32)(unsafe.Add(a, uint32(x))) = hR
-	if hR != 0 {
-		goto aR
-	}
-	m.Env.X_Py_Dealloc(m, x)
-	a = m.M
-aR:
-	if bV == 0 {
-		d = o
-		c = b
-		e = 217
-		goto a
-	}
-	hS = *(*int32)(unsafe.Add(a, uint32(bV)))
-	if 1073741823 < hS {
-		goto aS
-	}
-	hT = hS + -1
-	*(*int32)(unsafe.Add(a, uint32(bV))) = hT
-	if hT != 0 {
-		goto aS
-	}
-	m.Env.X_Py_Dealloc(m, bV)
-	a = m.M
-aS:
-	bj = m.G1
-	oD = *(*int32)(unsafe.Add(a, uint32(bj)+uint32(_consts[70])))
-	oE = *(*int32)(unsafe.Add(a, uint32(bj)+uint32(_consts[21])))
-	oF = *(*int32)(unsafe.Add(a, uint32(bj)+uint32(_consts[1])))
-	oG = *(*int32)(unsafe.Add(a, uint32(bj)+uint32(_consts[71])))
-	ac = Fn1655(m, bj+724832, oD, 0, oE, oF, oG)
-	a = m.M
-	if ac == 0 {
-		d = o
-		c = b
-		e = 220
-		goto a
-	}
-	oH = m.Env.PyUnstable_Object_EnableDeferredRefcount(m, ac)
-	a = m.M
-	oI = m.G1
-	cU = *(*int32)(unsafe.Add(a, uint32(oI)+uint32(_consts[72])))
-	*(*int32)(unsafe.Add(a, uint32(ac)+64)) = cU
-	hU = *(*int32)(unsafe.Add(a, uint32(cU)))
-	if 1073741823 < hU {
-		goto cA
-	}
-	*(*int32)(unsafe.Add(a, uint32(cU))) = hU + 1
-cA:
-	hV = 0
-	hW = m.G1
-	oJ = *(*int32)(unsafe.Add(a, uint32(hW)+uint32(_consts[1])))
-	oK = *(*int32)(unsafe.Add(a, uint32(hW)+uint32(_consts[70])))
-	oL = m.Env.PyDict_SetItem(m, oJ, oK, ac)
-	a = m.M
-	if !(hV <= oL) {
-		g = 220
-		h = ac
-		i = hV
-		j = 0
-		goto b
-	}
-	hX = *(*int32)(unsafe.Add(a, uint32(ac)))
-	if 1073741823 < hX {
-		goto aT
-	}
-	hY = hX + -1
-	*(*int32)(unsafe.Add(a, uint32(ac))) = hY
-	if hY != 0 {
-		goto aT
-	}
-	m.Env.X_Py_Dealloc(m, ac)
-	a = m.M
-aT:
-	hZ = m.G1
-	oM = *(*int32)(unsafe.Add(a, uint32(hZ)+uint32(_consts[73])))
-	*(*int32)(unsafe.Add(a, uint32(b)+88)) = oM
-	pt = *(*int64)(unsafe.Add(a, uint32(hZ)+uint32(_consts[74])))
-	*(*int64)(unsafe.Add(a, uint32(b)+80)) = pt
-	n = m.Env.PyTuple_FromArray(m, b+80, int32(3))
-	a = m.M
-	if n == 0 {
-		d = o
-		c = b
-		e = 240
-		goto a
-	}
-	bk = *(*int32)(unsafe.Add(a, uint32(n)))
-	if 1073741823 < bk {
-		goto s
-	}
-	*(*int32)(unsafe.Add(a, uint32(n))) = bk + 1
-	if bk == 1073741823 {
-		goto s
-	}
-	*(*int32)(unsafe.Add(a, uint32(n))) = bk
-	if bk != 0 {
-		goto s
-	}
-	m.Env.X_Py_Dealloc(m, n)
-	a = m.M
-s:
-	cV = 16
-cB:
-	y = *(*int32)(unsafe.Add(a, uint32(n+cV)))
-	h0 = *(*int32)(unsafe.Add(a, uint32(y)))
-	if 1073741823 < h0 {
-		goto cC
-	}
-	*(*int32)(unsafe.Add(a, uint32(y))) = h0 + 1
-cC:
-	h1 = *(*int32)(unsafe.Add(a, uint32(y)+4))
-	oN = m.G8
-	if h1 == oN {
-		goto aU
-	}
-	oO = m.G1
-	oP = m.G5
-	if y == oP {
-		goto aU
-	}
-	b0 = h1
-	b1 = 240
-	b2 = y
-	b3 = oO + 66858
-	b4 = 0
-	b5 = n
-	goto l
-cD:
-	iq = *(*int32)(unsafe.Add(a, uint32(n)))
-	if 1073741823 < iq {
-		goto aV
-	}
-	ir = iq + -1
-	*(*int32)(unsafe.Add(a, uint32(n))) = ir
-	if ir != 0 {
-		goto aV
-	}
-	m.Env.X_Py_Dealloc(m, n)
-	a = m.M
-aV:
-	is = m.G1
-	it = *(*int32)(unsafe.Add(a, uint32(is)+uint32(_consts[75])))
-	cZ = *(*int32)(unsafe.Add(a, uint32(is)+uint32(_consts[0])))
-	o5 = *(*int32)(unsafe.Add(a, uint32(cZ)+4))
-	iu = *(*int32)(unsafe.Add(a, uint32(o5)+76))
-	if iu == 0 {
-		goto cE
-	}
-	o6 = m.T0[iu].(func(*base.Module, int32, int32, int32) int32)(m, cZ, it, 0)
-	a = m.M
-	iv = o6
-cF:
-	if 0 <= iv {
-		goto cG
-	}
-	d = 1
-	c = b
-	e = 242
-	goto a
-aU:
-	h2 = 0
-	h3 = m.G1
-	oQ = *(*int32)(unsafe.Add(a, uint32(h3)+uint32(_consts[1])))
-	oR = *(*int32)(unsafe.Add(a, uint32(h3)+uint32(_consts[75])))
-	oS = m.Env.PyDict_SetItem(m, oQ, oR, y)
-	a = m.M
-	if !(h2 <= oS) {
-		iz = 240
-		iA = y
-		iB = h2
-		iC = n
-		goto E
-	}
-	h4 = *(*int32)(unsafe.Add(a, uint32(y)))
-	if 1073741823 < h4 {
-		goto aW
-	}
-	h5 = h4 + -1
-	*(*int32)(unsafe.Add(a, uint32(y))) = h5
-	if h5 != 0 {
-		goto aW
 	}
 	m.Env.X_Py_Dealloc(m, y)
 	a = m.M
-aW:
-	oT = m.G1
-	oU = *(*int32)(unsafe.Add(a, uint32(oT)+uint32(_consts[40])))
-	ad = Fn1657(m, oU)
+ag:
+	ja = 1817
+	jb = 0
+	oq = m.G5
+	or = Fn1035(m)
 	a = m.M
-	if ad == 0 {
-		ae = b
-		af = 241
-		ag = n
-		goto h
-	}
-	oV = m.G1
-	h6 = *(*int32)(unsafe.Add(a, uint32(oV)+uint32(_consts[33])))
-	oW = *(*int32)(unsafe.Add(a, uint32(ad)+4))
-	h7 = *(*int32)(unsafe.Add(a, uint32(oW)+72))
-	if h7 == 0 {
-		goto cH
-	}
-	oX = m.T0[h7].(func(*base.Module, int32, int32) int32)(m, ad, h6)
-	a = m.M
-	s = oX
-cI:
-	if s != 0 {
-		goto cJ
-	}
-	iE = 241
-	iF = ad
-	iG = n
-	goto D
-cH:
-	oY = m.Env.PyObject_GetAttr(m, ad, h6)
-	a = m.M
-	s = oY
-	goto cI
-cJ:
-	h8 = *(*int32)(unsafe.Add(a, uint32(ad)))
-	if 1073741823 < h8 {
-		goto aX
-	}
-	h9 = h8 + -1
-	*(*int32)(unsafe.Add(a, uint32(ad))) = h9
-	if h9 != 0 {
-		goto aX
-	}
-	m.Env.X_Py_Dealloc(m, ad)
-	a = m.M
-aX:
-	oZ = m.G1
-	o0 = *(*int32)(unsafe.Add(a, uint32(oZ)+uint32(_consts[75])))
-	aO = Fn1657(m, o0)
-	a = m.M
-	if aO == 0 {
-		bw = 0
-		bx = b
-		by = 241
-		bz = s
-		bA = n
-		goto o
-	}
-	o1 = m.G1
-	o2 = *(*int32)(unsafe.Add(a, uint32(o1)+uint32(_consts[70])))
-	bl = Fn1657(m, o2)
-	a = m.M
-	if bl == 0 {
-		F = 0
-		G = 241
-		H = aO
-		I = s
-		J = n
-		goto f
-	}
-	o3 = *(*int32)(unsafe.Add(a, uint32(s)+4))
-	o4 = m.G32
-	if o3 == o4 {
-		goto cK
-	}
-	ie = -2147483646
-	cY = 0
-	ig = cd
-	bm = s
-cL:
-	*(*int32)(unsafe.Add(a, uint32(b)+88)) = bl
-	*(*int32)(unsafe.Add(a, uint32(b)+80)) = cY
-	*(*int32)(unsafe.Add(a, uint32(b)+84)) = aO
-	bW = Fn1658(m, bm, ig, ie)
-	a = m.M
-	Fn1644(m, cY)
-	a = m.M
-	ih = *(*int32)(unsafe.Add(a, uint32(aO)))
-	if 1073741823 < ih {
-		goto aY
-	}
-	ii = ih + -1
-	*(*int32)(unsafe.Add(a, uint32(aO))) = ii
-	if ii != 0 {
-		goto aY
-	}
-	m.Env.X_Py_Dealloc(m, aO)
-	a = m.M
-aY:
-	ij = *(*int32)(unsafe.Add(a, uint32(bl)))
-	if 1073741823 < ij {
-		goto aZ
-	}
-	ik = ij + -1
-	*(*int32)(unsafe.Add(a, uint32(bl))) = ik
-	if ik != 0 {
-		goto aZ
-	}
-	m.Env.X_Py_Dealloc(m, bl)
-	a = m.M
-aZ:
-	il = *(*int32)(unsafe.Add(a, uint32(bm)))
-	if 1073741823 < il {
-		goto a0
-	}
-	im = il + -1
-	*(*int32)(unsafe.Add(a, uint32(bm))) = im
-	if im != 0 {
-		goto a0
-	}
-	m.Env.X_Py_Dealloc(m, bm)
-	a = m.M
-a0:
-	if bW != 0 {
-		goto cM
-	}
-	ae = b
-	af = 241
-	ag = n
-	goto h
-cK:
-	cW = *(*int32)(unsafe.Add(a, uint32(s)+8))
-	cX = *(*int32)(unsafe.Add(a, uint32(s)+12))
-	ia = *(*int32)(unsafe.Add(a, uint32(cX)))
-	if 1073741823 < ia {
-		goto cN
-	}
-	*(*int32)(unsafe.Add(a, uint32(cX))) = ia + 1
-cN:
-	ib = *(*int32)(unsafe.Add(a, uint32(cW)))
-	if 1073741823 < ib {
-		goto cO
-	}
-	*(*int32)(unsafe.Add(a, uint32(cW))) = ib + 1
-cO:
-	ic = *(*int32)(unsafe.Add(a, uint32(s)))
-	if 1073741823 < ic {
-		goto a1
-	}
-	id = ic + -1
-	*(*int32)(unsafe.Add(a, uint32(s))) = id
-	if id != 0 {
-		goto a1
-	}
-	m.Env.X_Py_Dealloc(m, s)
-	a = m.M
-a1:
-	ie = 3
-	cY = cX
-	ig = b + 80
-	bm = cW
-	goto cL
-cM:
-	in = *(*int32)(unsafe.Add(a, uint32(bW)))
-	if 1073741823 < in {
-		goto a2
-	}
-	io = in + -1
-	*(*int32)(unsafe.Add(a, uint32(bW))) = io
-	if io != 0 {
-		goto a2
-	}
-	m.Env.X_Py_Dealloc(m, bW)
-	a = m.M
-a2:
-	ip = cV + 4
-	if ip != 28 {
-		cV = ip
-		goto cB
-	}
-	goto cD
-cE:
-	o7 = m.Env.PyObject_SetAttr(m, cZ, it, int32(0))
-	a = m.M
-	iv = o7
-	goto cF
-cG:
-	aP = m.Env.PyDict_New(m)
-	a = m.M
-	if aP == 0 {
-		goto c
-	}
-	iw = m.G1
-	o8 = *(*int32)(unsafe.Add(a, uint32(iw)+uint32(_consts[1])))
-	o9 = *(*int32)(unsafe.Add(a, uint32(iw)+uint32(_consts[76])))
-	pa = m.Env.PyDict_SetItem(m, o8, o9, aP)
-	a = m.M
-	if !(0 <= pa) {
-		ae = b
-		af = 1
-		ag = aP
-		goto h
-	}
-	ix = *(*int32)(unsafe.Add(a, uint32(aP)))
-	if 1073741823 < ix {
-		K = b
-		goto e
-	}
-	iy = ix + -1
-	*(*int32)(unsafe.Add(a, uint32(aP))) = iy
-	if iy != 0 {
-		K = b
-		goto e
-	}
-	m.Env.X_Py_Dealloc(m, aP)
-	a = m.M
-	K = b
-	goto e
-a7:
-	pn = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if pn != 0 {
-		K = c
-		goto e
-	}
-	po = m.G1
-	pp = m.G3
-	pq = *(*int32)(unsafe.Add(a, uint32(pp)))
-	m.Env.PyErr_SetString(m, pq, po+43279)
-	a = m.M
-	K = c
-	goto e
-a9:
-	ja = 0
-	goto ba
-}
-func Fn6930(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
-	a := m.M
-	var ch, iP, b, iQ, N, bq, br, ci, bs, iR, iS, iT, iU, bt, cj, iV int32
-	var iW, ck, iX, iY, iZ, i0, cl, i1, i2, i3, bu, cm, i4, i5, cn, i6 int32
-	var i7, i8, i9, co, ja, jb, jc, jd, cp, je, jf, jg, jh, cq, ji, jj int32
-	var jk, jl, cr, jm, jn, jo, jp, cs, jq, jr, js, bv, ct, jt, ju, cu int32
-	var jv, jw, jx, jy, cv, jz, jA, jB, jC, cw, jD, jE, jF, jG, cx, jH int32
-	var jI, jJ, jK, cy, jL, jM, jN, bw, cz, cA, a0, cB, bx, cC, jO, cD int32
-	var jP, cE, by, cF, jQ, cG, jR, cH, bz, jS, a1, jT, jU, jV, a2, cI int32
-	var jW, jX, bA, cJ, jY, jZ, cK, j0, j1, j2, j3, cL, j4, j5, j6, bB int32
-	var cM, j7, j8, cN, j9, ka, kb, kc, cO, kd, ke, kf, kg, cP, kh, ki int32
-	var kj, kk, cQ, kl, km, kn, ko, cR, kp, kq, kr, ks, cS, kt, ku, kv int32
-	var bC, cT, kw, kx, cU, ky, kz, kA, kB, cV, kC, kD, kE, kF, cW, kG int32
-	var kH, kI, kJ, cX, kK, kL, kM, kN, cY, kO, kP, kQ, bD, cZ, c0, a3 int32
-	var c1, bE, c2, kR, c3, kS, c4, bF, c5, kT, c6, kU, c7, O, ax, a4 int32
-	var c8, c9, da, db, P, dc, dd, de, df, kV, kW, kX, v, w, dg, x int32
-	var y, f, c, kY, bG, kZ, ay, dh, a5, k0, k1, k2, bH, a6, di, dj int32
-	var dk, dl, dm, k3, k4, k5, dn, z, k6, k7, bI, bJ, do, dp, dq, dr int32
-	var ai, az, ds, dt, du, a7, dv, dw, dx, dy, dz, dA, k8, k9, dB, la int32
-	var bK, lb, aA, dC, dD, lc, ld, le, dE, lf, bL, lg, aB, dF, dG, lh int32
-	var li, lj, dH, A, lk, dI, ll, dJ, lm, ln, B, dK, dL, dM, lo, lp int32
-	var bM, bN, dN, dO, dP, dQ, aj, dR, aC, dS, dT, n, dU, dV, dW, dX int32
-	var lq, lr, ls, lt, dY, dZ, d0, d1, d2, lu, d3, lv, bO, lw, aD, d4 int32
-	var d5, lx, ly, lz, d6, lA, bP, lB, aE, d7, d8, lC, lD, lE, d9, C int32
-	var lF, ea, lG, eb, lH, lI, D, aF, ec, ed, lJ, lK, bQ, bR, ee, ef int32
-	var eg, eh, aG, ei, ak, ej, ek, o, el, em, en, eo, lL, lM, lN, lO int32
-	var ep, eq, er, es, et, eu, lP, bS, lQ, aH, ev, ew, lR, lS, lT, ex int32
-	var ey, E, lU, lV, bT, bU, ez, eA, eB, eC, al, aI, eD, eE, eF, eG int32
-	var eH, eI, eJ, eK, F, lW, lX, bV, bW, eL, eM, eN, eO, am, aJ, eP int32
-	var eQ, eR, eS, eT, eU, eV, eW, G, lY, lZ, bX, bY, eX, eY, eZ, e0 int32
-	var e1, an, aK, e2, e3, e4, e5, e6, e7, e8, e, l4, e9, l5, fa, l6 int32
-	var l7, fb, fc, R, l8, l9, ma, fd, fe, ff, a8, bZ, mb, mc, md, fg int32
-	var fh, me, mf, g, fi, fj, fk, fl, mg, fm, mh, b0, mi, aL, fn, fo int32
-	var mj, mk, ml, fp, p, fq, mm, b1, mn, aM, fr, fs, mo, mp, mq, ft int32
-	var S, mr, ms, b2, b3, fu, fv, fw, fx, fy, ao, T, fz, mt, U, fA int32
-	var b4, fB, fC, fD, fE, fF, fG, fH, fI, b5, fJ, fK, fL, fM, b6, mu int32
-	var fN, fO, fP, V, mv, W, fQ, mw, mx, a9, fR, fS, fT, fU, fV, fW int32
-	var fX, fY, fZ, f0, my, mz, mA, mB, f1, f2, mC, mD, f3, f4, mE, mF int32
-	var q, f5, f6, f7, mG, mH, mI, mJ, f8, f9, ga, gb, mK, mL, mM, mN int32
-	var gc, mO, mP, gd, ge, mQ, mR, r, gf, gg, gh, mS, mT, mU, mV, gi int32
-	var gj, gk, gl, mW, mX, mY, mZ, gm, m0, gn, gp, X, m1, gq, m2, gr int32
-	var m3, m4, gs, gt, gu, m5, gv, gw, Y, m6, gx, m7, gy, m8, m9, gz int32
-	var gA, gB, na, gC, nb, gD, nc, nd, gE, ne, nf, ng, nh, gF, gG, gH int32
-	var H, aN, j, ni, gI, nj, gJ, nk, nl, gK, gL, gM, nm, nn, no, np int32
-	var gN, gO, gP, I, aO, h, nq, nr, ns, gQ, gR, gS, nt, ba, b7, gT int32
-	var J, nu, gU, nv, gV, nw, nx, gW, gX, gY, gZ, ny, g0, nz, g1, nA int32
-	var nB, g2, nC, g3, nD, g4, nE, nF, g5, nG, nH, nI, nJ, g6, g7, g8 int32
-	var K, aP, k, nK, g9, nL, ha, nM, nN, hb, hc, hd, he, nO, nP, nQ int32
-	var nR, hf, hg, hh, L, aQ, l, nS, hi, nT, hj, nU, nV, hk, hl, hm int32
-	var hn, nW, ho, nX, hp, nY, nZ, hq, n0, hr, n1, hs, n2, n3, ht, n4 int32
-	var hu, n5, hv, n6, n7, hw, n8, hx, n9, hy, oa, ob, hz, hA, oc, od int32
-	var Q, oe, of, b8, b9, hB, hC, hD, hE, hF, aR, ca, hG, Z, hH, hI int32
-	var og, hJ, oh, hK, oi, oj, hL, hM, hN, hO, ok, hP, ol, hQ, om, on int32
-	var hR, oo, hS, op, hT, oq, or, hU, hV, hW, hX, os, hY, ot, ou, hZ int32
-	var ov, h0, ow, h1, ox, oy, oz, oA, h2, aa, oB, h3, oC, h4, oD, oE int32
-	var h5, h6, h7, h8, oF, h9, oG, ia, oH, oI, oJ, oK, ib, ic, id, ie int32
-	var ap, aq, ar, as, bb, d, ig, cb, ih, cc, cd, ce, ii, ij, ik, il int32
-	var im, in, bc, bd, be, bf, bg, bh, io, ip, aS, at, aT, aU, aV, aW int32
-	var aX, aY, iq, ir, bi, bj, bk, bl, bm, bn, bo, is, it, ab, ac, ad int32
-	var ae, af, ag, iu, iv, iw, ix, iy, iz, iA, iB, s, t, u, iC, iD int32
-	var iE, iF, iG, au, ah, iH, cf, av, aw, iI, iJ, i, iK, aZ, cg, bp int32
-	var iL, iM, iN, iO int32
-	_, _ = jV, k2
-	ch = 0
-	iP = m.G0
-	b = iP - 256
-	m.G0 = b
-	base.MemoryFill(m, b+160, ch, int32(84))
-	iQ = m.G1
-	base.MemoryCopy(m, b+64, iQ+816704, int32(88))
-	N = *(*int32)(unsafe.Add(a, uint32(l0)+56))
-	if l3 == ch {
-		goto I
-	}
-	bq = *(*int32)(unsafe.Add(a, uint32(l3)+8))
-	if bq < 0 {
+	if or != 0 {
+		ca = d
+		cb = oq
+		cc = jb
+		cd = ja
+		ce = W
 		goto q
 	}
-	if bq == 0 {
-		goto I
-	}
-	switch l2 {
-	case 0:
-		goto J
-	case 1:
-		goto a6
-	default:
-	}
-a7:
-	*(*int32)(unsafe.Add(a, uint32(b+16))) = l2
-	*(*int32)(unsafe.Add(a, uint32(b)+8)) = 1
-	a5 = m.G1
-	*(*int32)(unsafe.Add(a, uint32(b))) = a5 + 86521
-	*(*int32)(unsafe.Add(a, uint32(b)+4)) = a5 + 3522
-	*(*int32)(unsafe.Add(a, uint32(b)+12)) = a5 + 106664
-	k0 = m.G16
-	k1 = *(*int32)(unsafe.Add(a, uint32(k0)))
-	k2 = m.Env.PyErr_Format(m, k1, a5+106044, b)
-	a = m.M
-q:
-	bH = 0
-a8:
-	a6 = *(*int32)(unsafe.Add(a, uint32(b+160+bH)))
-	if a6 == 0 {
-		goto r
-	}
-	di = *(*int32)(unsafe.Add(a, uint32(a6)))
-	if 1073741823 < di {
-		goto r
-	}
-	dj = di + -1
-	*(*int32)(unsafe.Add(a, uint32(a6))) = dj
-	if dj != 0 {
-		goto r
-	}
-	m.Env.X_Py_Dealloc(m, a6)
-	a = m.M
-r:
-	dk = bH + 4
-	if dk != 84 {
-		bH = dk
-		goto a8
-	}
-	dl = m.G1
-	Fn6255(m, dl+83689, 2662, dl+2714)
-	a = m.M
-	iO = 0
-a9:
-	m.G0 = b + 256
-	return iO
-f:
-	cg = 0
-ba:
-	bp = *(*int32)(unsafe.Add(a, uint32(b+160+cg)))
-	if bp == 0 {
-		goto s
-	}
-	iL = *(*int32)(unsafe.Add(a, uint32(bp)))
-	if 1073741823 < iL {
-		goto s
-	}
-	iM = iL + -1
-	*(*int32)(unsafe.Add(a, uint32(bp))) = iM
-	if iM != 0 {
-		goto s
-	}
-	m.Env.X_Py_Dealloc(m, bp)
-	a = m.M
-s:
-	iN = cg + 4
-	if iN != 84 {
-		cg = iN
-		goto ba
-	}
-	iO = aZ
-	goto a9
-b:
-	iK = m.G1
-	Fn6255(m, iK+83689, i, iK+2714)
-	a = m.M
-	aZ = 0
-	goto f
-t:
-	i = 2918
-	goto b
-u:
-	k6 = *(*int32)(unsafe.Add(a, uint32(z)+4))
-	k7 = m.G32
-	if k6 == k7 {
-		goto bb
-	}
-	ai = 0
-	az = z
-	ds = b + 68
-	dt = -2147483647
-bc:
-	*(*int32)(unsafe.Add(a, uint32(b)+68)) = O
-	*(*int32)(unsafe.Add(a, uint32(b)+64)) = ai
-	du = 0
-	a7 = Fn6235(m, az, ds, dt, du)
-	a = m.M
-	if ai == du {
-		goto v
-	}
-	dv = *(*int32)(unsafe.Add(a, uint32(ai)))
-	if 1073741823 < dv {
-		goto v
-	}
-	dw = dv + -1
-	*(*int32)(unsafe.Add(a, uint32(ai))) = dw
-	if dw != 0 {
-		goto v
-	}
-	m.Env.X_Py_Dealloc(m, ai)
-	a = m.M
-v:
-	dx = *(*int32)(unsafe.Add(a, uint32(az)))
-	if 1073741823 < dx {
-		goto K
-	}
-	dy = dx + -1
-	*(*int32)(unsafe.Add(a, uint32(az))) = dy
-	if dy != 0 {
-		goto K
-	}
-	m.Env.X_Py_Dealloc(m, az)
-	a = m.M
-K:
-	if a7 == 0 {
-		goto t
-	}
-	dz = *(*int32)(unsafe.Add(a, uint32(a7)))
-	if 1073741823 < dz {
-		goto L
-	}
-	dA = dz + -1
-	*(*int32)(unsafe.Add(a, uint32(a7))) = dA
-	if dA != 0 {
-		goto L
-	}
-	m.Env.X_Py_Dealloc(m, a7)
-	a = m.M
-L:
-	k8 = m.G5
-	k9 = m.G1
-	dB = *(*int32)(unsafe.Add(a, uint32(k9)+uint32(_consts[78])))
-	if P != k8 {
-		goto bd
-	}
-	la = m.G1
-	bK = *(*int32)(unsafe.Add(a, uint32(la)+uint32(_consts[79])))
-	lb = *(*int32)(unsafe.Add(a, uint32(bK)+12))
-	aA = m.Env.X_PyDict_GetItem_KnownHash(m, dB, bK, lb)
-	a = m.M
-	if aA == 0 {
-		goto be
-	}
-	dC = *(*int32)(unsafe.Add(a, uint32(aA)))
-	if 1073741823 < dC {
-		G = aA
-		goto M
-	}
-	*(*int32)(unsafe.Add(a, uint32(aA))) = dC + 1
-	G = aA
-M:
-	lY = *(*int32)(unsafe.Add(a, uint32(G)+4))
-	lZ = m.G32
-	if lY == lZ {
-		goto bf
-	}
-	e1 = -2147483647
-	an = 0
-	aK = G
-	e2 = b + 68
-bg:
-	*(*int32)(unsafe.Add(a, uint32(b)+68)) = c
-	*(*int32)(unsafe.Add(a, uint32(b)+64)) = an
-	e3 = 0
-	e4 = Fn6235(m, aK, e2, e1, e3)
-	a = m.M
-	if an == e3 {
-		goto w
-	}
-	e5 = *(*int32)(unsafe.Add(a, uint32(an)))
-	if 1073741823 < e5 {
-		goto w
-	}
-	e6 = e5 + -1
-	*(*int32)(unsafe.Add(a, uint32(an))) = e6
-	if e6 != 0 {
-		goto w
-	}
-	m.Env.X_Py_Dealloc(m, an)
-	a = m.M
-w:
-	e7 = *(*int32)(unsafe.Add(a, uint32(aK)))
-	if 1073741823 < e7 {
-		goto N
-	}
-	e8 = e7 + -1
-	*(*int32)(unsafe.Add(a, uint32(aK))) = e8
-	if e8 != 0 {
-		goto N
-	}
-	m.Env.X_Py_Dealloc(m, aK)
-	a = m.M
-N:
-	if e4 != 0 {
-		e = e4
-		goto k
-	}
-	i = 2922
-	goto b
-bh:
-	dm = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if dm == 0 {
-		goto bi
-	}
-	k3 = m.G20
-	k4 = *(*int32)(unsafe.Add(a, uint32(k3)))
-	k5 = m.Env.PyErr_GivenExceptionMatches(m, dm, k4)
-	a = m.M
-	if k5 == 0 {
-		goto t
-	}
-	m.Env.PyErr_Clear(m)
-	a = m.M
-bi:
-	dn = Fn6258(m, bG)
-	a = m.M
-	if dn == 0 {
-		goto t
-	}
-	z = dn
-	goto u
-l:
-	c8 = m.G1
-	c9 = *(*int32)(unsafe.Add(a, uint32(b)+228))
-	da = *(*int32)(unsafe.Add(a, uint32(b)+224))
-	db = *(*int32)(unsafe.Add(a, uint32(b)+220))
-	P = *(*int32)(unsafe.Add(a, uint32(b)+216))
-	dc = *(*int32)(unsafe.Add(a, uint32(b)+212))
-	dd = *(*int32)(unsafe.Add(a, uint32(b)+208))
-	de = *(*int32)(unsafe.Add(a, uint32(b)+204))
-	df = *(*int32)(unsafe.Add(a, uint32(b)+200))
-	kV = *(*int32)(unsafe.Add(a, uint32(b)+196))
-	kW = *(*int32)(unsafe.Add(a, uint32(b)+192))
-	kX = *(*int32)(unsafe.Add(a, uint32(b)+188))
-	v = *(*int32)(unsafe.Add(a, uint32(b)+184))
-	w = *(*int32)(unsafe.Add(a, uint32(b)+180))
-	dg = *(*int32)(unsafe.Add(a, uint32(b)+176))
-	x = *(*int32)(unsafe.Add(a, uint32(b)+172))
-	y = *(*int32)(unsafe.Add(a, uint32(b)+168))
-	f = *(*int32)(unsafe.Add(a, uint32(b)+164))
-	c = *(*int32)(unsafe.Add(a, uint32(b)+160))
-	kY = *(*int32)(unsafe.Add(a, uint32(c8)+uint32(_consts[78])))
-	bG = *(*int32)(unsafe.Add(a, uint32(c8)+uint32(_consts[80])))
-	kZ = *(*int32)(unsafe.Add(a, uint32(bG)+12))
-	ay = m.Env.X_PyDict_GetItem_KnownHash(m, kY, bG, kZ)
-	a = m.M
-	if ay == 0 {
-		goto bh
-	}
-	dh = *(*int32)(unsafe.Add(a, uint32(ay)))
-	if 1073741823 < dh {
-		z = ay
-		goto u
-	}
-	*(*int32)(unsafe.Add(a, uint32(ay))) = dh + 1
-	z = ay
-	goto u
-I:
-	if l2 != 1 {
-		goto a7
-	}
-	a2 = *(*int32)(unsafe.Add(a, uint32(l1)))
-	cI = *(*int32)(unsafe.Add(a, uint32(a2)))
-	if cI < 1073741824 {
-		goto bj
-	}
-	*(*int32)(unsafe.Add(a, uint32(b)+160)) = a2
-bk:
-	jX = m.G1
-	bA = *(*int32)(unsafe.Add(a, uint32(jX)+uint32(_consts[77])))
-	cJ = *(*int32)(unsafe.Add(a, uint32(bA)))
-	if 1073741823 < cJ {
-		goto bl
-	}
-	*(*int32)(unsafe.Add(a, uint32(bA))) = cJ + 1
-bl:
-	*(*int32)(unsafe.Add(a, uint32(b)+164)) = bA
-bm:
-	jY = *(*int32)(unsafe.Add(a, uint32(b)+168))
-	if jY != 0 {
-		goto bn
-	}
-	jZ = m.G5
-	cK = *(*int32)(unsafe.Add(a, uint32(jZ)))
-	if 1073741823 < cK {
-		goto bo
-	}
-	j0 = m.G5
-	*(*int32)(unsafe.Add(a, uint32(j0))) = cK + 1
-bo:
-	j1 = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+168)) = j1
-bn:
-	j2 = *(*int32)(unsafe.Add(a, uint32(b)+172))
-	if j2 != 0 {
-		goto bp
-	}
-	j3 = m.G5
-	cL = *(*int32)(unsafe.Add(a, uint32(j3)))
-	if 1073741823 < cL {
-		goto bq
-	}
-	j4 = m.G5
-	*(*int32)(unsafe.Add(a, uint32(j4))) = cL + 1
-bq:
-	j5 = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+172)) = j5
-bp:
-	j6 = *(*int32)(unsafe.Add(a, uint32(b)+176))
-	if j6 != 0 {
-		goto br
-	}
-	bB = *(*int32)(unsafe.Add(a, uint32(N)+8))
-	cM = *(*int32)(unsafe.Add(a, uint32(bB)))
-	if 1073741823 < cM {
-		goto bs
-	}
-	*(*int32)(unsafe.Add(a, uint32(bB))) = cM + 1
-bs:
-	*(*int32)(unsafe.Add(a, uint32(b)+176)) = bB
-br:
-	j7 = *(*int32)(unsafe.Add(a, uint32(b)+180))
-	if j7 != 0 {
-		goto bt
-	}
-	j8 = m.G5
-	cN = *(*int32)(unsafe.Add(a, uint32(j8)))
-	if 1073741823 < cN {
-		goto bu
-	}
-	j9 = m.G5
-	*(*int32)(unsafe.Add(a, uint32(j9))) = cN + 1
-bu:
-	ka = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+180)) = ka
-bt:
-	kb = *(*int32)(unsafe.Add(a, uint32(b)+184))
-	if kb != 0 {
-		goto bv
-	}
-	kc = m.G5
-	cO = *(*int32)(unsafe.Add(a, uint32(kc)))
-	if 1073741823 < cO {
-		goto bw
-	}
-	kd = m.G5
-	*(*int32)(unsafe.Add(a, uint32(kd))) = cO + 1
-bw:
-	ke = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+184)) = ke
-bv:
-	kf = *(*int32)(unsafe.Add(a, uint32(b)+188))
-	if kf != 0 {
-		goto bx
-	}
-	kg = m.G5
-	cP = *(*int32)(unsafe.Add(a, uint32(kg)))
-	if 1073741823 < cP {
-		goto by
-	}
-	kh = m.G5
-	*(*int32)(unsafe.Add(a, uint32(kh))) = cP + 1
-by:
-	ki = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+188)) = ki
-bx:
-	kj = *(*int32)(unsafe.Add(a, uint32(b)+192))
-	if kj != 0 {
-		goto bz
-	}
-	kk = m.G26
-	cQ = *(*int32)(unsafe.Add(a, uint32(kk)))
-	if 1073741823 < cQ {
-		goto bA
-	}
-	kl = m.G26
-	*(*int32)(unsafe.Add(a, uint32(kl))) = cQ + 1
-bA:
-	km = m.G26
-	*(*int32)(unsafe.Add(a, uint32(b)+192)) = km
-bz:
-	kn = *(*int32)(unsafe.Add(a, uint32(b)+196))
-	if kn != 0 {
-		goto bB
-	}
-	ko = m.G5
-	cR = *(*int32)(unsafe.Add(a, uint32(ko)))
-	if 1073741823 < cR {
-		goto bC
-	}
-	kp = m.G5
-	*(*int32)(unsafe.Add(a, uint32(kp))) = cR + 1
-bC:
-	kq = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+196)) = kq
-bB:
-	kr = *(*int32)(unsafe.Add(a, uint32(b)+200))
-	if kr != 0 {
-		goto bD
-	}
-	ks = m.G5
-	cS = *(*int32)(unsafe.Add(a, uint32(ks)))
-	if 1073741823 < cS {
-		goto bE
-	}
-	kt = m.G5
-	*(*int32)(unsafe.Add(a, uint32(kt))) = cS + 1
-bE:
-	ku = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+200)) = ku
-bD:
-	kv = *(*int32)(unsafe.Add(a, uint32(b)+204))
-	if kv != 0 {
-		goto bF
-	}
-	bC = *(*int32)(unsafe.Add(a, uint32(N)+12))
-	cT = *(*int32)(unsafe.Add(a, uint32(bC)))
-	if 1073741823 < cT {
-		goto bG
-	}
-	*(*int32)(unsafe.Add(a, uint32(bC))) = cT + 1
-bG:
-	*(*int32)(unsafe.Add(a, uint32(b)+204)) = bC
-bF:
-	kw = *(*int32)(unsafe.Add(a, uint32(b)+208))
-	if kw != 0 {
-		goto bH
-	}
-	kx = m.G5
-	cU = *(*int32)(unsafe.Add(a, uint32(kx)))
-	if 1073741823 < cU {
-		goto bI
-	}
-	ky = m.G5
-	*(*int32)(unsafe.Add(a, uint32(ky))) = cU + 1
-bI:
-	kz = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+208)) = kz
-bH:
-	kA = *(*int32)(unsafe.Add(a, uint32(b)+212))
-	if kA != 0 {
-		goto bJ
-	}
-	kB = m.G5
-	cV = *(*int32)(unsafe.Add(a, uint32(kB)))
-	if 1073741823 < cV {
-		goto bK
-	}
-	kC = m.G5
-	*(*int32)(unsafe.Add(a, uint32(kC))) = cV + 1
-bK:
-	kD = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+212)) = kD
-bJ:
-	kE = *(*int32)(unsafe.Add(a, uint32(b)+216))
-	if kE != 0 {
-		goto bL
-	}
-	kF = m.G5
-	cW = *(*int32)(unsafe.Add(a, uint32(kF)))
-	if 1073741823 < cW {
+	*(*int32)(unsafe.Add(a, uint32(b)+240)) = i7
+	jc = m.G1
+	if W != 0 {
 		goto bM
 	}
-	kG = m.G5
-	*(*int32)(unsafe.Add(a, uint32(kG))) = cW + 1
-bM:
-	kH = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+216)) = kH
-bL:
-	kI = *(*int32)(unsafe.Add(a, uint32(b)+220))
-	if kI != 0 {
-		goto bN
-	}
-	kJ = m.G5
-	cX = *(*int32)(unsafe.Add(a, uint32(kJ)))
-	if 1073741823 < cX {
-		goto bO
-	}
-	kK = m.G5
-	*(*int32)(unsafe.Add(a, uint32(kK))) = cX + 1
-bO:
-	kL = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+220)) = kL
+	jd = 29262
 bN:
-	kM = *(*int32)(unsafe.Add(a, uint32(b)+224))
-	if kM != 0 {
-		goto bP
-	}
-	kN = m.G26
-	cY = *(*int32)(unsafe.Add(a, uint32(kN)))
-	if 1073741823 < cY {
-		goto bQ
-	}
-	kO = m.G26
-	*(*int32)(unsafe.Add(a, uint32(kO))) = cY + 1
-bQ:
-	kP = m.G26
-	*(*int32)(unsafe.Add(a, uint32(b)+224)) = kP
-bP:
-	kQ = *(*int32)(unsafe.Add(a, uint32(b)+228))
-	if kQ != 0 {
-		goto bR
-	}
-	bD = *(*int32)(unsafe.Add(a, uint32(N)+16))
-	cZ = *(*int32)(unsafe.Add(a, uint32(bD)))
-	if 1073741823 < cZ {
-		goto bS
-	}
-	*(*int32)(unsafe.Add(a, uint32(bD))) = cZ + 1
-bS:
-	*(*int32)(unsafe.Add(a, uint32(b)+228)) = bD
-bR:
-	c0 = *(*int32)(unsafe.Add(a, uint32(b)+232))
-	if c0 != 0 {
-		bE = c0
-		goto bT
-	}
-	a3 = *(*int32)(unsafe.Add(a, uint32(N)+20))
-	c1 = *(*int32)(unsafe.Add(a, uint32(a3)))
-	if 1073741823 < c1 {
-		goto bU
-	}
-	*(*int32)(unsafe.Add(a, uint32(a3))) = c1 + 1
-bU:
-	*(*int32)(unsafe.Add(a, uint32(b)+232)) = a3
-	bE = a3
-bT:
-	c2 = *(*int32)(unsafe.Add(a, uint32(b)+236))
-	if c2 != 0 {
-		bF = c2
-		goto bV
-	}
-	kR = m.G5
-	c3 = *(*int32)(unsafe.Add(a, uint32(kR)))
-	if 1073741823 < c3 {
-		goto bW
-	}
-	kS = m.G5
-	*(*int32)(unsafe.Add(a, uint32(kS))) = c3 + 1
-bW:
-	c4 = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+236)) = c4
-	bF = c4
-bV:
-	c5 = *(*int32)(unsafe.Add(a, uint32(b)+240))
-	if c5 != 0 {
-		O = bF
-		ax = bE
-		a4 = c5
-		goto l
-	}
-	kT = m.G5
-	c6 = *(*int32)(unsafe.Add(a, uint32(kT)))
-	if 1073741823 < c6 {
-		goto bX
-	}
-	kU = m.G5
-	*(*int32)(unsafe.Add(a, uint32(kU))) = c6 + 1
-bX:
-	c7 = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+240)) = c7
-	O = bF
-	ax = bE
-	a4 = c7
-	goto l
-J:
-	bs = 0
-	iR = m.G1
-	iS = Fn6687(m, l3, l1+l2<<2, b+64, bs, b+160, l2, bq, iR+86521, bs)
+	*(*int32)(unsafe.Add(a, uint32(b)+244)) = jc + jd
+	os = m.G34
+	ot = *(*int32)(unsafe.Add(a, uint32(os)))
+	ou = m.Env.PyErr_Format(m, ot, jc+55352, b+240)
 	a = m.M
-	if iS < bs {
-		goto q
-	}
-	iT = *(*int32)(unsafe.Add(a, uint32(b)+164))
-	if iT != 0 {
-		goto bY
-	}
-	iU = m.G1
-	bt = *(*int32)(unsafe.Add(a, uint32(iU)+uint32(_consts[77])))
-	cj = *(*int32)(unsafe.Add(a, uint32(bt)))
-	if 1073741823 < cj {
-		goto bZ
-	}
-	*(*int32)(unsafe.Add(a, uint32(bt))) = cj + 1
-bZ:
-	*(*int32)(unsafe.Add(a, uint32(b)+164)) = bt
-bY:
-	iV = *(*int32)(unsafe.Add(a, uint32(b)+168))
-	if iV != 0 {
-		goto b0
-	}
-	iW = m.G5
-	ck = *(*int32)(unsafe.Add(a, uint32(iW)))
-	if 1073741823 < ck {
-		goto b1
-	}
-	iX = m.G5
-	*(*int32)(unsafe.Add(a, uint32(iX))) = ck + 1
-b1:
-	iY = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+168)) = iY
-b0:
-	iZ = *(*int32)(unsafe.Add(a, uint32(b)+172))
-	if iZ != 0 {
-		goto b2
-	}
-	i0 = m.G5
-	cl = *(*int32)(unsafe.Add(a, uint32(i0)))
-	if 1073741823 < cl {
-		goto b3
-	}
-	i1 = m.G5
-	*(*int32)(unsafe.Add(a, uint32(i1))) = cl + 1
-b3:
-	i2 = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+172)) = i2
-b2:
-	i3 = *(*int32)(unsafe.Add(a, uint32(b)+176))
-	if i3 != 0 {
-		goto b4
-	}
-	bu = *(*int32)(unsafe.Add(a, uint32(N)+8))
-	cm = *(*int32)(unsafe.Add(a, uint32(bu)))
-	if 1073741823 < cm {
-		goto b5
-	}
-	*(*int32)(unsafe.Add(a, uint32(bu))) = cm + 1
-b5:
-	*(*int32)(unsafe.Add(a, uint32(b)+176)) = bu
-b4:
-	i4 = *(*int32)(unsafe.Add(a, uint32(b)+180))
-	if i4 != 0 {
-		goto b6
-	}
-	i5 = m.G5
-	cn = *(*int32)(unsafe.Add(a, uint32(i5)))
-	if 1073741823 < cn {
-		goto b7
-	}
-	i6 = m.G5
-	*(*int32)(unsafe.Add(a, uint32(i6))) = cn + 1
-b7:
-	i7 = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+180)) = i7
-b6:
-	i8 = *(*int32)(unsafe.Add(a, uint32(b)+184))
-	if i8 != 0 {
-		goto b8
-	}
-	i9 = m.G5
-	co = *(*int32)(unsafe.Add(a, uint32(i9)))
-	if 1073741823 < co {
-		goto b9
-	}
-	ja = m.G5
-	*(*int32)(unsafe.Add(a, uint32(ja))) = co + 1
-b9:
-	jb = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+184)) = jb
-b8:
-	jc = *(*int32)(unsafe.Add(a, uint32(b)+188))
-	if jc != 0 {
-		goto ca
-	}
-	jd = m.G5
-	cp = *(*int32)(unsafe.Add(a, uint32(jd)))
-	if 1073741823 < cp {
-		goto cb
-	}
-	je = m.G5
-	*(*int32)(unsafe.Add(a, uint32(je))) = cp + 1
-cb:
-	jf = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+188)) = jf
-ca:
-	jg = *(*int32)(unsafe.Add(a, uint32(b)+192))
-	if jg != 0 {
-		goto cc
-	}
-	jh = m.G26
-	cq = *(*int32)(unsafe.Add(a, uint32(jh)))
-	if 1073741823 < cq {
-		goto cd
-	}
-	ji = m.G26
-	*(*int32)(unsafe.Add(a, uint32(ji))) = cq + 1
-cd:
-	jj = m.G26
-	*(*int32)(unsafe.Add(a, uint32(b)+192)) = jj
-cc:
-	jk = *(*int32)(unsafe.Add(a, uint32(b)+196))
-	if jk != 0 {
-		goto ce
-	}
-	jl = m.G5
-	cr = *(*int32)(unsafe.Add(a, uint32(jl)))
-	if 1073741823 < cr {
-		goto cf
-	}
-	jm = m.G5
-	*(*int32)(unsafe.Add(a, uint32(jm))) = cr + 1
-cf:
-	jn = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+196)) = jn
-ce:
-	jo = *(*int32)(unsafe.Add(a, uint32(b)+200))
-	if jo != 0 {
-		goto cg
-	}
-	jp = m.G5
-	cs = *(*int32)(unsafe.Add(a, uint32(jp)))
-	if 1073741823 < cs {
-		goto ch
-	}
-	jq = m.G5
-	*(*int32)(unsafe.Add(a, uint32(jq))) = cs + 1
-ch:
-	jr = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+200)) = jr
-cg:
-	js = *(*int32)(unsafe.Add(a, uint32(b)+204))
-	if js != 0 {
-		goto ci
-	}
-	bv = *(*int32)(unsafe.Add(a, uint32(N)+12))
-	ct = *(*int32)(unsafe.Add(a, uint32(bv)))
-	if 1073741823 < ct {
-		goto cj
-	}
-	*(*int32)(unsafe.Add(a, uint32(bv))) = ct + 1
-cj:
-	*(*int32)(unsafe.Add(a, uint32(b)+204)) = bv
-ci:
-	jt = *(*int32)(unsafe.Add(a, uint32(b)+208))
-	if jt != 0 {
-		goto ck
-	}
-	ju = m.G5
-	cu = *(*int32)(unsafe.Add(a, uint32(ju)))
-	if 1073741823 < cu {
-		goto cl
-	}
-	jv = m.G5
-	*(*int32)(unsafe.Add(a, uint32(jv))) = cu + 1
-cl:
-	jw = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+208)) = jw
-ck:
-	jx = *(*int32)(unsafe.Add(a, uint32(b)+212))
-	if jx != 0 {
-		goto cm
-	}
-	jy = m.G5
-	cv = *(*int32)(unsafe.Add(a, uint32(jy)))
-	if 1073741823 < cv {
-		goto cn
-	}
-	jz = m.G5
-	*(*int32)(unsafe.Add(a, uint32(jz))) = cv + 1
-cn:
-	jA = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+212)) = jA
-cm:
-	jB = *(*int32)(unsafe.Add(a, uint32(b)+216))
-	if jB != 0 {
-		goto co
-	}
-	jC = m.G5
-	cw = *(*int32)(unsafe.Add(a, uint32(jC)))
-	if 1073741823 < cw {
-		goto cp
-	}
-	jD = m.G5
-	*(*int32)(unsafe.Add(a, uint32(jD))) = cw + 1
-cp:
-	jE = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+216)) = jE
-co:
-	jF = *(*int32)(unsafe.Add(a, uint32(b)+220))
-	if jF != 0 {
-		goto cq
-	}
-	jG = m.G5
-	cx = *(*int32)(unsafe.Add(a, uint32(jG)))
-	if 1073741823 < cx {
-		goto cr
-	}
-	jH = m.G5
-	*(*int32)(unsafe.Add(a, uint32(jH))) = cx + 1
-cr:
-	jI = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+220)) = jI
-cq:
-	jJ = *(*int32)(unsafe.Add(a, uint32(b)+224))
-	if jJ != 0 {
-		goto cs
-	}
-	jK = m.G26
-	cy = *(*int32)(unsafe.Add(a, uint32(jK)))
-	if 1073741823 < cy {
-		goto ct
-	}
-	jL = m.G26
-	*(*int32)(unsafe.Add(a, uint32(jL))) = cy + 1
-ct:
-	jM = m.G26
-	*(*int32)(unsafe.Add(a, uint32(b)+224)) = jM
-cs:
-	jN = *(*int32)(unsafe.Add(a, uint32(b)+228))
-	if jN != 0 {
-		goto cu
-	}
-	bw = *(*int32)(unsafe.Add(a, uint32(N)+16))
-	cz = *(*int32)(unsafe.Add(a, uint32(bw)))
-	if 1073741823 < cz {
-		goto cv
-	}
-	*(*int32)(unsafe.Add(a, uint32(bw))) = cz + 1
-cv:
-	*(*int32)(unsafe.Add(a, uint32(b)+228)) = bw
-cu:
-	cA = *(*int32)(unsafe.Add(a, uint32(b)+232))
-	if cA != 0 {
-		bx = cA
-		goto cw
-	}
-	a0 = *(*int32)(unsafe.Add(a, uint32(N)+20))
-	cB = *(*int32)(unsafe.Add(a, uint32(a0)))
-	if 1073741823 < cB {
-		goto cx
-	}
-	*(*int32)(unsafe.Add(a, uint32(a0))) = cB + 1
-cx:
-	*(*int32)(unsafe.Add(a, uint32(b)+232)) = a0
-	bx = a0
-cw:
-	cC = *(*int32)(unsafe.Add(a, uint32(b)+236))
-	if cC != 0 {
-		by = cC
-		goto cy
-	}
-	jO = m.G5
-	cD = *(*int32)(unsafe.Add(a, uint32(jO)))
-	if 1073741823 < cD {
-		goto cz
-	}
-	jP = m.G5
-	*(*int32)(unsafe.Add(a, uint32(jP))) = cD + 1
-cz:
-	cE = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+236)) = cE
-	by = cE
-cy:
-	cF = *(*int32)(unsafe.Add(a, uint32(b)+240))
-	if cF != 0 {
-		bz = cF
-		goto cA
-	}
-	jQ = m.G5
-	cG = *(*int32)(unsafe.Add(a, uint32(jQ)))
-	if 1073741823 < cG {
-		goto cB
-	}
-	jR = m.G5
-	*(*int32)(unsafe.Add(a, uint32(jR))) = cG + 1
-cB:
-	cH = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+240)) = cH
-	bz = cH
-cA:
-	if l2 != 0 {
-		O = by
-		ax = bx
-		a4 = bz
-		goto l
-	}
-	jS = *(*int32)(unsafe.Add(a, uint32(b)+160))
-	if jS != 0 {
-		O = by
-		ax = bx
-		a4 = bz
-		goto l
-	}
-	*(*int32)(unsafe.Add(a, uint32(b+48))) = 0
-	*(*int32)(unsafe.Add(a, uint32(b)+40)) = 1
-	a1 = m.G1
-	*(*int32)(unsafe.Add(a, uint32(b)+32)) = a1 + 86521
-	*(*int32)(unsafe.Add(a, uint32(b)+36)) = a1 + 3522
-	*(*int32)(unsafe.Add(a, uint32(b)+44)) = a1 + 106664
-	jT = m.G16
-	jU = *(*int32)(unsafe.Add(a, uint32(jT)))
-	jV = m.Env.PyErr_Format(m, jU, a1+106044, b+32)
-	a = m.M
+	ov = m.G5
+	ca = d
+	cb = ov
+	cc = jb
+	cd = ja
+	ce = W
 	goto q
-a6:
-	br = *(*int32)(unsafe.Add(a, uint32(l1)))
-	ci = *(*int32)(unsafe.Add(a, uint32(br)))
-	if 1073741823 < ci {
-		goto cC
+ah:
+	G = g
+	H = an
+	I = c
+	J = 0
+	K = 1822
+	goto c
+I:
+	h = g
+	i = 1825
+	j = c
+	k = 0
+	goto a
+r:
+	aR = b5
+	aS = 0
+	aT = b6
+	aU = b7
+	aV = b8
+	aW = b9
+	goto m
+ai:
+	i1 = *(*int32)(unsafe.Add(a, uint32(z)))
+	if 1073741823 < i1 {
+		goto aj
 	}
-	*(*int32)(unsafe.Add(a, uint32(br))) = ci + 1
-cC:
-	*(*int32)(unsafe.Add(a, uint32(b)+160)) = br
-	goto J
-bj:
-	*(*int32)(unsafe.Add(a, uint32(a2))) = cI + 1
-	*(*int32)(unsafe.Add(a, uint32(b)+160)) = a2
-	jW = *(*int32)(unsafe.Add(a, uint32(b)+164))
-	if jW != 0 {
-		goto bm
-	}
-	goto bk
-bb:
-	bI = *(*int32)(unsafe.Add(a, uint32(z)+8))
-	bJ = *(*int32)(unsafe.Add(a, uint32(z)+12))
-	do = *(*int32)(unsafe.Add(a, uint32(bJ)))
-	if 1073741823 < do {
-		goto cD
-	}
-	*(*int32)(unsafe.Add(a, uint32(bJ))) = do + 1
-cD:
-	dp = *(*int32)(unsafe.Add(a, uint32(bI)))
-	if 1073741823 < dp {
-		goto cE
-	}
-	*(*int32)(unsafe.Add(a, uint32(bI))) = dp + 1
-cE:
-	dq = *(*int32)(unsafe.Add(a, uint32(z)))
-	if 1073741823 < dq {
-		goto O
-	}
-	dr = dq + -1
-	*(*int32)(unsafe.Add(a, uint32(z))) = dr
-	if dr != 0 {
-		goto O
+	i2 = i1 + -1
+	*(*int32)(unsafe.Add(a, uint32(z))) = i2
+	if i2 != 0 {
+		goto aj
 	}
 	m.Env.X_Py_Dealloc(m, z)
 	a = m.M
-O:
-	ai = bJ
-	az = bI
-	ds = b + 64
-	dt = 2
-	goto bc
-m:
-	iI = *(*int32)(unsafe.Add(a, uint32(aw)))
-	if 1073741823 < iI {
-		aZ = av
-		goto f
-	}
-	iJ = iI + -1
-	*(*int32)(unsafe.Add(a, uint32(aw))) = iJ
-	if iJ != 0 {
-		aZ = av
-		goto f
-	}
-	m.Env.X_Py_Dealloc(m, aw)
+aj:
+	i3 = 1825
+	i4 = 0
+	om = Fn1035(m)
 	a = m.M
-	aZ = av
-	goto f
-d:
-	iH = m.G1
-	Fn6255(m, iH+83689, au, iH+2714)
+	if om != 0 {
+		ca = g
+		cb = c
+		cc = i4
+		cd = i3
+		ce = ab
+		goto q
+	}
+	*(*int32)(unsafe.Add(a, uint32(b)+192)) = i0
+	i5 = m.G1
+	if ab != 0 {
+		goto bO
+	}
+	i6 = 29262
+bP:
+	*(*int32)(unsafe.Add(a, uint32(b)+196)) = i5 + i6
+	on = m.G34
+	oo = *(*int32)(unsafe.Add(a, uint32(on)))
+	op = m.Env.PyErr_Format(m, oo, i5+55352, b+192)
 	a = m.M
-	cf = 0
-	if ah == cf {
-		aZ = cf
-		goto f
-	}
-	av = cf
-	aw = ah
-	goto m
-P:
-	m.Env.X_Py_Dealloc(m, iF)
-	a = m.M
-	au = iE
-	ah = iG
-	goto d
-c:
-	iC = *(*int32)(unsafe.Add(a, uint32(t)))
-	if 1073741823 < iC {
-		au = s
-		ah = u
-		goto d
-	}
-	iD = iC + -1
-	*(*int32)(unsafe.Add(a, uint32(t))) = iD
-	if iD != 0 {
-		au = s
-		ah = u
-		goto d
-	}
-	iE = s
-	iF = t
-	iG = u
-	goto P
-n:
-	if ae == 0 {
-		goto x
-	}
-	iu = *(*int32)(unsafe.Add(a, uint32(ae)))
-	if 1073741823 < iu {
-		goto x
-	}
-	iv = iu + -1
-	*(*int32)(unsafe.Add(a, uint32(ae))) = iv
-	if iv != 0 {
-		goto x
-	}
-	m.Env.X_Py_Dealloc(m, ae)
-	a = m.M
-x:
-	if ag == 0 {
-		goto y
-	}
-	iw = *(*int32)(unsafe.Add(a, uint32(ag)))
-	if 1073741823 < iw {
-		goto y
-	}
-	ix = iw + -1
-	*(*int32)(unsafe.Add(a, uint32(ag))) = ix
-	if ix != 0 {
-		goto y
-	}
-	m.Env.X_Py_Dealloc(m, ag)
-	a = m.M
-y:
-	if af == 0 {
-		goto z
-	}
-	iy = *(*int32)(unsafe.Add(a, uint32(af)))
-	if 1073741823 < iy {
-		goto z
-	}
-	iz = iy + -1
-	*(*int32)(unsafe.Add(a, uint32(af))) = iz
-	if iz != 0 {
-		goto z
-	}
-	m.Env.X_Py_Dealloc(m, af)
-	a = m.M
-z:
-	if ac == 0 {
-		au = ab
-		ah = ad
-		goto d
-	}
-	iA = *(*int32)(unsafe.Add(a, uint32(ac)))
-	if 1073741823 < iA {
-		au = ab
-		ah = ad
-		goto d
-	}
-	iB = iA + -1
-	*(*int32)(unsafe.Add(a, uint32(ac))) = iB
-	if iB != 0 {
-		au = ab
-		ah = ad
-		goto d
-	}
-	iE = ab
-	iF = ac
-	iG = ad
-	goto P
-Q:
-	is = *(*int32)(unsafe.Add(a, uint32(bl)))
-	if 1073741823 < is {
-		ab = bi
-		ac = bj
-		ad = bk
-		ae = bm
-		af = bn
-		ag = bo
-		goto n
-	}
-	it = is + -1
-	*(*int32)(unsafe.Add(a, uint32(bl))) = it
-	if it != 0 {
-		ab = bi
-		ac = bj
-		ad = bk
-		ae = bm
-		af = bn
-		ag = bo
-		goto n
-	}
-	m.Env.X_Py_Dealloc(m, bl)
-	a = m.M
-	ab = bi
-	ac = bj
-	ad = bk
-	ae = bm
-	af = bn
-	ag = bo
-	goto n
-o:
-	iq = *(*int32)(unsafe.Add(a, uint32(at)))
-	if 1073741823 < iq {
-		goto R
-	}
-	ir = iq + -1
-	*(*int32)(unsafe.Add(a, uint32(at))) = ir
-	if ir != 0 {
-		goto R
-	}
-	m.Env.X_Py_Dealloc(m, at)
-	a = m.M
-R:
-	if aV == 0 {
-		ab = aS
-		ac = aT
-		ad = aU
-		ae = aW
-		af = aX
-		ag = aY
-		goto n
-	}
-	bi = aS
-	bj = aT
-	bk = aU
-	bl = aV
-	bm = aW
-	bn = aX
-	bo = aY
-	goto Q
-S:
-	io = *(*int32)(unsafe.Add(a, uint32(g)))
-	if 1073741823 < io {
-		aS = bc
-		at = g
-		aT = bd
-		aU = e
-		aV = be
-		aW = bf
-		aX = bg
-		aY = bh
-		goto o
-	}
-	ip = io + -1
-	*(*int32)(unsafe.Add(a, uint32(g))) = ip
-	if ip != 0 {
-		aS = bc
-		at = g
-		aT = bd
-		aU = e
-		aV = be
-		aW = bf
-		aX = bg
-		aY = bh
-		goto o
-	}
-	m.Env.X_Py_Dealloc(m, g)
-	a = m.M
-	aS = bc
-	at = g
-	aT = bd
-	aU = e
-	aV = be
-	aW = bf
-	aX = bg
-	aY = bh
-	goto o
-T:
-	bc = ij
-	bd = 0
-	be = ik
-	bf = il
-	bg = im
-	bh = in
-	goto S
-A:
-	ii = 0
-	ij = cc
-	ik = cd
-	il = ce
-	im = ii
-	in = ii
-	goto T
-U:
-	ih = 0
-	cc = 2937
-	cd = ih
-	ce = ih
-	goto A
-V:
-	cb = 0
-	ij = 2937
-	ik = cb
-	il = cb
-	im = p
-	in = cb
-	goto T
-a:
-	ig = m.G1
-	Fn6255(m, ig+83689, d, ig+2714)
-	a = m.M
-	av = fc
-	aw = e
-	goto m
-e:
-	bb = 0
-	aS = ap
-	at = aq
-	aT = bb
-	aU = ar
-	aV = as
-	aW = bb
-	aX = bb
-	aY = bb
-	goto o
-k:
-	l4 = m.G1
-	e9 = *(*int32)(unsafe.Add(a, uint32(l4)+uint32(_consts[81])))
-	l5 = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	fa = *(*int32)(unsafe.Add(a, uint32(l5)+76))
-	if fa == 0 {
-		goto cF
-	}
-	l6 = m.T0[fa].(func(*base.Module, int32, int32, int32) int32)(m, c, e9, e)
-	a = m.M
-	fb = l6
-cG:
-	fc = 0
-	if fc <= fb {
-		goto cH
-	}
-	d = 2929
+	ca = g
+	cb = c
+	cc = i4
+	cd = i3
+	ce = ab
+	goto q
+b:
+	h = Q
+	i = R
+	j = S
+	k = T
 	goto a
-bd:
-	lf = m.G1
-	bL = *(*int32)(unsafe.Add(a, uint32(lf)+uint32(_consts[82])))
-	lg = *(*int32)(unsafe.Add(a, uint32(bL)+12))
-	aB = m.Env.X_PyDict_GetItem_KnownHash(m, dB, bL, lg)
-	a = m.M
-	if aB == 0 {
-		goto cI
-	}
-	dF = *(*int32)(unsafe.Add(a, uint32(aB)))
-	if 1073741823 < dF {
-		A = aB
-		goto W
-	}
-	*(*int32)(unsafe.Add(a, uint32(aB))) = dF + 1
-	A = aB
-W:
-	lk = m.G1
-	dI = *(*int32)(unsafe.Add(a, uint32(lk)+uint32(_consts[83])))
-	ll = *(*int32)(unsafe.Add(a, uint32(A)+4))
-	dJ = *(*int32)(unsafe.Add(a, uint32(ll)+72))
-	if dJ == 0 {
-		goto cJ
-	}
-	lm = m.T0[dJ].(func(*base.Module, int32, int32) int32)(m, A, dI)
-	a = m.M
-	B = lm
-cK:
-	if B != 0 {
-		goto cL
-	}
-	dK = 0
-	ap = 2923
-	aq = A
-	ar = dK
-	as = dK
-	goto e
-be:
-	dD = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if dD == 0 {
-		goto X
-	}
-	lc = m.G20
-	ld = *(*int32)(unsafe.Add(a, uint32(lc)))
-	le = m.Env.PyErr_GivenExceptionMatches(m, dD, ld)
-	a = m.M
-	if le != 0 {
-		goto cM
-	}
-	i = 2922
+s:
+	aR = f
+	aS = b2
+	aT = c
+	aU = b3
+	aV = e
+	aW = b4
+	goto m
+ak:
+	b2 = 0
+	b3 = ap
+	b4 = 1830
+	goto s
+al:
+	Q = f
+	R = 1835
+	S = iZ
+	T = e
 	goto b
-X:
-	dE = Fn6258(m, bK)
-	a = m.M
-	if dE != 0 {
-		G = dE
-		goto M
-	}
-	i = 2922
+J:
+	Q = v
+	R = 1836
+	S = n
+	T = w
 	goto b
-cM:
-	m.Env.PyErr_Clear(m)
-	a = m.M
-	goto X
-cI:
-	dG = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if dG == 0 {
-		goto Y
+d:
+	G = af
+	H = ag
+	I = ah
+	J = aj
+	K = ai
+	goto c
+am:
+	iV = *(*int32)(unsafe.Add(a, uint32(A)))
+	if 1073741823 < iV {
+		goto an
 	}
-	lh = m.G20
-	li = *(*int32)(unsafe.Add(a, uint32(lh)))
-	lj = m.Env.PyErr_GivenExceptionMatches(m, dG, li)
-	a = m.M
-	if lj != 0 {
-		goto cN
-	}
-	i = 2923
-	goto b
-Y:
-	dH = Fn6258(m, bL)
-	a = m.M
-	if dH != 0 {
-		A = dH
-		goto W
-	}
-	i = 2923
-	goto b
-cN:
-	m.Env.PyErr_Clear(m)
-	a = m.M
-	goto Y
-cJ:
-	ln = m.Env.PyObject_GetAttr(m, A, dI)
-	a = m.M
-	B = ln
-	goto cK
-cL:
-	dL = *(*int32)(unsafe.Add(a, uint32(A)))
-	if 1073741823 < dL {
-		goto Z
-	}
-	dM = dL + -1
-	*(*int32)(unsafe.Add(a, uint32(A))) = dM
-	if dM != 0 {
-		goto Z
+	iW = iV + -1
+	*(*int32)(unsafe.Add(a, uint32(A))) = iW
+	if iW != 0 {
+		goto an
 	}
 	m.Env.X_Py_Dealloc(m, A)
 	a = m.M
-Z:
-	lo = *(*int32)(unsafe.Add(a, uint32(B)+4))
-	lp = m.G32
-	if lo == lp {
-		goto cO
-	}
-	aj = 0
-	dR = b + 68
-	aC = B
-	dS = -2147483647
-cP:
-	*(*int32)(unsafe.Add(a, uint32(b)+68)) = P
-	*(*int32)(unsafe.Add(a, uint32(b)+64)) = aj
-	dT = 0
-	n = Fn6235(m, aC, dR, dS, dT)
+an:
+	oi = Fn1035(m)
 	a = m.M
-	if aj == dT {
-		goto B
+	if oi != 0 {
+		goto bQ
 	}
-	dU = *(*int32)(unsafe.Add(a, uint32(aj)))
+	*(*int32)(unsafe.Add(a, uint32(b)+80)) = iU
+	iX = m.G1
+	if ar != 0 {
+		goto bR
+	}
+	iY = 29262
+bS:
+	*(*int32)(unsafe.Add(a, uint32(b)+84)) = iX + iY
+	oj = m.G34
+	ok = *(*int32)(unsafe.Add(a, uint32(oj)))
+	ol = m.Env.PyErr_Format(m, ok, iX+55352, b+80)
+	a = m.M
+bQ:
+	at = v
+	au = 0
+	av = n
+	aw = 0
+	ax = w
+	ay = ar
+	az = 1836
+	goto f
+ao:
+	h = B
+	i = 1839
+	j = n
+	k = u
+	goto a
+t:
+	m.Env.X_Py_Dealloc(m, b1)
+	a = m.M
+	h = bX
+	i = bY
+	j = bZ
+	k = b0
+	goto a
+by:
+	cE = 0
+	kP = m.G5
+	al = Fn948(m, d, cE, cE)
+	a = m.M
+	if al != 0 {
+		goto bT
+	}
+	h = d
+	i = 1816
+	j = kP
+	k = cE
+	goto a
+bz:
+	kv = m.G1
+	dQ = *(*int32)(unsafe.Add(a, uint32(kv)+uint32(_consts[5])))
+	kw = *(*int32)(unsafe.Add(a, uint32(U)+4))
+	dR = *(*int32)(unsafe.Add(a, uint32(kw)+72))
+	if dR == 0 {
+		goto bU
+	}
+	kx = m.T0[dR].(func(*base.Module, int32, int32) int32)(m, U, dQ)
+	a = m.M
+	C = kx
+bV:
+	kz = m.G5
+	if C != 0 {
+		goto bW
+	}
+	jD = d
+	jE = 0
+	jF = kz
+	jG = U
+	jH = 1814
+	goto U
+bU:
+	ky = m.Env.PyObject_GetAttr(m, U, dQ)
+	a = m.M
+	C = ky
+	goto bV
+bW:
+	dS = *(*int32)(unsafe.Add(a, uint32(U)))
+	if 1073741823 < dS {
+		goto ap
+	}
+	dT = dS + -1
+	*(*int32)(unsafe.Add(a, uint32(U))) = dT
+	if dT != 0 {
+		goto ap
+	}
+	m.Env.X_Py_Dealloc(m, U)
+	a = m.M
+ap:
+	kA = m.G1
+	aC = *(*int32)(unsafe.Add(a, uint32(kA)+uint32(_consts[6])))
+	dU = *(*int32)(unsafe.Add(a, uint32(aC)))
 	if 1073741823 < dU {
-		goto B
+		goto bX
 	}
-	dV = dU + -1
-	*(*int32)(unsafe.Add(a, uint32(aj))) = dV
-	if dV != 0 {
-		goto B
-	}
-	m.Env.X_Py_Dealloc(m, aj)
+	*(*int32)(unsafe.Add(a, uint32(aC))) = dU + 1
+bX:
+	*(*int32)(unsafe.Add(a, uint32(b)+316)) = d
+	kB = m.G1
+	kC = *(*int32)(unsafe.Add(a, uint32(kB)+uint32(_consts[7])))
+	*(*int32)(unsafe.Add(a, uint32(b)+312)) = aC
+	dV = 0
+	V = m.Env.PyObject_VectorcallMethod(m, kC, b+312, int32(-2147483646), dV)
 	a = m.M
-B:
 	dW = *(*int32)(unsafe.Add(a, uint32(aC)))
 	if 1073741823 < dW {
-		goto aa
+		goto aq
 	}
 	dX = dW + -1
 	*(*int32)(unsafe.Add(a, uint32(aC))) = dX
 	if dX != 0 {
-		goto aa
+		goto aq
 	}
 	m.Env.X_Py_Dealloc(m, aC)
 	a = m.M
-aa:
-	if n != 0 {
-		goto cQ
-	}
-	i = 2923
-	goto b
-cO:
-	bM = *(*int32)(unsafe.Add(a, uint32(B)+8))
-	bN = *(*int32)(unsafe.Add(a, uint32(B)+12))
-	dN = *(*int32)(unsafe.Add(a, uint32(bN)))
-	if 1073741823 < dN {
-		goto cR
-	}
-	*(*int32)(unsafe.Add(a, uint32(bN))) = dN + 1
-cR:
-	dO = *(*int32)(unsafe.Add(a, uint32(bM)))
-	if 1073741823 < dO {
-		goto cS
-	}
-	*(*int32)(unsafe.Add(a, uint32(bM))) = dO + 1
-cS:
-	dP = *(*int32)(unsafe.Add(a, uint32(B)))
-	if 1073741823 < dP {
-		goto ab
-	}
-	dQ = dP + -1
-	*(*int32)(unsafe.Add(a, uint32(B))) = dQ
-	if dQ != 0 {
-		goto ab
-	}
-	m.Env.X_Py_Dealloc(m, B)
-	a = m.M
-ab:
-	aj = bN
-	dR = b + 64
-	aC = bM
-	dS = 2
-	goto cP
-cQ:
-	lq = m.G26
-	if n == lq {
-		goto ac
-	}
-	lr = m.G14
-	if n == lr {
-		goto ac
-	}
-	ls = m.G5
-	if n != ls {
-		goto cT
-	}
-ac:
-	lt = m.G26
-	d0 = base.B2i32(n == lt)
-cU:
-	d1 = *(*int32)(unsafe.Add(a, uint32(n)))
-	if 1073741823 < d1 {
-		goto ad
-	}
-	d2 = d1 + -1
-	*(*int32)(unsafe.Add(a, uint32(n))) = d2
-	if d2 != 0 {
-		goto ad
-	}
-	m.Env.X_Py_Dealloc(m, n)
-	a = m.M
-ad:
-	lu = m.G1
-	d3 = *(*int32)(unsafe.Add(a, uint32(lu)+uint32(_consts[78])))
-	if d0 == 0 {
-		goto cV
-	}
-	lv = m.G1
-	bO = *(*int32)(unsafe.Add(a, uint32(lv)+uint32(_consts[84])))
-	lw = *(*int32)(unsafe.Add(a, uint32(bO)+12))
-	aD = m.Env.X_PyDict_GetItem_KnownHash(m, d3, bO, lw)
-	a = m.M
-	if aD == 0 {
-		goto cW
-	}
-	d4 = *(*int32)(unsafe.Add(a, uint32(aD)))
-	if 1073741823 < d4 {
-		F = aD
-		goto ae
-	}
-	*(*int32)(unsafe.Add(a, uint32(aD))) = d4 + 1
-	F = aD
-ae:
-	lW = *(*int32)(unsafe.Add(a, uint32(F)+4))
-	lX = m.G32
-	if lW == lX {
-		goto cX
-	}
-	am = 0
-	aJ = F
-	eP = b + 68
-	eQ = -2147483647
-cY:
-	*(*int32)(unsafe.Add(a, uint32(b)+68)) = P
-	*(*int32)(unsafe.Add(a, uint32(b)+64)) = am
-	eR = 0
-	eS = Fn6235(m, aJ, eP, eQ, eR)
-	a = m.M
-	if am == eR {
-		goto C
-	}
-	eT = *(*int32)(unsafe.Add(a, uint32(am)))
-	if 1073741823 < eT {
-		goto C
-	}
-	eU = eT + -1
-	*(*int32)(unsafe.Add(a, uint32(am))) = eU
-	if eU != 0 {
-		goto C
-	}
-	m.Env.X_Py_Dealloc(m, am)
-	a = m.M
-C:
-	eV = *(*int32)(unsafe.Add(a, uint32(aJ)))
-	if 1073741823 < eV {
-		goto af
-	}
-	eW = eV + -1
-	*(*int32)(unsafe.Add(a, uint32(aJ))) = eW
-	if eW != 0 {
-		goto af
-	}
-	m.Env.X_Py_Dealloc(m, aJ)
-	a = m.M
-af:
-	if eS != 0 {
-		e = eS
-		goto k
-	}
-	i = 2924
-	goto b
-cT:
-	dY = 0
-	dZ = m.Env.PyObject_IsTrue(m, n)
-	a = m.M
-	if dY <= dZ {
-		d0 = dZ
-		goto cU
-	}
-	s = 2923
-	t = n
-	u = dY
-	goto c
-cV:
-	lA = m.G1
-	bP = *(*int32)(unsafe.Add(a, uint32(lA)+uint32(_consts[82])))
-	lB = *(*int32)(unsafe.Add(a, uint32(bP)+12))
-	aE = m.Env.X_PyDict_GetItem_KnownHash(m, d3, bP, lB)
-	a = m.M
-	if aE == 0 {
-		goto cZ
-	}
-	d7 = *(*int32)(unsafe.Add(a, uint32(aE)))
-	if 1073741823 < d7 {
-		C = aE
-		goto ag
-	}
-	*(*int32)(unsafe.Add(a, uint32(aE))) = d7 + 1
-	C = aE
-ag:
-	lF = m.G1
-	ea = *(*int32)(unsafe.Add(a, uint32(lF)+uint32(_consts[85])))
-	lG = *(*int32)(unsafe.Add(a, uint32(C)+4))
-	eb = *(*int32)(unsafe.Add(a, uint32(lG)+72))
-	if eb == 0 {
-		goto c0
-	}
-	lH = m.T0[eb].(func(*base.Module, int32, int32) int32)(m, C, ea)
-	a = m.M
-	D = lH
-c1:
-	if D != 0 {
-		goto c2
-	}
-	aF = 0
-	bi = 2925
-	bj = aF
-	bk = aF
-	bl = C
-	bm = aF
-	bn = aF
-	bo = aF
-	goto Q
-cW:
-	d5 = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if d5 == 0 {
-		goto ah
-	}
-	lx = m.G20
-	ly = *(*int32)(unsafe.Add(a, uint32(lx)))
-	lz = m.Env.PyErr_GivenExceptionMatches(m, d5, ly)
-	a = m.M
-	if lz != 0 {
-		goto c3
-	}
-	i = 2924
-	goto b
-ah:
-	d6 = Fn6258(m, bO)
-	a = m.M
-	if d6 != 0 {
-		F = d6
-		goto ae
-	}
-	i = 2924
-	goto b
-c3:
-	m.Env.PyErr_Clear(m)
-	a = m.M
-	goto ah
-cZ:
-	d8 = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if d8 == 0 {
-		goto ai
-	}
-	lC = m.G20
-	lD = *(*int32)(unsafe.Add(a, uint32(lC)))
-	lE = m.Env.PyErr_GivenExceptionMatches(m, d8, lD)
-	a = m.M
-	if lE != 0 {
-		goto c4
-	}
-	i = 2925
-	goto b
-ai:
-	d9 = Fn6258(m, bP)
-	a = m.M
-	if d9 != 0 {
-		C = d9
-		goto ag
-	}
-	i = 2925
-	goto b
-c4:
-	m.Env.PyErr_Clear(m)
-	a = m.M
-	goto ai
-c0:
-	lI = m.Env.PyObject_GetAttr(m, C, ea)
-	a = m.M
-	D = lI
-	goto c1
-c2:
-	ec = *(*int32)(unsafe.Add(a, uint32(C)))
-	if 1073741823 < ec {
-		goto aj
-	}
-	ed = ec + -1
-	*(*int32)(unsafe.Add(a, uint32(C))) = ed
-	if ed != 0 {
-		goto aj
-	}
-	m.Env.X_Py_Dealloc(m, C)
-	a = m.M
-aj:
-	lJ = *(*int32)(unsafe.Add(a, uint32(D)+4))
-	lK = m.G32
-	if lJ == lK {
-		goto c5
-	}
-	aG = D
-	ei = b + 68
-	ak = 0
-	ej = -2147483647
-c6:
-	*(*int32)(unsafe.Add(a, uint32(b)+68)) = P
-	*(*int32)(unsafe.Add(a, uint32(b)+64)) = ak
-	ek = 0
-	o = Fn6235(m, aG, ei, ej, ek)
-	a = m.M
-	if ak == ek {
-		goto D
-	}
-	el = *(*int32)(unsafe.Add(a, uint32(ak)))
-	if 1073741823 < el {
-		goto D
-	}
-	em = el + -1
-	*(*int32)(unsafe.Add(a, uint32(ak))) = em
-	if em != 0 {
-		goto D
-	}
-	m.Env.X_Py_Dealloc(m, ak)
-	a = m.M
-D:
-	en = *(*int32)(unsafe.Add(a, uint32(aG)))
-	if 1073741823 < en {
-		goto ak
-	}
-	eo = en + -1
-	*(*int32)(unsafe.Add(a, uint32(aG))) = eo
-	if eo != 0 {
-		goto ak
-	}
-	m.Env.X_Py_Dealloc(m, aG)
-	a = m.M
-ak:
-	if o != 0 {
-		goto c7
-	}
-	i = 2925
-	goto b
-c5:
-	bQ = *(*int32)(unsafe.Add(a, uint32(D)+8))
-	bR = *(*int32)(unsafe.Add(a, uint32(D)+12))
-	ee = *(*int32)(unsafe.Add(a, uint32(bR)))
-	if 1073741823 < ee {
-		goto c8
-	}
-	*(*int32)(unsafe.Add(a, uint32(bR))) = ee + 1
-c8:
-	ef = *(*int32)(unsafe.Add(a, uint32(bQ)))
-	if 1073741823 < ef {
-		goto c9
-	}
-	*(*int32)(unsafe.Add(a, uint32(bQ))) = ef + 1
-c9:
-	eg = *(*int32)(unsafe.Add(a, uint32(D)))
-	if 1073741823 < eg {
-		goto al
-	}
-	eh = eg + -1
-	*(*int32)(unsafe.Add(a, uint32(D))) = eh
-	if eh != 0 {
-		goto al
-	}
-	m.Env.X_Py_Dealloc(m, D)
-	a = m.M
-al:
-	aG = bQ
-	ei = b + 64
-	ak = bR
-	ej = 2
-	goto c6
-c7:
-	lL = m.G26
-	if o == lL {
-		goto am
-	}
-	lM = m.G14
-	if o == lM {
-		goto am
-	}
-	lN = m.G5
-	if o != lN {
-		goto da
-	}
-am:
-	lO = m.G26
-	er = base.B2i32(o == lO)
-db:
-	es = *(*int32)(unsafe.Add(a, uint32(o)))
-	if 1073741823 < es {
-		goto an
-	}
-	et = es + -1
-	*(*int32)(unsafe.Add(a, uint32(o))) = et
-	if et != 0 {
-		goto an
-	}
-	m.Env.X_Py_Dealloc(m, o)
-	a = m.M
-an:
-	if er == 0 {
-		goto dc
-	}
-	eu = m.G1
-	lP = *(*int32)(unsafe.Add(a, uint32(eu)+uint32(_consts[78])))
-	bS = *(*int32)(unsafe.Add(a, uint32(eu)+uint32(_consts[86])))
-	lQ = *(*int32)(unsafe.Add(a, uint32(bS)+12))
-	aH = m.Env.X_PyDict_GetItem_KnownHash(m, lP, bS, lQ)
-	a = m.M
-	if aH == 0 {
-		goto dd
-	}
-	ev = *(*int32)(unsafe.Add(a, uint32(aH)))
-	if 1073741823 < ev {
-		E = aH
-		goto ao
-	}
-	*(*int32)(unsafe.Add(a, uint32(aH))) = ev + 1
-	E = aH
-ao:
-	lU = *(*int32)(unsafe.Add(a, uint32(E)+4))
-	lV = m.G32
-	if lU == lV {
-		goto de
-	}
-	al = 0
-	aI = E
-	eD = b + 68
-	eE = -2147483647
-df:
-	*(*int32)(unsafe.Add(a, uint32(b)+68)) = P
-	*(*int32)(unsafe.Add(a, uint32(b)+64)) = al
-	eF = 0
-	eG = Fn6235(m, aI, eD, eE, eF)
-	a = m.M
-	if al == eF {
-		goto E
-	}
-	eH = *(*int32)(unsafe.Add(a, uint32(al)))
-	if 1073741823 < eH {
-		goto E
-	}
-	eI = eH + -1
-	*(*int32)(unsafe.Add(a, uint32(al))) = eI
-	if eI != 0 {
-		goto E
-	}
-	m.Env.X_Py_Dealloc(m, al)
-	a = m.M
-E:
-	eJ = *(*int32)(unsafe.Add(a, uint32(aI)))
-	if 1073741823 < eJ {
-		goto ap
-	}
-	eK = eJ + -1
-	*(*int32)(unsafe.Add(a, uint32(aI))) = eK
-	if eK != 0 {
-		goto ap
-	}
-	m.Env.X_Py_Dealloc(m, aI)
-	a = m.M
-ap:
-	if eG != 0 {
-		e = eG
-		goto k
-	}
-	i = 2926
-	goto b
-da:
-	ep = 0
-	eq = m.Env.PyObject_IsTrue(m, o)
-	a = m.M
-	if ep <= eq {
-		er = eq
-		goto db
-	}
-	s = 2925
-	t = o
-	u = ep
-	goto c
-dc:
-	ey = *(*int32)(unsafe.Add(a, uint32(P)))
-	if 1073741823 < ey {
-		goto dg
-	}
-	*(*int32)(unsafe.Add(a, uint32(P))) = ey + 1
-dg:
-	e = P
-	goto k
-dd:
-	ew = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if ew == 0 {
-		goto aq
-	}
-	lR = m.G20
-	lS = *(*int32)(unsafe.Add(a, uint32(lR)))
-	lT = m.Env.PyErr_GivenExceptionMatches(m, ew, lS)
-	a = m.M
-	if lT != 0 {
-		goto dh
-	}
-	i = 2926
-	goto b
 aq:
-	ex = Fn6258(m, bS)
-	a = m.M
-	if ex != 0 {
-		E = ex
-		goto ao
+	kD = m.G5
+	if V == 0 {
+		G = d
+		H = C
+		I = kD
+		J = dV
+		K = 1815
+		goto c
 	}
-	i = 2926
-	goto b
-dh:
-	m.Env.PyErr_Clear(m)
-	a = m.M
-	goto aq
-de:
-	bT = *(*int32)(unsafe.Add(a, uint32(E)+8))
-	bU = *(*int32)(unsafe.Add(a, uint32(E)+12))
-	ez = *(*int32)(unsafe.Add(a, uint32(bU)))
-	if 1073741823 < ez {
-		goto di
+	dY = *(*int32)(unsafe.Add(a, uint32(V)+4))
+	kE = m.G33
+	if dY == kE {
+		goto bY
 	}
-	*(*int32)(unsafe.Add(a, uint32(bU))) = ez + 1
-di:
-	eA = *(*int32)(unsafe.Add(a, uint32(bT)))
-	if 1073741823 < eA {
-		goto dj
-	}
-	*(*int32)(unsafe.Add(a, uint32(bT))) = eA + 1
-dj:
-	eB = *(*int32)(unsafe.Add(a, uint32(E)))
-	if 1073741823 < eB {
-		goto ar
-	}
-	eC = eB + -1
-	*(*int32)(unsafe.Add(a, uint32(E))) = eC
-	if eC != 0 {
-		goto ar
-	}
-	m.Env.X_Py_Dealloc(m, E)
-	a = m.M
-ar:
-	al = bU
-	aI = bT
-	eD = b + 64
-	eE = 2
-	goto df
-cX:
-	bV = *(*int32)(unsafe.Add(a, uint32(F)+8))
-	bW = *(*int32)(unsafe.Add(a, uint32(F)+12))
-	eL = *(*int32)(unsafe.Add(a, uint32(bW)))
-	if 1073741823 < eL {
-		goto dk
-	}
-	*(*int32)(unsafe.Add(a, uint32(bW))) = eL + 1
-dk:
-	eM = *(*int32)(unsafe.Add(a, uint32(bV)))
-	if 1073741823 < eM {
-		goto dl
-	}
-	*(*int32)(unsafe.Add(a, uint32(bV))) = eM + 1
-dl:
-	eN = *(*int32)(unsafe.Add(a, uint32(F)))
-	if 1073741823 < eN {
-		goto as
-	}
-	eO = eN + -1
-	*(*int32)(unsafe.Add(a, uint32(F))) = eO
-	if eO != 0 {
-		goto as
-	}
-	m.Env.X_Py_Dealloc(m, F)
-	a = m.M
-as:
-	am = bW
-	aJ = bV
-	eP = b + 64
-	eQ = 2
-	goto cY
-bf:
-	bX = *(*int32)(unsafe.Add(a, uint32(G)+8))
-	bY = *(*int32)(unsafe.Add(a, uint32(G)+12))
-	eX = *(*int32)(unsafe.Add(a, uint32(bY)))
-	if 1073741823 < eX {
-		goto dm
-	}
-	*(*int32)(unsafe.Add(a, uint32(bY))) = eX + 1
-dm:
-	eY = *(*int32)(unsafe.Add(a, uint32(bX)))
-	if 1073741823 < eY {
-		goto dn
-	}
-	*(*int32)(unsafe.Add(a, uint32(bX))) = eY + 1
-dn:
-	eZ = *(*int32)(unsafe.Add(a, uint32(G)))
-	if 1073741823 < eZ {
-		goto at
-	}
-	e0 = eZ + -1
-	*(*int32)(unsafe.Add(a, uint32(G))) = e0
-	if e0 != 0 {
-		goto at
-	}
-	m.Env.X_Py_Dealloc(m, G)
-	a = m.M
-at:
-	e1 = 2
-	an = bY
-	aK = bX
-	e2 = b + 64
-	goto bg
-cF:
-	l7 = m.Env.PyObject_SetAttr(m, c, e9, e)
-	a = m.M
-	fb = l7
-	goto cG
-cH:
-	R = *(*int32)(unsafe.Add(a, uint32(l0)+28))
-	if R == 0 {
-		l8 = m.G1
-		l9 = m.G6
-		ma = *(*int32)(unsafe.Add(a, uint32(l9)))
-		m.Env.PyErr_SetString(m, ma, l8+52746)
+	kF = m.G5
+	if V != kF {
+		dZ = m.G1
+		kG = *(*int32)(unsafe.Add(a, uint32(dY)+12))
+		*(*int32)(unsafe.Add(a, uint32(b))) = dZ + 29536
+		*(*int32)(unsafe.Add(a, uint32(b)+4)) = kG
+		kH = m.G16
+		kI = *(*int32)(unsafe.Add(a, uint32(kH)))
+		kJ = m.Env.PyErr_Format(m, kI, dZ+29027, b)
 		a = m.M
-		d = 2931
-		goto a
+		d0 = 0
+		kK = m.G5
+		at = d
+		au = C
+		av = kK
+		aw = d0
+		ax = d0
+		ay = V
+		az = 1815
+		goto f
 	}
-	fd = *(*int32)(unsafe.Add(a, uint32(R)))
-	if 1073741823 < fd {
-		goto do
+bY:
+	kL = *(*int32)(unsafe.Add(a, uint32(C)+4))
+	kM = m.G32
+	if kL == kM {
+		goto bZ
 	}
-	*(*int32)(unsafe.Add(a, uint32(R))) = fd + 1
-do:
-	*(*int32)(unsafe.Add(a, uint32(b)+72)) = c
-	*(*int32)(unsafe.Add(a, uint32(b)+68)) = R
-	*(*int32)(unsafe.Add(a, uint32(b)+64)) = 0
-	fe = b + 68
-	ff = m.G1
-	a8 = *(*int32)(unsafe.Add(a, uint32(ff)+uint32(_consts[87])))
-	bZ = *(*int32)(unsafe.Add(a, uint32(a8)+4))
-	mb = *(*int32)(unsafe.Add(a, uint32(ff)+uint32(_consts[88])))
-	if bZ != mb {
-		goto dp
-	}
-	fg = 24
-dq:
-	fh = *(*int32)(unsafe.Add(a, uint32(a8+fg)))
-	if fh == 0 {
-		goto au
-	}
-	me = m.T0[fh].(func(*base.Module, int32, int32, int32, int32) int32)(m, a8, fe, -2147483646, 0)
+	cB = 0
+	a4 = C
+	d5 = b + 316
+	d6 = -2147483647
+b0:
+	*(*int32)(unsafe.Add(a, uint32(b)+312)) = cB
+	*(*int32)(unsafe.Add(a, uint32(b)+316)) = V
+	a5 = Fn772(m, a4, d5, d6)
 	a = m.M
-	g = me
-dr:
-	fi = *(*int32)(unsafe.Add(a, uint32(R)))
-	if 1073741823 < fi {
-		goto av
-	}
-	fj = fi + -1
-	*(*int32)(unsafe.Add(a, uint32(R))) = fj
-	if fj != 0 {
-		goto av
-	}
-	m.Env.X_Py_Dealloc(m, R)
+	Fn746(m, cB)
 	a = m.M
-av:
-	fk = 2931
-	if g == 0 {
-		d = fk
-		goto a
+	d7 = *(*int32)(unsafe.Add(a, uint32(V)))
+	if 1073741823 < d7 {
+		goto ar
 	}
-	fl = *(*int32)(unsafe.Add(a, uint32(g)))
-	if 1073741823 < fl {
-		goto ds
-	}
-	*(*int32)(unsafe.Add(a, uint32(g))) = fl + 1
-ds:
-	mg = m.G5
-	if O == mg {
-		goto dt
-	}
-	fm = m.G1
-	mh = *(*int32)(unsafe.Add(a, uint32(fm)+uint32(_consts[78])))
-	b0 = *(*int32)(unsafe.Add(a, uint32(fm)+uint32(_consts[89])))
-	mi = *(*int32)(unsafe.Add(a, uint32(b0)+12))
-	aL = m.Env.X_PyDict_GetItem_KnownHash(m, mh, b0, mi)
-	a = m.M
-	if aL == 0 {
-		goto du
-	}
-	fn = *(*int32)(unsafe.Add(a, uint32(aL)))
-	if 1073741823 < fn {
-		p = aL
-		goto aw
-	}
-	*(*int32)(unsafe.Add(a, uint32(aL))) = fn + 1
-	p = aL
-aw:
-	fq = m.G1
-	mm = *(*int32)(unsafe.Add(a, uint32(fq)+uint32(_consts[78])))
-	b1 = *(*int32)(unsafe.Add(a, uint32(fq)+uint32(_consts[90])))
-	mn = *(*int32)(unsafe.Add(a, uint32(b1)+12))
-	aM = m.Env.X_PyDict_GetItem_KnownHash(m, mm, b1, mn)
-	a = m.M
-	if aM == 0 {
-		goto dv
-	}
-	fr = *(*int32)(unsafe.Add(a, uint32(aM)))
-	if 1073741823 < fr {
-		S = aM
-		goto ax
-	}
-	*(*int32)(unsafe.Add(a, uint32(aM))) = fr + 1
-	S = aM
-ax:
-	mr = *(*int32)(unsafe.Add(a, uint32(p)+4))
-	ms = m.G32
-	if mr == ms {
-		goto dw
-	}
-	fy = b + 68
-	ao = p
-	T = 0
-	fz = -2147483647
-dx:
-	*(*int32)(unsafe.Add(a, uint32(b)+72)) = O
-	*(*int32)(unsafe.Add(a, uint32(b)+68)) = S
-	*(*int32)(unsafe.Add(a, uint32(b)+64)) = T
-	mt = m.G1
-	U = *(*int32)(unsafe.Add(a, uint32(mt)+uint32(_consts[91])))
-	if U == 0 {
-		fJ = S
-		fK = ao
-		fL = T
-		goto dy
-	}
-	fA = *(*int32)(unsafe.Add(a, uint32(U)))
-	if 1073741823 < fA {
-		goto dz
-	}
-	*(*int32)(unsafe.Add(a, uint32(U))) = fA + 1
-dz:
-	b4 = m.Env.PyObject_Vectorcall(m, ao, fy, fz, U)
-	a = m.M
-	if T == 0 {
-		goto F
-	}
-	fB = *(*int32)(unsafe.Add(a, uint32(T)))
-	if 1073741823 < fB {
-		goto F
-	}
-	fC = fB + -1
-	*(*int32)(unsafe.Add(a, uint32(T))) = fC
-	if fC != 0 {
-		goto F
-	}
-	m.Env.X_Py_Dealloc(m, T)
-	a = m.M
-F:
-	fD = *(*int32)(unsafe.Add(a, uint32(S)))
-	if 1073741823 < fD {
-		goto ay
-	}
-	fE = fD + -1
-	*(*int32)(unsafe.Add(a, uint32(S))) = fE
-	if fE != 0 {
-		goto ay
-	}
-	m.Env.X_Py_Dealloc(m, S)
-	a = m.M
-ay:
-	fF = *(*int32)(unsafe.Add(a, uint32(U)))
-	if 1073741823 < fF {
-		goto az
-	}
-	fG = fF + -1
-	*(*int32)(unsafe.Add(a, uint32(U))) = fG
-	if fG != 0 {
-		goto az
-	}
-	m.Env.X_Py_Dealloc(m, U)
-	a = m.M
-az:
-	fH = *(*int32)(unsafe.Add(a, uint32(ao)))
-	if 1073741823 < fH {
-		goto aA
-	}
-	fI = fH + -1
-	*(*int32)(unsafe.Add(a, uint32(ao))) = fI
-	if fI != 0 {
-		goto aA
-	}
-	m.Env.X_Py_Dealloc(m, ao)
-	a = m.M
-aA:
-	if b4 != 0 {
-		goto dA
-	}
-	b5 = 0
-	fJ = b5
-	fK = b5
-	fL = b5
-dy:
-	fM = 0
-	bc = 2937
-	bd = fJ
-	be = fM
-	bf = fM
-	bg = fK
-	bh = fL
-	goto S
-au:
-	mf = m.Env.PyObject_VectorcallDict(m, a8, fe, int32(-2147483646), int32(0))
-	a = m.M
-	g = mf
-	goto dr
-dp:
-	mc = int32(*(*uint8)(unsafe.Add(a, uint32(bZ)+85)))
-	if mc&8 == 0 {
-		goto au
-	}
-	md = *(*int32)(unsafe.Add(a, uint32(bZ)+28))
-	fg = md
-	goto dq
-G:
-	*(*int32)(unsafe.Add(a, uint32(b)+84)) = V
-	*(*int32)(unsafe.Add(a, uint32(b)+80)) = e
-	*(*int32)(unsafe.Add(a, uint32(b)+76)) = kV
-	*(*int32)(unsafe.Add(a, uint32(b)+72)) = kW
-	*(*int32)(unsafe.Add(a, uint32(b)+68)) = kX
-	*(*int32)(unsafe.Add(a, uint32(b)+64)) = g
-	mv = m.G1
-	W = *(*int32)(unsafe.Add(a, uint32(mv)+uint32(_consts[92])))
-	if W == 0 {
-		goto dB
-	}
-	fQ = *(*int32)(unsafe.Add(a, uint32(W)))
-	if 1073741823 < fQ {
-		goto dC
-	}
-	*(*int32)(unsafe.Add(a, uint32(W))) = fQ + 1
-dC:
-	mw = m.G1
-	mx = *(*int32)(unsafe.Add(a, uint32(mw)+uint32(_consts[93])))
-	a9 = m.Env.PyObject_VectorcallMethod(m, mx, b+64, int32(-2147483647), W)
-	a = m.M
-	fR = *(*int32)(unsafe.Add(a, uint32(g)))
-	if 1073741823 < fR {
-		goto aB
-	}
-	fS = fR + -1
-	*(*int32)(unsafe.Add(a, uint32(g))) = fS
-	if fS != 0 {
-		goto aB
-	}
-	m.Env.X_Py_Dealloc(m, g)
-	a = m.M
-aB:
-	fT = *(*int32)(unsafe.Add(a, uint32(V)))
-	if 1073741823 < fT {
-		goto aC
-	}
-	fU = fT + -1
-	*(*int32)(unsafe.Add(a, uint32(V))) = fU
-	if fU != 0 {
-		goto aC
+	d8 = d7 + -1
+	*(*int32)(unsafe.Add(a, uint32(V))) = d8
+	if d8 != 0 {
+		goto ar
 	}
 	m.Env.X_Py_Dealloc(m, V)
 	a = m.M
-aC:
-	fV = *(*int32)(unsafe.Add(a, uint32(W)))
-	if 1073741823 < fV {
-		goto aD
+ar:
+	d9 = *(*int32)(unsafe.Add(a, uint32(a4)))
+	if 1073741823 < d9 {
+		goto as
 	}
-	fW = fV + -1
-	*(*int32)(unsafe.Add(a, uint32(W))) = fW
-	if fW != 0 {
-		goto aD
+	ea = d9 + -1
+	*(*int32)(unsafe.Add(a, uint32(a4))) = ea
+	if ea != 0 {
+		goto as
 	}
-	m.Env.X_Py_Dealloc(m, W)
+	m.Env.X_Py_Dealloc(m, a4)
 	a = m.M
-aD:
-	fX = *(*int32)(unsafe.Add(a, uint32(g)))
-	if 1073741823 < fX {
-		goto aE
-	}
-	fY = fX + -1
-	*(*int32)(unsafe.Add(a, uint32(g))) = fY
-	if fY != 0 {
-		goto aE
-	}
-	m.Env.X_Py_Dealloc(m, g)
-	a = m.M
-aE:
-	if a9 == 0 {
-		d = fk
+as:
+	eb = 1814
+	kN = m.G5
+	cC = 0
+	if a5 == cC {
+		h = d
+		i = eb
+		j = kN
+		k = cC
 		goto a
 	}
-	fZ = *(*int32)(unsafe.Add(a, uint32(a9)))
-	if 1073741823 < fZ {
-		goto aF
-	}
-	f0 = fZ + -1
-	*(*int32)(unsafe.Add(a, uint32(a9))) = f0
-	if f0 != 0 {
-		goto aF
-	}
-	m.Env.X_Py_Dealloc(m, a9)
+	ec = 0
+	Fn815(m, a5, ec, ec)
 	a = m.M
-aF:
-	my = m.G26
-	if f == my {
-		goto aG
-	}
-	mz = m.G14
-	if f == mz {
-		goto aG
-	}
-	mA = m.G5
-	if f != mA {
-		goto dD
-	}
-aG:
-	mB = m.G26
-	f2 = base.B2i32(f == mB)
-dE:
-	mC = m.G1
-	if f2 == 0 {
-		goto p
-	}
-	mD = *(*int32)(unsafe.Add(a, uint32(mC)+uint32(_consts[94])))
-	if mD == 0 {
-		goto p
-	}
-	f3 = *(*int32)(unsafe.Add(a, uint32(f)))
-	if 1073741823 < f3 {
-		goto dF
-	}
-	*(*int32)(unsafe.Add(a, uint32(f))) = f3 + 1
-dF:
-	f4 = m.G1
-	mE = *(*int32)(unsafe.Add(a, uint32(f4)+uint32(_consts[95])))
-	*(*int32)(unsafe.Add(a, uint32(b)+68)) = mE
-	mF = *(*int32)(unsafe.Add(a, uint32(f4)+uint32(_consts[96])))
-	*(*int32)(unsafe.Add(a, uint32(b)+64)) = f
-	q = m.Env.PyObject_VectorcallMethod(m, mF, b+64, int32(-2147483646), int32(0))
-	a = m.M
-	f5 = *(*int32)(unsafe.Add(a, uint32(f)))
-	if 1073741823 < f5 {
-		goto aH
-	}
-	f6 = f5 + -1
-	*(*int32)(unsafe.Add(a, uint32(f))) = f6
-	if f6 != 0 {
-		goto aH
-	}
-	m.Env.X_Py_Dealloc(m, f)
-	a = m.M
-aH:
-	f7 = 2943
-	if q == 0 {
-		d = f7
+	ed = *(*int32)(unsafe.Add(a, uint32(a5)))
+	kO = m.G5
+	if 1073741823 < ed {
+		h = d
+		i = eb
+		j = kO
+		k = cC
 		goto a
 	}
-	mG = m.G26
-	if q == mG {
-		goto aI
+	ee = ed + -1
+	*(*int32)(unsafe.Add(a, uint32(a5))) = ee
+	ef = 1814
+	cD = 0
+	eg = m.G5
+	if ee == cD {
+		bX = d
+		bY = ef
+		bZ = eg
+		b0 = cD
+		b1 = a5
+		goto t
 	}
-	mH = m.G14
-	if q == mH {
-		goto aI
-	}
-	mI = m.G5
-	if q != mI {
-		goto dG
-	}
-aI:
-	mJ = m.G26
-	f9 = base.B2i32(q == mJ)
-dH:
-	ga = *(*int32)(unsafe.Add(a, uint32(q)))
-	if 1073741823 < ga {
-		goto aJ
-	}
-	gb = ga + -1
-	*(*int32)(unsafe.Add(a, uint32(q))) = gb
-	if gb != 0 {
-		goto aJ
-	}
-	m.Env.X_Py_Dealloc(m, q)
-	a = m.M
-aJ:
-	if f9 != 0 {
-		goto dI
-	}
-	mK = m.G1
-	mL = *(*int32)(unsafe.Add(a, uint32(mK)+uint32(_consts[97])))
-	mM = m.G12
-	mN = *(*int32)(unsafe.Add(a, uint32(mM)))
-	gc = 0
-	Fn6291(m, mN, mL, gc, gc)
-	a = m.M
-	d = f7
+	h = d
+	i = ef
+	j = eg
+	k = cD
 	goto a
-dt:
-	fN = m.G5
-	fO = *(*int32)(unsafe.Add(a, uint32(fN)))
-	if 1073741823 < fO {
-		V = fN
-		goto G
+bZ:
+	cz = *(*int32)(unsafe.Add(a, uint32(C)+8))
+	cA = *(*int32)(unsafe.Add(a, uint32(C)+12))
+	d1 = *(*int32)(unsafe.Add(a, uint32(cA)))
+	if 1073741823 < d1 {
+		goto b1
 	}
-	fP = m.G5
-	*(*int32)(unsafe.Add(a, uint32(fP))) = fO + 1
-	V = fP
-	goto G
-du:
-	fo = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if fo == 0 {
-		goto dJ
+	*(*int32)(unsafe.Add(a, uint32(cA))) = d1 + 1
+b1:
+	d2 = *(*int32)(unsafe.Add(a, uint32(cz)))
+	if 1073741823 < d2 {
+		goto b2
 	}
-	mj = m.G20
-	mk = *(*int32)(unsafe.Add(a, uint32(mj)))
-	ml = m.Env.PyErr_GivenExceptionMatches(m, fo, mk)
+	*(*int32)(unsafe.Add(a, uint32(cz))) = d2 + 1
+b2:
+	d3 = *(*int32)(unsafe.Add(a, uint32(C)))
+	if 1073741823 < d3 {
+		goto at
+	}
+	d4 = d3 + -1
+	*(*int32)(unsafe.Add(a, uint32(C))) = d4
+	if d4 != 0 {
+		goto at
+	}
+	m.Env.X_Py_Dealloc(m, C)
 	a = m.M
-	if ml == 0 {
-		goto U
+at:
+	cB = cA
+	a4 = cz
+	d5 = b + 312
+	d6 = 2
+	goto b0
+bT:
+	eh = m.G1
+	kQ = *(*int32)(unsafe.Add(a, uint32(eh)+uint32(_consts[2])))
+	cF = *(*int32)(unsafe.Add(a, uint32(eh)+uint32(_consts[8])))
+	kR = *(*int32)(unsafe.Add(a, uint32(cF)+12))
+	a6 = m.Env.X_PyDict_GetItem_KnownHash(m, kQ, cF, kR)
+	a = m.M
+	if a6 == 0 {
+		goto b3
+	}
+	ei = *(*int32)(unsafe.Add(a, uint32(a6)))
+	if 1073741823 < ei {
+		am = a6
+		goto au
+	}
+	*(*int32)(unsafe.Add(a, uint32(a6))) = ei + 1
+	am = a6
+au:
+	el = 0
+	em = m.Env.PySequence_Contains(m, am, al)
+	a = m.M
+	kX = m.G5
+	if el <= em {
+		goto b4
+	}
+	jh = al
+	ji = am
+	jj = kX
+	jk = d
+	jl = 1816
+	jm = 0
+	jn = el
+	goto Z
+b3:
+	ej = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if ej == 0 {
+		goto b5
+	}
+	kS = m.G20
+	kT = *(*int32)(unsafe.Add(a, uint32(kS)))
+	kU = m.G5
+	kV = m.Env.PyErr_GivenExceptionMatches(m, ej, kT)
+	a = m.M
+	if kV == 0 {
+		jo = kU
+		goto Y
 	}
 	m.Env.PyErr_Clear(m)
 	a = m.M
-dJ:
-	fp = Fn6258(m, b0)
+b5:
+	kW = m.G5
+	ek = Fn783(m, cF)
 	a = m.M
-	if fp == 0 {
-		goto U
+	if ek == 0 {
+		jo = kW
+		goto Y
 	}
-	p = fp
-	goto aw
-dv:
-	fs = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if fs == 0 {
-		goto dK
+	am = ek
+	goto au
+b4:
+	en = *(*int32)(unsafe.Add(a, uint32(al)))
+	if 1073741823 < en {
+		goto av
 	}
-	mo = m.G20
-	mp = *(*int32)(unsafe.Add(a, uint32(mo)))
-	mq = m.Env.PyErr_GivenExceptionMatches(m, fs, mp)
+	eo = en + -1
+	*(*int32)(unsafe.Add(a, uint32(al))) = eo
+	if eo != 0 {
+		goto av
+	}
+	m.Env.X_Py_Dealloc(m, al)
 	a = m.M
-	if mq == 0 {
-		goto V
+av:
+	ep = *(*int32)(unsafe.Add(a, uint32(am)))
+	if 1073741823 < ep {
+		goto aw
+	}
+	eq = ep + -1
+	*(*int32)(unsafe.Add(a, uint32(am))) = eq
+	if eq != 0 {
+		goto aw
+	}
+	m.Env.X_Py_Dealloc(m, am)
+	a = m.M
+aw:
+	kY = m.G5
+	if em != 1 {
+		g = d
+		c = kY
+		goto ax
+	}
+	er = m.G1
+	kZ = *(*int32)(unsafe.Add(a, uint32(er)+uint32(_consts[2])))
+	cG = *(*int32)(unsafe.Add(a, uint32(er)+uint32(_consts[9])))
+	k0 = *(*int32)(unsafe.Add(a, uint32(cG)+12))
+	a7 = m.Env.X_PyDict_GetItem_KnownHash(m, kZ, cG, k0)
+	a = m.M
+	if a7 == 0 {
+		goto b6
+	}
+	es = *(*int32)(unsafe.Add(a, uint32(a7)))
+	if 1073741823 < es {
+		N = a7
+		goto ay
+	}
+	*(*int32)(unsafe.Add(a, uint32(a7))) = es + 1
+	N = a7
+ay:
+	k6 = *(*int32)(unsafe.Add(a, uint32(N)+4))
+	k7 = m.G32
+	if k6 == k7 {
+		goto b7
+	}
+	a8 = N
+	ez = b + 316
+	aD = 0
+	eA = -2147483647
+b8:
+	*(*int32)(unsafe.Add(a, uint32(b)+316)) = d
+	*(*int32)(unsafe.Add(a, uint32(b)+312)) = aD
+	p = Fn772(m, a8, ez, eA)
+	a = m.M
+	if aD == 0 {
+		goto K
+	}
+	eB = *(*int32)(unsafe.Add(a, uint32(aD)))
+	if 1073741823 < eB {
+		goto K
+	}
+	eC = eB + -1
+	*(*int32)(unsafe.Add(a, uint32(aD))) = eC
+	if eC != 0 {
+		goto K
+	}
+	m.Env.X_Py_Dealloc(m, aD)
+	a = m.M
+K:
+	eD = *(*int32)(unsafe.Add(a, uint32(a8)))
+	if 1073741823 < eD {
+		goto az
+	}
+	eE = eD + -1
+	*(*int32)(unsafe.Add(a, uint32(a8))) = eE
+	if eE != 0 {
+		goto az
+	}
+	m.Env.X_Py_Dealloc(m, a8)
+	a = m.M
+az:
+	eF = 0
+	k8 = m.G5
+	if p != 0 {
+		goto b9
+	}
+	h = d
+	i = 1817
+	j = k8
+	k = eF
+	goto a
+h:
+	h0 = m.G1
+	nI = *(*int32)(unsafe.Add(a, uint32(h0)+uint32(_consts[2])))
+	dh = *(*int32)(unsafe.Add(a, uint32(h0)+uint32(_consts[10])))
+	nJ = *(*int32)(unsafe.Add(a, uint32(dh)+12))
+	bu = m.Env.X_PyDict_GetItem_KnownHash(m, nI, dh, nJ)
+	a = m.M
+	if bu == 0 {
+		goto ca
+	}
+	h1 = *(*int32)(unsafe.Add(a, uint32(bu)))
+	if 1073741823 < h1 {
+		P = bu
+		goto aA
+	}
+	*(*int32)(unsafe.Add(a, uint32(bu))) = h1 + 1
+	P = bu
+aA:
+	nN = *(*int32)(unsafe.Add(a, uint32(P)+4))
+	nO = m.G32
+	if nN == nO {
+		goto cb
+	}
+	bv = P
+	h8 = b + 316
+	aI = 0
+	h9 = -2147483647
+cc:
+	*(*int32)(unsafe.Add(a, uint32(b)+316)) = v
+	*(*int32)(unsafe.Add(a, uint32(b)+312)) = aI
+	o = Fn772(m, bv, h8, h9)
+	a = m.M
+	if aI == 0 {
+		goto L
+	}
+	ia = *(*int32)(unsafe.Add(a, uint32(aI)))
+	if 1073741823 < ia {
+		goto L
+	}
+	ib = ia + -1
+	*(*int32)(unsafe.Add(a, uint32(aI))) = ib
+	if ib != 0 {
+		goto L
+	}
+	m.Env.X_Py_Dealloc(m, aI)
+	a = m.M
+L:
+	ic = *(*int32)(unsafe.Add(a, uint32(bv)))
+	if 1073741823 < ic {
+		goto aB
+	}
+	id = ic + -1
+	*(*int32)(unsafe.Add(a, uint32(bv))) = id
+	if id != 0 {
+		goto aB
+	}
+	m.Env.X_Py_Dealloc(m, bv)
+	a = m.M
+aB:
+	if o == 0 {
+		goto J
+	}
+	ie = *(*int32)(unsafe.Add(a, uint32(o)+4))
+	nP = m.G13
+	if ie == nP {
+		goto cd
+	}
+	nQ = m.G11
+	if ie != nQ {
+		goto ce
+	}
+	ig = *(*int32)(unsafe.Add(a, uint32(o)+8))
+	if ig != 2 {
+		bw = ig
+		goto aC
+	}
+	ih = *(*int32)(unsafe.Add(a, uint32(o)+12))
+	bS = *(*int32)(unsafe.Add(a, uint32(ih)))
+	ii = *(*int32)(unsafe.Add(a, uint32(bS)))
+	if 1073741823 < ii {
+		ij = ih
+		goto cf
+	}
+	*(*int32)(unsafe.Add(a, uint32(bS))) = ii + 1
+	nR = *(*int32)(unsafe.Add(a, uint32(o)+12))
+	ij = nR
+cf:
+	dk = *(*int32)(unsafe.Add(a, uint32(ij)+4))
+	ik = *(*int32)(unsafe.Add(a, uint32(dk)))
+	if ik <= 1073741823 {
+		dm = dk
+		ir = ik
+		is = bS
+		goto aD
+	}
+	bx = dk
+	by = bS
+aE:
+	it = *(*int32)(unsafe.Add(a, uint32(o)))
+	if 1073741823 < it {
+		B = bx
+		u = by
+		goto u
+	}
+	iu = it + -1
+	*(*int32)(unsafe.Add(a, uint32(o))) = iu
+	if iu == 0 {
+		iA = bx
+		iB = o
+		iC = by
+		goto aF
+	}
+	B = bx
+	u = by
+u:
+	if w == 0 {
+		goto M
+	}
+	iD = *(*int32)(unsafe.Add(a, uint32(w)))
+	if 1073741823 < iD {
+		goto M
+	}
+	iE = iD + -1
+	*(*int32)(unsafe.Add(a, uint32(w))) = iE
+	if iE != 0 {
+		goto M
+	}
+	m.Env.X_Py_Dealloc(m, w)
+	a = m.M
+M:
+	iF = *(*int32)(unsafe.Add(a, uint32(v)))
+	if 1073741823 < iF {
+		goto aG
+	}
+	iG = iF + -1
+	*(*int32)(unsafe.Add(a, uint32(v))) = iG
+	if iG != 0 {
+		goto aG
+	}
+	m.Env.X_Py_Dealloc(m, v)
+	a = m.M
+aG:
+	n2 = m.G5
+	if n == n2 {
+		goto v
+	}
+	as = m.Env.PyList_New(m, int32(1))
+	a = m.M
+	if as != 0 {
+		goto cg
+	}
+	h = B
+	i = 1838
+	j = n
+	k = u
+	goto a
+aH:
+	if g2 != 0 {
+		goto ch
+	}
+	mR = m.G1
+	mS = *(*int32)(unsafe.Add(a, uint32(mR)+uint32(_consts[4])))
+	ac = Fn769(m, mS)
+	a = m.M
+	if ac != 0 {
+		goto ci
+	}
+	Q = f
+	R = 1827
+	S = c
+	T = e
+	goto b
+cj:
+	gZ = fy + -1
+	*(*int32)(unsafe.Add(a, uint32(be))) = gZ
+	g0 = 1819
+	g1 = 0
+	if gZ != 0 {
+		h = r
+		i = g0
+		j = x
+		k = g1
+		goto a
+	}
+	bX = r
+	bY = g0
+	bZ = x
+	b0 = g1
+	b1 = be
+	goto t
+ck:
+	fz = 0
+	lP = m.G1
+	fA = *(*int32)(unsafe.Add(a, uint32(lP)+uint32(_consts[11])))
+	if s == fA {
+		bh = fz
+		goto w
+	}
+	lQ = m.G5
+	if s != lQ {
+		goto cl
+	}
+	bh = 1
+w:
+	fI = *(*int32)(unsafe.Add(a, uint32(s)))
+	if 1073741823 < fI {
+		goto aI
+	}
+	fJ = fI + -1
+	*(*int32)(unsafe.Add(a, uint32(s))) = fJ
+	if fJ != 0 {
+		goto aI
+	}
+	m.Env.X_Py_Dealloc(m, s)
+	a = m.M
+aI:
+	if bh != 0 {
+		goto cm
+	}
+	v = g
+	n = c
+	w = 0
+	goto h
+cn:
+	ly = m.G1
+	lz = *(*int32)(unsafe.Add(a, uint32(ly)+uint32(_consts[4])))
+	X = Fn769(m, lz)
+	a = m.M
+	if X != 0 {
+		goto co
+	}
+	cU = 1819
+	cV = eF
+aJ:
+	h = r
+	i = cU
+	j = x
+	k = cV
+	goto a
+ax:
+	cO = 0
+	s = Fn948(m, g, cO, cO)
+	a = m.M
+	if s != 0 {
+		goto ck
+	}
+	h = g
+	i = 1821
+	j = c
+	k = cO
+	goto a
+b6:
+	et = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if et == 0 {
+		goto cp
+	}
+	k1 = m.G20
+	k2 = *(*int32)(unsafe.Add(a, uint32(k1)))
+	k3 = m.G5
+	k4 = m.Env.PyErr_GivenExceptionMatches(m, et, k2)
+	a = m.M
+	if k4 == 0 {
+		jf = k3
+		goto ae
 	}
 	m.Env.PyErr_Clear(m)
 	a = m.M
-dK:
-	ft = Fn6258(m, b1)
+cp:
+	k5 = m.G5
+	eu = Fn783(m, cG)
 	a = m.M
-	if ft == 0 {
-		goto V
+	if eu == 0 {
+		jf = k5
+		goto ae
 	}
-	S = ft
+	N = eu
+	goto ay
+b7:
+	cH = *(*int32)(unsafe.Add(a, uint32(N)+8))
+	cI = *(*int32)(unsafe.Add(a, uint32(N)+12))
+	ev = *(*int32)(unsafe.Add(a, uint32(cI)))
+	if 1073741823 < ev {
+		goto cq
+	}
+	*(*int32)(unsafe.Add(a, uint32(cI))) = ev + 1
+cq:
+	ew = *(*int32)(unsafe.Add(a, uint32(cH)))
+	if 1073741823 < ew {
+		goto cr
+	}
+	*(*int32)(unsafe.Add(a, uint32(cH))) = ew + 1
+cr:
+	ex = *(*int32)(unsafe.Add(a, uint32(N)))
+	if 1073741823 < ex {
+		goto aK
+	}
+	ey = ex + -1
+	*(*int32)(unsafe.Add(a, uint32(N))) = ey
+	if ey != 0 {
+		goto aK
+	}
+	m.Env.X_Py_Dealloc(m, N)
+	a = m.M
+aK:
+	a8 = cH
+	ez = b + 312
+	aD = cI
+	eA = 2
+	goto b8
+b9:
+	eG = *(*int32)(unsafe.Add(a, uint32(p)+4))
+	k9 = m.G13
+	if eG == k9 {
+		goto cs
+	}
+	la = m.G11
+	if eG != la {
+		goto ct
+	}
+	eH = *(*int32)(unsafe.Add(a, uint32(p)+8))
+	if eH != 2 {
+		a9 = eH
+		goto aL
+	}
+	eI = *(*int32)(unsafe.Add(a, uint32(p)+12))
+	bM = *(*int32)(unsafe.Add(a, uint32(eI)))
+	eJ = *(*int32)(unsafe.Add(a, uint32(bM)))
+	if 1073741823 < eJ {
+		eK = eI
+		goto cu
+	}
+	*(*int32)(unsafe.Add(a, uint32(bM))) = eJ + 1
+	lb = *(*int32)(unsafe.Add(a, uint32(p)+12))
+	eK = lb
+cu:
+	cJ = *(*int32)(unsafe.Add(a, uint32(eK)+4))
+	eL = *(*int32)(unsafe.Add(a, uint32(cJ)))
+	if eL <= 1073741823 {
+		cM = cJ
+		eS = eL
+		eT = bM
+		goto aM
+	}
+	ba = cJ
+	bb = bM
+aN:
+	eU = *(*int32)(unsafe.Add(a, uint32(p)))
+	if 1073741823 < eU {
+		r = ba
+		x = bb
+		goto x
+	}
+	eV = eU + -1
+	*(*int32)(unsafe.Add(a, uint32(p))) = eV
+	if eV == 0 {
+		e2 = ba
+		e3 = p
+		e4 = bb
+		goto aO
+	}
+	r = ba
+	x = bb
+x:
+	lr = m.G5
+	e5 = *(*int32)(unsafe.Add(a, uint32(lr)))
+	if 1073741823 < e5 {
+		goto aP
+	}
+	ls = m.G5
+	e6 = e5 + -1
+	*(*int32)(unsafe.Add(a, uint32(ls))) = e6
+	if e6 != 0 {
+		goto aP
+	}
+	lt = m.G5
+	m.Env.X_Py_Dealloc(m, lt)
+	a = m.M
+aP:
+	e7 = *(*int32)(unsafe.Add(a, uint32(d)))
+	if 1073741823 < e7 {
+		goto aQ
+	}
+	e8 = e7 + -1
+	*(*int32)(unsafe.Add(a, uint32(d))) = e8
+	if e8 != 0 {
+		goto aQ
+	}
+	m.Env.X_Py_Dealloc(m, d)
+	a = m.M
+aQ:
+	lu = m.G26
+	if r == lu {
+		goto aR
+	}
+	lv = m.G14
+	if r == lv {
+		goto aR
+	}
+	lw = m.G5
+	if r != lw {
+		goto cv
+	}
+aR:
+	lx = m.G26
+	fa = base.B2i32(r == lx)
+cw:
+	if fa == 0 {
+		goto cn
+	}
+	g = r
+	c = x
 	goto ax
-dw:
-	b2 = *(*int32)(unsafe.Add(a, uint32(p)+8))
-	b3 = *(*int32)(unsafe.Add(a, uint32(p)+12))
-	fu = *(*int32)(unsafe.Add(a, uint32(b3)))
-	if 1073741823 < fu {
-		goto dL
+aO:
+	m.Env.X_Py_Dealloc(m, e3)
+	a = m.M
+	r = e2
+	x = e4
+	goto x
+cx:
+	eX = *(*int32)(unsafe.Add(a, uint32(p)))
+	if 1073741823 < eX {
+		goto aS
 	}
-	*(*int32)(unsafe.Add(a, uint32(b3))) = fu + 1
-dL:
-	fv = *(*int32)(unsafe.Add(a, uint32(b2)))
-	if 1073741823 < fv {
-		goto dM
-	}
-	*(*int32)(unsafe.Add(a, uint32(b2))) = fv + 1
-dM:
-	fw = *(*int32)(unsafe.Add(a, uint32(p)))
-	if 1073741823 < fw {
-		goto aK
-	}
-	fx = fw + -1
-	*(*int32)(unsafe.Add(a, uint32(p))) = fx
-	if fx != 0 {
-		goto aK
+	eY = eX + -1
+	*(*int32)(unsafe.Add(a, uint32(p))) = eY
+	if eY != 0 {
+		goto aS
 	}
 	m.Env.X_Py_Dealloc(m, p)
 	a = m.M
-aK:
-	fy = b + 64
-	ao = b2
-	T = b3
-	fz = 2
-	goto dx
-dA:
-	b6 = m.Env.PyList_New(m, int32(1))
+aS:
+	ln = *(*int32)(unsafe.Add(a, uint32(y)+4))
+	cN = *(*int32)(unsafe.Add(a, uint32(ln)+112))
+	W = m.T0[cN].(func(*base.Module, int32) int32)(m, y)
 	a = m.M
-	if b6 == 0 {
-		cc = 2937
-		cd = b4
-		ce = 0
-		goto A
+	if W != 0 {
+		goto cy
 	}
-	mu = *(*int32)(unsafe.Add(a, uint32(b6)+12))
-	*(*int32)(unsafe.Add(a, uint32(mu))) = b4
-	V = b6
-	goto G
-dB:
-	cc = 2931
-	cd = 0
-	ce = V
-	goto A
-dD:
-	f1 = m.Env.PyObject_IsTrue(m, f)
-	a = m.M
-	if 0 <= f1 {
-		f2 = f1
-		goto dE
-	}
-	d = 2942
-	goto a
-p:
-	m0 = m.G5
-	if dd != m0 {
-		goto dN
-	}
-	gn = m.Env.PyList_New(m, int32(0))
-	a = m.M
-	if gn != 0 {
-		X = gn
-		goto aL
-	}
-	d = 2952
-	goto a
-dG:
-	f8 = m.Env.PyObject_IsTrue(m, q)
-	a = m.M
-	if 0 <= f8 {
-		f9 = f8
-		goto dH
-	}
-	s = 2943
-	t = q
-	u = e
+	i7 = 0
+	goto af
+aT:
+	G = d
+	H = p
+	I = eW
+	J = 0
+	K = 1817
 	goto c
-dI:
-	mO = m.G1
-	mP = *(*int32)(unsafe.Add(a, uint32(mO)+uint32(_consts[94])))
-	if mP == 0 {
-		goto p
-	}
-	gd = *(*int32)(unsafe.Add(a, uint32(f)))
-	if 1073741823 < gd {
-		goto dO
-	}
-	*(*int32)(unsafe.Add(a, uint32(f))) = gd + 1
-dO:
-	ge = m.G1
-	mQ = *(*int32)(unsafe.Add(a, uint32(ge)+uint32(_consts[95])))
-	*(*int32)(unsafe.Add(a, uint32(b)+68)) = mQ
-	mR = *(*int32)(unsafe.Add(a, uint32(ge)+uint32(_consts[98])))
-	*(*int32)(unsafe.Add(a, uint32(b)+64)) = f
-	r = m.Env.PyObject_VectorcallMethod(m, mR, b+64, int32(-2147483646), int32(0))
+ct:
+	lm = m.G5
+	y = m.Env.PyObject_GetIter(m, p)
 	a = m.M
-	gf = *(*int32)(unsafe.Add(a, uint32(f)))
-	if 1073741823 < gf {
-		goto aM
+	if y != 0 {
+		goto cx
 	}
-	gg = gf + -1
-	*(*int32)(unsafe.Add(a, uint32(f))) = gg
-	if gg != 0 {
-		goto aM
-	}
-	m.Env.X_Py_Dealloc(m, f)
-	a = m.M
+	eW = lm
+	goto aT
 aM:
-	gh = 2944
-	if r == 0 {
-		d = gh
-		goto a
+	*(*int32)(unsafe.Add(a, uint32(cM))) = eS + 1
+	ba = cM
+	bb = eT
+	goto aN
+cz:
+	bN = *(*int32)(unsafe.Add(a, uint32(p)+16))
+	eQ = *(*int32)(unsafe.Add(a, uint32(bN)))
+	if 1073741823 < eQ {
+		goto cA
 	}
-	mS = m.G26
-	if r == mS {
+	*(*int32)(unsafe.Add(a, uint32(bN))) = eQ + 1
+cA:
+	cL = *(*int32)(unsafe.Add(a, uint32(p)+20))
+	eR = *(*int32)(unsafe.Add(a, uint32(cL)))
+	if 1073741824 <= eR {
+		ba = cL
+		bb = bN
 		goto aN
 	}
-	mT = m.G14
-	if r == mT {
-		goto aN
+	cM = cL
+	eS = eR
+	eT = bN
+	goto aM
+aL:
+	if a9 < 3 {
+		goto cB
 	}
-	mU = m.G5
-	if r != mU {
-		goto dP
-	}
-aN:
-	mV = m.G26
-	gj = base.B2i32(r == mV)
-dQ:
-	gk = *(*int32)(unsafe.Add(a, uint32(r)))
-	if 1073741823 < gk {
-		goto aO
-	}
-	gl = gk + -1
-	*(*int32)(unsafe.Add(a, uint32(r))) = gl
-	if gl != 0 {
-		goto aO
-	}
-	m.Env.X_Py_Dealloc(m, r)
+	*(*int32)(unsafe.Add(a, uint32(b)+208)) = 2
+	lc = m.G1
+	ld = m.G34
+	le = *(*int32)(unsafe.Add(a, uint32(ld)))
+	lf = m.Env.PyErr_Format(m, le, lc+106534, b+208)
 	a = m.M
-aO:
-	if gj == 0 {
+	lg = m.G5
+	eW = lg
+	goto aT
+cs:
+	eM = *(*int32)(unsafe.Add(a, uint32(p)+8))
+	if eM == 2 {
+		goto cz
+	}
+	a9 = eM
+	goto aL
+cB:
+	cK = 0
+	lh = m.G5
+	eN = 1817
+	if a9 < cK {
+		G = d
+		H = p
+		I = lh
+		J = cK
+		K = eN
+		goto c
+	}
+	*(*int32)(unsafe.Add(a, uint32(b)+224)) = a9
+	eO = m.G1
+	if a9 == 1 {
+		goto cC
+	}
+	eP = 29262
+cD:
+	*(*int32)(unsafe.Add(a, uint32(b)+228)) = eO + eP
+	li = m.G34
+	lj = *(*int32)(unsafe.Add(a, uint32(li)))
+	lk = m.Env.PyErr_Format(m, lj, eO+55352, b+224)
+	a = m.M
+	ll = m.G5
+	G = d
+	H = p
+	I = ll
+	J = cK
+	K = eN
+	goto c
+cC:
+	eP = 107070
+	goto cD
+cy:
+	bc = m.T0[cN].(func(*base.Module, int32) int32)(m, y)
+	a = m.M
+	if bc == 0 {
+		i7 = 1
+		goto af
+	}
+	eZ = 0
+	lo = m.T0[cN].(func(*base.Module, int32) int32)(m, y)
+	a = m.M
+	lp = Fn1038(m, lo, 2)
+	a = m.M
+	lq = m.G5
+	if !(eZ <= lp) {
+		aJ = bc
+		cf = 0
+		cg = lq
+		ch = y
+		ci = d
+		cj = 1817
+		ck = W
+		cl = eZ
 		goto p
 	}
-	mW = m.G1
-	mX = *(*int32)(unsafe.Add(a, uint32(mW)+uint32(_consts[99])))
-	mY = m.G12
-	mZ = *(*int32)(unsafe.Add(a, uint32(mY)))
-	gm = 0
-	Fn6291(m, mZ, mX, gm, gm)
+	e0 = *(*int32)(unsafe.Add(a, uint32(y)))
+	if 1073741823 < e0 {
+		r = bc
+		x = W
+		goto x
+	}
+	e1 = e0 + -1
+	*(*int32)(unsafe.Add(a, uint32(y))) = e1
+	if e1 != 0 {
+		r = bc
+		x = W
+		goto x
+	}
+	e2 = bc
+	e3 = y
+	e4 = W
+	goto aO
+cv:
+	e9 = m.Env.PyObject_IsTrue(m, r)
 	a = m.M
-	d = gh
+	if 0 <= e9 {
+		fa = e9
+		goto cw
+	}
+	h = r
+	i = 1818
+	j = x
+	k = 0
 	goto a
-dP:
-	gi = m.Env.PyObject_IsTrue(m, r)
+co:
+	lA = m.G1
+	fb = *(*int32)(unsafe.Add(a, uint32(lA)+uint32(_consts[5])))
+	lB = *(*int32)(unsafe.Add(a, uint32(X)+4))
+	fc = *(*int32)(unsafe.Add(a, uint32(lB)+72))
+	if fc == 0 {
+		goto cE
+	}
+	lC = m.T0[fc].(func(*base.Module, int32, int32) int32)(m, X, fb)
 	a = m.M
-	if 0 <= gi {
-		gj = gi
-		goto dQ
+	D = lC
+cF:
+	if D != 0 {
+		goto cG
 	}
-	s = 2944
-	t = r
-	u = e
-	goto c
-aL:
-	m1 = m.G1
-	gq = *(*int32)(unsafe.Add(a, uint32(m1)+uint32(_consts[100])))
-	m2 = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	gr = *(*int32)(unsafe.Add(a, uint32(m2)+76))
-	if gr == 0 {
-		goto dR
-	}
-	m3 = m.T0[gr].(func(*base.Module, int32, int32, int32) int32)(m, c, gq, X)
+	cP = 0
+	aK = r
+	aL = cP
+	aM = x
+	aN = cP
+	aO = cP
+	aP = X
+	aQ = 1819
+	goto o
+cE:
+	lD = m.Env.PyObject_GetAttr(m, X, fb)
 	a = m.M
-	gs = m3
-dS:
-	if 0 <= gs {
-		goto dT
+	D = lD
+	goto cF
+cG:
+	fd = *(*int32)(unsafe.Add(a, uint32(X)))
+	if 1073741823 < fd {
+		goto aU
 	}
-	s = 2951
-	t = X
-	u = e
-	goto c
-dN:
-	gp = m.Env.PySequence_List(m, dd)
-	a = m.M
-	if gp != 0 {
-		X = gp
-		goto aL
-	}
-	d = 2952
-	goto a
-dR:
-	m4 = m.Env.PyObject_SetAttr(m, c, gq, X)
-	a = m.M
-	gs = m4
-	goto dS
-dT:
-	gt = *(*int32)(unsafe.Add(a, uint32(X)))
-	if 1073741823 < gt {
-		goto aP
-	}
-	gu = gt + -1
-	*(*int32)(unsafe.Add(a, uint32(X))) = gu
-	if gu != 0 {
-		goto aP
+	fe = fd + -1
+	*(*int32)(unsafe.Add(a, uint32(X))) = fe
+	if fe != 0 {
+		goto aU
 	}
 	m.Env.X_Py_Dealloc(m, X)
 	a = m.M
-aP:
-	m5 = m.G5
-	if dc != m5 {
-		goto dU
+aU:
+	lE = m.G1
+	aE = *(*int32)(unsafe.Add(a, uint32(lE)+uint32(_consts[6])))
+	ff = *(*int32)(unsafe.Add(a, uint32(aE)))
+	if 1073741823 < ff {
+		goto cH
 	}
-	gv = m.Env.PyList_New(m, int32(0))
+	*(*int32)(unsafe.Add(a, uint32(aE))) = ff + 1
+cH:
+	*(*int32)(unsafe.Add(a, uint32(b)+316)) = x
+	lF = m.G1
+	lG = *(*int32)(unsafe.Add(a, uint32(lF)+uint32(_consts[7])))
+	*(*int32)(unsafe.Add(a, uint32(b)+312)) = aE
+	fg = 0
+	Y = m.Env.PyObject_VectorcallMethod(m, lG, b+312, int32(-2147483646), fg)
 	a = m.M
-	if gv != 0 {
-		Y = gv
-		goto aQ
+	fh = *(*int32)(unsafe.Add(a, uint32(aE)))
+	if 1073741823 < fh {
+		goto aV
 	}
-	d = 2955
-	goto a
-aQ:
-	m6 = m.G1
-	gx = *(*int32)(unsafe.Add(a, uint32(m6)+uint32(_consts[101])))
-	m7 = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	gy = *(*int32)(unsafe.Add(a, uint32(m7)+76))
-	if gy == 0 {
-		goto dV
+	fi = fh + -1
+	*(*int32)(unsafe.Add(a, uint32(aE))) = fi
+	if fi != 0 {
+		goto aV
 	}
-	m8 = m.T0[gy].(func(*base.Module, int32, int32, int32) int32)(m, c, gx, Y)
+	m.Env.X_Py_Dealloc(m, aE)
 	a = m.M
-	gz = m8
-dW:
-	if 0 <= gz {
-		goto dX
+aV:
+	if Y == 0 {
+		b5 = r
+		b6 = x
+		b7 = D
+		b8 = fg
+		b9 = 1820
+		goto r
 	}
-	s = 2954
-	t = Y
-	u = e
-	goto c
-dU:
-	gw = m.Env.PySequence_List(m, dc)
+	fj = *(*int32)(unsafe.Add(a, uint32(Y)+4))
+	lH = m.G33
+	if fj == lH {
+		goto cI
+	}
+	lI = m.G5
+	if Y != lI {
+		fk = m.G1
+		lJ = *(*int32)(unsafe.Add(a, uint32(fj)+12))
+		*(*int32)(unsafe.Add(a, uint32(b)+16)) = fk + 29536
+		*(*int32)(unsafe.Add(a, uint32(b)+20)) = lJ
+		lK = m.G16
+		lL = *(*int32)(unsafe.Add(a, uint32(lK)))
+		lM = m.Env.PyErr_Format(m, lL, fk+29027, b+16)
+		a = m.M
+		fl = 0
+		at = r
+		au = fl
+		av = x
+		aw = D
+		ax = fl
+		ay = Y
+		az = 1820
+		goto f
+	}
+cI:
+	lN = *(*int32)(unsafe.Add(a, uint32(D)+4))
+	lO = m.G32
+	if lN == lO {
+		goto cJ
+	}
+	fq = b + 316
+	cS = 0
+	fr = -2147483647
+	bd = D
+cK:
+	*(*int32)(unsafe.Add(a, uint32(b)+312)) = cS
+	*(*int32)(unsafe.Add(a, uint32(b)+316)) = Y
+	be = Fn772(m, bd, fq, fr)
 	a = m.M
-	if gw != 0 {
-		Y = gw
-		goto aQ
-	}
-	d = 2955
-	goto a
-dV:
-	m9 = m.Env.PyObject_SetAttr(m, c, gx, Y)
+	Fn746(m, cS)
 	a = m.M
-	gz = m9
-	goto dW
-dX:
-	gA = *(*int32)(unsafe.Add(a, uint32(Y)))
-	if 1073741823 < gA {
-		goto aR
+	fs = *(*int32)(unsafe.Add(a, uint32(Y)))
+	if 1073741823 < fs {
+		goto aW
 	}
-	gB = gA + -1
-	*(*int32)(unsafe.Add(a, uint32(Y))) = gB
-	if gB != 0 {
-		goto aR
+	ft = fs + -1
+	*(*int32)(unsafe.Add(a, uint32(Y))) = ft
+	if ft != 0 {
+		goto aW
 	}
 	m.Env.X_Py_Dealloc(m, Y)
 	a = m.M
-aR:
-	na = m.G1
-	gC = *(*int32)(unsafe.Add(a, uint32(na)+uint32(_consts[102])))
-	nb = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	gD = *(*int32)(unsafe.Add(a, uint32(nb)+76))
-	if gD == 0 {
-		goto dY
-	}
-	nc = m.T0[gD].(func(*base.Module, int32, int32, int32) int32)(m, c, gC, f)
-	a = m.M
-	gE = nc
-dZ:
-	if 0 <= gE {
-		goto d0
-	}
-	d = 2958
-	goto a
-dY:
-	nd = m.Env.PyObject_SetAttr(m, c, gC, f)
-	a = m.M
-	gE = nd
-	goto dZ
-d0:
-	ne = m.G26
-	if y == ne {
-		goto aS
-	}
-	nf = m.G14
-	if y == nf {
-		goto aS
-	}
-	ng = m.G5
-	if y != ng {
-		goto d1
-	}
-aS:
-	nh = m.G26
-	gG = base.B2i32(y == nh)
-d2:
-	if gG == 0 {
-		goto d3
-	}
-	gH = *(*int32)(unsafe.Add(a, uint32(y)))
-	if 1073741823 < gH {
-		j = y
-		goto g
-	}
-	*(*int32)(unsafe.Add(a, uint32(y))) = gH + 1
-	j = y
-g:
-	ni = m.G1
-	gI = *(*int32)(unsafe.Add(a, uint32(ni)+uint32(_consts[103])))
-	nj = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	gJ = *(*int32)(unsafe.Add(a, uint32(nj)+76))
-	if gJ == 0 {
-		goto d4
-	}
-	nk = m.T0[gJ].(func(*base.Module, int32, int32, int32) int32)(m, c, gI, j)
-	a = m.M
-	gK = nk
-d5:
-	if 0 <= gK {
-		goto d6
-	}
-	s = 2959
-	t = j
-	u = e
-	goto c
-d1:
-	gF = m.Env.PyObject_IsTrue(m, y)
-	a = m.M
-	if 0 <= gF {
-		gG = gF
-		goto d2
-	}
-	d = 2959
-	goto a
-d3:
-	H = m.Env.PyList_New(m, int32(0))
-	a = m.M
-	if H == 0 {
-		d = 2959
-		goto a
-	}
-	aN = *(*int32)(unsafe.Add(a, uint32(H)))
-	if 1073741823 < aN {
-		j = H
-		goto g
-	}
-	*(*int32)(unsafe.Add(a, uint32(H))) = aN + 1
-	if aN == 1073741823 {
-		j = H
-		goto g
-	}
-	*(*int32)(unsafe.Add(a, uint32(H))) = aN
-	if aN != 0 {
-		j = H
-		goto g
-	}
-	m.Env.X_Py_Dealloc(m, H)
-	a = m.M
-	j = H
-	goto g
-d4:
-	nl = m.Env.PyObject_SetAttr(m, c, gI, j)
-	a = m.M
-	gK = nl
-	goto d5
-d6:
-	gL = *(*int32)(unsafe.Add(a, uint32(j)))
-	if 1073741823 < gL {
-		goto aT
-	}
-	gM = gL + -1
-	*(*int32)(unsafe.Add(a, uint32(j))) = gM
-	if gM != 0 {
-		goto aT
-	}
-	m.Env.X_Py_Dealloc(m, j)
-	a = m.M
-aT:
-	nm = m.G26
-	if x == nm {
-		goto aU
-	}
-	nn = m.G14
-	if x == nn {
-		goto aU
-	}
-	no = m.G5
-	if x != no {
-		goto d7
-	}
-aU:
-	np = m.G26
-	gO = base.B2i32(x == np)
-d8:
-	if gO == 0 {
-		goto d9
-	}
-	gP = *(*int32)(unsafe.Add(a, uint32(x)))
-	if 1073741823 < gP {
-		h = x
-		goto h
-	}
-	*(*int32)(unsafe.Add(a, uint32(x))) = gP + 1
-	h = x
-h:
-	nq = *(*int32)(unsafe.Add(a, uint32(h)+4))
-	nr = m.G11
-	if nq != nr {
-		goto aV
-	}
-	ns = m.Env.PyUnstable_Object_IsUniquelyReferenced(m, h)
-	a = m.M
-	if ns == 0 {
-		goto aV
-	}
-	gQ = *(*int32)(unsafe.Add(a, uint32(h)))
-	if gQ <= 1073741823 {
-		goto ea
-	}
-	J = h
-H:
-	nu = m.G1
-	gU = *(*int32)(unsafe.Add(a, uint32(nu)+uint32(_consts[104])))
-	nv = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	gV = *(*int32)(unsafe.Add(a, uint32(nv)+76))
-	if gV == 0 {
-		goto eb
-	}
-	nw = m.T0[gV].(func(*base.Module, int32, int32, int32) int32)(m, c, gU, J)
-	a = m.M
-	gW = nw
-ec:
-	gX = 0
-	if gX <= gW {
-		goto ed
-	}
-	ap = 2960
-	aq = J
-	ar = e
-	as = gX
-	goto e
-d7:
-	gN = m.Env.PyObject_IsTrue(m, x)
-	a = m.M
-	if 0 <= gN {
-		gO = gN
-		goto d8
-	}
-	d = 2960
-	goto a
-d9:
-	I = m.Env.PyList_New(m, int32(0))
-	a = m.M
-	if I == 0 {
-		d = 2960
-		goto a
-	}
-	aO = *(*int32)(unsafe.Add(a, uint32(I)))
-	if 1073741823 < aO {
-		h = I
-		goto h
-	}
-	*(*int32)(unsafe.Add(a, uint32(I))) = aO + 1
-	if aO == 1073741823 {
-		h = I
-		goto h
-	}
-	*(*int32)(unsafe.Add(a, uint32(I))) = aO
-	if aO != 0 {
-		h = I
-		goto h
-	}
-	m.Env.X_Py_Dealloc(m, I)
-	a = m.M
-	h = I
-	goto h
 aW:
-	if 1073741823 < b7 {
-		J = ba
-		goto H
-	}
-	gT = b7 + -1
-	*(*int32)(unsafe.Add(a, uint32(h))) = gT
-	if gT != 0 {
-		J = ba
-		goto H
-	}
-	m.Env.X_Py_Dealloc(m, h)
-	a = m.M
-	J = ba
-	goto H
-aV:
-	gS = m.Env.PySequence_List(m, h)
-	a = m.M
-	if gS != 0 {
-		goto ee
-	}
-	s = 2960
-	t = h
-	u = e
-	goto c
-ea:
-	gR = gQ + 1
-	*(*int32)(unsafe.Add(a, uint32(h))) = gR
-	ba = h
-	b7 = gR
-	goto aW
-ee:
-	nt = *(*int32)(unsafe.Add(a, uint32(h)))
-	ba = gS
-	b7 = nt
-	goto aW
-eb:
-	nx = m.Env.PyObject_SetAttr(m, c, gU, J)
-	a = m.M
-	gW = nx
-	goto ec
-ed:
-	gY = *(*int32)(unsafe.Add(a, uint32(J)))
-	if 1073741823 < gY {
+	fu = *(*int32)(unsafe.Add(a, uint32(bd)))
+	if 1073741823 < fu {
 		goto aX
 	}
-	gZ = gY + -1
-	*(*int32)(unsafe.Add(a, uint32(J))) = gZ
-	if gZ != 0 {
+	fv = fu + -1
+	*(*int32)(unsafe.Add(a, uint32(bd))) = fv
+	if fv != 0 {
 		goto aX
 	}
-	m.Env.X_Py_Dealloc(m, J)
+	m.Env.X_Py_Dealloc(m, bd)
 	a = m.M
 aX:
-	ny = m.G1
-	g0 = *(*int32)(unsafe.Add(a, uint32(ny)+uint32(_consts[105])))
-	nz = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	g1 = *(*int32)(unsafe.Add(a, uint32(nz)+76))
-	if g1 == 0 {
-		goto ef
+	fw = 1819
+	cT = 0
+	if be == cT {
+		cU = fw
+		cV = cT
+		goto aJ
 	}
-	nA = m.T0[g1].(func(*base.Module, int32, int32, int32) int32)(m, c, g0, db)
+	fx = 0
+	Fn815(m, be, fx, fx)
 	a = m.M
-	g2 = nA
-eg:
-	if 0 <= g2 {
-		goto eh
+	fy = *(*int32)(unsafe.Add(a, uint32(be)))
+	if fy <= 1073741823 {
+		goto cj
 	}
-	d = 2961
-	goto a
-ef:
-	nB = m.Env.PyObject_SetAttr(m, c, g0, db)
-	a = m.M
-	g2 = nB
-	goto eg
-eh:
-	nC = m.G1
-	g3 = *(*int32)(unsafe.Add(a, uint32(nC)+uint32(_consts[106])))
-	nD = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	g4 = *(*int32)(unsafe.Add(a, uint32(nD)+76))
-	if g4 == 0 {
-		goto ei
+	cU = fw
+	cV = cT
+	goto aJ
+cJ:
+	cQ = *(*int32)(unsafe.Add(a, uint32(D)+8))
+	cR = *(*int32)(unsafe.Add(a, uint32(D)+12))
+	fm = *(*int32)(unsafe.Add(a, uint32(cR)))
+	if 1073741823 < fm {
+		goto cL
 	}
-	nE = m.T0[g4].(func(*base.Module, int32, int32, int32) int32)(m, c, g3, da)
-	a = m.M
-	g5 = nE
-ej:
-	if 0 <= g5 {
-		goto ek
+	*(*int32)(unsafe.Add(a, uint32(cR))) = fm + 1
+cL:
+	fn = *(*int32)(unsafe.Add(a, uint32(cQ)))
+	if 1073741823 < fn {
+		goto cM
 	}
-	d = 2962
-	goto a
-ei:
-	nF = m.Env.PyObject_SetAttr(m, c, g3, da)
-	a = m.M
-	g5 = nF
-	goto ej
-ek:
-	nG = m.G26
-	if w == nG {
+	*(*int32)(unsafe.Add(a, uint32(cQ))) = fn + 1
+cM:
+	fo = *(*int32)(unsafe.Add(a, uint32(D)))
+	if 1073741823 < fo {
 		goto aY
 	}
-	nH = m.G14
-	if w == nH {
+	fp = fo + -1
+	*(*int32)(unsafe.Add(a, uint32(D))) = fp
+	if fp != 0 {
 		goto aY
 	}
-	nI = m.G5
-	if w != nI {
-		goto el
-	}
+	m.Env.X_Py_Dealloc(m, D)
+	a = m.M
 aY:
-	nJ = m.G26
-	g7 = base.B2i32(w == nJ)
-em:
-	if g7 == 0 {
-		goto en
+	fq = b + 312
+	cS = cR
+	fr = 2
+	bd = cQ
+	goto cK
+cl:
+	lR = *(*int32)(unsafe.Add(a, uint32(s)+4))
+	lS = m.G33
+	if lR != lS {
+		goto cN
 	}
-	g8 = *(*int32)(unsafe.Add(a, uint32(w)))
-	if 1073741823 < g8 {
-		k = w
-		goto i
+	lT = *(*int32)(unsafe.Add(a, uint32(s)+8))
+	if lT != 1 {
+		goto cO
 	}
-	*(*int32)(unsafe.Add(a, uint32(w))) = g8 + 1
-	k = w
-i:
-	nK = m.G1
-	g9 = *(*int32)(unsafe.Add(a, uint32(nK)+uint32(_consts[107])))
-	nL = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	ha = *(*int32)(unsafe.Add(a, uint32(nL)+76))
-	if ha == 0 {
-		goto eo
+	bf = *(*int32)(unsafe.Add(a, uint32(s)+16))
+	cW = bf & 32
+	fB = int32(uint32(bf)>>2) & 7
+	if fB == 1 {
+		goto cP
 	}
-	nM = m.T0[ha].(func(*base.Module, int32, int32, int32) int32)(m, c, g9, k)
+	if fB != 2 {
+		goto cQ
+	}
+	if cW == 0 {
+		goto cR
+	}
+	if bf&64 != 0 {
+		goto cS
+	}
+	fC = 28
+cT:
+	lU = int32(*(*uint16)(unsafe.Add(a, uint32(s+fC))))
+	bg = lU
+y:
+	if bg == 60 {
+		bh = fz
+		goto w
+	}
+cO:
+	bh = 1
+	goto w
+cN:
+	fG = 0
+	l6 = m.Env.PyObject_RichCompare(m, s, fA, int32(3))
 	a = m.M
-	hb = nM
-ep:
-	hc = 0
-	if hc <= hb {
-		goto eq
-	}
-	ap = 2963
-	aq = k
-	ar = e
-	as = hc
-	goto e
-el:
-	g6 = m.Env.PyObject_IsTrue(m, w)
+	fH = Fn963(m, l6)
 	a = m.M
-	if 0 <= g6 {
-		g7 = g6
-		goto em
+	if fH < fG {
+		aX = g
+		aY = s
+		aZ = c
+		a0 = fG
+		a1 = 1821
+		goto g
 	}
-	d = 2963
-	goto a
-en:
-	K = m.Env.PyDict_New(m)
+	bh = fH
+	goto w
+cQ:
+	if cW == 0 {
+		goto cU
+	}
+	if bf&64 != 0 {
+		goto cV
+	}
+	fE = 28
+cW:
+	fF = s + fE
+cX:
+	l5 = *(*int32)(unsafe.Add(a, uint32(fF)))
+	bg = l5
+	goto y
+cR:
+	lY = *(*int32)(unsafe.Add(a, uint32(s)+28))
+	lZ = int32(*(*uint16)(unsafe.Add(a, uint32(lY))))
+	bg = lZ
+	goto y
+cP:
+	if cW == 0 {
+		goto cY
+	}
+	if bf&64 != 0 {
+		goto cZ
+	}
+	fD = 28
+c0:
+	lV = int32(*(*uint8)(unsafe.Add(a, uint32(s+fD))))
+	bg = lV
+	goto y
+cS:
+	fC = 20
+	goto cT
+cY:
+	lW = *(*int32)(unsafe.Add(a, uint32(s)+28))
+	lX = int32(*(*uint8)(unsafe.Add(a, uint32(lW))))
+	bg = lX
+	goto y
+cZ:
+	fD = 20
+	goto c0
+cU:
+	l4 = *(*int32)(unsafe.Add(a, uint32(s)+28))
+	fF = l4
+	goto cX
+cV:
+	fE = 20
+	goto cW
+cm:
+	cX = 0
+	an = Fn948(m, g, cX, cX)
 	a = m.M
-	if K == 0 {
-		d = 2963
+	if an == 0 {
+		h = g
+		i = 1822
+		j = c
+		k = cX
 		goto a
 	}
-	aP = *(*int32)(unsafe.Add(a, uint32(K)))
-	if 1073741823 < aP {
-		k = K
-		goto i
-	}
-	*(*int32)(unsafe.Add(a, uint32(K))) = aP + 1
-	if aP == 1073741823 {
-		k = K
-		goto i
-	}
-	*(*int32)(unsafe.Add(a, uint32(K))) = aP
-	if aP != 0 {
-		k = K
-		goto i
-	}
-	m.Env.X_Py_Dealloc(m, K)
+	fK = m.G1
+	l7 = *(*int32)(unsafe.Add(a, uint32(fK)+uint32(_consts[2])))
+	cY = *(*int32)(unsafe.Add(a, uint32(fK)+uint32(_consts[12])))
+	l8 = *(*int32)(unsafe.Add(a, uint32(cY)+12))
+	bi = m.Env.X_PyDict_GetItem_KnownHash(m, l7, cY, l8)
 	a = m.M
-	k = K
-	goto i
-eo:
-	nN = m.Env.PyObject_SetAttr(m, c, g9, k)
-	a = m.M
-	hb = nN
-	goto ep
-eq:
-	hd = *(*int32)(unsafe.Add(a, uint32(k)))
-	if 1073741823 < hd {
+	if bi == 0 {
+		goto c1
+	}
+	fL = *(*int32)(unsafe.Add(a, uint32(bi)))
+	if 1073741823 < fL {
+		ao = bi
 		goto aZ
 	}
-	he = hd + -1
-	*(*int32)(unsafe.Add(a, uint32(k))) = he
-	if he != 0 {
-		goto aZ
-	}
-	m.Env.X_Py_Dealloc(m, k)
-	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(bi))) = fL + 1
+	ao = bi
 aZ:
-	nO = m.G26
-	if v == nO {
+	fO = 0
+	fP = m.Env.PySequence_Contains(m, ao, an)
+	a = m.M
+	if fO <= fP {
+		goto c2
+	}
+	aR = g
+	aS = an
+	aT = c
+	aU = ao
+	aV = fO
+	aW = 1822
+	goto m
+c1:
+	fM = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if fM == 0 {
+		goto c3
+	}
+	l9 = m.G20
+	ma = *(*int32)(unsafe.Add(a, uint32(l9)))
+	mb = m.Env.PyErr_GivenExceptionMatches(m, fM, ma)
+	a = m.M
+	if mb == 0 {
+		goto ah
+	}
+	m.Env.PyErr_Clear(m)
+	a = m.M
+c3:
+	fN = Fn783(m, cY)
+	a = m.M
+	if fN == 0 {
+		goto ah
+	}
+	ao = fN
+	goto aZ
+c2:
+	fQ = *(*int32)(unsafe.Add(a, uint32(an)))
+	if 1073741823 < fQ {
 		goto a0
 	}
-	nP = m.G14
-	if v == nP {
+	fR = fQ + -1
+	*(*int32)(unsafe.Add(a, uint32(an))) = fR
+	if fR != 0 {
 		goto a0
 	}
-	nQ = m.G5
-	if v != nQ {
-		goto er
-	}
+	m.Env.X_Py_Dealloc(m, an)
+	a = m.M
 a0:
-	nR = m.G26
-	hg = base.B2i32(v == nR)
-es:
-	if hg == 0 {
-		goto et
+	fS = *(*int32)(unsafe.Add(a, uint32(ao)))
+	if 1073741823 < fS {
+		goto a1
 	}
-	hh = *(*int32)(unsafe.Add(a, uint32(v)))
-	if 1073741823 < hh {
-		l = v
-		goto j
+	fT = fS + -1
+	*(*int32)(unsafe.Add(a, uint32(ao))) = fT
+	if fT != 0 {
+		goto a1
 	}
-	*(*int32)(unsafe.Add(a, uint32(v))) = hh + 1
-	l = v
-j:
-	nS = m.G1
-	hi = *(*int32)(unsafe.Add(a, uint32(nS)+uint32(_consts[108])))
-	nT = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	hj = *(*int32)(unsafe.Add(a, uint32(nT)+76))
-	if hj == 0 {
-		goto eu
-	}
-	nU = m.T0[hj].(func(*base.Module, int32, int32, int32) int32)(m, c, hi, l)
+	m.Env.X_Py_Dealloc(m, ao)
 	a = m.M
-	hk = nU
-ev:
-	hl = 0
-	if hl <= hk {
-		goto ew
+a1:
+	if fP != 1 {
+		goto c4
 	}
-	ap = 2964
-	aq = l
-	ar = e
-	as = hl
-	goto e
-er:
-	hf = m.Env.PyObject_IsTrue(m, v)
+	mc = m.G1
+	md = *(*int32)(unsafe.Add(a, uint32(mc)+uint32(_consts[4])))
+	Z = Fn769(m, md)
 	a = m.M
-	if 0 <= hf {
-		hg = hf
-		goto es
+	if Z != 0 {
+		goto c5
 	}
-	d = 2964
+	h = g
+	i = 1823
+	j = c
+	k = 0
 	goto a
-et:
-	L = m.Env.PyList_New(m, int32(0))
+c4:
+	gj = m.G1
+	mt = *(*int32)(unsafe.Add(a, uint32(gj)+uint32(_consts[2])))
+	c5 = *(*int32)(unsafe.Add(a, uint32(gj)+uint32(_consts[13])))
+	mu = *(*int32)(unsafe.Add(a, uint32(c5)+12))
+	bl = m.Env.X_PyDict_GetItem_KnownHash(m, mt, c5, mu)
 	a = m.M
-	if L == 0 {
-		d = 2964
+	if bl == 0 {
+		goto c6
+	}
+	gk = *(*int32)(unsafe.Add(a, uint32(bl)))
+	if 1073741823 < gk {
+		O = bl
+		goto a2
+	}
+	*(*int32)(unsafe.Add(a, uint32(bl))) = gk + 1
+	O = bl
+a2:
+	my = *(*int32)(unsafe.Add(a, uint32(O)+4))
+	mz = m.G32
+	if my == mz {
+		goto c7
+	}
+	aG = 0
+	bm = O
+	gs = b + 316
+	gt = -2147483647
+c8:
+	*(*int32)(unsafe.Add(a, uint32(b)+316)) = g
+	*(*int32)(unsafe.Add(a, uint32(b)+312)) = aG
+	q = Fn772(m, bm, gs, gt)
+	a = m.M
+	if aG == 0 {
+		goto N
+	}
+	gu = *(*int32)(unsafe.Add(a, uint32(aG)))
+	if 1073741823 < gu {
+		goto N
+	}
+	gv = gu + -1
+	*(*int32)(unsafe.Add(a, uint32(aG))) = gv
+	if gv != 0 {
+		goto N
+	}
+	m.Env.X_Py_Dealloc(m, aG)
+	a = m.M
+N:
+	gw = *(*int32)(unsafe.Add(a, uint32(bm)))
+	if 1073741823 < gw {
+		goto a3
+	}
+	gx = gw + -1
+	*(*int32)(unsafe.Add(a, uint32(bm))) = gx
+	if gx != 0 {
+		goto a3
+	}
+	m.Env.X_Py_Dealloc(m, bm)
+	a = m.M
+a3:
+	if q == 0 {
+		goto I
+	}
+	gy = *(*int32)(unsafe.Add(a, uint32(q)+4))
+	mA = m.G13
+	if gy == mA {
+		goto c9
+	}
+	mB = m.G11
+	if gy != mB {
+		goto da
+	}
+	gz = *(*int32)(unsafe.Add(a, uint32(q)+8))
+	if gz != 2 {
+		bn = gz
+		goto a4
+	}
+	gA = *(*int32)(unsafe.Add(a, uint32(q)+12))
+	bO = *(*int32)(unsafe.Add(a, uint32(gA)))
+	gB = *(*int32)(unsafe.Add(a, uint32(bO)))
+	if 1073741823 < gB {
+		gC = gA
+		goto db
+	}
+	*(*int32)(unsafe.Add(a, uint32(bO))) = gB + 1
+	mC = *(*int32)(unsafe.Add(a, uint32(q)+12))
+	gC = mC
+db:
+	c8 = *(*int32)(unsafe.Add(a, uint32(gC)+4))
+	gD = *(*int32)(unsafe.Add(a, uint32(c8)))
+	if gD <= 1073741823 {
+		db = c8
+		gK = gD
+		gL = bO
+		goto a5
+	}
+	bo = c8
+	bp = bO
+a6:
+	gM = *(*int32)(unsafe.Add(a, uint32(q)))
+	if 1073741823 < gM {
+		f = bo
+		e = bp
+		goto z
+	}
+	gN = gM + -1
+	*(*int32)(unsafe.Add(a, uint32(q))) = gN
+	if gN == 0 {
+		gT = bo
+		gU = q
+		gV = bp
+		goto a7
+	}
+	f = bo
+	e = bp
+z:
+	gW = *(*int32)(unsafe.Add(a, uint32(g)))
+	if 1073741823 < gW {
+		goto a8
+	}
+	gX = gW + -1
+	*(*int32)(unsafe.Add(a, uint32(g))) = gX
+	if gX != 0 {
+		goto a8
+	}
+	m.Env.X_Py_Dealloc(m, g)
+	a = m.M
+a8:
+	mN = m.G26
+	if f == mN {
+		goto a9
+	}
+	mO = m.G14
+	if f == mO {
+		goto a9
+	}
+	mP = m.G5
+	if f != mP {
+		goto dc
+	}
+a9:
+	mQ = m.G26
+	g2 = base.B2i32(f == mQ)
+	goto aH
+c5:
+	me = m.G1
+	fU = *(*int32)(unsafe.Add(a, uint32(me)+uint32(_consts[5])))
+	mf = *(*int32)(unsafe.Add(a, uint32(Z)+4))
+	fV = *(*int32)(unsafe.Add(a, uint32(mf)+72))
+	if fV == 0 {
+		goto dd
+	}
+	mg = m.T0[fV].(func(*base.Module, int32, int32) int32)(m, Z, fU)
+	a = m.M
+	E = mg
+de:
+	if E != 0 {
+		goto df
+	}
+	jD = g
+	jE = 0
+	jF = c
+	jG = Z
+	jH = 1823
+	goto U
+dd:
+	mh = m.Env.PyObject_GetAttr(m, Z, fU)
+	a = m.M
+	E = mh
+	goto de
+df:
+	fW = *(*int32)(unsafe.Add(a, uint32(Z)))
+	if 1073741823 < fW {
+		goto ba
+	}
+	fX = fW + -1
+	*(*int32)(unsafe.Add(a, uint32(Z))) = fX
+	if fX != 0 {
+		goto ba
+	}
+	m.Env.X_Py_Dealloc(m, Z)
+	a = m.M
+ba:
+	mi = m.G1
+	aF = *(*int32)(unsafe.Add(a, uint32(mi)+uint32(_consts[6])))
+	fY = *(*int32)(unsafe.Add(a, uint32(aF)))
+	if 1073741823 < fY {
+		goto dg
+	}
+	*(*int32)(unsafe.Add(a, uint32(aF))) = fY + 1
+dg:
+	*(*int32)(unsafe.Add(a, uint32(b)+316)) = g
+	mj = m.G1
+	mk = *(*int32)(unsafe.Add(a, uint32(mj)+uint32(_consts[7])))
+	*(*int32)(unsafe.Add(a, uint32(b)+312)) = aF
+	cZ = 0
+	aa = m.Env.PyObject_VectorcallMethod(m, mk, b+312, int32(-2147483646), cZ)
+	a = m.M
+	fZ = *(*int32)(unsafe.Add(a, uint32(aF)))
+	if 1073741823 < fZ {
+		goto bb
+	}
+	f0 = fZ + -1
+	*(*int32)(unsafe.Add(a, uint32(aF))) = f0
+	if f0 != 0 {
+		goto bb
+	}
+	m.Env.X_Py_Dealloc(m, aF)
+	a = m.M
+bb:
+	f1 = 1824
+	if aa == 0 {
+		jp = g
+		jq = E
+		jr = c
+		js = f1
+		jt = cZ
+		goto X
+	}
+	f2 = *(*int32)(unsafe.Add(a, uint32(aa)+4))
+	ml = m.G33
+	if f2 == ml {
+		goto dh
+	}
+	mm = m.G5
+	if aa != mm {
+		f3 = m.G1
+		mn = *(*int32)(unsafe.Add(a, uint32(f2)+12))
+		*(*int32)(unsafe.Add(a, uint32(b)+96)) = f3 + 29536
+		*(*int32)(unsafe.Add(a, uint32(b)+100)) = mn
+		mo = m.G16
+		mp = *(*int32)(unsafe.Add(a, uint32(mo)))
+		mq = m.Env.PyErr_Format(m, mp, f3+29027, b+96)
+		a = m.M
+		ju = E
+		jv = c
+		jw = g
+		jx = f1
+		jy = aa
+		jz = cZ
+		goto W
+	}
+dh:
+	mr = *(*int32)(unsafe.Add(a, uint32(E)+4))
+	ms = m.G32
+	if mr == ms {
+		goto di
+	}
+	bj = E
+	c2 = 0
+	f8 = b + 316
+	f9 = -2147483647
+dj:
+	*(*int32)(unsafe.Add(a, uint32(b)+312)) = c2
+	*(*int32)(unsafe.Add(a, uint32(b)+316)) = aa
+	bk = Fn772(m, bj, f8, f9)
+	a = m.M
+	Fn746(m, c2)
+	a = m.M
+	ga = *(*int32)(unsafe.Add(a, uint32(aa)))
+	if 1073741823 < ga {
+		goto bc
+	}
+	gb = ga + -1
+	*(*int32)(unsafe.Add(a, uint32(aa))) = gb
+	if gb != 0 {
+		goto bc
+	}
+	m.Env.X_Py_Dealloc(m, aa)
+	a = m.M
+bc:
+	gc = *(*int32)(unsafe.Add(a, uint32(bj)))
+	if 1073741823 < gc {
+		goto bd
+	}
+	gd = gc + -1
+	*(*int32)(unsafe.Add(a, uint32(bj))) = gd
+	if gd != 0 {
+		goto bd
+	}
+	m.Env.X_Py_Dealloc(m, bj)
+	a = m.M
+bd:
+	ge = 1823
+	c3 = 0
+	if bk == c3 {
+		h = g
+		i = ge
+		j = c
+		k = c3
 		goto a
 	}
-	aQ = *(*int32)(unsafe.Add(a, uint32(L)))
-	if 1073741823 < aQ {
-		l = L
-		goto j
+	gf = 0
+	Fn815(m, bk, gf, gf)
+	a = m.M
+	gg = *(*int32)(unsafe.Add(a, uint32(bk)))
+	if 1073741823 < gg {
+		h = g
+		i = ge
+		j = c
+		k = c3
+		goto a
 	}
-	*(*int32)(unsafe.Add(a, uint32(L))) = aQ + 1
-	if aQ == 1073741823 {
-		l = L
-		goto j
+	gh = gg + -1
+	*(*int32)(unsafe.Add(a, uint32(bk))) = gh
+	gi = 1823
+	c4 = 0
+	if gh == c4 {
+		bX = g
+		bY = gi
+		bZ = c
+		b0 = c4
+		b1 = bk
+		goto t
 	}
-	*(*int32)(unsafe.Add(a, uint32(L))) = aQ
-	if aQ != 0 {
-		l = L
-		goto j
+	h = g
+	i = gi
+	j = c
+	k = c4
+	goto a
+di:
+	c0 = *(*int32)(unsafe.Add(a, uint32(E)+8))
+	c1 = *(*int32)(unsafe.Add(a, uint32(E)+12))
+	f4 = *(*int32)(unsafe.Add(a, uint32(c1)))
+	if 1073741823 < f4 {
+		goto dk
+	}
+	*(*int32)(unsafe.Add(a, uint32(c1))) = f4 + 1
+dk:
+	f5 = *(*int32)(unsafe.Add(a, uint32(c0)))
+	if 1073741823 < f5 {
+		goto dl
+	}
+	*(*int32)(unsafe.Add(a, uint32(c0))) = f5 + 1
+dl:
+	f6 = *(*int32)(unsafe.Add(a, uint32(E)))
+	if 1073741823 < f6 {
+		goto be
+	}
+	f7 = f6 + -1
+	*(*int32)(unsafe.Add(a, uint32(E))) = f7
+	if f7 != 0 {
+		goto be
+	}
+	m.Env.X_Py_Dealloc(m, E)
+	a = m.M
+be:
+	bj = c0
+	c2 = c1
+	f8 = b + 312
+	f9 = 2
+	goto dj
+c6:
+	gl = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if gl == 0 {
+		goto dm
+	}
+	mv = m.G20
+	mw = *(*int32)(unsafe.Add(a, uint32(mv)))
+	mx = m.Env.PyErr_GivenExceptionMatches(m, gl, mw)
+	a = m.M
+	if mx == 0 {
+		goto I
+	}
+	m.Env.PyErr_Clear(m)
+	a = m.M
+dm:
+	gm = Fn783(m, c5)
+	a = m.M
+	if gm == 0 {
+		goto I
+	}
+	O = gm
+	goto a2
+c7:
+	c6 = *(*int32)(unsafe.Add(a, uint32(O)+8))
+	c7 = *(*int32)(unsafe.Add(a, uint32(O)+12))
+	gn = *(*int32)(unsafe.Add(a, uint32(c7)))
+	if 1073741823 < gn {
+		goto dn
+	}
+	*(*int32)(unsafe.Add(a, uint32(c7))) = gn + 1
+dn:
+	gp = *(*int32)(unsafe.Add(a, uint32(c6)))
+	if 1073741823 < gp {
+		goto do
+	}
+	*(*int32)(unsafe.Add(a, uint32(c6))) = gp + 1
+do:
+	gq = *(*int32)(unsafe.Add(a, uint32(O)))
+	if 1073741823 < gq {
+		goto bf
+	}
+	gr = gq + -1
+	*(*int32)(unsafe.Add(a, uint32(O))) = gr
+	if gr != 0 {
+		goto bf
+	}
+	m.Env.X_Py_Dealloc(m, O)
+	a = m.M
+bf:
+	aG = c7
+	bm = c6
+	gs = b + 312
+	gt = 2
+	goto c8
+a7:
+	m.Env.X_Py_Dealloc(m, gU)
+	a = m.M
+	f = gT
+	e = gV
+	goto z
+dp:
+	gO = *(*int32)(unsafe.Add(a, uint32(q)))
+	if 1073741823 < gO {
+		goto bg
+	}
+	gP = gO + -1
+	*(*int32)(unsafe.Add(a, uint32(q))) = gP
+	if gP != 0 {
+		goto bg
+	}
+	m.Env.X_Py_Dealloc(m, q)
+	a = m.M
+bg:
+	mK = *(*int32)(unsafe.Add(a, uint32(z)+4))
+	dc = *(*int32)(unsafe.Add(a, uint32(mK)+112))
+	ab = m.T0[dc].(func(*base.Module, int32) int32)(m, z)
+	a = m.M
+	if ab != 0 {
+		goto dq
+	}
+	i0 = 0
+	goto ai
+bh:
+	b5 = g
+	b6 = c
+	b7 = q
+	b8 = 0
+	b9 = 1825
+	goto r
+da:
+	z = m.Env.PyObject_GetIter(m, q)
+	a = m.M
+	if z != 0 {
+		goto dp
+	}
+	goto bh
+a5:
+	*(*int32)(unsafe.Add(a, uint32(db))) = gK + 1
+	bo = db
+	bp = gL
+	goto a6
+dr:
+	bP = *(*int32)(unsafe.Add(a, uint32(q)+16))
+	gI = *(*int32)(unsafe.Add(a, uint32(bP)))
+	if 1073741823 < gI {
+		goto ds
+	}
+	*(*int32)(unsafe.Add(a, uint32(bP))) = gI + 1
+ds:
+	da = *(*int32)(unsafe.Add(a, uint32(q)+20))
+	gJ = *(*int32)(unsafe.Add(a, uint32(da)))
+	if 1073741824 <= gJ {
+		bo = da
+		bp = bP
+		goto a6
+	}
+	db = da
+	gK = gJ
+	gL = bP
+	goto a5
+a4:
+	if bn < 3 {
+		goto dt
+	}
+	*(*int32)(unsafe.Add(a, uint32(b)+160)) = 2
+	mD = m.G1
+	mE = m.G34
+	mF = *(*int32)(unsafe.Add(a, uint32(mE)))
+	mG = m.Env.PyErr_Format(m, mF, mD+106534, b+160)
+	a = m.M
+	goto bh
+c9:
+	gE = *(*int32)(unsafe.Add(a, uint32(q)+8))
+	if gE == 2 {
+		goto dr
+	}
+	bn = gE
+	goto a4
+dt:
+	c9 = 0
+	gF = 1825
+	if bn < c9 {
+		b5 = g
+		b6 = c
+		b7 = q
+		b8 = c9
+		b9 = gF
+		goto r
+	}
+	*(*int32)(unsafe.Add(a, uint32(b)+176)) = bn
+	gG = m.G1
+	if bn == 1 {
+		goto du
+	}
+	gH = 29262
+dv:
+	*(*int32)(unsafe.Add(a, uint32(b)+180)) = gG + gH
+	mH = m.G34
+	mI = *(*int32)(unsafe.Add(a, uint32(mH)))
+	mJ = m.Env.PyErr_Format(m, mI, gG+55352, b+176)
+	a = m.M
+	b5 = g
+	b6 = c
+	b7 = q
+	b8 = c9
+	b9 = gF
+	goto r
+du:
+	gH = 107070
+	goto dv
+dq:
+	bq = m.T0[dc].(func(*base.Module, int32) int32)(m, z)
+	a = m.M
+	if bq == 0 {
+		i0 = 1
+		goto ai
+	}
+	gQ = 0
+	mL = m.T0[dc].(func(*base.Module, int32) int32)(m, z)
+	a = m.M
+	mM = Fn1038(m, mL, 2)
+	a = m.M
+	if !(gQ <= mM) {
+		jh = bq
+		ji = z
+		jj = c
+		jk = g
+		jl = 1825
+		jm = ab
+		jn = gQ
+		goto Z
+	}
+	gR = *(*int32)(unsafe.Add(a, uint32(z)))
+	if 1073741823 < gR {
+		f = bq
+		e = ab
+		goto z
+	}
+	gS = gR + -1
+	*(*int32)(unsafe.Add(a, uint32(z))) = gS
+	if gS != 0 {
+		f = bq
+		e = ab
+		goto z
+	}
+	gT = bq
+	gU = z
+	gV = ab
+	goto a7
+dc:
+	gY = m.Env.PyObject_IsTrue(m, f)
+	a = m.M
+	if 0 <= gY {
+		g2 = gY
+		goto aH
+	}
+	Q = f
+	R = 1826
+	S = c
+	T = e
+	goto b
+ch:
+	m8 = m.G5
+	if c == m8 {
+		goto A
+	}
+	hs = 0
+	ap = Fn948(m, e, hs, hs)
+	a = m.M
+	if ap != 0 {
+		goto dw
+	}
+	Q = f
+	R = 1830
+	S = c
+	T = e
+	goto b
+ci:
+	mT = m.G1
+	g3 = *(*int32)(unsafe.Add(a, uint32(mT)+uint32(_consts[5])))
+	mU = *(*int32)(unsafe.Add(a, uint32(ac)+4))
+	g4 = *(*int32)(unsafe.Add(a, uint32(mU)+72))
+	if g4 == 0 {
+		goto dx
+	}
+	mV = m.T0[g4].(func(*base.Module, int32, int32) int32)(m, ac, g3)
+	a = m.M
+	F = mV
+dy:
+	if F != 0 {
+		goto dz
+	}
+	g5 = 0
+	aK = f
+	aL = g5
+	aM = c
+	aN = g5
+	aO = e
+	aP = ac
+	aQ = 1827
+	goto o
+dx:
+	mW = m.Env.PyObject_GetAttr(m, ac, g3)
+	a = m.M
+	F = mW
+	goto dy
+dz:
+	g6 = *(*int32)(unsafe.Add(a, uint32(ac)))
+	if 1073741823 < g6 {
+		goto bi
+	}
+	g7 = g6 + -1
+	*(*int32)(unsafe.Add(a, uint32(ac))) = g7
+	if g7 != 0 {
+		goto bi
+	}
+	m.Env.X_Py_Dealloc(m, ac)
+	a = m.M
+bi:
+	mX = m.G1
+	aH = *(*int32)(unsafe.Add(a, uint32(mX)+uint32(_consts[6])))
+	g8 = *(*int32)(unsafe.Add(a, uint32(aH)))
+	if 1073741823 < g8 {
+		goto dA
+	}
+	*(*int32)(unsafe.Add(a, uint32(aH))) = g8 + 1
+dA:
+	*(*int32)(unsafe.Add(a, uint32(b)+316)) = e
+	mY = m.G1
+	mZ = *(*int32)(unsafe.Add(a, uint32(mY)+uint32(_consts[7])))
+	*(*int32)(unsafe.Add(a, uint32(b)+312)) = aH
+	ad = m.Env.PyObject_VectorcallMethod(m, mZ, b+312, int32(-2147483646), int32(0))
+	a = m.M
+	g9 = *(*int32)(unsafe.Add(a, uint32(aH)))
+	if 1073741823 < g9 {
+		goto bj
+	}
+	ha = g9 + -1
+	*(*int32)(unsafe.Add(a, uint32(aH))) = ha
+	if ha != 0 {
+		goto bj
+	}
+	m.Env.X_Py_Dealloc(m, aH)
+	a = m.M
+bj:
+	if ad == 0 {
+		af = f
+		ag = F
+		ah = c
+		ai = 1828
+		aj = e
+		goto d
+	}
+	hb = *(*int32)(unsafe.Add(a, uint32(ad)+4))
+	m0 = m.G33
+	if hb == m0 {
+		goto dB
+	}
+	m1 = m.G5
+	if ad != m1 {
+		hc = m.G1
+		m2 = *(*int32)(unsafe.Add(a, uint32(hb)+12))
+		*(*int32)(unsafe.Add(a, uint32(b)+112)) = hc + 29536
+		*(*int32)(unsafe.Add(a, uint32(b)+116)) = m2
+		m3 = m.G16
+		m4 = *(*int32)(unsafe.Add(a, uint32(m3)))
+		m5 = m.Env.PyErr_Format(m, m4, hc+29027, b+112)
+		a = m.M
+		at = f
+		au = F
+		av = c
+		aw = 0
+		ax = e
+		ay = ad
+		az = 1828
+		goto f
+	}
+dB:
+	m6 = *(*int32)(unsafe.Add(a, uint32(F)+4))
+	m7 = m.G32
+	if m6 == m7 {
+		goto dC
+	}
+	df = 0
+	br = F
+	hh = b + 316
+	hi = -2147483647
+dD:
+	*(*int32)(unsafe.Add(a, uint32(b)+312)) = df
+	*(*int32)(unsafe.Add(a, uint32(b)+316)) = ad
+	bs = Fn772(m, br, hh, hi)
+	a = m.M
+	Fn746(m, df)
+	a = m.M
+	hj = *(*int32)(unsafe.Add(a, uint32(ad)))
+	if 1073741823 < hj {
+		goto bk
+	}
+	hk = hj + -1
+	*(*int32)(unsafe.Add(a, uint32(ad))) = hk
+	if hk != 0 {
+		goto bk
+	}
+	m.Env.X_Py_Dealloc(m, ad)
+	a = m.M
+bk:
+	hl = *(*int32)(unsafe.Add(a, uint32(br)))
+	if 1073741823 < hl {
+		goto bl
+	}
+	hm = hl + -1
+	*(*int32)(unsafe.Add(a, uint32(br))) = hm
+	if hm != 0 {
+		goto bl
+	}
+	m.Env.X_Py_Dealloc(m, br)
+	a = m.M
+bl:
+	hn = 1827
+	if bs == 0 {
+		Q = f
+		R = hn
+		S = c
+		T = e
+		goto b
+	}
+	ho = 0
+	Fn815(m, bs, ho, ho)
+	a = m.M
+	hp = *(*int32)(unsafe.Add(a, uint32(bs)))
+	if 1073741823 < hp {
+		Q = f
+		R = hn
+		S = c
+		T = e
+		goto b
+	}
+	hq = hp + -1
+	*(*int32)(unsafe.Add(a, uint32(bs))) = hq
+	hr = 1827
+	if hq == 0 {
+		bX = f
+		bY = hr
+		bZ = c
+		b0 = e
+		b1 = bs
+		goto t
+	}
+	h = f
+	i = hr
+	j = c
+	k = e
+	goto a
+dC:
+	dd = *(*int32)(unsafe.Add(a, uint32(F)+8))
+	de = *(*int32)(unsafe.Add(a, uint32(F)+12))
+	hd = *(*int32)(unsafe.Add(a, uint32(de)))
+	if 1073741823 < hd {
+		goto dE
+	}
+	*(*int32)(unsafe.Add(a, uint32(de))) = hd + 1
+dE:
+	he = *(*int32)(unsafe.Add(a, uint32(dd)))
+	if 1073741823 < he {
+		goto dF
+	}
+	*(*int32)(unsafe.Add(a, uint32(dd))) = he + 1
+dF:
+	hf = *(*int32)(unsafe.Add(a, uint32(F)))
+	if 1073741823 < hf {
+		goto bm
+	}
+	hg = hf + -1
+	*(*int32)(unsafe.Add(a, uint32(F))) = hg
+	if hg != 0 {
+		goto bm
+	}
+	m.Env.X_Py_Dealloc(m, F)
+	a = m.M
+bm:
+	df = de
+	br = dd
+	hh = b + 312
+	hi = 2
+	goto dD
+A:
+	ny = *(*int32)(unsafe.Add(a, uint32(l)+4))
+	nz = m.G11
+	if ny != nz {
+		goto dG
+	}
+	hU = *(*int32)(unsafe.Add(a, uint32(l)+16))
+	bQ = *(*int32)(unsafe.Add(a, uint32(l)+8))
+	if hU <= bQ {
+		goto bn
+	}
+	if bQ <= hU>>1 {
+		goto bn
+	}
+	hV = *(*int32)(unsafe.Add(a, uint32(e)))
+	if 1073741823 < hV {
+		goto dH
+	}
+	*(*int32)(unsafe.Add(a, uint32(e))) = hV + 1
+dH:
+	*(*int32)(unsafe.Add(a, uint32(l)+8)) = bQ + 1
+	nA = *(*int32)(unsafe.Add(a, uint32(l)+12))
+	*(*int32)(unsafe.Add(a, uint32(nA+bQ<<2))) = e
+dI:
+	nH = m.G5
+	v = f
+	n = nH
+	w = e
+	goto h
+dw:
+	ht = m.G1
+	m9 = *(*int32)(unsafe.Add(a, uint32(ht)+uint32(_consts[2])))
+	dg = *(*int32)(unsafe.Add(a, uint32(ht)+uint32(_consts[14])))
+	na = *(*int32)(unsafe.Add(a, uint32(dg)+12))
+	bt = m.Env.X_PyDict_GetItem_KnownHash(m, m9, dg, na)
+	a = m.M
+	if bt == 0 {
+		goto dJ
+	}
+	hu = *(*int32)(unsafe.Add(a, uint32(bt)))
+	if 1073741823 < hu {
+		aq = bt
+		goto bo
+	}
+	*(*int32)(unsafe.Add(a, uint32(bt))) = hu + 1
+	aq = bt
+bo:
+	hx = m.Env.PyObject_IsInstance(m, ap, aq)
+	a = m.M
+	if hx != -1 {
+		goto dK
+	}
+	b2 = aq
+	b3 = ap
+	b4 = 1830
+	goto s
+dJ:
+	hv = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if hv == 0 {
+		goto dL
+	}
+	nb = m.G20
+	nc = *(*int32)(unsafe.Add(a, uint32(nb)))
+	nd = m.Env.PyErr_GivenExceptionMatches(m, hv, nc)
+	a = m.M
+	if nd == 0 {
+		goto ak
+	}
+	m.Env.PyErr_Clear(m)
+	a = m.M
+dL:
+	hw = Fn783(m, dg)
+	a = m.M
+	if hw == 0 {
+		goto ak
+	}
+	aq = hw
+	goto bo
+dK:
+	hy = *(*int32)(unsafe.Add(a, uint32(ap)))
+	if 1073741823 < hy {
+		goto bp
+	}
+	hz = hy + -1
+	*(*int32)(unsafe.Add(a, uint32(ap))) = hz
+	if hz != 0 {
+		goto bp
+	}
+	m.Env.X_Py_Dealloc(m, ap)
+	a = m.M
+bp:
+	hA = *(*int32)(unsafe.Add(a, uint32(aq)))
+	if 1073741823 < hA {
+		goto bq
+	}
+	hB = hA + -1
+	*(*int32)(unsafe.Add(a, uint32(aq))) = hB
+	if hB != 0 {
+		goto bq
+	}
+	m.Env.X_Py_Dealloc(m, aq)
+	a = m.M
+bq:
+	t = m.Env.PyList_New(m, int32(1))
+	a = m.M
+	if hx == 0 {
+		goto dM
+	}
+	if t != 0 {
+		goto dN
+	}
+	Q = f
+	R = 1831
+	S = c
+	T = e
+	goto b
+i:
+	nw = m.G5
+	hR = *(*int32)(unsafe.Add(a, uint32(nw)))
+	if 1073741823 < hR {
+		goto dO
+	}
+	nx = m.G5
+	*(*int32)(unsafe.Add(a, uint32(nx))) = hR + 1
+dO:
+	hS = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < hS {
+		goto A
+	}
+	hT = hS + -1
+	*(*int32)(unsafe.Add(a, uint32(c))) = hT
+	if hT != 0 {
+		goto A
+	}
+	m.Env.X_Py_Dealloc(m, c)
+	a = m.M
+	goto A
+br:
+	m.Env.X_Py_Dealloc(m, t)
+	a = m.M
+	goto i
+dM:
+	if t != 0 {
+		goto dP
+	}
+	Q = f
+	R = 1833
+	S = c
+	T = e
+	goto b
+dN:
+	hC = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < hC {
+		goto dQ
+	}
+	*(*int32)(unsafe.Add(a, uint32(c))) = hC + 1
+dQ:
+	ne = *(*int32)(unsafe.Add(a, uint32(t)+12))
+	*(*int32)(unsafe.Add(a, uint32(ne))) = c
+	hD = 0
+	ae = Fn948(m, e, hD, hD)
+	a = m.M
+	if ae == 0 {
+		af = f
+		ag = t
+		ah = c
+		ai = 1831
+		aj = e
+		goto d
+	}
+	hE = *(*int32)(unsafe.Add(a, uint32(ae)+4))
+	hF = *(*int32)(unsafe.Add(a, uint32(hE)+56))
+	if hF == 0 {
+		goto dR
+	}
+	hG = *(*int32)(unsafe.Add(a, uint32(hF)+8))
+	if hG != 0 {
+		goto dS
+	}
+dR:
+	nf = *(*int32)(unsafe.Add(a, uint32(hE)+12))
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = nf
+	ng = m.G1
+	nh = m.G16
+	ni = *(*int32)(unsafe.Add(a, uint32(nh)))
+	nj = m.Env.PyErr_Format(m, ni, ng+10760, b+144)
+	a = m.M
+	b2 = t
+	b3 = ae
+	b4 = 1831
+	goto s
+dS:
+	nk = m.G1
+	nl = *(*int32)(unsafe.Add(a, uint32(nk)+uint32(_consts[15])))
+	nm = m.T0[hG].(func(*base.Module, int32, int32, int32) int32)(m, ae, nl, t)
+	a = m.M
+	if !(0 <= nm) {
+		b2 = t
+		b3 = ae
+		b4 = 1831
+		goto s
+	}
+	hH = *(*int32)(unsafe.Add(a, uint32(ae)))
+	if 1073741823 < hH {
+		goto bs
+	}
+	hI = hH + -1
+	*(*int32)(unsafe.Add(a, uint32(ae))) = hI
+	if hI != 0 {
+		goto bs
+	}
+	m.Env.X_Py_Dealloc(m, ae)
+	a = m.M
+bs:
+	hJ = *(*int32)(unsafe.Add(a, uint32(t)))
+	if 1073741823 < hJ {
+		goto i
+	}
+	hK = hJ + -1
+	*(*int32)(unsafe.Add(a, uint32(t))) = hK
+	if hK == 0 {
+		goto br
+	}
+	goto i
+dP:
+	hL = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < hL {
+		goto dT
+	}
+	*(*int32)(unsafe.Add(a, uint32(c))) = hL + 1
+dT:
+	nn = *(*int32)(unsafe.Add(a, uint32(t)+12))
+	*(*int32)(unsafe.Add(a, uint32(nn))) = c
+	hM = *(*int32)(unsafe.Add(a, uint32(e)+4))
+	hN = *(*int32)(unsafe.Add(a, uint32(hM)+56))
+	if hN == 0 {
+		goto dU
+	}
+	hO = *(*int32)(unsafe.Add(a, uint32(hN)+8))
+	if hO != 0 {
+		goto dV
+	}
+dU:
+	no = *(*int32)(unsafe.Add(a, uint32(hM)+12))
+	*(*int32)(unsafe.Add(a, uint32(b)+128)) = no
+	np = m.G1
+	nq = m.G16
+	nr = *(*int32)(unsafe.Add(a, uint32(nq)))
+	ns = m.Env.PyErr_Format(m, nr, np+10760, b+128)
+	a = m.M
+	af = f
+	ag = t
+	ah = c
+	ai = 1833
+	aj = e
+	goto d
+dV:
+	nt = m.G1
+	nu = *(*int32)(unsafe.Add(a, uint32(nt)+uint32(_consts[15])))
+	nv = m.T0[hO].(func(*base.Module, int32, int32, int32) int32)(m, e, nu, t)
+	a = m.M
+	if !(0 <= nv) {
+		af = f
+		ag = t
+		ah = c
+		ai = 1833
+		aj = e
+		goto d
+	}
+	hP = *(*int32)(unsafe.Add(a, uint32(t)))
+	if 1073741823 < hP {
+		goto i
+	}
+	hQ = hP + -1
+	*(*int32)(unsafe.Add(a, uint32(t))) = hQ
+	if hQ != 0 {
+		goto i
+	}
+	goto br
+dG:
+	nC = m.G1
+	nD = *(*int32)(unsafe.Add(a, uint32(nC)+uint32(_consts[16])))
+	*(*int32)(unsafe.Add(a, uint32(b)+316)) = e
+	*(*int32)(unsafe.Add(a, uint32(b)+312)) = l
+	hX = 0
+	bR = m.Env.PyObject_VectorcallMethod(m, nD, b+312, int32(-2147483646), hX)
+	a = m.M
+	nE = m.G5
+	if bR == hX {
+		iZ = nE
+		goto al
+	}
+	hY = *(*int32)(unsafe.Add(a, uint32(bR)))
+	nF = m.G5
+	if 1073741823 < hY {
+		v = f
+		n = nF
+		w = e
+		goto h
+	}
+	hZ = hY + -1
+	*(*int32)(unsafe.Add(a, uint32(bR))) = hZ
+	nG = m.G5
+	if hZ != 0 {
+		v = f
+		n = nG
+		w = e
+		goto h
+	}
+	m.Env.X_Py_Dealloc(m, bR)
+	a = m.M
+	goto dI
+bn:
+	nB = m.Env.PyList_Append(m, l, e)
+	a = m.M
+	hW = m.G5
+	if 0 <= nB {
+		v = f
+		n = hW
+		w = e
+		goto h
+	}
+	iZ = hW
+	goto al
+ca:
+	h2 = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if h2 == 0 {
+		goto dW
+	}
+	nK = m.G20
+	nL = *(*int32)(unsafe.Add(a, uint32(nK)))
+	nM = m.Env.PyErr_GivenExceptionMatches(m, h2, nL)
+	a = m.M
+	if nM == 0 {
+		goto J
+	}
+	m.Env.PyErr_Clear(m)
+	a = m.M
+dW:
+	h3 = Fn783(m, dh)
+	a = m.M
+	if h3 == 0 {
+		goto J
+	}
+	P = h3
+	goto aA
+cb:
+	di = *(*int32)(unsafe.Add(a, uint32(P)+8))
+	dj = *(*int32)(unsafe.Add(a, uint32(P)+12))
+	h4 = *(*int32)(unsafe.Add(a, uint32(dj)))
+	if 1073741823 < h4 {
+		goto dX
+	}
+	*(*int32)(unsafe.Add(a, uint32(dj))) = h4 + 1
+dX:
+	h5 = *(*int32)(unsafe.Add(a, uint32(di)))
+	if 1073741823 < h5 {
+		goto dY
+	}
+	*(*int32)(unsafe.Add(a, uint32(di))) = h5 + 1
+dY:
+	h6 = *(*int32)(unsafe.Add(a, uint32(P)))
+	if 1073741823 < h6 {
+		goto bt
+	}
+	h7 = h6 + -1
+	*(*int32)(unsafe.Add(a, uint32(P))) = h7
+	if h7 != 0 {
+		goto bt
+	}
+	m.Env.X_Py_Dealloc(m, P)
+	a = m.M
+bt:
+	bv = di
+	h8 = b + 312
+	aI = dj
+	h9 = 2
+	goto cc
+aF:
+	m.Env.X_Py_Dealloc(m, iB)
+	a = m.M
+	B = iA
+	u = iC
+	goto u
+ce:
+	A = m.Env.PyObject_GetIter(m, o)
+	a = m.M
+	if A != 0 {
+		goto dZ
+	}
+	af = v
+	ag = o
+	ah = n
+	ai = 1836
+	aj = w
+	goto d
+aD:
+	*(*int32)(unsafe.Add(a, uint32(dm))) = ir + 1
+	bx = dm
+	by = is
+	goto aE
+d0:
+	bT = *(*int32)(unsafe.Add(a, uint32(o)+16))
+	ip = *(*int32)(unsafe.Add(a, uint32(bT)))
+	if 1073741823 < ip {
+		goto d1
+	}
+	*(*int32)(unsafe.Add(a, uint32(bT))) = ip + 1
+d1:
+	dl = *(*int32)(unsafe.Add(a, uint32(o)+20))
+	iq = *(*int32)(unsafe.Add(a, uint32(dl)))
+	if 1073741824 <= iq {
+		bx = dl
+		by = bT
+		goto aE
+	}
+	dm = dl
+	ir = iq
+	is = bT
+	goto aD
+aC:
+	if bw < 3 {
+		goto d2
+	}
+	*(*int32)(unsafe.Add(a, uint32(b)+48)) = 2
+	nS = m.G1
+	nT = m.G34
+	nU = *(*int32)(unsafe.Add(a, uint32(nT)))
+	nV = m.Env.PyErr_Format(m, nU, nS+106534, b+48)
+	a = m.M
+	af = v
+	ag = o
+	ah = n
+	ai = 1836
+	aj = w
+	goto d
+cd:
+	il = *(*int32)(unsafe.Add(a, uint32(o)+8))
+	if il == 2 {
+		goto d0
+	}
+	bw = il
+	goto aC
+d2:
+	im = 1836
+	if bw < 0 {
+		af = v
+		ag = o
+		ah = n
+		ai = im
+		aj = w
+		goto d
+	}
+	*(*int32)(unsafe.Add(a, uint32(b)+64)) = bw
+	in = m.G1
+	if bw == 1 {
+		goto d3
+	}
+	io = 29262
+d4:
+	*(*int32)(unsafe.Add(a, uint32(b)+68)) = in + io
+	nW = m.G34
+	nX = *(*int32)(unsafe.Add(a, uint32(nW)))
+	nY = m.Env.PyErr_Format(m, nX, in+55352, b+64)
+	a = m.M
+	af = v
+	ag = o
+	ah = n
+	ai = im
+	aj = w
+	goto d
+d3:
+	io = 107070
+	goto d4
+dZ:
+	iv = *(*int32)(unsafe.Add(a, uint32(o)))
+	if 1073741823 < iv {
+		goto bu
+	}
+	iw = iv + -1
+	*(*int32)(unsafe.Add(a, uint32(o))) = iw
+	if iw != 0 {
+		goto bu
+	}
+	m.Env.X_Py_Dealloc(m, o)
+	a = m.M
+bu:
+	nZ = *(*int32)(unsafe.Add(a, uint32(A)+4))
+	dn = *(*int32)(unsafe.Add(a, uint32(nZ)+112))
+	ar = m.T0[dn].(func(*base.Module, int32) int32)(m, A)
+	a = m.M
+	if ar == 0 {
+		iU = 0
+		goto am
+	}
+	bz = m.T0[dn].(func(*base.Module, int32) int32)(m, A)
+	a = m.M
+	if bz == 0 {
+		iU = 1
+		goto am
+	}
+	ix = 0
+	n0 = m.T0[dn].(func(*base.Module, int32) int32)(m, A)
+	a = m.M
+	n1 = Fn1038(m, n0, 2)
+	a = m.M
+	if !(ix <= n1) {
+		aJ = A
+		cf = ix
+		cg = n
+		ch = bz
+		ci = v
+		cj = 1836
+		ck = ar
+		cl = w
+		goto p
+	}
+	iy = *(*int32)(unsafe.Add(a, uint32(A)))
+	if 1073741823 < iy {
+		B = bz
+		u = ar
+		goto u
+	}
+	iz = iy + -1
+	*(*int32)(unsafe.Add(a, uint32(A))) = iz
+	if iz != 0 {
+		B = bz
+		u = ar
+		goto u
+	}
+	iA = bz
+	iB = A
+	iC = ar
+	goto aF
+v:
+	oc = *(*int32)(unsafe.Add(a, uint32(l)+4))
+	od = m.G11
+	if oc != od {
+		goto d5
+	}
+	iN = *(*int32)(unsafe.Add(a, uint32(l)+16))
+	bU = *(*int32)(unsafe.Add(a, uint32(l)+8))
+	if iN <= bU {
+		goto bv
+	}
+	if bU <= iN>>1 {
+		goto bv
+	}
+	iO = *(*int32)(unsafe.Add(a, uint32(u)))
+	if 1073741823 < iO {
+		goto d6
+	}
+	*(*int32)(unsafe.Add(a, uint32(u))) = iO + 1
+d6:
+	*(*int32)(unsafe.Add(a, uint32(l)+8)) = bU + 1
+	oe = *(*int32)(unsafe.Add(a, uint32(l)+12))
+	*(*int32)(unsafe.Add(a, uint32(oe+bU<<2))) = u
+B:
+	bW = m.Env.PyTuple_New(m, int32(2))
+	a = m.M
+	if bW != 0 {
+		goto d7
+	}
+	h = B
+	i = 1840
+	j = n
+	k = u
+	goto a
+cg:
+	iH = *(*int32)(unsafe.Add(a, uint32(n)))
+	if 1073741823 < iH {
+		goto d8
+	}
+	*(*int32)(unsafe.Add(a, uint32(n))) = iH + 1
+d8:
+	n3 = *(*int32)(unsafe.Add(a, uint32(as)+12))
+	*(*int32)(unsafe.Add(a, uint32(n3))) = n
+	iI = *(*int32)(unsafe.Add(a, uint32(u)+4))
+	iJ = *(*int32)(unsafe.Add(a, uint32(iI)+56))
+	if iJ == 0 {
+		goto d9
+	}
+	iK = *(*int32)(unsafe.Add(a, uint32(iJ)+8))
+	if iK != 0 {
+		goto ea
+	}
+d9:
+	n4 = *(*int32)(unsafe.Add(a, uint32(iI)+12))
+	*(*int32)(unsafe.Add(a, uint32(b)+32)) = n4
+	n5 = m.G1
+	n6 = m.G16
+	n7 = *(*int32)(unsafe.Add(a, uint32(n6)))
+	n8 = m.Env.PyErr_Format(m, n7, n5+10760, b+32)
+	a = m.M
+eb:
+	G = B
+	H = as
+	I = n
+	J = u
+	K = 1838
+	goto c
+ec:
+	iL = *(*int32)(unsafe.Add(a, uint32(as)))
+	if 1073741823 < iL {
+		goto v
+	}
+	iM = iL + -1
+	*(*int32)(unsafe.Add(a, uint32(as))) = iM
+	if iM != 0 {
+		goto v
+	}
+	m.Env.X_Py_Dealloc(m, as)
+	a = m.M
+	goto v
+ea:
+	n9 = m.G1
+	oa = *(*int32)(unsafe.Add(a, uint32(n9)+uint32(_consts[15])))
+	ob = m.T0[iK].(func(*base.Module, int32, int32, int32) int32)(m, u, oa, as)
+	a = m.M
+	if 0 <= ob {
+		goto ec
+	}
+	goto eb
+d5:
+	og = m.G1
+	oh = *(*int32)(unsafe.Add(a, uint32(og)+uint32(_consts[16])))
+	*(*int32)(unsafe.Add(a, uint32(b)+316)) = u
+	*(*int32)(unsafe.Add(a, uint32(b)+312)) = l
+	iP = 0
+	bV = m.Env.PyObject_VectorcallMethod(m, oh, b+312, int32(-2147483646), iP)
+	a = m.M
+	if bV == iP {
+		goto ao
+	}
+	iQ = *(*int32)(unsafe.Add(a, uint32(bV)))
+	if 1073741823 < iQ {
+		goto B
+	}
+	iR = iQ + -1
+	*(*int32)(unsafe.Add(a, uint32(bV))) = iR
+	if iR != 0 {
+		goto B
+	}
+	m.Env.X_Py_Dealloc(m, bV)
+	a = m.M
+	goto B
+bv:
+	of = m.Env.PyList_Append(m, l, u)
+	a = m.M
+	if 0 <= of {
+		goto B
+	}
+	goto ao
+d7:
+	iS = *(*int32)(unsafe.Add(a, uint32(l)))
+	if 1073741823 < iS {
+		goto ed
+	}
+	*(*int32)(unsafe.Add(a, uint32(l))) = iS + 1
+ed:
+	*(*int32)(unsafe.Add(a, uint32(bW)+16)) = l
+	iT = *(*int32)(unsafe.Add(a, uint32(B)))
+	if 1073741823 < iT {
+		goto ee
+	}
+	*(*int32)(unsafe.Add(a, uint32(B))) = iT + 1
+ee:
+	*(*int32)(unsafe.Add(a, uint32(bW)+20)) = B
+	do = B
+	dp = bW
+	bG = n
+	bH = u
+	goto R
+bR:
+	iY = 107070
+	goto bS
+bO:
+	i6 = 107070
+	goto bP
+bM:
+	jd = 107070
+	goto bN
+}
+func Fn8358(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+	a := m.M
+	var mh, b, fi, mi, cP, fj, d2, fk, d3, fl, mj, mk, d4, fm, d5, fn int32
+	var cQ, ml, mm, mn, mo, mp, fo, d6, d7, fp, mq, fq, fr, d8, aP, aQ int32
+	var mr, ms, mt, mu, fs, mv, k, aR, mw, ft, mx, fu, my, mz, C, fv int32
+	var fw, fx, mA, mB, cR, fy, d9, fz, fA, fB, fC, fD, fE, fF, fG, fH int32
+	var mC, ea, mD, bw, fI, fJ, mE, mF, mG, fK, P, mH, fL, mI, fM, mJ int32
+	var mK, Q, cS, fN, fO, mL, mM, eb, ec, fP, fQ, fR, fS, fT, fU, aS int32
+	var bx, fV, n, fW, fX, fY, fZ, f0, mN, mO, f1, f2, cT, f3, mP, ed int32
+	var cU, f4, mQ, f5, ee, f6, f7, by, mR, mS, mT, mU, ef, f8, f9, ga int32
+	var mV, mW, mX, cV, gb, cW, gc, eg, gd, ge, eh, gf, gg, bz, bA, bB int32
+	var gh, gi, s, gj, gk, mY, mZ, cX, aT, gl, m0, aU, m1, bC, gm, m2 int32
+	var m3, gn, gp, gq, gr, gs, gt, bD, gu, gv, gw, gx, gy, gz, c, g int32
+	var f, m4, m5, m6, m7, gA, gB, gC, gD, m8, ei, m9, bE, gE, gF, na int32
+	var nb, nc, gG, R, nd, gH, ne, gI, nf, ng, q, gJ, gK, gL, nh, ni int32
+	var aV, ej, gM, gN, gO, nj, nk, nl, nm, nn, no, np, nq, gP, gQ, gR int32
+	var gS, gT, nr, aW, aX, K, gU, ek, ns, bF, nt, bG, gV, gW, nu, bH int32
+	var gX, gY, gZ, g0, nv, nw, el, em, g1, g2, g3, g4, aY, g5, bI, g6 int32
+	var g7, g8, g9, ha, hb, hc, hd, he, d, hf, nx, ny, aZ, en, hg, hh int32
+	var hi, nz, nA, nB, nC, nD, nE, nF, nG, nH, nI, nJ, nK, nL, hj, hk int32
+	var nM, a0, bJ, Y, hl, eo, nN, hm, hn, bK, nO, i, ho, hp, hq, hr int32
+	var ep, nP, nQ, hs, ht, nR, eq, nS, bL, hu, hv, nT, nU, nV, hw, S int32
+	var nW, nX, er, es, hx, hy, hz, hA, bM, a1, hB, hC, et, h, hD, hE int32
+	var hF, hG, hH, nY, hI, nZ, hJ, n0, n1, ao, n2, hK, hL, hM, hN, bN int32
+	var n3, hO, n4, hP, n5, n6, p, hQ, hR, B, hS, hT, hU, n7, n8, n9 int32
+	var eu, oa, ob, oc, hV, od, oe, hW, of, og, oh, ap, hX, oi, oj, ok int32
+	var hY, hZ, ol, om, cY, h0, h1, h2, h3, h4, h5, h6, h7, h8, on, oo int32
+	var Z, op, h9, oq, ia, or, os, T, cZ, ib, ic, ot, ou, ev, ew, id int32
+	var ie, ig, ih, bO, ex, ii, ij, ik, D, il, im, in, io, ov, ow, ip int32
+	var bP, iq, ir, ox, oy, o, is, it, iu, iv, iw, ix, ey, oz, iy, oA int32
+	var iz, oB, oC, E, iA, iB, oD, oE, iC, c0, iD, ez, iE, iF, iG, iH int32
+	var iI, iJ, oF, iK, oG, iL, oH, oI, U, iM, iN, iO, oJ, iP, oK, iQ int32
+	var oL, oM, a2, iR, iS, oN, oO, c1, iT, iU, iV, iW, iX, iY, iZ, i0 int32
+	var bQ, eA, oP, oQ, i1, i2, oR, eB, oS, bR, i3, i4, oT, oU, oV, i5 int32
+	var V, oW, i6, oX, i7, oY, oZ, W, bS, i8, i9, o0, o1, eC, eD, ja int32
+	var jb, jc, jd, a3, je, bT, jf, o2, jg, j, jh, ji, jj, jk, jl, jm int32
+	var jn, eE, o3, o4, L, jo, jp, o5, o6, o7, o8, jq, jr, js, eF, bU int32
+	var eG, eH, eI, eJ, eK, eL, eM, eN, eO, jt, ju, jv, c2, o9, pa, jw int32
+	var pb, pc, aa, pd, jx, pe, jy, pf, pg, X, eP, jz, jA, ph, pi, eQ int32
+	var eR, jB, jC, jD, jE, eS, jF, bV, jG, l, jH, jI, jJ, jK, a4, jL int32
+	var jM, jN, jO, pj, eT, pk, pl, bW, bX, jP, jQ, eU, eV, jR, jS, c3 int32
+	var bY, aq, c4, jT, c5, jU, jV, jW, jX, ar, pm, jY, pn, jZ, po, pp int32
+	var F, j0, pq, pr, j1, e, j2, eW, j3, j4, j5, bZ, j6, eX, j7, eY int32
+	var j8, eZ, c6, ps, pt, j9, pu, c7, pv, ka, pw, px, t, kb, N, e0 int32
+	var kc, kd, py, pz, pA, e1, pB, pC, pD, ke, pE, pF, kf, pG, pH, pI int32
+	var as, kg, pJ, pK, pL, kh, ki, pM, pN, c8, kj, kk, kl, km, kn, ko int32
+	var kp, kq, at, pO, kr, pP, pQ, G, ks, kt, c9, pR, pS, da, ku, e2 int32
+	var kv, kw, kx, ky, kz, pT, kA, pU, kB, pV, pW, r, kC, kD, au, kE int32
+	var kF, pX, pY, pZ, p0, p1, db, kG, kH, kI, kJ, kK, kL, kM, kN, a5 int32
+	var p2, p3, p4, p5, p6, e3, e4, e5, e6, e7, kO, kP, kQ, kR, kS, av int32
+	var kT, kU, kV, p7, p8, dc, kW, kX, kY, kZ, k0, k1, a6, b0, b1, b2 int32
+	var b3, b4, a7, a8, k2, u, v, w, x, k3, k4, k5, k6, k7, k8, e8 int32
+	var k9, la, H, I, J, lb, dd, de, y, z, A, lc, b5, b6, b7, ld int32
+	var b8, aw, ax, ay, az, aA, aB, aC, le, e9, fa, fb, lf, lg, p9, qa int32
+	var qb, qc, qd, ab, fc, fd, fe, lh, li, lj, lk, ll, lm, ln, lo, lp int32
+	var lq, lr, ls, lt, lu, lv, df, ac, ad, ae, af, ag, ah, ai, aj, ak int32
+	var al, am, an, ff, lw, lx, a9, ba, bb, bc, bd, be, bf, bg, bh, bi int32
+	var bj, bk, dg, dh, di, dj, dk, dl, dm, dn, do, dp, dq, dr, ly, lz int32
+	var b9, ca, cb, cc, cd, ce, cf, cg, ch, ci, cj, fg, aD, aE, aF, aG int32
+	var aH, aI, aJ, aK, aL, aM, aN, aO, lA, lB, ck, cl, cm, cn, co, cp int32
+	var cq, cr, cs, ct, cu, ds, dt, du, dv, dw, dx, dy, dz, dA, dB, dC int32
+	var lC, lD, bl, bm, bn, bo, bp, bq, br, bs, bt, bu, dD, dE, dF, dG int32
+	var dH, dI, dJ, dK, dL, dM, lE, lF, cv, cw, cx, dN, cy, cz, cA, cB int32
+	var cC, lG, cD, dO, dP, dQ, dR, dS, dT, dU, bv, dV, dW, lH, lI, cE int32
+	var cF, cG, cH, cI, cJ, cK, cL, cM, lJ, lK, lL, lM, lN, lO, lP, lQ int32
+	var lR, lS, lT, lU, lV, lW, lX, lY, fh, lZ, O, dX, l4, l5, dY, l6 int32
+	var l7, cN, dZ, qe, qf, qg, d0, l8, l9, d1, ma, mb, mc, cO int32
+	var qh, qi, qj, md, me, qk, ql, mf, mg int64
+	var qm, qn float64
+	_, _, _, _, _, _, _ = mn, mU, mX, nL, p6, qd, qg
+	mh = m.G0
+	b = mh - 160
+	m.G0 = b
+	*(*int64)(unsafe.Add(a, uint32(b)+136)) = 0
+	fi = m.G1
+	mi = *(*int32)(unsafe.Add(a, uint32(fi)+uint32(_consts[17])))
+	*(*int32)(unsafe.Add(a, uint32(b)+152)) = mi
+	qh = *(*int64)(unsafe.Add(a, uint32(fi)+uint32(_consts[18])))
+	*(*int64)(unsafe.Add(a, uint32(b)+144)) = qh
+	if l3 == 0 {
+		goto ad
+	}
+	cP = *(*int32)(unsafe.Add(a, uint32(l3)+8))
+	if cP < 0 {
+		goto n
+	}
+	if cP == 0 {
+		goto ad
+	}
+	fj = l1 + l2<<2
+	switch l2 {
+	case 0:
+		goto bD
+	case 1:
+		goto ae
+	case 2:
+		goto bE
+	default:
+	}
+bF:
+	*(*int32)(unsafe.Add(a, uint32(b+96))) = l2
+	*(*int32)(unsafe.Add(a, uint32(b)+88)) = 2
+	cQ = m.G1
+	*(*int32)(unsafe.Add(a, uint32(b)+80)) = cQ + 68867
+	*(*int32)(unsafe.Add(a, uint32(b)+84)) = cQ + 3522
+	*(*int32)(unsafe.Add(a, uint32(b)+92)) = cQ + 29262
+	ml = m.G16
+	mm = *(*int32)(unsafe.Add(a, uint32(ml)))
+	mn = m.Env.PyErr_Format(m, mm, cQ+106450, b+80)
+	a = m.M
+o:
+	d1 = *(*int32)(unsafe.Add(a, uint32(b)+140))
+	if d1 == 0 {
+		goto v
+	}
+	ma = *(*int32)(unsafe.Add(a, uint32(d1)))
+	if 1073741823 < ma {
+		goto v
+	}
+	mb = ma + -1
+	*(*int32)(unsafe.Add(a, uint32(d1))) = mb
+	if mb != 0 {
+		goto v
+	}
+	m.Env.X_Py_Dealloc(m, d1)
+	a = m.M
+v:
+	mc = m.G1
+	Fn8160(m, mc+68844, 114, mc+1010)
+	a = m.M
+	cO = 0
+p:
+	m.G0 = b + 160
+	return cO
+n:
+	d0 = *(*int32)(unsafe.Add(a, uint32(b)+136))
+	if d0 == 0 {
+		goto o
+	}
+	l8 = *(*int32)(unsafe.Add(a, uint32(d0)))
+	if 1073741823 < l8 {
+		goto o
+	}
+	l9 = l8 + -1
+	*(*int32)(unsafe.Add(a, uint32(d0))) = l9
+	if l9 != 0 {
+		goto o
+	}
+	m.Env.X_Py_Dealloc(m, d0)
+	a = m.M
+	goto o
+h:
+	*(*int32)(unsafe.Add(a, uint32(b+128))) = cN
+	*(*int32)(unsafe.Add(a, uint32(b)+120)) = 2
+	dZ = m.G1
+	*(*int32)(unsafe.Add(a, uint32(b)+112)) = dZ + 68867
+	*(*int32)(unsafe.Add(a, uint32(b)+116)) = dZ + 3522
+	*(*int32)(unsafe.Add(a, uint32(b)+124)) = dZ + 29262
+	qe = m.G16
+	qf = *(*int32)(unsafe.Add(a, uint32(qe)))
+	qg = m.Env.PyErr_Format(m, qf, dZ+106450, b+112)
+	a = m.M
+	goto n
+bG:
+	cN = aP + 2
+	goto h
+bH:
+	cN = aP + 3
+	goto h
+q:
+	mv = m.G5
+	k = *(*int32)(unsafe.Add(a, uint32(b)+136))
+	aR = *(*int32)(unsafe.Add(a, uint32(b)+140))
+	if mv != aR {
+		goto bI
+	}
+	mw = m.G1
+	ft = *(*int32)(unsafe.Add(a, uint32(mw)+uint32(_consts[19])))
+	mx = *(*int32)(unsafe.Add(a, uint32(k)+4))
+	fu = *(*int32)(unsafe.Add(a, uint32(mx)+72))
+	if fu == 0 {
+		goto bJ
+	}
+	my = m.T0[fu].(func(*base.Module, int32, int32) int32)(m, k, ft)
+	a = m.M
+	C = my
+bK:
+	fv = 116
+	if C == 0 {
+		fh = fv
+		goto w
+	}
+	fw = *(*int32)(unsafe.Add(a, uint32(C)))
+	if 1073741823 < fw {
+		goto bL
+	}
+	*(*int32)(unsafe.Add(a, uint32(C))) = fw + 1
+bL:
+	fx = 0
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = fx
+	mA = m.G1
+	mB = *(*int32)(unsafe.Add(a, uint32(mA)+uint32(_consts[20])))
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = C
+	cR = m.Env.PyObject_VectorcallMethod(m, mB, b+144, int32(-2147483647), fx)
+	a = m.M
+	fy = *(*int32)(unsafe.Add(a, uint32(C)))
+	if 1073741823 < fy {
+		goto x
+	}
+	d9 = fy + -1
+	*(*int32)(unsafe.Add(a, uint32(C))) = d9
+	if d9 != 0 {
+		fA = d9
+		goto bM
+	}
+	m.Env.X_Py_Dealloc(m, C)
+	a = m.M
+	fz = *(*int32)(unsafe.Add(a, uint32(C)))
+	if 1073741823 < fz {
+		goto x
+	}
+	fA = fz
+bM:
+	fB = fA + -1
+	*(*int32)(unsafe.Add(a, uint32(C))) = fB
+	if fB != 0 {
+		goto x
+	}
+	m.Env.X_Py_Dealloc(m, C)
+	a = m.M
+x:
+	if cR == 0 {
+		fh = fv
+		goto w
+	}
+	fC = *(*int32)(unsafe.Add(a, uint32(cR)))
+	if 1073741823 < fC {
+		goto af
+	}
+	fD = fC + -1
+	*(*int32)(unsafe.Add(a, uint32(cR))) = fD
+	if fD != 0 {
+		goto af
+	}
+	m.Env.X_Py_Dealloc(m, cR)
+	a = m.M
+af:
+	fE = m.G5
+	fF = *(*int32)(unsafe.Add(a, uint32(fE)))
+	if 1073741823 < fF {
+		O = fE
+		goto e
+	}
+	fG = m.G5
+	*(*int32)(unsafe.Add(a, uint32(fG))) = fF + 1
+	O = fG
+e:
+	dX = *(*int32)(unsafe.Add(a, uint32(b)+136))
+	if dX == 0 {
+		goto y
+	}
+	l4 = *(*int32)(unsafe.Add(a, uint32(dX)))
+	if 1073741823 < l4 {
+		goto y
+	}
+	l5 = l4 + -1
+	*(*int32)(unsafe.Add(a, uint32(dX))) = l5
+	if l5 != 0 {
+		goto y
+	}
+	m.Env.X_Py_Dealloc(m, dX)
+	a = m.M
+y:
+	dY = *(*int32)(unsafe.Add(a, uint32(b)+140))
+	if dY == 0 {
+		cO = O
+		goto p
+	}
+	l6 = *(*int32)(unsafe.Add(a, uint32(dY)))
+	if 1073741823 < l6 {
+		cO = O
+		goto p
+	}
+	l7 = l6 + -1
+	*(*int32)(unsafe.Add(a, uint32(dY))) = l7
+	if l7 != 0 {
+		cO = O
+		goto p
+	}
+	m.Env.X_Py_Dealloc(m, dY)
+	a = m.M
+	cO = O
+	goto p
+ag:
+	fo = (2 - l2) & 3
+	if fo == 0 {
+		d8 = l2
+		goto bN
+	}
+	d6 = l2
+	d7 = b + 136 + l2<<2
+	fp = fo
+bO:
+	mq = *(*int32)(unsafe.Add(a, uint32(d7)))
+	if mq == 0 {
+		cN = d6
+		goto h
+	}
+	fq = d6 + 1
+	fr = fp + -1
+	if fr != 0 {
+		d6 = fq
+		d7 = d7 + 4
+		fp = fr
+		goto bO
+	}
+	d8 = fq
+bN:
+	if uint32(l2+1) < 3 {
+		goto q
+	}
+	aP = d8
+	aQ = b + 136 + d8<<2
+bP:
+	mr = *(*int32)(unsafe.Add(a, uint32(aQ)))
+	if mr == 0 {
+		cN = aP
+		goto h
+	}
+	ms = *(*int32)(unsafe.Add(a, uint32(aQ+4)))
+	if ms != 0 {
+		goto bQ
+	}
+	cN = aP + 1
+	goto h
+bD:
+	mo = m.G1
+	mp = Fn8329(m, l3, fj, b+144, b+136, l2, cP, mo+68867)
+	a = m.M
+	if mp < 0 {
+		goto n
+	}
+	goto ag
+ad:
+	if l2 != 2 {
+		goto bF
+	}
+	d4 = *(*int32)(unsafe.Add(a, uint32(l1)))
+	fm = *(*int32)(unsafe.Add(a, uint32(d4)))
+	if 1073741823 < fm {
+		goto bR
+	}
+	*(*int32)(unsafe.Add(a, uint32(d4))) = fm + 1
+bR:
+	*(*int32)(unsafe.Add(a, uint32(b)+136)) = d4
+	d5 = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	fn = *(*int32)(unsafe.Add(a, uint32(d5)))
+	if 1073741823 < fn {
+		goto bS
+	}
+	*(*int32)(unsafe.Add(a, uint32(d5))) = fn + 1
+bS:
+	*(*int32)(unsafe.Add(a, uint32(b)+140)) = d5
+	goto q
+ae:
+	d3 = *(*int32)(unsafe.Add(a, uint32(l1)))
+	fl = *(*int32)(unsafe.Add(a, uint32(d3)))
+	if 1073741823 < fl {
+		goto bT
+	}
+	*(*int32)(unsafe.Add(a, uint32(d3))) = fl + 1
+bT:
+	*(*int32)(unsafe.Add(a, uint32(b)+136)) = d3
+	mj = m.G1
+	mk = Fn8329(m, l3, fj, b+144, b+136, l2, cP, mj+68867)
+	a = m.M
+	if mk < 0 {
+		goto n
+	}
+	if 1 < uint32(l2) {
+		goto q
+	}
+	goto ag
+bE:
+	d2 = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	fk = *(*int32)(unsafe.Add(a, uint32(d2)))
+	if 1073741823 < fk {
+		goto bU
+	}
+	*(*int32)(unsafe.Add(a, uint32(d2))) = fk + 1
+bU:
+	*(*int32)(unsafe.Add(a, uint32(b)+140)) = d2
+	goto ae
+bQ:
+	mt = *(*int32)(unsafe.Add(a, uint32(aQ+8)))
+	if mt == 0 {
+		goto bG
+	}
+	mu = *(*int32)(unsafe.Add(a, uint32(aQ+12)))
+	if mu == 0 {
+		goto bH
+	}
+	fs = aP + 4
+	if fs != 2 {
+		aP = fs
+		aQ = aQ + 16
+		goto bP
+	}
+	goto q
+w:
+	lZ = m.G1
+	Fn8160(m, lZ+68844, fh, lZ+1010)
+	a = m.M
+	O = 0
+	goto e
+bI:
+	fH = m.G1
+	mC = *(*int32)(unsafe.Add(a, uint32(fH)+uint32(_consts[21])))
+	ea = *(*int32)(unsafe.Add(a, uint32(fH)+uint32(_consts[22])))
+	mD = *(*int32)(unsafe.Add(a, uint32(ea)+12))
+	bw = m.Env.X_PyDict_GetItem_KnownHash(m, mC, ea, mD)
+	a = m.M
+	if bw == 0 {
+		goto bV
+	}
+	fI = *(*int32)(unsafe.Add(a, uint32(bw)))
+	if 1073741823 < fI {
+		P = bw
+		goto ah
+	}
+	*(*int32)(unsafe.Add(a, uint32(bw))) = fI + 1
+	P = bw
+ah:
+	mH = m.G1
+	fL = *(*int32)(unsafe.Add(a, uint32(mH)+uint32(_consts[23])))
+	mI = *(*int32)(unsafe.Add(a, uint32(P)+4))
+	fM = *(*int32)(unsafe.Add(a, uint32(mI)+72))
+	if fM == 0 {
+		goto bW
+	}
+	mJ = m.T0[fM].(func(*base.Module, int32, int32) int32)(m, P, fL)
+	a = m.M
+	Q = mJ
+bX:
+	if Q != 0 {
+		goto bY
+	}
+	cS = 0
+	gn = cS
+	gp = P
+	gq = cS
+	gr = 118
+	gs = cS
+	gt = cS
+bZ:
+	bD = 0
+	eF = gn
+	bU = gp
+	eG = bD
+	eH = bD
+	eI = gq
+	eJ = gr
+	eK = gs
+	eL = gt
+	eM = bD
+	eN = bD
+	eO = bD
+ai:
+	jt = *(*int32)(unsafe.Add(a, uint32(bU)))
+	if 1073741823 < jt {
+		goto aj
+	}
+	ju = jt + -1
+	*(*int32)(unsafe.Add(a, uint32(bU))) = ju
+	if ju != 0 {
+		goto aj
+	}
+	m.Env.X_Py_Dealloc(m, bU)
+	a = m.M
+aj:
+	jv = 0
+	a9 = eF
+	ba = jv
+	bb = eG
+	bc = eH
+	bd = eI
+	be = eJ
+	bf = eK
+	bg = eL
+	bh = eM
+	bi = eN
+	bj = eO
+	bk = jv
+r:
+	if bf == 0 {
+		b9 = a9
+		ca = ba
+		cb = bb
+		cc = bc
+		cd = bd
+		ce = be
+		cf = bg
+		cg = bh
+		ch = bi
+		ci = bj
+		cj = bk
+		goto z
+	}
+	dg = a9
+	dh = ba
+	di = bb
+	dj = bc
+	dk = bd
+	dl = be
+	dm = bf
+	dn = bg
+	do = bh
+	dp = bi
+	dq = bj
+	dr = bk
+b0:
+	ly = *(*int32)(unsafe.Add(a, uint32(dm)))
+	if 1073741823 < ly {
+		b9 = dg
+		ca = dh
+		cb = di
+		cc = dj
+		cd = dk
+		ce = dl
+		cf = dn
+		cg = do
+		ch = dp
+		ci = dq
+		cj = dr
+		goto z
+	}
+	lz = ly + -1
+	*(*int32)(unsafe.Add(a, uint32(dm))) = lz
+	if lz != 0 {
+		b9 = dg
+		ca = dh
+		cb = di
+		cc = dj
+		cd = dk
+		ce = dl
+		cf = dn
+		cg = do
+		ch = dp
+		ci = dq
+		cj = dr
+		goto z
+	}
+	m.Env.X_Py_Dealloc(m, dm)
+	a = m.M
+	b9 = dg
+	ca = dh
+	cb = di
+	cc = dj
+	cd = dk
+	ce = dl
+	cf = dn
+	cg = do
+	ch = dp
+	ci = dq
+	cj = dr
+z:
+	fg = 0
+	if b9 == fg {
+		ck = ca
+		cl = cb
+		cm = cc
+		cn = cd
+		co = ce
+		cp = fg
+		cq = cf
+		cr = cg
+		cs = ch
+		ct = ci
+		cu = cj
+		goto A
+	}
+	aD = b9
+	aE = ca
+	aF = cb
+	aG = cc
+	aH = cd
+	aI = ce
+	aJ = fg
+	aK = cf
+	aL = cg
+	aM = ch
+	aN = ci
+	aO = cj
+s:
+	lA = *(*int32)(unsafe.Add(a, uint32(aD)))
+	if 1073741823 < lA {
+		ck = aE
+		cl = aF
+		cm = aG
+		cn = aH
+		co = aI
+		cp = aJ
+		cq = aK
+		cr = aL
+		cs = aM
+		ct = aN
+		cu = aO
+		goto A
+	}
+	lB = lA + -1
+	*(*int32)(unsafe.Add(a, uint32(aD))) = lB
+	if lB != 0 {
+		ck = aE
+		cl = aF
+		cm = aG
+		cn = aH
+		co = aI
+		cp = aJ
+		cq = aK
+		cr = aL
+		cs = aM
+		ct = aN
+		cu = aO
+		goto A
+	}
+	m.Env.X_Py_Dealloc(m, aD)
+	a = m.M
+	ck = aE
+	cl = aF
+	cm = aG
+	cn = aH
+	co = aI
+	cp = aJ
+	cq = aK
+	cr = aL
+	cs = aM
+	ct = aN
+	cu = aO
+A:
+	if cn == 0 {
+		bl = ck
+		bm = cl
+		bn = cm
+		bo = co
+		bp = cp
+		bq = cq
+		br = cr
+		bs = cs
+		bt = ct
+		bu = cu
+		goto t
+	}
+	ds = ck
+	dt = cl
+	du = cm
+	dv = cn
+	dw = co
+	dx = cp
+	dy = cq
+	dz = cr
+	dA = cs
+	dB = ct
+	dC = cu
+b1:
+	lC = *(*int32)(unsafe.Add(a, uint32(dv)))
+	if 1073741823 < lC {
+		bl = ds
+		bm = dt
+		bn = du
+		bo = dw
+		bp = dx
+		bq = dy
+		br = dz
+		bs = dA
+		bt = dB
+		bu = dC
+		goto t
+	}
+	lD = lC + -1
+	*(*int32)(unsafe.Add(a, uint32(dv))) = lD
+	if lD != 0 {
+		bl = ds
+		bm = dt
+		bn = du
+		bo = dw
+		bp = dx
+		bq = dy
+		br = dz
+		bs = dA
+		bt = dB
+		bu = dC
+		goto t
+	}
+	m.Env.X_Py_Dealloc(m, dv)
+	a = m.M
+	bl = ds
+	bm = dt
+	bn = du
+	bo = dw
+	bp = dx
+	bq = dy
+	br = dz
+	bs = dA
+	bt = dB
+	bu = dC
+t:
+	if bu == 0 {
+		cv = bl
+		cw = bm
+		cx = bn
+		dN = bo
+		cy = bp
+		cz = bq
+		cA = br
+		cB = bs
+		cC = bt
+		goto B
+	}
+	dD = bl
+	dE = bm
+	dF = bn
+	dG = bo
+	dH = bp
+	dI = bq
+	dJ = br
+	dK = bs
+	dL = bt
+	dM = bu
+b2:
+	lE = *(*int32)(unsafe.Add(a, uint32(dM)))
+	if 1073741823 < lE {
+		cv = dD
+		cw = dE
+		cx = dF
+		dN = dG
+		cy = dH
+		cz = dI
+		cA = dJ
+		cB = dK
+		cC = dL
+		goto B
+	}
+	lF = lE + -1
+	*(*int32)(unsafe.Add(a, uint32(dM))) = lF
+	if lF != 0 {
+		cv = dD
+		cw = dE
+		cx = dF
+		dN = dG
+		cy = dH
+		cz = dI
+		cA = dJ
+		cB = dK
+		cC = dL
+		goto B
+	}
+	m.Env.X_Py_Dealloc(m, dM)
+	a = m.M
+	cv = dD
+	cw = dE
+	cx = dF
+	dN = dG
+	cy = dH
+	cz = dI
+	cA = dJ
+	cB = dK
+	cC = dL
+B:
+	lG = m.G1
+	Fn8160(m, lG+68844, dN, lG+1010)
+	a = m.M
+	cD = 0
+	if cA == cD {
+		cE = cD
+		cF = cv
+		cG = cw
+		cH = cx
+		cI = cD
+		cJ = cy
+		cK = cz
+		cL = cB
+		cM = cC
+		goto b3
+	}
+	dO = cD
+	dP = cv
+	dQ = cw
+	dR = cx
+	dS = cD
+	dT = cy
+	dU = cz
+	bv = cA
+	dV = cB
+	dW = cC
+C:
+	lH = *(*int32)(unsafe.Add(a, uint32(bv)))
+	if 1073741823 < lH {
+		goto ak
+	}
+	lI = lH + -1
+	*(*int32)(unsafe.Add(a, uint32(bv))) = lI
+	if lI != 0 {
+		goto ak
+	}
+	m.Env.X_Py_Dealloc(m, bv)
+	a = m.M
+ak:
+	cE = dO
+	cF = dP
+	cG = dQ
+	cH = dR
+	cI = dS
+	cJ = dT
+	cK = dU
+	cL = dV
+	cM = dW
+b3:
+	if cL == 0 {
+		goto D
+	}
+	lJ = *(*int32)(unsafe.Add(a, uint32(cL)))
+	if 1073741823 < lJ {
+		goto D
+	}
+	lK = lJ + -1
+	*(*int32)(unsafe.Add(a, uint32(cL))) = lK
+	if lK != 0 {
+		goto D
+	}
+	m.Env.X_Py_Dealloc(m, cL)
+	a = m.M
+D:
+	if cG == 0 {
+		goto E
+	}
+	lL = *(*int32)(unsafe.Add(a, uint32(cG)))
+	if 1073741823 < lL {
+		goto E
+	}
+	lM = lL + -1
+	*(*int32)(unsafe.Add(a, uint32(cG))) = lM
+	if lM != 0 {
+		goto E
+	}
+	m.Env.X_Py_Dealloc(m, cG)
+	a = m.M
+E:
+	if cM == 0 {
+		goto F
+	}
+	lN = *(*int32)(unsafe.Add(a, uint32(cM)))
+	if 1073741823 < lN {
+		goto F
+	}
+	lO = lN + -1
+	*(*int32)(unsafe.Add(a, uint32(cM))) = lO
+	if lO != 0 {
+		goto F
+	}
+	m.Env.X_Py_Dealloc(m, cM)
+	a = m.M
+F:
+	if cH == 0 {
+		goto G
+	}
+	lP = *(*int32)(unsafe.Add(a, uint32(cH)))
+	if 1073741823 < lP {
+		goto G
+	}
+	lQ = lP + -1
+	*(*int32)(unsafe.Add(a, uint32(cH))) = lQ
+	if lQ != 0 {
+		goto G
+	}
+	m.Env.X_Py_Dealloc(m, cH)
+	a = m.M
+G:
+	if cF == 0 {
+		goto H
+	}
+	lR = *(*int32)(unsafe.Add(a, uint32(cF)))
+	if 1073741823 < lR {
+		goto H
+	}
+	lS = lR + -1
+	*(*int32)(unsafe.Add(a, uint32(cF))) = lS
+	if lS != 0 {
+		goto H
+	}
+	m.Env.X_Py_Dealloc(m, cF)
+	a = m.M
+H:
+	if cJ == 0 {
+		goto I
+	}
+	lT = *(*int32)(unsafe.Add(a, uint32(cJ)))
+	if 1073741823 < lT {
+		goto I
+	}
+	lU = lT + -1
+	*(*int32)(unsafe.Add(a, uint32(cJ))) = lU
+	if lU != 0 {
+		goto I
+	}
+	m.Env.X_Py_Dealloc(m, cJ)
+	a = m.M
+I:
+	if cK == 0 {
+		goto J
+	}
+	lV = *(*int32)(unsafe.Add(a, uint32(cK)))
+	if 1073741823 < lV {
+		goto J
+	}
+	lW = lV + -1
+	*(*int32)(unsafe.Add(a, uint32(cK))) = lW
+	if lW != 0 {
+		goto J
+	}
+	m.Env.X_Py_Dealloc(m, cK)
+	a = m.M
+J:
+	if cI == 0 {
+		O = cE
+		goto e
+	}
+	lX = *(*int32)(unsafe.Add(a, uint32(cI)))
+	if 1073741823 < lX {
+		O = cE
+		goto e
+	}
+	lY = lX + -1
+	*(*int32)(unsafe.Add(a, uint32(cI))) = lY
+	if lY != 0 {
+		O = cE
+		goto e
+	}
+	m.Env.X_Py_Dealloc(m, cI)
+	a = m.M
+	O = cE
+	goto e
+bJ:
+	mz = m.Env.PyObject_GetAttr(m, k, ft)
+	a = m.M
+	C = mz
+	goto bK
+K:
+	fh = 118
+	goto w
+bV:
+	fJ = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if fJ == 0 {
+		goto b4
+	}
+	mE = m.G20
+	mF = *(*int32)(unsafe.Add(a, uint32(mE)))
+	mG = m.Env.PyErr_GivenExceptionMatches(m, fJ, mF)
+	a = m.M
+	if mG == 0 {
+		goto K
+	}
+	m.Env.PyErr_Clear(m)
+	a = m.M
+b4:
+	fK = Fn8163(m, ea)
+	a = m.M
+	if fK == 0 {
+		goto K
+	}
+	P = fK
+	goto ah
+bW:
+	mK = m.Env.PyObject_GetAttr(m, P, fL)
+	a = m.M
+	Q = mK
+	goto bX
+f:
+	ff = 0
+	lw = *(*int32)(unsafe.Add(a, uint32(ac)))
+	if 1073741823 < lw {
+		a9 = ad
+		ba = ae
+		bb = af
+		bc = ag
+		bd = ah
+		be = ai
+		bf = aj
+		bg = ff
+		bh = ak
+		bi = al
+		bj = am
+		bk = an
+		goto r
+	}
+	lx = lw + -1
+	*(*int32)(unsafe.Add(a, uint32(ac))) = lx
+	if lx != 0 {
+		a9 = ad
+		ba = ae
+		bb = af
+		bc = ag
+		bd = ah
+		be = ai
+		bf = aj
+		bg = ff
+		bh = ak
+		bi = al
+		bj = am
+		bk = an
+		goto r
+	}
+	m.Env.X_Py_Dealloc(m, ac)
+	a = m.M
+	a9 = ad
+	ba = ae
+	bb = af
+	bc = ag
+	bd = ah
+	be = ai
+	bf = aj
+	bg = ff
+	bh = ak
+	bi = al
+	bj = am
+	bk = an
+	goto r
+al:
+	df = 0
+	ac = lo
+	ad = df
+	ae = lp
+	af = lq
+	ag = lr
+	ah = df
+	ai = ls
+	aj = df
+	ak = lt
+	al = lu
+	am = lv
+	an = df
+	goto f
+am:
+	ln = 0
+	lo = lh
+	lp = ln
+	lq = li
+	lr = ln
+	ls = lj
+	lt = lk
+	lu = ll
+	lv = lm
+	goto al
+L:
+	fe = 0
+	lh = n
+	li = fe
+	lj = fc
+	lk = fd
+	ll = fe
+	lm = fe
+	goto am
+M:
+	lf = *(*int32)(unsafe.Add(a, uint32(s)))
+	if 1073741823 < lf {
+		goto an
+	}
+	lg = lf + -1
+	*(*int32)(unsafe.Add(a, uint32(s))) = lg
+	if lg != 0 {
+		goto an
+	}
+	m.Env.X_Py_Dealloc(m, s)
+	a = m.M
+an:
+	p9 = Fn8362(m)
+	a = m.M
+	if p9 != 0 {
+		goto b5
+	}
+	*(*int32)(unsafe.Add(a, uint32(b)+64)) = fa
+	*(*int32)(unsafe.Add(a, uint32(b)+68)) = e9
+	qa = m.G1
+	qb = m.G34
+	qc = *(*int32)(unsafe.Add(a, uint32(qb)))
+	qd = m.Env.PyErr_Format(m, qc, qa+55352, b+64)
+	a = m.M
+b5:
+	ab = 0
+	a9 = aT
+	ba = ab
+	bb = ab
+	bc = ab
+	bd = ab
+	be = 118
+	bf = fb
+	bg = ab
+	bh = ab
+	bi = ab
+	bj = ab
+	bk = 0
+	goto r
+d:
+	le = m.G1
+	Fn8160(m, le+68844, aw, le+1010)
+	a = m.M
+	dO = 0
+	dP = ax
+	dQ = c
+	dR = ay
+	dS = az
+	dT = aA
+	dU = aB
+	bv = g
+	dV = f
+	dW = aC
+	goto C
+ao:
+	b8 = 0
+	aw = 119
+	ax = b8
+	ay = b8
+	az = ld
+	aA = b8
+	aB = b8
+	aC = b8
+	goto d
+N:
+	ld = 0
+	goto ao
+i:
+	b7 = 0
+	aD = b5
+	aE = b7
+	aF = c
+	aG = b7
+	aH = b6
+	aI = 119
+	aJ = b7
+	aK = b7
+	aL = g
+	aM = f
+	aN = b7
+	aO = 0
+	goto s
+ap:
+	lo = Y
+	lp = hm
+	lq = c
+	lr = 0
+	ls = 120
+	lt = g
+	lu = f
+	lv = d
+	goto al
+a:
+	lc = 0
+	aw = y
+	ax = lc
+	ay = i
+	az = z
+	aA = lc
+	aB = A
+	aC = d
+	goto d
+aq:
+	y = 122
+	z = ep
+	A = 0
+	goto a
+u:
+	ac = p
+	ad = 0
+	ae = h
+	af = c
+	ag = i
+	ah = p
+	ai = hR
+	aj = dd
+	ak = g
+	al = f
+	am = d
+	an = de
+	goto f
+c:
+	lb = 0
+	aw = H
+	ax = I
+	ay = i
+	az = J
+	aA = lb
+	aB = lb
+	aC = d
+	goto d
+ar:
+	H = 124
+	I = h
+	J = la
+	goto c
+as:
+	k9 = 0
+	ac = e8
+	ad = k9
+	ae = k6
+	af = c
+	ag = i
+	ah = k9
+	ai = k7
+	aj = k8
+	ak = g
+	al = f
+	am = d
+	an = e8
+	goto f
+at:
+	y = 128
+	z = eA
+	A = 0
+	goto a
+b:
+	k3 = m.G5
+	k4 = *(*int32)(unsafe.Add(a, uint32(k3)))
+	if 1073741823 < k4 {
+		dO = k3
+		dP = u
+		dQ = c
+		dR = i
+		dS = v
+		dT = w
+		dU = x
+		bv = g
+		dV = f
+		dW = d
+		goto C
+	}
+	k5 = m.G5
+	*(*int32)(unsafe.Add(a, uint32(k5))) = k4 + 1
+	dO = k5
+	dP = u
+	dQ = c
+	dR = i
+	dS = v
+	dT = w
+	dU = x
+	bv = g
+	dV = f
+	dW = d
+	goto C
+g:
+	k2 = 0
+	u = k2
+	v = a7
+	w = k2
+	x = a8
+	goto b
+au:
+	a7 = 0
+	a8 = j
+	goto g
+j:
+	m.Env.X_Py_Dealloc(m, b0)
+	a = m.M
+	u = b1
+	v = b2
+	w = b3
+	x = b4
+	goto b
+av:
+	kQ = *(*int32)(unsafe.Add(a, uint32(L)))
+	if 1073741823 < kQ {
+		goto aw
+	}
+	kR = kQ + -1
+	*(*int32)(unsafe.Add(a, uint32(L))) = kR
+	if kR != 0 {
+		goto aw
 	}
 	m.Env.X_Py_Dealloc(m, L)
 	a = m.M
-	l = L
-	goto j
-eu:
-	nV = m.Env.PyObject_SetAttr(m, c, hi, l)
+aw:
+	if kP != 0 {
+		goto au
+	}
+	kS = *(*int32)(unsafe.Add(a, uint32(j)))
+	if 1073741823 < kS {
+		goto b6
+	}
+	*(*int32)(unsafe.Add(a, uint32(j))) = kS + 1
+b6:
+	av = m.Env.PyTuple_New(m, int32(2))
 	a = m.M
-	hk = nV
-	goto ev
-ew:
-	hm = *(*int32)(unsafe.Add(a, uint32(l)))
-	if 1073741823 < hm {
-		goto a1
+	if av != 0 {
+		goto b7
 	}
-	hn = hm + -1
-	*(*int32)(unsafe.Add(a, uint32(l))) = hn
-	if hn != 0 {
-		goto a1
-	}
-	m.Env.X_Py_Dealloc(m, l)
-	a = m.M
-a1:
-	nW = m.G1
-	ho = *(*int32)(unsafe.Add(a, uint32(nW)+uint32(_consts[109])))
-	nX = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	hp = *(*int32)(unsafe.Add(a, uint32(nX)+76))
-	if hp == 0 {
-		goto ex
-	}
-	nY = m.T0[hp].(func(*base.Module, int32, int32, int32) int32)(m, c, ho, df)
-	a = m.M
-	hq = nY
-ey:
-	if 0 <= hq {
-		goto ez
-	}
-	d = 2965
+	kT = 0
+	bl = kT
+	bm = c
+	bn = i
+	bo = 130
+	bp = kT
+	bq = j
+	br = g
+	bs = f
+	bt = d
+	bu = j
+	goto t
+ax:
+	y = 134
+	z = kO
+	A = 0
 	goto a
-ex:
-	nZ = m.Env.PyObject_SetAttr(m, c, ho, df)
+O:
+	ac = t
+	ad = t
+	ae = e
+	af = c
+	ag = i
+	ah = e5
+	ai = 136
+	aj = e6
+	ak = g
+	al = f
+	am = d
+	an = e7
+	goto f
+P:
+	e5 = 0
+	e6 = e4
+	e7 = N
+	goto O
+ay:
+	e3 = 0
+	u = e
+	v = e3
+	w = e3
+	x = e3
+	goto b
+az:
+	p2 = *(*int32)(unsafe.Add(a, uint32(hl)+12))
+	*(*int32)(unsafe.Add(a, uint32(b))) = p2
+	p3 = m.G1
+	p4 = m.G16
+	p5 = *(*int32)(unsafe.Add(a, uint32(p4)))
+	p6 = m.Env.PyErr_Format(m, p5, p3+71406, b)
 	a = m.M
-	hq = nZ
-	goto ey
-ez:
-	n0 = m.G1
-	hr = *(*int32)(unsafe.Add(a, uint32(n0)+uint32(_consts[110])))
-	n1 = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	hs = *(*int32)(unsafe.Add(a, uint32(n1)+76))
-	if hs == 0 {
-		goto eA
-	}
-	n2 = m.T0[hs].(func(*base.Module, int32, int32, int32) int32)(m, c, hr, de)
+	lh = Y
+	li = c
+	lj = 120
+	lk = g
+	ll = f
+	lm = d
+	goto am
+b8:
+	c2 = 0
+	o9 = m.G1
+	pa = *(*int32)(unsafe.Add(a, uint32(o9)+uint32(_consts[24])))
+	jw = Fn8360(m, g, pa)
 	a = m.M
-	ht = n2
-eB:
-	if 0 <= ht {
-		goto eC
+	if c2 <= jw {
+		goto b9
 	}
-	d = 2966
+	y = 131
+	z = c2
+	A = 0
 	goto a
-eA:
-	n3 = m.Env.PyObject_SetAttr(m, c, hr, de)
+k:
+	m4 = m.G26
+	if c == m4 {
+		goto aA
+	}
+	m5 = m.G14
+	if c == m5 {
+		goto aA
+	}
+	m6 = m.G5
+	if c != m6 {
+		goto ca
+	}
+aA:
+	m7 = m.G26
+	gC = base.B2i32(c == m7)
+cb:
+	if gC == 0 {
+		goto cc
+	}
+	gD = m.G1
+	m8 = *(*int32)(unsafe.Add(a, uint32(gD)+uint32(_consts[21])))
+	ei = *(*int32)(unsafe.Add(a, uint32(gD)+uint32(_consts[25])))
+	m9 = *(*int32)(unsafe.Add(a, uint32(ei)+12))
+	bE = m.Env.X_PyDict_GetItem_KnownHash(m, m8, ei, m9)
 	a = m.M
-	ht = n3
-	goto eB
-eC:
-	n4 = m.G1
-	hu = *(*int32)(unsafe.Add(a, uint32(n4)+uint32(_consts[111])))
-	n5 = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	hv = *(*int32)(unsafe.Add(a, uint32(n5)+76))
-	if hv == 0 {
-		goto eD
+	if bE == 0 {
+		goto cd
 	}
-	n6 = m.T0[hv].(func(*base.Module, int32, int32, int32) int32)(m, c, hu, dg)
+	gE = *(*int32)(unsafe.Add(a, uint32(bE)))
+	if 1073741823 < gE {
+		R = bE
+		goto aB
+	}
+	*(*int32)(unsafe.Add(a, uint32(bE))) = gE + 1
+	R = bE
+aB:
+	nd = m.G1
+	gH = *(*int32)(unsafe.Add(a, uint32(nd)+uint32(_consts[26])))
+	ne = *(*int32)(unsafe.Add(a, uint32(R)+4))
+	gI = *(*int32)(unsafe.Add(a, uint32(ne)+72))
+	if gI == 0 {
+		goto ce
+	}
+	nf = m.T0[gI].(func(*base.Module, int32, int32) int32)(m, R, gH)
 	a = m.M
-	hw = n6
-eE:
-	if 0 <= hw {
-		goto eF
+	q = nf
+cf:
+	if q != 0 {
+		goto cg
 	}
-	d = 2967
-	goto a
-eD:
-	n7 = m.Env.PyObject_SetAttr(m, c, hu, dg)
+	b5 = R
+	b6 = 0
+	goto i
+aC:
+	m.Env.X_Py_Dealloc(m, gw)
 	a = m.M
-	hw = n7
-	goto eE
-eF:
-	n8 = m.G1
-	hx = *(*int32)(unsafe.Add(a, uint32(n8)+uint32(_consts[112])))
-	n9 = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	hy = *(*int32)(unsafe.Add(a, uint32(n9)+76))
-	if hy == 0 {
-		goto eG
+	c = gx
+	g = gy
+	f = gz
+	goto k
+ch:
+	gu = *(*int32)(unsafe.Add(a, uint32(s)))
+	if 1073741823 < gu {
+		c = bC
+		g = aT
+		f = aU
+		goto k
 	}
-	oa = m.T0[hy].(func(*base.Module, int32, int32, int32) int32)(m, c, hx, c9)
+	gv = gu + -1
+	*(*int32)(unsafe.Add(a, uint32(s))) = gv
+	if gv != 0 {
+		c = bC
+		g = aT
+		f = aU
+		goto k
+	}
+	gw = s
+	gx = bC
+	gy = aT
+	gz = aU
+	goto aC
+bY:
+	fN = *(*int32)(unsafe.Add(a, uint32(P)))
+	if 1073741823 < fN {
+		goto aD
+	}
+	fO = fN + -1
+	*(*int32)(unsafe.Add(a, uint32(P))) = fO
+	if fO != 0 {
+		goto aD
+	}
+	m.Env.X_Py_Dealloc(m, P)
 	a = m.M
-	hz = oa
-eH:
-	if 0 <= hz {
-		goto eI
+aD:
+	mL = *(*int32)(unsafe.Add(a, uint32(Q)+4))
+	mM = m.G32
+	if mL == mM {
+		goto ci
 	}
-	d = 2968
-	goto a
-eG:
-	ob = m.Env.PyObject_SetAttr(m, c, hx, c9)
+	fT = b + 148
+	fU = -2147483647
+	aS = 0
+	bx = Q
+cj:
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = aR
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = aS
+	fV = 0
+	n = Fn8153(m, bx, fT, fU, fV)
 	a = m.M
-	hz = ob
-	goto eH
-eI:
-	hA = 2969
-	oc = m.G1
-	od = *(*int32)(unsafe.Add(a, uint32(oc)+uint32(_consts[113])))
-	Q = Fn6228(m, od)
+	if aS == fV {
+		goto Q
+	}
+	fW = *(*int32)(unsafe.Add(a, uint32(aS)))
+	if 1073741823 < fW {
+		goto Q
+	}
+	fX = fW + -1
+	*(*int32)(unsafe.Add(a, uint32(aS))) = fX
+	if fX != 0 {
+		goto Q
+	}
+	m.Env.X_Py_Dealloc(m, aS)
 	a = m.M
-	if Q == 0 {
-		d = hA
-		goto a
+Q:
+	fY = *(*int32)(unsafe.Add(a, uint32(bx)))
+	if 1073741823 < fY {
+		goto aE
 	}
-	oe = *(*int32)(unsafe.Add(a, uint32(Q)+4))
-	of = m.G32
-	if oe == of {
-		goto eJ
+	fZ = fY + -1
+	*(*int32)(unsafe.Add(a, uint32(bx))) = fZ
+	if fZ != 0 {
+		goto aE
 	}
-	hF = b + 68
-	aR = Q
-	ca = 0
-	hG = -2147483647
-eK:
-	*(*int32)(unsafe.Add(a, uint32(b)+68)) = a4
-	*(*int32)(unsafe.Add(a, uint32(b)+64)) = ca
-	Z = Fn6235(m, aR, hF, hG, 0)
+	m.Env.X_Py_Dealloc(m, bx)
 	a = m.M
-	Fn6160(m, ca)
-	a = m.M
-	hH = *(*int32)(unsafe.Add(a, uint32(aR)))
-	if 1073741823 < hH {
-		goto a2
+aE:
+	if n == 0 {
+		goto K
 	}
-	hI = hH + -1
-	*(*int32)(unsafe.Add(a, uint32(aR))) = hI
-	if hI != 0 {
-		goto a2
+	f0 = *(*int32)(unsafe.Add(a, uint32(n)+4))
+	mN = m.G13
+	if f0 == mN {
+		goto ck
 	}
-	m.Env.X_Py_Dealloc(m, aR)
-	a = m.M
-a2:
-	if Z == 0 {
-		d = hA
-		goto a
+	mO = m.G11
+	if f0 != mO {
+		goto cl
 	}
-	og = m.G1
-	hJ = *(*int32)(unsafe.Add(a, uint32(og)+uint32(_consts[114])))
-	oh = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	hK = *(*int32)(unsafe.Add(a, uint32(oh)+76))
-	if hK == 0 {
-		goto eL
+	f1 = *(*int32)(unsafe.Add(a, uint32(n)+8))
+	if f1 != 3 {
+		by = f1
+		goto aF
 	}
-	oi = m.T0[hK].(func(*base.Module, int32, int32, int32) int32)(m, c, hJ, Z)
-	a = m.M
-	hL = oi
-eM:
-	hM = 0
-	if hM <= hL {
-		goto eN
+	f2 = *(*int32)(unsafe.Add(a, uint32(n)+12))
+	cT = *(*int32)(unsafe.Add(a, uint32(f2)))
+	f3 = *(*int32)(unsafe.Add(a, uint32(cT)))
+	if 1073741823 < f3 {
+		ed = f2
+		goto cm
 	}
-	ap = 2969
-	aq = Z
-	ar = e
-	as = hM
-	goto e
-eJ:
-	b8 = *(*int32)(unsafe.Add(a, uint32(Q)+8))
-	b9 = *(*int32)(unsafe.Add(a, uint32(Q)+12))
-	hB = *(*int32)(unsafe.Add(a, uint32(b9)))
-	if 1073741823 < hB {
-		goto eO
+	*(*int32)(unsafe.Add(a, uint32(cT))) = f3 + 1
+	mP = *(*int32)(unsafe.Add(a, uint32(n)+12))
+	ed = mP
+cm:
+	cU = *(*int32)(unsafe.Add(a, uint32(ed)+4))
+	f4 = *(*int32)(unsafe.Add(a, uint32(cU)))
+	if 1073741823 < f4 {
+		f5 = ed
+		goto cn
 	}
-	*(*int32)(unsafe.Add(a, uint32(b9))) = hB + 1
-eO:
-	hC = *(*int32)(unsafe.Add(a, uint32(b8)))
-	if 1073741823 < hC {
-		goto eP
+	*(*int32)(unsafe.Add(a, uint32(cU))) = f4 + 1
+	mQ = *(*int32)(unsafe.Add(a, uint32(n)+12))
+	f5 = mQ
+cn:
+	ee = *(*int32)(unsafe.Add(a, uint32(f5)+8))
+	f6 = *(*int32)(unsafe.Add(a, uint32(ee)))
+	if f6 <= 1073741823 {
+		ge = f6
+		eh = ee
+		gf = cT
+		gg = cU
+		goto aG
 	}
-	*(*int32)(unsafe.Add(a, uint32(b8))) = hC + 1
-eP:
-	hD = *(*int32)(unsafe.Add(a, uint32(Q)))
-	if 1073741823 < hD {
-		goto a3
+	bz = ee
+	bA = cT
+	bB = cU
+aH:
+	gh = *(*int32)(unsafe.Add(a, uint32(n)))
+	if 1073741823 < gh {
+		c = bz
+		g = bA
+		f = bB
+		goto k
 	}
-	hE = hD + -1
-	*(*int32)(unsafe.Add(a, uint32(Q))) = hE
-	if hE != 0 {
-		goto a3
+	gi = gh + -1
+	*(*int32)(unsafe.Add(a, uint32(n))) = gi
+	if gi == 0 {
+		gw = n
+		gx = bz
+		gy = bA
+		gz = bB
+		goto aC
+	}
+	c = bz
+	g = bA
+	f = bB
+	goto k
+ci:
+	eb = *(*int32)(unsafe.Add(a, uint32(Q)+8))
+	ec = *(*int32)(unsafe.Add(a, uint32(Q)+12))
+	fP = *(*int32)(unsafe.Add(a, uint32(ec)))
+	if 1073741823 < fP {
+		goto co
+	}
+	*(*int32)(unsafe.Add(a, uint32(ec))) = fP + 1
+co:
+	fQ = *(*int32)(unsafe.Add(a, uint32(eb)))
+	if 1073741823 < fQ {
+		goto cp
+	}
+	*(*int32)(unsafe.Add(a, uint32(eb))) = fQ + 1
+cp:
+	fR = *(*int32)(unsafe.Add(a, uint32(Q)))
+	if 1073741823 < fR {
+		goto aI
+	}
+	fS = fR + -1
+	*(*int32)(unsafe.Add(a, uint32(Q))) = fS
+	if fS != 0 {
+		goto aI
 	}
 	m.Env.X_Py_Dealloc(m, Q)
 	a = m.M
-a3:
-	hF = b + 64
-	aR = b8
-	ca = b9
-	hG = 2
-	goto eK
-eL:
-	oj = m.Env.PyObject_SetAttr(m, c, hJ, Z)
+aI:
+	fT = b + 144
+	fU = 2
+	aS = ec
+	bx = eb
+	goto cj
+cq:
+	gj = *(*int32)(unsafe.Add(a, uint32(n)))
+	if 1073741823 < gj {
+		goto aJ
+	}
+	gk = gj + -1
+	*(*int32)(unsafe.Add(a, uint32(n))) = gk
+	if gk != 0 {
+		goto aJ
+	}
+	m.Env.X_Py_Dealloc(m, n)
 	a = m.M
-	hL = oj
-	goto eM
-eN:
-	hN = *(*int32)(unsafe.Add(a, uint32(Z)))
-	if 1073741823 < hN {
+aJ:
+	mY = m.G1
+	mZ = *(*int32)(unsafe.Add(a, uint32(s)+4))
+	cX = *(*int32)(unsafe.Add(a, uint32(mZ)+112))
+	aT = m.T0[cX].(func(*base.Module, int32) int32)(m, s)
+	a = m.M
+	if aT != 0 {
+		goto cr
+	}
+	gl = 0
+	e9 = mY + 29262
+	fa = gl
+	fb = gl
+	goto M
+aK:
+	fc = 118
+	fd = 0
+	goto L
+cl:
+	s = m.Env.PyObject_GetIter(m, n)
+	a = m.M
+	if s != 0 {
+		goto cq
+	}
+	goto aK
+aG:
+	*(*int32)(unsafe.Add(a, uint32(eh))) = ge + 1
+	bz = eh
+	bA = gf
+	bB = gg
+	goto aH
+cs:
+	cV = *(*int32)(unsafe.Add(a, uint32(n)+16))
+	gb = *(*int32)(unsafe.Add(a, uint32(cV)))
+	if 1073741823 < gb {
+		goto ct
+	}
+	*(*int32)(unsafe.Add(a, uint32(cV))) = gb + 1
+ct:
+	cW = *(*int32)(unsafe.Add(a, uint32(n)+20))
+	gc = *(*int32)(unsafe.Add(a, uint32(cW)))
+	if 1073741823 < gc {
+		goto cu
+	}
+	*(*int32)(unsafe.Add(a, uint32(cW))) = gc + 1
+cu:
+	eg = *(*int32)(unsafe.Add(a, uint32(n)+24))
+	gd = *(*int32)(unsafe.Add(a, uint32(eg)))
+	if 1073741824 <= gd {
+		bz = eg
+		bA = cV
+		bB = cW
+		goto aH
+	}
+	ge = gd
+	eh = eg
+	gf = cV
+	gg = cW
+	goto aG
+aF:
+	if by < 4 {
+		goto cv
+	}
+	*(*int32)(unsafe.Add(a, uint32(b)+32)) = 3
+	mR = m.G1
+	mS = m.G34
+	mT = *(*int32)(unsafe.Add(a, uint32(mS)))
+	mU = m.Env.PyErr_Format(m, mT, mR+106534, b+32)
+	a = m.M
+	goto aK
+ck:
+	f7 = *(*int32)(unsafe.Add(a, uint32(n)+8))
+	if f7 == 3 {
+		goto cs
+	}
+	by = f7
+	goto aF
+cv:
+	ef = 0
+	f8 = 118
+	if by < ef {
+		fc = f8
+		fd = ef
+		goto L
+	}
+	*(*int32)(unsafe.Add(a, uint32(b)+48)) = by
+	f9 = m.G1
+	if by == 1 {
+		goto cw
+	}
+	ga = 29262
+cx:
+	*(*int32)(unsafe.Add(a, uint32(b)+52)) = f9 + ga
+	mV = m.G34
+	mW = *(*int32)(unsafe.Add(a, uint32(mV)))
+	mX = m.Env.PyErr_Format(m, mW, f9+55352, b+48)
+	a = m.M
+	fc = f8
+	fd = ef
+	goto L
+cw:
+	ga = 107070
+	goto cx
+cr:
+	m0 = m.G1
+	aU = m.T0[cX].(func(*base.Module, int32) int32)(m, s)
+	a = m.M
+	if aU == 0 {
+		e9 = m0 + 107070
+		fa = 1
+		fb = 0
+		goto M
+	}
+	m1 = m.G1
+	bC = m.T0[cX].(func(*base.Module, int32) int32)(m, s)
+	a = m.M
+	if bC == 0 {
+		e9 = m1 + 29262
+		fa = 2
+		fb = aU
+		goto M
+	}
+	gm = 0
+	m2 = m.T0[cX].(func(*base.Module, int32) int32)(m, s)
+	a = m.M
+	m3 = Fn8359(m, m2, 3)
+	a = m.M
+	if gm <= m3 {
+		goto ch
+	}
+	gn = aT
+	gp = bC
+	gq = s
+	gr = 118
+	gs = aU
+	gt = gm
+	goto bZ
+ca:
+	gA = 0
+	gB = m.Env.PyObject_IsTrue(m, c)
+	a = m.M
+	if gB < gA {
+		ld = gA
+		goto ao
+	}
+	gC = gB
+	goto cb
+R:
+	hl = *(*int32)(unsafe.Add(a, uint32(aR)+4))
+	eo = *(*int32)(unsafe.Add(a, uint32(hl)+56))
+	if eo == 0 {
+		goto az
+	}
+	nN = *(*int32)(unsafe.Add(a, uint32(eo)+4))
+	if nN == 0 {
+		goto az
+	}
+	hm = 0
+	hn = m.G5
+	bK = m.Env.PySlice_New(m, Y, hn, hn)
+	a = m.M
+	if bK == hm {
+		goto ap
+	}
+	nO = *(*int32)(unsafe.Add(a, uint32(eo)+4))
+	i = m.T0[nO].(func(*base.Module, int32, int32) int32)(m, aR, bK)
+	a = m.M
+	ho = *(*int32)(unsafe.Add(a, uint32(bK)))
+	if 1073741823 < ho {
+		goto aL
+	}
+	hp = ho + -1
+	*(*int32)(unsafe.Add(a, uint32(bK))) = hp
+	if hp != 0 {
+		goto aL
+	}
+	m.Env.X_Py_Dealloc(m, bK)
+	a = m.M
+aL:
+	if i == 0 {
+		goto ap
+	}
+	hq = *(*int32)(unsafe.Add(a, uint32(Y)))
+	if 1073741823 < hq {
+		goto aM
+	}
+	hr = hq + -1
+	*(*int32)(unsafe.Add(a, uint32(Y))) = hr
+	if hr != 0 {
+		goto aM
+	}
+	m.Env.X_Py_Dealloc(m, Y)
+	a = m.M
+aM:
+	ep = 0
+	nP = m.G1
+	nQ = *(*int32)(unsafe.Add(a, uint32(nP)+uint32(_consts[27])))
+	hs = Fn8360(m, g, nQ)
+	a = m.M
+	if ep <= hs {
+		goto cy
+	}
+	y = 121
+	z = ep
+	A = 0
+	goto a
+l:
+	if a0 != 0 {
+		Y = a0
+		goto R
+	}
+	bJ = 0
+	aw = 120
+	ax = bJ
+	ay = bJ
+	az = bJ
+	aA = bJ
+	aB = bJ
+	aC = d
+	goto d
+cz:
+	hj = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if hh != 0 {
+		goto cA
+	}
+	hk = hj
+cB:
+	nM = m.Env.PyLong_FromLong(m, hk+9)
+	a = m.M
+	a0 = nM
+	goto l
+aN:
+	nH = *(*int32)(unsafe.Add(a, uint32(gU)+12))
+	*(*int32)(unsafe.Add(a, uint32(b)+16)) = nH
+	nI = m.G1
+	nJ = m.G16
+	nK = *(*int32)(unsafe.Add(a, uint32(nJ)))
+	nL = m.Env.PyErr_Format(m, nK, nI+71406, b+16)
+	a = m.M
+	b5 = K
+	b6 = q
+	goto i
+S:
+	hf = *(*int32)(unsafe.Add(a, uint32(c)+4))
+	nx = m.G27
+	ny = m.G1
+	aZ = *(*int32)(unsafe.Add(a, uint32(ny)+uint32(_consts[28])))
+	if hf != nx {
+		goto cC
+	}
+	en = *(*int32)(unsafe.Add(a, uint32(c)+8))
+	if en&1 == 0 {
+		goto cD
+	}
+	hg = *(*int32)(unsafe.Add(a, uint32(aZ)))
+	if 1073741823 < hg {
+		Y = aZ
+		goto R
+	}
+	*(*int32)(unsafe.Add(a, uint32(aZ))) = hg + 1
+	Y = aZ
+	goto R
+T:
+	gU = *(*int32)(unsafe.Add(a, uint32(aR)+4))
+	ek = *(*int32)(unsafe.Add(a, uint32(gU)+56))
+	if ek == 0 {
+		goto aN
+	}
+	ns = *(*int32)(unsafe.Add(a, uint32(ek)+4))
+	if ns == 0 {
+		goto aN
+	}
+	bF = m.Env.PyLong_FromSsize_t(m, int32(9))
+	a = m.M
+	if bF == 0 {
+		b5 = K
+		b6 = q
+		goto i
+	}
+	nt = m.G5
+	bG = m.Env.PySlice_New(m, bF, K, nt)
+	a = m.M
+	gV = *(*int32)(unsafe.Add(a, uint32(bF)))
+	if 1073741823 < gV {
+		goto aO
+	}
+	gW = gV + -1
+	*(*int32)(unsafe.Add(a, uint32(bF))) = gW
+	if gW != 0 {
+		goto aO
+	}
+	m.Env.X_Py_Dealloc(m, bF)
+	a = m.M
+aO:
+	if bG == 0 {
+		b5 = K
+		b6 = q
+		goto i
+	}
+	nu = *(*int32)(unsafe.Add(a, uint32(ek)+4))
+	bH = m.T0[nu].(func(*base.Module, int32, int32) int32)(m, aR, bG)
+	a = m.M
+	gX = *(*int32)(unsafe.Add(a, uint32(bG)))
+	if 1073741823 < gX {
+		goto aP
+	}
+	gY = gX + -1
+	*(*int32)(unsafe.Add(a, uint32(bG))) = gY
+	if gY != 0 {
+		goto aP
+	}
+	m.Env.X_Py_Dealloc(m, bG)
+	a = m.M
+aP:
+	if bH == 0 {
+		b5 = K
+		b6 = q
+		goto i
+	}
+	gZ = *(*int32)(unsafe.Add(a, uint32(K)))
+	if 1073741823 < gZ {
+		goto aQ
+	}
+	g0 = gZ + -1
+	*(*int32)(unsafe.Add(a, uint32(K))) = g0
+	if g0 != 0 {
+		goto aQ
+	}
+	m.Env.X_Py_Dealloc(m, K)
+	a = m.M
+aQ:
+	nv = *(*int32)(unsafe.Add(a, uint32(q)+4))
+	nw = m.G32
+	if nv == nw {
+		goto cE
+	}
+	aY = 0
+	g5 = b + 148
+	bI = q
+	g6 = -2147483647
+cF:
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = bH
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = aY
+	g7 = 0
+	g8 = Fn8153(m, bI, g5, g6, g7)
+	a = m.M
+	if aY == g7 {
+		goto U
+	}
+	g9 = *(*int32)(unsafe.Add(a, uint32(aY)))
+	if 1073741823 < g9 {
+		goto U
+	}
+	ha = g9 + -1
+	*(*int32)(unsafe.Add(a, uint32(aY))) = ha
+	if ha != 0 {
+		goto U
+	}
+	m.Env.X_Py_Dealloc(m, aY)
+	a = m.M
+U:
+	hb = *(*int32)(unsafe.Add(a, uint32(bH)))
+	if 1073741823 < hb {
+		goto aR
+	}
+	hc = hb + -1
+	*(*int32)(unsafe.Add(a, uint32(bH))) = hc
+	if hc != 0 {
+		goto aR
+	}
+	m.Env.X_Py_Dealloc(m, bH)
+	a = m.M
+aR:
+	hd = *(*int32)(unsafe.Add(a, uint32(bI)))
+	if 1073741823 < hd {
+		goto aS
+	}
+	he = hd + -1
+	*(*int32)(unsafe.Add(a, uint32(bI))) = he
+	if he != 0 {
+		goto aS
+	}
+	m.Env.X_Py_Dealloc(m, bI)
+	a = m.M
+aS:
+	if g8 == 0 {
+		goto N
+	}
+	d = g8
+	goto S
+m:
+	if aW != 0 {
+		K = aW
+		goto T
+	}
+	aX = 0
+	ds = aX
+	dt = c
+	du = aX
+	dv = q
+	dw = 119
+	dx = aX
+	dy = aX
+	dz = g
+	dA = f
+	dB = aX
+	dC = aX
+	goto b1
+cG:
+	gS = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	if gN != 0 {
+		goto cH
+	}
+	gT = gS
+cI:
+	nr = m.Env.PyLong_FromLong(m, gT+9)
+	a = m.M
+	aW = nr
+	goto m
+cc:
+	gP = m.G5
+	gQ = *(*int32)(unsafe.Add(a, uint32(gP)))
+	if 1073741823 < gQ {
+		d = gP
+		goto S
+	}
+	gR = m.G5
+	*(*int32)(unsafe.Add(a, uint32(gR))) = gQ + 1
+	d = gR
+	goto S
+cd:
+	gF = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if gF == 0 {
+		goto cJ
+	}
+	na = m.G20
+	nb = *(*int32)(unsafe.Add(a, uint32(na)))
+	nc = m.Env.PyErr_GivenExceptionMatches(m, gF, nb)
+	a = m.M
+	if nc == 0 {
+		goto N
+	}
+	m.Env.PyErr_Clear(m)
+	a = m.M
+cJ:
+	gG = Fn8163(m, ei)
+	a = m.M
+	if gG == 0 {
+		goto N
+	}
+	R = gG
+	goto aB
+ce:
+	ng = m.Env.PyObject_GetAttr(m, R, gH)
+	a = m.M
+	q = ng
+	goto cf
+cg:
+	gJ = *(*int32)(unsafe.Add(a, uint32(R)))
+	if 1073741823 < gJ {
+		goto aT
+	}
+	gK = gJ + -1
+	*(*int32)(unsafe.Add(a, uint32(R))) = gK
+	if gK != 0 {
+		goto aT
+	}
+	m.Env.X_Py_Dealloc(m, R)
+	a = m.M
+aT:
+	gL = *(*int32)(unsafe.Add(a, uint32(c)+4))
+	nh = m.G27
+	ni = m.G1
+	aV = *(*int32)(unsafe.Add(a, uint32(ni)+uint32(_consts[28])))
+	if gL != nh {
+		goto cK
+	}
+	ej = *(*int32)(unsafe.Add(a, uint32(c)+8))
+	if ej&1 == 0 {
+		goto cL
+	}
+	gM = *(*int32)(unsafe.Add(a, uint32(aV)))
+	if 1073741823 < gM {
+		K = aV
+		goto T
+	}
+	*(*int32)(unsafe.Add(a, uint32(aV))) = gM + 1
+	K = aV
+	goto T
+cK:
+	no = m.G25
+	if gL != no {
+		goto cM
+	}
+	qm = *(*float64)(unsafe.Add(a, uint32(c)+8))
+	np = m.Env.PyFloat_FromDouble(m, base.F64_add(qm, float64(9)))
+	a = m.M
+	aW = np
+	goto m
+cL:
+	gN = ej & 2
+	gO = int32(uint32(ej) >> 3)
+	if gO == 1 {
+		goto cG
+	}
+	if gO != 2 {
+		goto cN
+	}
+	qi = int64(*(*uint32)(unsafe.Add(a, uint32(c)+16)))
+	qj = int64(*(*uint32)(unsafe.Add(a, uint32(c)+12)))
+	md = qi<<30 | qj
+	if gN != 0 {
+		goto cO
+	}
+	me = md
+cP:
+	nj = m.Env.PyLong_FromLongLong(m, me+9)
+	a = m.M
+	aW = nj
+	goto m
+cN:
+	nk = m.G27
+	nl = *(*int32)(unsafe.Add(a, uint32(nk)+48))
+	nm = *(*int32)(unsafe.Add(a, uint32(nl)))
+	nn = m.T0[nm].(func(*base.Module, int32, int32) int32)(m, aV, c)
+	a = m.M
+	aW = nn
+	goto m
+cO:
+	me = 0 - md
+	goto cP
+cM:
+	nq = m.Env.PyNumber_Add(m, aV, c)
+	a = m.M
+	aW = nq
+	goto m
+cH:
+	gT = 0 - gS
+	goto cI
+cE:
+	el = *(*int32)(unsafe.Add(a, uint32(q)+8))
+	em = *(*int32)(unsafe.Add(a, uint32(q)+12))
+	g1 = *(*int32)(unsafe.Add(a, uint32(em)))
+	if 1073741823 < g1 {
+		goto cQ
+	}
+	*(*int32)(unsafe.Add(a, uint32(em))) = g1 + 1
+cQ:
+	g2 = *(*int32)(unsafe.Add(a, uint32(el)))
+	if 1073741823 < g2 {
+		goto cR
+	}
+	*(*int32)(unsafe.Add(a, uint32(el))) = g2 + 1
+cR:
+	g3 = *(*int32)(unsafe.Add(a, uint32(q)))
+	if 1073741823 < g3 {
+		goto aU
+	}
+	g4 = g3 + -1
+	*(*int32)(unsafe.Add(a, uint32(q))) = g4
+	if g4 != 0 {
+		goto aU
+	}
+	m.Env.X_Py_Dealloc(m, q)
+	a = m.M
+aU:
+	aY = em
+	g5 = b + 144
+	bI = el
+	g6 = 2
+	goto cF
+cC:
+	nE = m.G25
+	if hf != nE {
+		goto cS
+	}
+	qn = *(*float64)(unsafe.Add(a, uint32(c)+8))
+	nF = m.Env.PyFloat_FromDouble(m, base.F64_add(qn, float64(9)))
+	a = m.M
+	a0 = nF
+	goto l
+cD:
+	hh = en & 2
+	hi = int32(uint32(en) >> 3)
+	if hi == 1 {
+		goto cz
+	}
+	if hi != 2 {
+		goto cT
+	}
+	qk = int64(*(*uint32)(unsafe.Add(a, uint32(c)+16)))
+	ql = int64(*(*uint32)(unsafe.Add(a, uint32(c)+12)))
+	mf = qk<<30 | ql
+	if hh != 0 {
+		goto cU
+	}
+	mg = mf
+cV:
+	nz = m.Env.PyLong_FromLongLong(m, mg+9)
+	a = m.M
+	a0 = nz
+	goto l
+cT:
+	nA = m.G27
+	nB = *(*int32)(unsafe.Add(a, uint32(nA)+48))
+	nC = *(*int32)(unsafe.Add(a, uint32(nB)))
+	nD = m.T0[nC].(func(*base.Module, int32, int32) int32)(m, aZ, c)
+	a = m.M
+	a0 = nD
+	goto l
+cU:
+	mg = 0 - mf
+	goto cV
+cS:
+	nG = m.Env.PyNumber_Add(m, aZ, c)
+	a = m.M
+	a0 = nG
+	goto l
+cA:
+	hk = 0 - hj
+	goto cB
+cy:
+	if hs == 0 {
+		goto cW
+	}
+	ht = m.G1
+	nR = *(*int32)(unsafe.Add(a, uint32(ht)+uint32(_consts[21])))
+	eq = *(*int32)(unsafe.Add(a, uint32(ht)+uint32(_consts[29])))
+	nS = *(*int32)(unsafe.Add(a, uint32(eq)+12))
+	bL = m.Env.X_PyDict_GetItem_KnownHash(m, nR, eq, nS)
+	a = m.M
+	if bL == 0 {
+		goto cX
+	}
+	hu = *(*int32)(unsafe.Add(a, uint32(bL)))
+	if 1073741823 < hu {
+		S = bL
+		goto aV
+	}
+	*(*int32)(unsafe.Add(a, uint32(bL))) = hu + 1
+	S = bL
+aV:
+	nW = *(*int32)(unsafe.Add(a, uint32(S)+4))
+	nX = m.G32
+	if nW == nX {
+		goto cY
+	}
+	bM = S
+	a1 = 0
+	hB = b + 148
+	hC = -2147483648
+cZ:
+	et = 0
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = et
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = a1
+	h = Fn8153(m, bM, hB, hC, et)
+	a = m.M
+	if a1 == et {
+		goto V
+	}
+	hD = *(*int32)(unsafe.Add(a, uint32(a1)))
+	if 1073741823 < hD {
+		goto V
+	}
+	hE = hD + -1
+	*(*int32)(unsafe.Add(a, uint32(a1))) = hE
+	if hE != 0 {
+		goto V
+	}
+	m.Env.X_Py_Dealloc(m, a1)
+	a = m.M
+V:
+	hF = *(*int32)(unsafe.Add(a, uint32(bM)))
+	if 1073741823 < hF {
+		goto aW
+	}
+	hG = hF + -1
+	*(*int32)(unsafe.Add(a, uint32(bM))) = hG
+	if hG != 0 {
+		goto aW
+	}
+	m.Env.X_Py_Dealloc(m, bM)
+	a = m.M
+aW:
+	if h != 0 {
+		goto c0
+	}
+	hH = 0
+	y = 122
+	z = hH
+	A = hH
+	goto a
+cW:
+	eA = 0
+	oP = m.G1
+	oQ = *(*int32)(unsafe.Add(a, uint32(oP)+uint32(_consts[30])))
+	i1 = Fn8360(m, g, oQ)
+	a = m.M
+	if eA <= i1 {
+		goto c1
+	}
+	y = 127
+	z = eA
+	A = 0
+	goto a
+cX:
+	hv = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if hv == 0 {
+		goto c2
+	}
+	nT = m.G20
+	nU = *(*int32)(unsafe.Add(a, uint32(nT)))
+	nV = m.Env.PyErr_GivenExceptionMatches(m, hv, nU)
+	a = m.M
+	if nV == 0 {
+		goto aq
+	}
+	m.Env.PyErr_Clear(m)
+	a = m.M
+c2:
+	hw = Fn8163(m, eq)
+	a = m.M
+	if hw == 0 {
+		goto aq
+	}
+	S = hw
+	goto aV
+cY:
+	er = *(*int32)(unsafe.Add(a, uint32(S)+8))
+	es = *(*int32)(unsafe.Add(a, uint32(S)+12))
+	hx = *(*int32)(unsafe.Add(a, uint32(es)))
+	if 1073741823 < hx {
+		goto c3
+	}
+	*(*int32)(unsafe.Add(a, uint32(es))) = hx + 1
+c3:
+	hy = *(*int32)(unsafe.Add(a, uint32(er)))
+	if 1073741823 < hy {
+		goto c4
+	}
+	*(*int32)(unsafe.Add(a, uint32(er))) = hy + 1
+c4:
+	hz = *(*int32)(unsafe.Add(a, uint32(S)))
+	if 1073741823 < hz {
+		goto aX
+	}
+	hA = hz + -1
+	*(*int32)(unsafe.Add(a, uint32(S))) = hA
+	if hA != 0 {
+		goto aX
+	}
+	m.Env.X_Py_Dealloc(m, S)
+	a = m.M
+aX:
+	bM = er
+	a1 = es
+	hB = b + 144
+	hC = 1
+	goto cZ
+c0:
+	nY = m.G1
+	hI = *(*int32)(unsafe.Add(a, uint32(nY)+uint32(_consts[31])))
+	nZ = *(*int32)(unsafe.Add(a, uint32(k)+4))
+	hJ = *(*int32)(unsafe.Add(a, uint32(nZ)+72))
+	if hJ == 0 {
+		goto c5
+	}
+	n0 = m.T0[hJ].(func(*base.Module, int32, int32) int32)(m, k, hI)
+	a = m.M
+	ao = n0
+c6:
+	if ao != 0 {
+		goto c7
+	}
+	hK = 0
+c8:
+	hL = 0
+	eF = 0
+	bU = h
+	eG = c
+	eH = i
+	eI = hK
+	eJ = 122
+	eK = hL
+	eL = hL
+	eM = g
+	eN = f
+	eO = d
+	goto ai
+c5:
+	n1 = m.Env.PyObject_GetAttr(m, k, hI)
+	a = m.M
+	ao = n1
+	goto c6
+c9:
+	hM = *(*int32)(unsafe.Add(a, uint32(ao)))
+	if 1073741823 < hM {
+		goto aY
+	}
+	hN = hM + -1
+	*(*int32)(unsafe.Add(a, uint32(ao))) = hN
+	if hN != 0 {
+		goto aY
+	}
+	m.Env.X_Py_Dealloc(m, ao)
+	a = m.M
+aY:
+	bN = *(*int32)(unsafe.Add(a, uint32(h)))
+	if 1073741823 < bN {
+		goto W
+	}
+	*(*int32)(unsafe.Add(a, uint32(h))) = bN + 1
+	if bN == 1073741823 {
+		goto W
+	}
+	*(*int32)(unsafe.Add(a, uint32(h))) = bN
+	if bN != 0 {
+		goto W
+	}
+	m.Env.X_Py_Dealloc(m, h)
+	a = m.M
+W:
+	n3 = m.G1
+	hO = *(*int32)(unsafe.Add(a, uint32(n3)+uint32(_consts[32])))
+	n4 = *(*int32)(unsafe.Add(a, uint32(h)+4))
+	hP = *(*int32)(unsafe.Add(a, uint32(n4)+72))
+	if hP == 0 {
+		goto da
+	}
+	n5 = m.T0[hP].(func(*base.Module, int32, int32) int32)(m, h, hO)
+	a = m.M
+	p = n5
+db:
+	if p != 0 {
+		goto dc
+	}
+	H = 123
+	I = h
+	J = 0
+	goto c
+c7:
+	n2 = m.Env.PyObject_SetItem(m, ao, f, h)
+	a = m.M
+	if 0 <= n2 {
+		goto c9
+	}
+	hK = ao
+	goto c8
+da:
+	n6 = m.Env.PyObject_GetAttr(m, h, hO)
+	a = m.M
+	p = n6
+	goto db
+dc:
+	hQ = *(*int32)(unsafe.Add(a, uint32(p)))
+	if 1073741823 < hQ {
+		goto dd
+	}
+	*(*int32)(unsafe.Add(a, uint32(p))) = hQ + 1
+dd:
+	hR = 123
+	B = m.Env.PyDict_New(m)
+	a = m.M
+	if B == 0 {
+		hS = 0
+		dd = hS
+		de = hS
+		goto u
+	}
+	hT = 0
+	hU = m.G1
+	n7 = *(*int32)(unsafe.Add(a, uint32(hU)+uint32(_consts[33])))
+	n8 = *(*int32)(unsafe.Add(a, uint32(hU)+uint32(_consts[34])))
+	n9 = m.Env.PyDict_SetItem(m, B, n7, n8)
+	a = m.M
+	if n9 < hT {
+		dd = hT
+		de = B
+		goto u
+	}
+	eu = 0
+	oa = m.G1
+	ob = *(*int32)(unsafe.Add(a, uint32(oa)+uint32(_consts[35])))
+	oc = m.Env.PyDict_SetItem(m, B, ob, i)
+	a = m.M
+	if oc < eu {
+		dd = eu
+		de = B
+		goto u
+	}
+	hV = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	od = m.G9
+	oe = m.G1
+	hW = *(*int32)(unsafe.Add(a, uint32(oe)+uint32(_consts[36])))
+	if hV == od {
+		goto de
+	}
+	of = m.G10
+	if hV != of {
+		goto df
+	}
+de:
+	og = Fn8361(m, d, hW)
+	a = m.M
+	ap = og
+dg:
+	if ap == 0 {
+		dd = eu
+		de = B
+		goto u
+	}
+	hX = 0
+	oi = m.G1
+	oj = *(*int32)(unsafe.Add(a, uint32(oi)+uint32(_consts[37])))
+	ok = m.Env.PyDict_SetItem(m, B, oj, ap)
+	a = m.M
+	if hX <= ok {
+		goto dh
+	}
+	ac = p
+	ad = hX
+	ae = h
+	af = c
+	ag = i
+	ah = p
+	ai = hR
+	aj = ap
+	ak = g
+	al = f
+	am = d
+	an = B
+	goto f
+df:
+	oh = m.Env.PyObject_GetItem(m, d, hW)
+	a = m.M
+	ap = oh
+	goto dg
+dh:
+	hY = *(*int32)(unsafe.Add(a, uint32(ap)))
+	if 1073741823 < hY {
+		goto aZ
+	}
+	hZ = hY + -1
+	*(*int32)(unsafe.Add(a, uint32(ap))) = hZ
+	if hZ != 0 {
+		goto aZ
+	}
+	m.Env.X_Py_Dealloc(m, ap)
+	a = m.M
+aZ:
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = B
+	ol = m.G1
+	om = *(*int32)(unsafe.Add(a, uint32(ol)+uint32(_consts[38])))
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = p
+	cY = m.Env.PyObject_VectorcallMethod(m, om, b+144, int32(-2147483646), int32(0))
+	a = m.M
+	h0 = *(*int32)(unsafe.Add(a, uint32(p)))
+	if 1073741823 < h0 {
+		goto a0
+	}
+	h1 = h0 + -1
+	*(*int32)(unsafe.Add(a, uint32(p))) = h1
+	if h1 != 0 {
+		goto a0
+	}
+	m.Env.X_Py_Dealloc(m, p)
+	a = m.M
+a0:
+	h2 = *(*int32)(unsafe.Add(a, uint32(B)))
+	if 1073741823 < h2 {
+		goto a1
+	}
+	h3 = h2 + -1
+	*(*int32)(unsafe.Add(a, uint32(B))) = h3
+	if h3 != 0 {
+		goto a1
+	}
+	m.Env.X_Py_Dealloc(m, B)
+	a = m.M
+a1:
+	h4 = *(*int32)(unsafe.Add(a, uint32(p)))
+	if 1073741823 < h4 {
+		goto a2
+	}
+	h5 = h4 + -1
+	*(*int32)(unsafe.Add(a, uint32(p))) = h5
+	if h5 != 0 {
+		goto a2
+	}
+	m.Env.X_Py_Dealloc(m, p)
+	a = m.M
+a2:
+	h6 = 0
+	if cY == 0 {
+		H = 123
+		I = h
+		J = h6
+		goto c
+	}
+	h7 = *(*int32)(unsafe.Add(a, uint32(cY)))
+	if 1073741823 < h7 {
+		goto a3
+	}
+	h8 = h7 + -1
+	*(*int32)(unsafe.Add(a, uint32(cY))) = h8
+	if h8 != 0 {
+		goto a3
+	}
+	m.Env.X_Py_Dealloc(m, cY)
+	a = m.M
+a3:
+	on = m.G1
+	oo = *(*int32)(unsafe.Add(a, uint32(on)+uint32(_consts[39])))
+	Z = Fn8152(m, oo)
+	a = m.M
+	if Z == 0 {
+		la = h6
+		goto ar
+	}
+	op = m.G1
+	h9 = *(*int32)(unsafe.Add(a, uint32(op)+uint32(_consts[40])))
+	oq = *(*int32)(unsafe.Add(a, uint32(Z)+4))
+	ia = *(*int32)(unsafe.Add(a, uint32(oq)+72))
+	if ia == 0 {
+		goto di
+	}
+	or = m.T0[ia].(func(*base.Module, int32, int32) int32)(m, Z, h9)
+	a = m.M
+	T = or
+dj:
+	if T != 0 {
+		goto dk
+	}
+	cZ = 0
+	dg = cZ
+	dh = h
+	di = c
+	dj = i
+	dk = cZ
+	dl = 124
+	dm = Z
+	dn = cZ
+	do = g
+	dp = f
+	dq = d
+	dr = cZ
+	goto b0
+di:
+	os = m.Env.PyObject_GetAttr(m, Z, h9)
+	a = m.M
+	T = os
+	goto dj
+dk:
+	ib = *(*int32)(unsafe.Add(a, uint32(Z)))
+	if 1073741823 < ib {
 		goto a4
 	}
-	hO = hN + -1
-	*(*int32)(unsafe.Add(a, uint32(Z))) = hO
-	if hO != 0 {
+	ic = ib + -1
+	*(*int32)(unsafe.Add(a, uint32(Z))) = ic
+	if ic != 0 {
 		goto a4
 	}
 	m.Env.X_Py_Dealloc(m, Z)
 	a = m.M
 a4:
-	ok = m.G1
-	hP = *(*int32)(unsafe.Add(a, uint32(ok)+uint32(_consts[115])))
-	ol = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	hQ = *(*int32)(unsafe.Add(a, uint32(ol)+76))
-	if hQ == 0 {
-		goto eQ
-	}
-	om = m.T0[hQ].(func(*base.Module, int32, int32, int32) int32)(m, c, hP, ax)
-	a = m.M
-	hR = om
-eR:
-	if 0 <= hR {
-		goto eS
-	}
-	d = 2970
-	goto a
-eQ:
-	on = m.Env.PyObject_SetAttr(m, c, hP, ax)
-	a = m.M
-	hR = on
-	goto eR
-eS:
-	oo = m.G1
-	hS = *(*int32)(unsafe.Add(a, uint32(oo)+uint32(_consts[116])))
-	op = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	hT = *(*int32)(unsafe.Add(a, uint32(op)+76))
-	if hT == 0 {
-		goto eT
-	}
-	oq = m.T0[hT].(func(*base.Module, int32, int32, int32) int32)(m, c, hS, O)
-	a = m.M
-	hU = oq
-eU:
-	if 0 <= hU {
-		goto eV
-	}
-	d = 2971
-	goto a
-eT:
-	or = m.Env.PyObject_SetAttr(m, c, hS, O)
-	a = m.M
-	hU = or
-	goto eU
-eV:
-	hV = m.G1
-	hW = *(*int32)(unsafe.Add(a, uint32(hV)+uint32(_consts[117])))
-	hX = *(*int32)(unsafe.Add(a, uint32(hV)+uint32(_consts[118])))
-	os = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	hY = *(*int32)(unsafe.Add(a, uint32(os)+76))
-	if hY == 0 {
-		goto eW
-	}
-	ot = m.T0[hY].(func(*base.Module, int32, int32, int32) int32)(m, c, hX, hW)
-	a = m.M
-	hZ = ot
-eX:
-	if 0 <= hZ {
-		goto eY
-	}
-	d = 2972
-	goto a
-eW:
-	ou = m.Env.PyObject_SetAttr(m, c, hX, hW)
-	a = m.M
-	hZ = ou
-	goto eX
-eY:
-	ov = m.G1
-	h0 = *(*int32)(unsafe.Add(a, uint32(ov)+uint32(_consts[119])))
-	ow = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	h1 = *(*int32)(unsafe.Add(a, uint32(ow)+76))
-	if h1 == 0 {
-		goto eZ
-	}
-	ox = m.G5
-	oy = m.T0[h1].(func(*base.Module, int32, int32, int32) int32)(m, c, h0, ox)
-	a = m.M
-	h2 = oy
-e0:
-	if 0 <= h2 {
-		goto e1
-	}
-	d = 2973
-	goto a
-eZ:
-	oz = m.G5
-	oA = m.Env.PyObject_SetAttr(m, c, h0, oz)
-	a = m.M
-	h2 = oA
-	goto e0
-e1:
-	aa = m.Env.PyList_New(m, int32(0))
-	a = m.M
-	if aa == 0 {
-		d = 2974
-		goto a
-	}
-	oB = m.G1
-	h3 = *(*int32)(unsafe.Add(a, uint32(oB)+uint32(_consts[120])))
-	oC = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	h4 = *(*int32)(unsafe.Add(a, uint32(oC)+76))
-	if h4 == 0 {
-		goto e2
-	}
-	oD = m.T0[h4].(func(*base.Module, int32, int32, int32) int32)(m, c, h3, aa)
-	a = m.M
-	h5 = oD
-e3:
-	h6 = 0
-	if h6 <= h5 {
-		goto e4
-	}
-	ap = 2974
-	aq = aa
-	ar = e
-	as = h6
-	goto e
-e2:
-	oE = m.Env.PyObject_SetAttr(m, c, h3, aa)
-	a = m.M
-	h5 = oE
-	goto e3
-e4:
-	h7 = *(*int32)(unsafe.Add(a, uint32(aa)))
-	if 1073741823 < h7 {
-		goto a5
-	}
-	h8 = h7 + -1
-	*(*int32)(unsafe.Add(a, uint32(aa))) = h8
-	if h8 != 0 {
-		goto a5
-	}
-	m.Env.X_Py_Dealloc(m, aa)
-	a = m.M
-a5:
-	oF = m.G1
-	h9 = *(*int32)(unsafe.Add(a, uint32(oF)+uint32(_consts[121])))
-	oG = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	ia = *(*int32)(unsafe.Add(a, uint32(oG)+76))
-	if ia == 0 {
-		goto e5
-	}
-	oH = m.G5
-	oI = m.T0[ia].(func(*base.Module, int32, int32, int32) int32)(m, c, h9, oH)
-	a = m.M
-	ib = oI
-e6:
-	if 0 <= ib {
-		goto e7
-	}
-	d = 2975
-	goto a
-e5:
-	oJ = m.G5
-	oK = m.Env.PyObject_SetAttr(m, c, h9, oJ)
-	a = m.M
-	ib = oK
-	goto e6
-e7:
-	ic = m.G5
-	id = *(*int32)(unsafe.Add(a, uint32(ic)))
-	if 1073741823 < id {
-		av = ic
-		aw = e
-		goto m
-	}
-	ie = m.G5
-	*(*int32)(unsafe.Add(a, uint32(ie))) = id + 1
-	av = ie
-	aw = e
-	goto m
-}
-func Fn9093(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
-	a := m.M
-	var m0, b, fq, m1, dQ, dR, fr, dS, fs, dT, m2, m3, ft, m4, fu, m5 int32
-	var fv, dU, m6, cM, m7, m8, m9, cN, fw, fx, cO, fy, dV, dW, fz, na int32
-	var fA, nb, fB, l, fC, cP, n, fD, nc, fE, fF, bh, nd, aE, ne, fG int32
-	var fH, fI, nf, ng, nh, cQ, fJ, fK, fL, fM, ni, fN, fO, fP, fQ, fR int32
-	var ad, g, fS, nj, dX, fT, nk, nl, aF, nm, fU, nn, fV, no, np, aG int32
-	var fW, dY, cR, nq, nr, u, fX, fY, fZ, f0, ns, nt, f1, f2, f3, cS int32
-	var nu, f4, nv, cT, dZ, cU, cV, f5, q, cW, bi, cX, f, d0, ae, d1 int32
-	var af, d2, nw, nx, f6, ny, d3, f7, d4, f8, d5, f9, d6, ga, gb, nz int32
-	var nA, nB, gc, gd, nC, d7, ge, nD, nE, gf, gg, gh, cY, gi, gj, gk int32
-	var gl, gm, gn, nF, nG, aH, d8, gp, gq, gr, nH, nI, nJ, nK, nL, nM int32
-	var nN, nO, gs, gt, nP, aI, bj, X, gu, gv, ag, gw, nQ, nR, gx, gy int32
-	var gz, nS, gA, nT, gB, nU, nV, ah, bk, aJ, gC, gD, gE, i, nW, d9 int32
-	var nX, gF, gG, nY, gH, gI, nZ, n0, n1, gJ, n2, gK, gL, n3, n4, gM int32
-	var n5, n6, n7, gN, gO, n8, gP, n9, gQ, oa, gR, ob, oc, od, oe, of int32
-	var og, oh, oi, oj, ok, ol, v, gS, gT, gU, gV, aK, k, j, gW, gX int32
-	var om, on, oo, op, gY, gZ, g0, g1, ea, g2, e, g3, g4, oq, g5, or int32
-	var g6, os, ot, Y, aL, g7, eb, ou, g8, ec, g9, bl, ov, w, ha, hb int32
-	var hc, hd, ow, ox, oy, he, hf, hg, Z, oz, ed, cZ, hh, d, ee, c int32
-	var c0, oA, hi, oB, hj, oC, oD, aa, ef, hk, eg, oE, hl, eh, hm, bm int32
-	var oF, x, hn, ho, hp, hq, oG, oH, oI, hr, hs, ht, aM, oJ, ei, c1 int32
-	var hu, h, hv, oK, oL, hw, hx, hy, c2, oM, hz, oN, oO, oP, oQ, oR int32
-	var oS, oT, oU, oV, oW, s, c3, ej, z, oX, oY, hA, oZ, ek, hB, el int32
-	var hC, hD, em, en, hE, hF, o0, o1, o2, hG, hH, eo, hI, hJ, o3, hK int32
-	var ep, hL, o4, eq, hM, c4, hN, hO, hP, o5, o6, o7, c5, hQ, hR, hS int32
-	var hT, hU, hV, o8, o9, er, hW, hX, o, hY, hZ, es, P, h0, h1, pa int32
-	var pb, ai, h2, h3, h4, h5, pc, et, pd, bn, h6, h7, pe, pf, pg, h8 int32
-	var Q, ph, pi, eu, ev, h9, ia, ib, ic, aj, id, aN, ie, pj, ak, ig int32
-	var al, ih, ii, ij, ik, il, im, in, io, ip, pk, ew, pl, ex, iq, ir int32
-	var c6, is, it, iu, iv, iw, ix, r, iy, iz, R, iA, ey, iB, pm, pn int32
-	var am, iC, iD, iE, iF, po, ez, pp, bo, iG, iH, pq, pr, ps, iI, S int32
-	var pt, pu, eA, eB, iJ, iK, iL, iM, iN, iO, an, aO, pv, ao, iP, ap int32
-	var iQ, iR, iS, iT, iU, iV, iW, iX, iY, pw, eC, px, eD, iZ, i0, c7 int32
-	var i1, i2, i3, i4, i5, i6, t, i7, i8, i9, eE, T, ja, py, pz, aq int32
-	var jb, jc, jd, je, pA, eF, pB, bp, jf, jg, pC, pD, pE, jh, U, pF int32
-	var pG, eG, eH, ji, jj, jk, jl, aP, jm, jn, ar, pH, as, jo, at, jp int32
-	var jq, jr, js, jt, ju, jv, jw, jx, pI, eI, pJ, eJ, jy, jz, c8, jA int32
-	var jB, jC, jD, jE, jF, pK, eK, pL, bq, jG, jH, pM, pN, pO, jI, y int32
-	var c9, jJ, jK, pP, au, pQ, aQ, jL, jM, aR, jN, jO, av, jP, jQ, jR int32
-	var aw, jS, pR, aS, jT, jU, jV, jW, ax, jX, pS, ay, jY, jZ, j0, j1 int32
-	var j2, j3, j4, az, da, db, dc, j5, pT, br, j6, j7, j8, j9, ka, kb int32
-	var kc, kd, ke, kf, kg, kh, pU, pV, eL, eM, ki, kj, kk, kl, aT, km int32
-	var bs, kn, ko, kp, kq, kr, ks, kt, ku, kv, kw, kx, ky, kz, eN, eO int32
-	var eP, eQ, kA, kB, kC, kD, kE, kF, kG, eR, eS, eT, eU, kH, kI, kJ int32
-	var kK, aU, dd, kL, kM, aA, kN, kO, kP, kQ, pW, kR, pX, kS, pY, pZ int32
-	var A, eV, bt, kT, de, kU, p0, kV, kW, aV, p1, p2, kX, kY, kZ, k0 int32
-	var ab, k1, k2, p3, bu, p4, p5, p6, p7, p8, V, k3, k4, k5, k6, p9 int32
-	var qa, k7, qb, qc, qd, bv, df, k8, k9, la, qe, qf, lb, B, lc, ld int32
-	var le, lf, qg, qh, qi, qj, lg, lh, li, lj, lk, W, eW, ll, eX, lm int32
-	var dg, qk, ql, aW, aX, aY, eY, ln, lo, lp, lq, lr, ls, eZ, e0, e1 int32
-	var e2, lt, lu, lv, lw, lx, ly, e3, e4, e5, e6, e7, e8, lz, lA, lB int32
-	var lC, lD, lE, lF, lG, lH, lI, lJ, lK, lL, lM, lN, lO, lP, lQ, lR int32
-	var lS, lT, lU, lV, lW, lX, lY, lZ, l4, e9, bw, bx, by, bz, dh, di int32
-	var l5, l6, l7, l8, l9, ma, mb, mc, md, me, mf, mg, mh, mi, mj, dj int32
-	var aZ, a0, a1, a2, mk, p, ac, a3, a4, a5, a6, a7, a8, a9, ba, bb int32
-	var bc, bd, be, bf, bg, ml, mm, fa, fb, fc, fd, fe, ff, fg, fh, fi int32
-	var fj, fk, fl, fm, fn, fo, dk, dl, dm, dn, do, dp, dq, dr, ds, dt int32
-	var du, dv, dw, dx, dy, dz, dA, mn, mo, bA, bB, bC, bD, bE, bF, bG int32
-	var bH, bI, bJ, bK, bL, bM, bN, bO, bP, bQ, bR, bS, bT, bU, bV, bW int32
-	var bX, bY, bZ, b0, b1, b2, b3, b4, b5, mp, mq, b6, b7, b8, b9, ca int32
-	var cb, cc, cd, ce, cf, cg, ch, ci, cj, ck, cl, cm, cn, co, cp, cq int32
-	var cr, cs, ct, cu, cv, cw, cx, cy, cz, mr, ms, dB, dC, dD, dE, aB int32
-	var dF, dG, dH, aC, dI, dJ, dK, dL, dM, mt, mu, mv, mw, C, D, E int32
-	var F, G, H, I, J, K, L, N, O, mx, cA, cB, cC, aD, cD, dN int32
-	var cE, cF, cG, cH, cI, cJ, my, mz, mA, mB, mC, mD, mE, mF, mG, mH int32
-	var mI, mJ, mK, mL, mM, mN, mO, mP, mQ, mR, dO, mS, mT, dP, mU, mV int32
-	var cK, cL int32
-	var qm, qn, qo, mW, mX, mY int64
-	var qp, mZ, fp, qq float64
-	_, _, _, _, _, _, _, _, _ = m9, nd, ne, nh, oj, oR, oW, p1, qf
-	m0 = m.G0
-	b = m0 - 128
-	m.G0 = b
-	*(*int64)(unsafe.Add(a, uint32(b)+104)) = 0
-	fq = m.G1
-	m1 = *(*int32)(unsafe.Add(a, uint32(fq)+uint32(_consts[122])))
-	*(*int32)(unsafe.Add(a, uint32(b)+120)) = m1
-	qm = *(*int64)(unsafe.Add(a, uint32(fq)+uint32(_consts[123])))
-	*(*int64)(unsafe.Add(a, uint32(b)+112)) = qm
-	if l3 == 0 {
-		goto ai
-	}
-	dQ = *(*int32)(unsafe.Add(a, uint32(l3)+8))
-	if dQ < 0 {
-		goto p
-	}
-	if dQ == 0 {
-		goto ai
-	}
-	switch l2 {
-	case 0:
-		goto aj
-	case 1:
-		goto ak
-	case 2:
-		goto bU
-	default:
-	}
-bV:
-	*(*int32)(unsafe.Add(a, uint32(b+16))) = l2
-	aE = m.G1
-	*(*int32)(unsafe.Add(a, uint32(b))) = aE + 46565
-	ne = base.B2i32(l2 < 1)
-	if l2 < 1 {
-		goto bW
-	}
-	fG = aE + 7696
-bX:
-	*(*int32)(unsafe.Add(a, uint32(b)+4)) = fG
-	if l2 < 1 {
-		goto bY
-	}
-	fH = 2
-bZ:
-	*(*int32)(unsafe.Add(a, uint32(b)+8)) = fH
-	if l2 < 1 {
-		goto b0
-	}
-	fI = aE + 29040
-b1:
-	*(*int32)(unsafe.Add(a, uint32(b)+12)) = fI
-	nf = m.G16
-	ng = *(*int32)(unsafe.Add(a, uint32(nf)))
-	nh = m.Env.PyErr_Format(m, ng, aE+106044, b)
-	a = m.M
-g:
-	cQ = *(*int32)(unsafe.Add(a, uint32(b)+108))
-	if cQ == 0 {
-		goto q
-	}
-	fJ = *(*int32)(unsafe.Add(a, uint32(cQ)))
-	if 1073741823 < fJ {
-		goto q
-	}
-	fK = fJ + -1
-	*(*int32)(unsafe.Add(a, uint32(cQ))) = fK
-	if fK != 0 {
-		goto q
-	}
-	m.Env.X_Py_Dealloc(m, cQ)
-	a = m.M
-q:
-	fL = m.G1
-	Fn8824(m, fL+46555, 783, fL+1770)
-	a = m.M
-	cK = 0
-	cL = b
-h:
-	m.G0 = cL + 128
-	return cK
-al:
-	if cD == 0 {
-		goto r
-	}
-	my = *(*int32)(unsafe.Add(a, uint32(cD)))
-	if 1073741823 < my {
-		goto r
-	}
-	mz = my + -1
-	*(*int32)(unsafe.Add(a, uint32(cD))) = mz
-	if mz != 0 {
-		goto r
-	}
-	m.Env.X_Py_Dealloc(m, cD)
-	a = m.M
-r:
-	if cF == 0 {
-		goto s
-	}
-	mA = *(*int32)(unsafe.Add(a, uint32(cF)))
-	if 1073741823 < mA {
-		goto s
-	}
-	mB = mA + -1
-	*(*int32)(unsafe.Add(a, uint32(cF))) = mB
-	if mB != 0 {
-		goto s
-	}
-	m.Env.X_Py_Dealloc(m, cF)
-	a = m.M
-s:
-	if cJ == 0 {
-		goto t
-	}
-	mC = *(*int32)(unsafe.Add(a, uint32(cJ)))
-	if 1073741823 < mC {
-		goto t
-	}
-	mD = mC + -1
-	*(*int32)(unsafe.Add(a, uint32(cJ))) = mD
-	if mD != 0 {
-		goto t
-	}
-	m.Env.X_Py_Dealloc(m, cJ)
-	a = m.M
-t:
-	if cI == 0 {
-		goto u
-	}
-	mE = *(*int32)(unsafe.Add(a, uint32(cI)))
-	if 1073741823 < mE {
-		goto u
-	}
-	mF = mE + -1
-	*(*int32)(unsafe.Add(a, uint32(cI))) = mF
-	if mF != 0 {
-		goto u
-	}
-	m.Env.X_Py_Dealloc(m, cI)
-	a = m.M
-u:
-	if cH == 0 {
-		goto v
-	}
-	mG = *(*int32)(unsafe.Add(a, uint32(cH)))
-	if 1073741823 < mG {
-		goto v
-	}
-	mH = mG + -1
-	*(*int32)(unsafe.Add(a, uint32(cH))) = mH
-	if mH != 0 {
-		goto v
-	}
-	m.Env.X_Py_Dealloc(m, cH)
-	a = m.M
-v:
-	if cA == 0 {
-		goto w
-	}
-	mI = *(*int32)(unsafe.Add(a, uint32(cA)))
-	if 1073741823 < mI {
-		goto w
-	}
-	mJ = mI + -1
-	*(*int32)(unsafe.Add(a, uint32(cA))) = mJ
-	if mJ != 0 {
-		goto w
-	}
-	m.Env.X_Py_Dealloc(m, cA)
-	a = m.M
-w:
-	if cG == 0 {
-		goto x
-	}
-	mK = *(*int32)(unsafe.Add(a, uint32(cG)))
-	if 1073741823 < mK {
-		goto x
-	}
-	mL = mK + -1
-	*(*int32)(unsafe.Add(a, uint32(cG))) = mL
-	if mL != 0 {
-		goto x
-	}
-	m.Env.X_Py_Dealloc(m, cG)
-	a = m.M
-x:
-	if cB == 0 {
-		goto y
-	}
-	mM = *(*int32)(unsafe.Add(a, uint32(cB)))
-	if 1073741823 < mM {
-		goto y
-	}
-	mN = mM + -1
-	*(*int32)(unsafe.Add(a, uint32(cB))) = mN
-	if mN != 0 {
-		goto y
-	}
-	m.Env.X_Py_Dealloc(m, cB)
-	a = m.M
-y:
-	if cE == 0 {
-		goto z
-	}
-	mO = *(*int32)(unsafe.Add(a, uint32(cE)))
-	if 1073741823 < mO {
-		goto z
-	}
-	mP = mO + -1
-	*(*int32)(unsafe.Add(a, uint32(cE))) = mP
-	if mP != 0 {
-		goto z
-	}
-	m.Env.X_Py_Dealloc(m, cE)
-	a = m.M
-z:
-	mQ = *(*int32)(unsafe.Add(a, uint32(dN)))
-	if 1073741823 < mQ {
-		goto am
-	}
-	mR = mQ + -1
-	*(*int32)(unsafe.Add(a, uint32(dN))) = mR
-	if mR != 0 {
-		goto am
-	}
-	m.Env.X_Py_Dealloc(m, dN)
-	a = m.M
-am:
-	dO = *(*int32)(unsafe.Add(a, uint32(aD)+104))
-	if dO == 0 {
-		goto A
-	}
-	mS = *(*int32)(unsafe.Add(a, uint32(dO)))
-	if 1073741823 < mS {
-		goto A
-	}
-	mT = mS + -1
-	*(*int32)(unsafe.Add(a, uint32(dO))) = mT
-	if mT != 0 {
-		goto A
-	}
-	m.Env.X_Py_Dealloc(m, dO)
-	a = m.M
-A:
-	dP = *(*int32)(unsafe.Add(a, uint32(aD)+108))
-	if dP == 0 {
-		cK = cC
-		cL = aD
-		goto h
-	}
-	mU = *(*int32)(unsafe.Add(a, uint32(dP)))
-	if 1073741823 < mU {
-		cK = cC
-		cL = aD
-		goto h
-	}
-	mV = mU + -1
-	*(*int32)(unsafe.Add(a, uint32(dP))) = mV
-	if mV != 0 {
-		cK = cC
-		cL = aD
-		goto h
-	}
-	m.Env.X_Py_Dealloc(m, dP)
-	a = m.M
-	cK = cC
-	cL = aD
-	goto h
-a:
-	mx = m.G1
-	Fn8824(m, mx+46555, J, mx+1770)
-	a = m.M
-	cA = C
-	cB = D
-	cC = 0
-	aD = E
-	cD = F
-	dN = G
-	cE = H
-	cF = I
-	cG = K
-	cH = L
-	cI = N
-	cJ = O
-	goto al
-an:
-	fS = *(*int32)(unsafe.Add(a, uint32(l)))
-	if 1073741823 < fS {
-		goto b2
-	}
-	*(*int32)(unsafe.Add(a, uint32(l))) = fS + 1
-b2:
-	nj = m.G1
-	dX = *(*int32)(unsafe.Add(a, uint32(nj)+uint32(_consts[124])))
-	fT = *(*int32)(unsafe.Add(a, uint32(dX)))
-	if 1073741823 < fT {
-		aF = dX
-		goto b3
-	}
-	*(*int32)(unsafe.Add(a, uint32(dX))) = fT + 1
-	nk = m.G1
-	nl = *(*int32)(unsafe.Add(a, uint32(nk)+uint32(_consts[124])))
-	aF = nl
-b3:
-	nm = m.G1
-	fU = *(*int32)(unsafe.Add(a, uint32(nm)+uint32(_consts[125])))
-	nn = *(*int32)(unsafe.Add(a, uint32(n)+4))
-	fV = *(*int32)(unsafe.Add(a, uint32(nn)+72))
-	if fV == 0 {
-		goto b4
-	}
-	no = m.T0[fV].(func(*base.Module, int32, int32) int32)(m, n, fU)
-	a = m.M
-	aG = no
-b5:
-	fW = 0
-	if aG != 0 {
-		goto b6
-	}
-	dY = 0
-	aZ = aF
-	a0 = dY
-	a1 = dY
-	a2 = dY
-i:
-	mk = 800
-	p = 0
-	if aZ == p {
-		fa = a0
-		fb = a1
-		fc = a2
-		fd = l
-		fe = p
-		ff = mk
-		fg = p
-		fh = fW
-		fi = p
-		fj = p
-		fk = p
-		fl = p
-		fm = p
-		fn = p
-		goto b7
-	}
-	ac = aZ
-	a3 = a0
-	a4 = a1
-	a5 = a2
-	a6 = p
-	a7 = l
-	a8 = p
-	a9 = mk
-	ba = p
-	bb = p
-	bc = fW
-	bd = p
-	be = p
-	bf = p
-	bg = p
-c:
-	ml = *(*int32)(unsafe.Add(a, uint32(ac)))
-	if 1073741823 < ml {
-		goto ao
-	}
-	mm = ml + -1
-	*(*int32)(unsafe.Add(a, uint32(ac))) = mm
-	if mm != 0 {
-		goto ao
-	}
-	m.Env.X_Py_Dealloc(m, ac)
-	a = m.M
-ao:
-	fa = a3
-	fb = a4
-	fc = a5
-	fd = a7
-	fe = bd
-	ff = a9
-	fg = bg
-	fh = bc
-	fi = a6
-	fj = be
-	fk = bb
-	fl = ba
-	fm = a8
-	fn = bf
-b7:
-	fo = 0
-	if fb == fo {
-		bA = fa
-		bB = b
-		bC = fc
-		bD = g
-		bE = fd
-		bF = fe
-		bG = ff
-		bH = fg
-		bI = fh
-		bJ = fi
-		bK = fj
-		bL = fk
-		bM = fl
-		bN = fm
-		bO = fo
-		bP = fn
-		goto B
-	}
-	dk = fa
-	dl = fb
-	dm = b
-	dn = fc
-	do = g
-	dp = fd
-	dq = fe
-	dr = ff
-	ds = fg
-	dt = fh
-	du = fi
-	dv = fj
-	dw = fk
-	dx = fl
-	dy = fm
-	dz = fo
-	dA = fn
-b8:
-	mn = *(*int32)(unsafe.Add(a, uint32(dl)))
-	if 1073741823 < mn {
-		bA = dk
-		bB = dm
-		bC = dn
-		bD = do
-		bE = dp
-		bF = dq
-		bG = dr
-		bH = ds
-		bI = dt
-		bJ = du
-		bK = dv
-		bL = dw
-		bM = dx
-		bN = dy
-		bO = dz
-		bP = dA
-		goto B
-	}
-	mo = mn + -1
-	*(*int32)(unsafe.Add(a, uint32(dl))) = mo
-	if mo != 0 {
-		bA = dk
-		bB = dm
-		bC = dn
-		bD = do
-		bE = dp
-		bF = dq
-		bG = dr
-		bH = ds
-		bI = dt
-		bJ = du
-		bK = dv
-		bL = dw
-		bM = dx
-		bN = dy
-		bO = dz
-		bP = dA
-		goto B
-	}
-	m.Env.X_Py_Dealloc(m, dl)
-	a = m.M
-	bA = dk
-	bB = dm
-	bC = dn
-	bD = do
-	bE = dp
-	bF = dq
-	bG = dr
-	bH = ds
-	bI = dt
-	bJ = du
-	bK = dv
-	bL = dw
-	bM = dx
-	bN = dy
-	bO = dz
-	bP = dA
-B:
-	if bJ == 0 {
-		b6 = bA
-		b7 = bB
-		b8 = bC
-		b9 = bD
-		ca = bE
-		cb = bF
-		cc = bG
-		cd = bH
-		ce = bI
-		cf = bK
-		cg = bL
-		ch = bM
-		ci = bN
-		cj = bO
-		ck = bP
-		goto C
-	}
-	bQ = bA
-	bR = bB
-	bS = bC
-	bT = bD
-	bU = bE
-	bV = bF
-	bW = bG
-	bX = bH
-	bY = bI
-	bZ = bJ
-	b0 = bK
-	b1 = bL
-	b2 = bM
-	b3 = bN
-	b4 = bO
-	b5 = bP
-ap:
-	mp = *(*int32)(unsafe.Add(a, uint32(bZ)))
-	if 1073741823 < mp {
-		b6 = bQ
-		b7 = bR
-		b8 = bS
-		b9 = bT
-		ca = bU
-		cb = bV
-		cc = bW
-		cd = bX
-		ce = bY
-		cf = b0
-		cg = b1
-		ch = b2
-		ci = b3
-		cj = b4
-		ck = b5
-		goto C
-	}
-	mq = mp + -1
-	*(*int32)(unsafe.Add(a, uint32(bZ))) = mq
-	if mq != 0 {
-		b6 = bQ
-		b7 = bR
-		b8 = bS
-		b9 = bT
-		ca = bU
-		cb = bV
-		cc = bW
-		cd = bX
-		ce = bY
-		cf = b0
-		cg = b1
-		ch = b2
-		ci = b3
-		cj = b4
-		ck = b5
-		goto C
-	}
-	m.Env.X_Py_Dealloc(m, bZ)
-	a = m.M
-	b6 = bQ
-	b7 = bR
-	b8 = bS
-	b9 = bT
-	ca = bU
-	cb = bV
-	cc = bW
-	cd = bX
-	ce = bY
-	cf = b0
-	cg = b1
-	ch = b2
-	ci = b3
-	cj = b4
-	ck = b5
-C:
-	if b6 == 0 {
-		dB = b7
-		dC = b8
-		dD = b9
-		dE = ca
-		aB = cb
-		dF = cc
-		dG = cd
-		dH = ce
-		aC = cf
-		dI = cg
-		dJ = ch
-		dK = ci
-		dL = cj
-		dM = ck
-		goto D
-	}
-	cl = b6
-	cm = b7
-	cn = b8
-	co = b9
-	cp = ca
-	cq = cb
-	cr = cc
-	cs = cd
-	ct = ce
-	cu = cf
-	cv = cg
-	cw = ch
-	cx = ci
-	cy = cj
-	cz = ck
-aq:
-	mr = *(*int32)(unsafe.Add(a, uint32(cl)))
-	if 1073741823 < mr {
-		dB = cm
-		dC = cn
-		dD = co
-		dE = cp
-		aB = cq
-		dF = cr
-		dG = cs
-		dH = ct
-		aC = cu
-		dI = cv
-		dJ = cw
-		dK = cx
-		dL = cy
-		dM = cz
-		goto D
-	}
-	ms = mr + -1
-	*(*int32)(unsafe.Add(a, uint32(cl))) = ms
-	if ms != 0 {
-		dB = cm
-		dC = cn
-		dD = co
-		dE = cp
-		aB = cq
-		dF = cr
-		dG = cs
-		dH = ct
-		aC = cu
-		dI = cv
-		dJ = cw
-		dK = cx
-		dL = cy
-		dM = cz
-		goto D
-	}
-	m.Env.X_Py_Dealloc(m, cl)
-	a = m.M
-	dB = cm
-	dC = cn
-	dD = co
-	dE = cp
-	aB = cq
-	dF = cr
-	dG = cs
-	dH = ct
-	aC = cu
-	dI = cv
-	dJ = cw
-	dK = cx
-	dL = cy
-	dM = cz
-D:
-	if aB == 0 {
-		goto E
-	}
-	mt = *(*int32)(unsafe.Add(a, uint32(aB)))
-	if 1073741823 < mt {
-		goto E
-	}
-	mu = mt + -1
-	*(*int32)(unsafe.Add(a, uint32(aB))) = mu
-	if mu != 0 {
-		goto E
-	}
-	m.Env.X_Py_Dealloc(m, aB)
-	a = m.M
-E:
-	if aC == 0 {
-		goto F
-	}
-	mv = *(*int32)(unsafe.Add(a, uint32(aC)))
-	if 1073741823 < mv {
-		goto F
-	}
-	mw = mv + -1
-	*(*int32)(unsafe.Add(a, uint32(aC))) = mw
-	if mw != 0 {
-		goto F
-	}
-	m.Env.X_Py_Dealloc(m, aC)
-	a = m.M
-F:
-	C = dM
-	D = dL
-	E = dB
-	F = dC
-	G = dD
-	H = dE
-	I = dK
-	J = dF
-	K = dG
-	L = dJ
-	N = dI
-	O = dH
-	goto a
-ar:
-	fM = 0
-	ni = *(*int32)(unsafe.Add(a, uint32(cP)+152))
-	fN = m.T0[ni].(func(*base.Module, int32, int32) int32)(m, cP, fM)
-	a = m.M
-	if fN != 0 {
-		g = fN
-		goto an
-	}
-	fO = m.G5
-	fP = *(*int32)(unsafe.Add(a, uint32(fO)))
-	if 1073741823 < fP {
-		fR = fO
-		goto b9
-	}
-	fQ = m.G5
-	*(*int32)(unsafe.Add(a, uint32(fQ))) = fP + 1
-	fR = fQ
-b9:
-	ad = 0
-	C = ad
-	D = ad
-	E = b
-	F = ad
-	G = fR
-	H = l
-	I = fM
-	J = 783
-	K = ad
-	L = ad
-	N = ad
-	O = ad
-	goto a
-j:
-	fC = m.G1
-	cP = *(*int32)(unsafe.Add(a, uint32(fC)+uint32(_consts[126])))
-	n = *(*int32)(unsafe.Add(a, uint32(b)+104))
-	fD = *(*int32)(unsafe.Add(a, uint32(fC)+uint32(_consts[127])))
-	if fD < 1 {
-		goto ar
-	}
-	nc = *(*int32)(unsafe.Add(a, uint32(cP)+16))
-	if nc != 12 {
-		goto ar
-	}
-	fE = m.G1
-	fF = fD + -1
-	*(*int32)(unsafe.Add(a, uint32(fE)+uint32(_consts[127]))) = fF
-	bh = *(*int32)(unsafe.Add(a, uint32(fE+980980+fF<<2)+2760))
-	*(*int32)(unsafe.Add(a, uint32(bh)+8)) = 0
-	*(*int64)(unsafe.Add(a, uint32(bh))) = 0
-	nd = m.Env.PyObject_Init(m, bh, cP)
-	a = m.M
-	m.Env.PyObject_GC_Track(m, bh)
-	a = m.M
-	g = bh
-	goto an
-ai:
-	switch l2 + -1 {
-	case 0:
-		dV = 0
-		goto as
-	case 1:
-		goto ca
-	default:
-		goto bV
-	}
-p:
-	cN = *(*int32)(unsafe.Add(a, uint32(b)+104))
-	if cN == 0 {
-		goto g
-	}
-	fw = *(*int32)(unsafe.Add(a, uint32(cN)))
-	if 1073741823 < fw {
-		goto g
-	}
-	fx = fw + -1
-	*(*int32)(unsafe.Add(a, uint32(cN))) = fx
-	if fx != 0 {
-		goto g
-	}
-	m.Env.X_Py_Dealloc(m, cN)
-	a = m.M
-	goto g
-aj:
-	dT = 0
-	m2 = m.G1
-	m3 = Fn8985(m, l3, l1+l2<<2, b+112, dT, b+104, l2, dQ, m2+46565, dT)
-	a = m.M
-	if m3 < dT {
-		goto p
-	}
-	ft = *(*int32)(unsafe.Add(a, uint32(b)+108))
-	if ft != 0 {
-		dU = ft
-		goto cb
-	}
-	m4 = m.G5
-	fu = *(*int32)(unsafe.Add(a, uint32(m4)))
-	if 1073741823 < fu {
-		goto cc
-	}
-	m5 = m.G5
-	*(*int32)(unsafe.Add(a, uint32(m5))) = fu + 1
-cc:
-	fv = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+108)) = fv
-	dU = fv
-cb:
-	if l2 != 0 {
-		l = dU
-		goto j
-	}
-	m6 = *(*int32)(unsafe.Add(a, uint32(b)+104))
-	if m6 != 0 {
-		l = dU
-		goto j
-	}
-	*(*int32)(unsafe.Add(a, uint32(b+96))) = 0
-	*(*int32)(unsafe.Add(a, uint32(b)+88)) = 1
-	cM = m.G1
-	*(*int32)(unsafe.Add(a, uint32(b)+80)) = cM + 46565
-	*(*int32)(unsafe.Add(a, uint32(b)+84)) = cM + 8377
-	*(*int32)(unsafe.Add(a, uint32(b)+92)) = cM + 106664
-	m7 = m.G16
-	m8 = *(*int32)(unsafe.Add(a, uint32(m7)))
-	m9 = m.Env.PyErr_Format(m, m8, cM+106044, b+80)
-	a = m.M
-	goto p
-ak:
-	dS = *(*int32)(unsafe.Add(a, uint32(l1)))
-	fs = *(*int32)(unsafe.Add(a, uint32(dS)))
-	if 1073741823 < fs {
-		goto cd
-	}
-	*(*int32)(unsafe.Add(a, uint32(dS))) = fs + 1
-cd:
-	*(*int32)(unsafe.Add(a, uint32(b)+104)) = dS
-	goto aj
-bU:
-	dR = *(*int32)(unsafe.Add(a, uint32(l1)+4))
-	fr = *(*int32)(unsafe.Add(a, uint32(dR)))
-	if 1073741823 < fr {
-		goto ce
-	}
-	*(*int32)(unsafe.Add(a, uint32(dR))) = fr + 1
-ce:
-	*(*int32)(unsafe.Add(a, uint32(b)+108)) = dR
-	goto ak
-as:
-	dW = *(*int32)(unsafe.Add(a, uint32(l1)))
-	fz = *(*int32)(unsafe.Add(a, uint32(dW)))
-	if 1073741823 < fz {
-		goto cf
-	}
-	*(*int32)(unsafe.Add(a, uint32(dW))) = fz + 1
-cf:
-	*(*int32)(unsafe.Add(a, uint32(b)+104)) = dW
-	if dV != 0 {
-		l = dV
-		goto j
-	}
-	na = m.G5
-	fA = *(*int32)(unsafe.Add(a, uint32(na)))
-	if 1073741823 < fA {
-		goto cg
-	}
-	nb = m.G5
-	*(*int32)(unsafe.Add(a, uint32(nb))) = fA + 1
-cg:
-	fB = m.G5
-	*(*int32)(unsafe.Add(a, uint32(b)+108)) = fB
-	l = fB
-	goto j
-ca:
-	cO = *(*int32)(unsafe.Add(a, uint32(l1)+4))
-	fy = *(*int32)(unsafe.Add(a, uint32(cO)))
-	if 1073741823 < fy {
-		goto ch
-	}
-	*(*int32)(unsafe.Add(a, uint32(cO))) = fy + 1
-ch:
-	*(*int32)(unsafe.Add(a, uint32(b)+108)) = cO
-	dV = cO
-	goto as
-bW:
-	fG = aE + 8377
-	goto bX
-bY:
-	fH = 1
-	goto bZ
-b0:
-	fI = aE + 106664
-	goto b1
-b4:
-	np = m.Env.PyObject_GetAttr(m, n, fU)
-	a = m.M
-	aG = np
-	goto b5
-b6:
-	cR = 0
-	*(*int32)(unsafe.Add(a, uint32(b)+112)) = cR
-	nq = m.G1
-	nr = *(*int32)(unsafe.Add(a, uint32(nq)+uint32(_consts[128])))
-	*(*int32)(unsafe.Add(a, uint32(b)+116)) = aG
-	u = Fn8812(m, nr, b+116, -2147483647)
-	a = m.M
-	fX = *(*int32)(unsafe.Add(a, uint32(aG)))
-	if 1073741823 < fX {
-		goto at
-	}
-	fY = fX + -1
-	*(*int32)(unsafe.Add(a, uint32(aG))) = fY
-	if fY != 0 {
-		goto at
-	}
-	m.Env.X_Py_Dealloc(m, aG)
-	a = m.M
-at:
-	if u == 0 {
-		fZ = 0
-		aZ = aF
-		a0 = fZ
-		a1 = fZ
-		a2 = cR
-		goto i
-	}
-	f0 = *(*int32)(unsafe.Add(a, uint32(u)+4))
-	ns = m.G11
-	if f0 == ns {
-		goto ci
-	}
-	nt = m.G13
-	if f0 != nt {
-		goto cj
-	}
-ci:
-	f1 = *(*int32)(unsafe.Add(a, uint32(u)))
-	if f1 <= 1073741823 {
-		goto ck
-	}
-	q = u
-	cW = 0
-	bi = 0
-G:
-	cX = b + 116
-	d0 = aF
-	d1 = 0
-	d2 = cW
-	f = d0
-	ae = d1
-	af = d2
-cl:
-	if bi != 0 {
-		goto cm
-	}
-	nw = *(*int32)(unsafe.Add(a, uint32(q)+4))
-	nx = m.G11
-	f6 = *(*int32)(unsafe.Add(a, uint32(q)+8))
-	if nw != nx {
-		goto cn
-	}
-	if f6 <= af {
-		goto k
-	}
-	ny = *(*int32)(unsafe.Add(a, uint32(q)+12))
-	d3 = *(*int32)(unsafe.Add(a, uint32(ny+af<<2)))
-	f7 = *(*int32)(unsafe.Add(a, uint32(d3)))
-	if f7 < 1073741824 {
-		d5 = d3
-		f9 = f7
-		goto au
-	}
-	d6 = d3
-av:
-	gg = d6
-	gh = af + 1
-co:
-	cY = *(*int32)(unsafe.Add(a, uint32(g)+8))
-	*(*int32)(unsafe.Add(a, uint32(g)+8)) = gg
-	if cY == 0 {
-		goto H
-	}
-	gi = *(*int32)(unsafe.Add(a, uint32(cY)))
-	if 1073741823 < gi {
-		goto H
-	}
-	gj = gi + -1
-	*(*int32)(unsafe.Add(a, uint32(cY))) = gj
-	if gj != 0 {
-		goto H
-	}
-	m.Env.X_Py_Dealloc(m, cY)
-	a = m.M
-H:
-	gk = *(*int32)(unsafe.Add(a, uint32(f)))
-	if 1073741823 < gk {
-		goto cp
-	}
-	*(*int32)(unsafe.Add(a, uint32(f))) = gk + 1
-cp:
-	if ae == 0 {
-		goto I
-	}
-	gl = *(*int32)(unsafe.Add(a, uint32(ae)))
-	if 1073741823 < gl {
-		goto I
-	}
-	gm = gl + -1
-	*(*int32)(unsafe.Add(a, uint32(ae))) = gm
-	if gm != 0 {
-		goto I
-	}
-	m.Env.X_Py_Dealloc(m, ae)
-	a = m.M
-I:
-	gn = *(*int32)(unsafe.Add(a, uint32(f)+4))
-	nF = m.G27
-	nG = m.G1
-	aH = *(*int32)(unsafe.Add(a, uint32(nG)+uint32(_consts[129])))
-	if gn != nF {
-		goto cq
-	}
-	d8 = *(*int32)(unsafe.Add(a, uint32(f)+8))
-	if d8&1 == 0 {
-		goto cr
-	}
-	gp = *(*int32)(unsafe.Add(a, uint32(aH)))
-	if 1073741823 < gp {
-		X = aH
-		goto aw
-	}
-	*(*int32)(unsafe.Add(a, uint32(aH))) = gp + 1
-	X = aH
-aw:
-	gu = *(*int32)(unsafe.Add(a, uint32(f)))
-	if 1073741823 < gu {
-		goto ax
-	}
-	gv = gu + -1
-	*(*int32)(unsafe.Add(a, uint32(f))) = gv
-	if gv != 0 {
-		goto ax
-	}
-	m.Env.X_Py_Dealloc(m, f)
-	a = m.M
-ax:
-	ag = *(*int32)(unsafe.Add(a, uint32(g)+8))
-	gw = *(*int32)(unsafe.Add(a, uint32(ag)))
-	if 1073741823 < gw {
-		goto cs
-	}
-	*(*int32)(unsafe.Add(a, uint32(ag))) = gw + 1
-cs:
-	nQ = m.G1
-	nR = *(*int32)(unsafe.Add(a, uint32(nQ)+uint32(_consts[130])))
-	gx = m.Env.PyObject_HasAttrWithError(m, ag, nR)
-	a = m.M
-	if gx != -1 {
-		goto ct
-	}
-	bx = ag
-	by = 801
-	bz = 0
-l:
-	dh = 0
-	mc = X
-	md = bx
-	me = by
-	mf = dh
-	mg = dh
-	mh = bz
-	mi = dh
-	mj = dh
-cu:
-	dj = 0
-	ac = mc
-	a3 = q
-	a4 = md
-	a5 = f
-	a6 = dj
-	a7 = l
-	a8 = dj
-	a9 = me
-	ba = mf
-	bb = mg
-	bc = mh
-	bd = dj
-	be = dj
-	bf = mi
-	bg = mj
-	goto c
-ay:
-	if 1073741823 < dZ {
-		q = cT
-		cW = cU
-		bi = cV
-		goto G
-	}
-	f5 = dZ + -1
-	*(*int32)(unsafe.Add(a, uint32(u))) = f5
-	if f5 != 0 {
-		q = cT
-		cW = cU
-		bi = cV
-		goto G
-	}
-	m.Env.X_Py_Dealloc(m, u)
-	a = m.M
-	q = cT
-	cW = cU
-	bi = cV
-	goto G
-cj:
-	cS = m.Env.PyObject_GetIter(m, u)
-	a = m.M
-	if cS != 0 {
-		goto cv
-	}
-	aZ = aF
-	a0 = 0
-	a1 = u
-	a2 = cR
-	goto i
-ck:
-	f2 = f1 + 1
-	*(*int32)(unsafe.Add(a, uint32(u))) = f2
-	f3 = 0
-	cT = u
-	dZ = f2
-	cU = f3
-	cV = f3
-	goto ay
-cv:
-	nu = *(*int32)(unsafe.Add(a, uint32(cS)+4))
-	f4 = *(*int32)(unsafe.Add(a, uint32(nu)+112))
-	if f4 == 0 {
-		aZ = aF
-		a0 = cS
-		a1 = u
-		a2 = cR
-		goto i
-	}
-	nv = *(*int32)(unsafe.Add(a, uint32(u)))
-	cT = cS
-	dZ = nv
-	cU = -1
-	cV = f4
-	goto ay
-az:
-	mc = l5
-	md = 0
-	me = l6
-	mf = l7
-	mg = l8
-	mh = l9
-	mi = ma
-	mj = mb
-	goto cu
-aA:
-	di = 0
-	l5 = X
-	l6 = bk
-	l7 = di
-	l8 = di
-	l9 = aJ
-	ma = di
-	mb = di
-	goto az
-m:
-	gW = *(*int32)(unsafe.Add(a, uint32(aK)))
-	if 1073741823 < gW {
-		goto aB
-	}
-	gX = gW + -1
-	*(*int32)(unsafe.Add(a, uint32(aK))) = gX
-	if gX != 0 {
-		goto aB
-	}
-	m.Env.X_Py_Dealloc(m, aK)
-	a = m.M
-aB:
-	om = m.G26
-	if l == om {
-		goto aC
-	}
-	on = m.G14
-	if l == on {
-		goto aC
-	}
-	oo = m.G5
-	if l != oo {
-		goto cw
-	}
-aC:
-	op = m.G26
-	g0 = base.B2i32(l == op)
-cx:
-	if g0 == 0 {
-		goto cy
-	}
-	g1 = m.Env.PySequence_List(m, l)
-	a = m.M
-	if g1 != 0 {
-		e = g1
-		goto aD
-	}
-	e9 = 0
-aE:
-	bw = 0
-	C = bw
-	D = e9
-	E = b
-	F = k
-	G = g
-	H = l
-	I = j
-	J = 806
-	K = bw
-	L = bw
-	N = bw
-	O = bw
-	goto a
-cz:
-	nS = m.G1
-	gA = *(*int32)(unsafe.Add(a, uint32(nS)+uint32(_consts[125])))
-	nT = *(*int32)(unsafe.Add(a, uint32(n)+4))
-	gB = *(*int32)(unsafe.Add(a, uint32(nT)+72))
-	if gB == 0 {
-		goto cA
-	}
-	nU = m.T0[gB].(func(*base.Module, int32, int32) int32)(m, n, gA)
-	a = m.M
-	ah = nU
-cB:
-	bk = 802
-	aJ = 0
-	if ah == aJ {
-		goto aA
-	}
-	gC = m.Env.PyObject_Size(m, ah)
-	a = m.M
-	if gC == -1 {
-		bx = ah
-		by = bk
-		bz = aJ
-		goto l
-	}
-	gD = *(*int32)(unsafe.Add(a, uint32(ah)))
-	if 1073741823 < gD {
-		goto aF
-	}
-	gE = gD + -1
-	*(*int32)(unsafe.Add(a, uint32(ah))) = gE
-	if gE != 0 {
-		goto aF
-	}
-	m.Env.X_Py_Dealloc(m, ah)
-	a = m.M
-aF:
-	i = m.Env.PyLong_FromSsize_t(m, gC)
-	a = m.M
-	if i == 0 {
-		goto aA
-	}
-	nW = m.G5
-	if i == nW {
-		goto cC
-	}
-	d9 = *(*int32)(unsafe.Add(a, uint32(f)+4))
-	nX = m.G27
-	if d9 != nX {
-		goto cD
-	}
-	gF = *(*int32)(unsafe.Add(a, uint32(i)+8))
-	if 15 < uint32(gF) {
-		goto cE
-	}
-	gG = *(*int32)(unsafe.Add(a, uint32(f)+8))
-	if 15 < uint32(gG) {
-		goto aG
-	}
-	nY = *(*int32)(unsafe.Add(a, uint32(f)+12))
-	gH = nY * (1 - gG&3)
-	if gH != 0 {
-		goto cF
-	}
-	gI = *(*int32)(unsafe.Add(a, uint32(i)))
-	if 1073741823 < gI {
-		v = i
-		goto b
-	}
-	*(*int32)(unsafe.Add(a, uint32(i))) = gI + 1
-	v = i
-b:
-	if v == 0 {
-		bx = i
-		by = bk
-		bz = aJ
-		goto l
-	}
-	gS = *(*int32)(unsafe.Add(a, uint32(i)))
-	if 1073741823 < gS {
-		goto aH
-	}
-	gT = gS + -1
-	*(*int32)(unsafe.Add(a, uint32(i))) = gT
-	if gT != 0 {
-		goto aH
-	}
-	m.Env.X_Py_Dealloc(m, i)
-	a = m.M
-aH:
-	gU = *(*int32)(unsafe.Add(a, uint32(q)))
-	if 1073741823 < gU {
-		aK = X
-		k = f
-		j = v
-		goto m
-	}
-	gV = gU + -1
-	*(*int32)(unsafe.Add(a, uint32(q))) = gV
-	if gV != 0 {
-		aK = X
-		k = f
-		j = v
-		goto m
-	}
-	m.Env.X_Py_Dealloc(m, q)
-	a = m.M
-	aK = X
-	k = f
-	j = v
-	goto m
-k:
-	gc = *(*int32)(unsafe.Add(a, uint32(q)))
-	if 1073741823 < gc {
-		goto aI
-	}
-	gd = gc + -1
-	*(*int32)(unsafe.Add(a, uint32(q))) = gd
-	if gd != 0 {
-		goto aI
-	}
-	m.Env.X_Py_Dealloc(m, q)
-	a = m.M
-aI:
-	nC = m.G1
-	d7 = *(*int32)(unsafe.Add(a, uint32(nC)+uint32(_consts[124])))
-	ge = *(*int32)(unsafe.Add(a, uint32(d7)))
-	if 1073741823 < ge {
-		gf = d7
-		goto cG
-	}
-	*(*int32)(unsafe.Add(a, uint32(d7))) = ge + 1
-	nD = m.G1
-	nE = *(*int32)(unsafe.Add(a, uint32(nD)+uint32(_consts[124])))
-	gf = nE
-cG:
-	aK = f
-	k = ae
-	j = gf
-	goto m
-cm:
-	ga = m.T0[bi].(func(*base.Module, int32) int32)(m, q)
-	a = m.M
-	if ga != 0 {
-		gg = ga
-		gh = af
-		goto co
-	}
-	gb = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if gb == 0 {
-		goto k
-	}
-	nz = m.G15
-	nA = *(*int32)(unsafe.Add(a, uint32(nz)))
-	nB = Fn8848(m, gb, nA)
-	a = m.M
-	if nB != 0 {
-		goto cH
-	}
-	aZ = f
-	a0 = q
-	a1 = 0
-	a2 = ae
-	goto i
-au:
-	*(*int32)(unsafe.Add(a, uint32(d5))) = f9 + 1
-	d6 = d5
-	goto av
-cn:
-	if f6 <= af {
-		goto k
-	}
-	d4 = *(*int32)(unsafe.Add(a, uint32(q+16+af<<2)))
-	f8 = *(*int32)(unsafe.Add(a, uint32(d4)))
-	if 1073741823 < f8 {
-		d6 = d4
-		goto av
-	}
-	d5 = d4
-	f9 = f8
-	goto au
-cH:
-	m.Env.PyErr_Clear(m)
-	a = m.M
-	goto k
-d:
-	if aI != 0 {
-		X = aI
-		goto aw
-	}
-	bj = 0
-	l5 = f
-	l6 = 800
-	l7 = bj
-	l8 = bj
-	l9 = bj
-	ma = bj
-	mb = bj
-	goto az
-cI:
-	gs = *(*int32)(unsafe.Add(a, uint32(f)+12))
-	if gq != 0 {
-		goto cJ
-	}
-	gt = gs
-cK:
-	nP = m.Env.PyLong_FromLong(m, gt+1)
-	a = m.M
-	aI = nP
-	goto d
-cq:
-	nM = m.G25
-	if gn != nM {
-		goto cL
-	}
-	qp = *(*float64)(unsafe.Add(a, uint32(f)+8))
-	nN = m.Env.PyFloat_FromDouble(m, base.F64_add(qp, float64(1)))
-	a = m.M
-	aI = nN
-	goto d
-cr:
-	gq = d8 & 2
-	gr = int32(uint32(d8) >> 3)
-	if gr == 1 {
-		goto cI
-	}
-	if gr != 2 {
-		goto cM
-	}
-	qn = int64(*(*uint32)(unsafe.Add(a, uint32(f)+16)))
-	qo = int64(*(*uint32)(unsafe.Add(a, uint32(f)+12)))
-	mW = qn<<30 | qo
-	if gq != 0 {
-		goto cN
-	}
-	mX = mW
-cO:
-	nH = m.Env.PyLong_FromLongLong(m, mX+1)
-	a = m.M
-	aI = nH
-	goto d
-cM:
-	nI = m.G27
-	nJ = *(*int32)(unsafe.Add(a, uint32(nI)+48))
-	nK = *(*int32)(unsafe.Add(a, uint32(nJ)))
-	nL = m.T0[nK].(func(*base.Module, int32, int32) int32)(m, f, aH)
-	a = m.M
-	aI = nL
-	goto d
-cN:
-	mX = 0 - mW
-	goto cO
-cL:
-	nO = m.Env.PyNumber_Add(m, f, aH)
-	a = m.M
-	aI = nO
-	goto d
-cJ:
-	gt = 0 - gs
-	goto cK
-ct:
-	gy = *(*int32)(unsafe.Add(a, uint32(ag)))
-	if 1073741823 < gy {
-		goto aJ
-	}
-	gz = gy + -1
-	*(*int32)(unsafe.Add(a, uint32(ag))) = gz
-	if gz != 0 {
-		goto aJ
-	}
-	m.Env.X_Py_Dealloc(m, ag)
-	a = m.M
-aJ:
-	if gx == 0 {
-		d0 = X
-		d1 = f
-		d2 = gh
-		f = d0
-		ae = d1
-		af = d2
-		goto cl
-	}
-	goto cz
-cA:
-	nV = m.Env.PyObject_GetAttr(m, n, gA)
-	a = m.M
-	ah = nV
-	goto cB
-cC:
-	ok = m.G5
-	ol = m.Env.PyNumber_Subtract(m, ok, f)
-	a = m.M
-	v = ol
-	goto b
-J:
-	gN = *(*int32)(unsafe.Add(a, uint32(d9)+48))
-	if gN == 0 {
-		goto n
-	}
-	gO = *(*int32)(unsafe.Add(a, uint32(gN)+4))
-	if gO == 0 {
-		goto n
-	}
-	n8 = m.G39
-	gP = m.T0[gO].(func(*base.Module, int32, int32) int32)(m, i, f)
-	a = m.M
-	if n8 != gP {
-		v = gP
-		goto b
-	}
-	n9 = m.G39
-	gQ = *(*int32)(unsafe.Add(a, uint32(n9)))
-	if 1073741823 < gQ {
-		goto n
-	}
-	oa = m.G39
-	gR = gQ + -1
-	*(*int32)(unsafe.Add(a, uint32(oa))) = gR
-	if gR != 0 {
-		goto n
-	}
-	ob = m.G39
-	m.Env.X_Py_Dealloc(m, ob)
-	a = m.M
-n:
-	*(*int32)(unsafe.Add(a, uint32(b)+112)) = 45
-	oc = *(*int32)(unsafe.Add(a, uint32(f)+4))
-	od = *(*int32)(unsafe.Add(a, uint32(oc)+12))
-	oe = *(*int32)(unsafe.Add(a, uint32(i)+4))
-	of = *(*int32)(unsafe.Add(a, uint32(oe)+12))
-	*(*int32)(unsafe.Add(a, uint32(b)+68)) = of
-	*(*int32)(unsafe.Add(a, uint32(b)+72)) = od
-	og = m.G1
-	*(*int32)(unsafe.Add(a, uint32(b)+64)) = b + 112
-	oh = m.G16
-	oi = *(*int32)(unsafe.Add(a, uint32(oh)))
-	oj = m.Env.PyErr_Format(m, oi, og+106444, b+64)
-	a = m.M
-	bx = i
-	by = bk
-	bz = aJ
-	goto l
-cD:
-	n4 = m.G25
-	if d9 != n4 {
-		goto J
-	}
-	gM = *(*int32)(unsafe.Add(a, uint32(i)+8))
-	if 15 < uint32(gM) {
-		goto cP
-	}
-	n5 = *(*int32)(unsafe.Add(a, uint32(i)+12))
-	fp = base.F64_convert_i32_s(n5 * (1 - gM&3))
-aK:
-	qq = *(*float64)(unsafe.Add(a, uint32(f)+8))
-	n7 = m.Env.PyFloat_FromDouble(m, base.F64_sub(fp, qq))
-	a = m.M
-	v = n7
-	goto b
-aG:
-	n2 = m.G27
-	gK = *(*int32)(unsafe.Add(a, uint32(n2)+48))
-	if gK == 0 {
-		goto J
-	}
-	gL = *(*int32)(unsafe.Add(a, uint32(gK)+4))
-	if gL == 0 {
-		goto J
-	}
-	n3 = m.T0[gL].(func(*base.Module, int32, int32) int32)(m, i, f)
-	a = m.M
-	v = n3
-	goto b
-cE:
-	n1 = int32(*(*uint8)(unsafe.Add(a, uint32(f)+8)))
-	if n1&1 == 0 {
-		goto aG
-	}
-	gJ = *(*int32)(unsafe.Add(a, uint32(i)))
-	if 1073741823 < gJ {
-		v = i
-		goto b
-	}
-	*(*int32)(unsafe.Add(a, uint32(i))) = gJ + 1
-	v = i
-	goto b
-cF:
-	nZ = *(*int32)(unsafe.Add(a, uint32(i)+12))
-	n0 = m.Env.PyLong_FromSsize_t(m, nZ*(1-gF&3)-gH)
-	a = m.M
-	v = n0
-	goto b
-cP:
-	mZ = m.Env.PyLong_AsDouble(m, i)
-	a = m.M
-	if base.F64_ne(mZ, float64(-1)) != 0 {
-		fp = mZ
-		goto aK
-	}
-	n6 = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if n6 != 0 {
-		bx = i
-		by = bk
-		bz = aJ
-		goto l
-	}
-	fp = float64(-1)
-	goto aK
-cw:
-	gY = 0
-	gZ = m.Env.PyObject_IsTrue(m, l)
-	a = m.M
-	if gZ < gY {
-		e9 = gY
-		goto aE
-	}
-	g0 = gZ
-	goto cx
-aD:
-	g3 = *(*int32)(unsafe.Add(a, uint32(l)))
-	if 1073741823 < g3 {
-		goto aL
-	}
-	g4 = g3 + -1
-	*(*int32)(unsafe.Add(a, uint32(l))) = g4
-	if g4 != 0 {
-		goto aL
-	}
-	m.Env.X_Py_Dealloc(m, l)
-	a = m.M
-aL:
-	oq = m.G1
-	g5 = *(*int32)(unsafe.Add(a, uint32(oq)+uint32(_consts[125])))
-	or = *(*int32)(unsafe.Add(a, uint32(n)+4))
-	g6 = *(*int32)(unsafe.Add(a, uint32(or)+72))
-	if g6 == 0 {
-		goto cQ
-	}
-	os = m.T0[g6].(func(*base.Module, int32, int32) int32)(m, n, g5)
-	a = m.M
-	Y = os
-cR:
-	if Y != 0 {
-		goto cS
-	}
-	aL = 0
-	C = aL
-	D = aL
-	E = b
-	F = k
-	G = g
-	H = e
-	I = j
-	J = 807
-	K = aL
-	L = aL
-	N = aL
-	O = aL
-	goto a
-cy:
-	ea = 0
-	g2 = m.Env.PyList_New(m, ea)
-	a = m.M
-	if g2 == ea {
-		e9 = ea
-		goto aE
-	}
-	e = g2
-	goto aD
-cQ:
-	ot = m.Env.PyObject_GetAttr(m, n, g5)
-	a = m.M
-	Y = ot
-	goto cR
-cS:
-	g7 = *(*int32)(unsafe.Add(a, uint32(Y)+4))
-	eb = *(*int32)(unsafe.Add(a, uint32(g7)+56))
-	if eb == 0 {
-		goto aM
-	}
-	ou = *(*int32)(unsafe.Add(a, uint32(eb)+4))
-	if ou == 0 {
-		goto aM
-	}
-	g8 = 807
-	ec = 0
-	g9 = m.G5
-	bl = m.Env.PySlice_New(m, g9, j, g9)
-	a = m.M
-	if bl == ec {
-		e1 = g8
-		e2 = ec
-		goto K
-	}
-	ov = *(*int32)(unsafe.Add(a, uint32(eb)+4))
-	w = m.T0[ov].(func(*base.Module, int32, int32) int32)(m, Y, bl)
-	a = m.M
-	ha = *(*int32)(unsafe.Add(a, uint32(bl)))
-	if 1073741823 < ha {
-		goto aN
-	}
-	hb = ha + -1
-	*(*int32)(unsafe.Add(a, uint32(bl))) = hb
-	if hb != 0 {
-		goto aN
-	}
-	m.Env.X_Py_Dealloc(m, bl)
-	a = m.M
-aN:
-	if w == 0 {
-		e1 = g8
-		e2 = ec
-		goto K
-	}
-	hc = *(*int32)(unsafe.Add(a, uint32(Y)))
-	if 1073741823 < hc {
-		goto aO
-	}
-	hd = hc + -1
-	*(*int32)(unsafe.Add(a, uint32(Y))) = hd
-	if hd != 0 {
-		goto aO
-	}
-	m.Env.X_Py_Dealloc(m, Y)
-	a = m.M
-aO:
-	ow = *(*int32)(unsafe.Add(a, uint32(w)+4))
-	ox = m.G11
-	if ow != ox {
-		goto aP
-	}
-	oy = m.Env.PyUnstable_Object_IsUniquelyReferenced(m, w)
-	a = m.M
-	if oy == 0 {
-		goto aP
-	}
-	he = *(*int32)(unsafe.Add(a, uint32(w)))
-	if he <= 1073741823 {
-		goto cT
-	}
-	d = w
-L:
-	ee = 0
-	c = m.Env.PyList_New(m, ee)
-	a = m.M
-	if c != 0 {
-		goto cU
-	}
-	c0 = 0
-	C = c0
-	D = ee
-	E = b
-	F = k
-	G = g
-	H = e
-	I = j
-	J = 808
-	K = c0
-	L = c0
-	N = c0
-	O = d
-	goto a
-aQ:
-	l4 = 0
-	ac = lQ
-	a3 = lR
-	a4 = lS
-	a5 = k
-	a6 = lT
-	a7 = e
-	a8 = j
-	a9 = lU
-	ba = lV
-	bb = lW
-	bc = lX
-	bd = l4
-	be = l4
-	bf = lY
-	bg = lZ
-	goto c
-aR:
-	lQ = lH
-	lR = 0
-	lS = lI
-	lT = lJ
-	lU = lK
-	lV = lL
-	lW = lM
-	lX = lN
-	lY = lO
-	lZ = lP
-	goto aQ
-aS:
-	lG = 0
-	lH = lz
-	lI = lG
-	lJ = lG
-	lK = lA
-	lL = lB
-	lM = lC
-	lN = lD
-	lO = lE
-	lP = lF
-	goto aR
-M:
-	lz = e3
-	lA = e4
-	lB = e5
-	lC = e6
-	lD = e7
-	lE = e8
-	lF = 0
-	goto aS
-aT:
-	e3 = lu
-	e4 = lv
-	e5 = lw
-	e6 = lx
-	e7 = ly
-	e8 = 0
-	goto M
-K:
-	lt = 0
-	lu = Y
-	lv = e1
-	lw = lt
-	lx = lt
-	ly = e2
-	goto aT
-N:
-	lu = aa
-	lv = eZ
-	lw = e0
-	lx = c
-	ly = d
-	goto aT
-aU:
-	e3 = ls
-	e4 = 810
-	e5 = h
-	e6 = c
-	e7 = d
-	e8 = 0
-	goto M
-aV:
-	lr = 0
-	C = lr
-	D = lp
-	E = b
-	F = k
-	G = g
-	H = e
-	I = j
-	J = lq
-	K = lr
-	L = h
-	N = c
-	O = d
-	goto a
-O:
-	z = ej
-e:
-	if c3 != 0 {
-		goto cV
-	}
-	oX = *(*int32)(unsafe.Add(a, uint32(s)+4))
-	oY = m.G11
-	hA = *(*int32)(unsafe.Add(a, uint32(s)+8))
-	if oX != oY {
-		goto cW
-	}
-	if hA <= z {
-		goto o
-	}
-	oZ = *(*int32)(unsafe.Add(a, uint32(s)+12))
-	ek = *(*int32)(unsafe.Add(a, uint32(oZ+z<<2)))
-	hB = *(*int32)(unsafe.Add(a, uint32(ek)))
-	if hB < 1073741824 {
-		hD = hB
-		em = ek
-		goto aW
-	}
-	en = ek
-aX:
-	kK = en
-	aU = z + 1
-cX:
-	dd = *(*int32)(unsafe.Add(a, uint32(g)+8))
-	*(*int32)(unsafe.Add(a, uint32(g)+8)) = kK
-	if dd == 0 {
-		goto P
-	}
-	kL = *(*int32)(unsafe.Add(a, uint32(dd)))
-	if 1073741823 < kL {
-		goto P
-	}
-	kM = kL + -1
-	*(*int32)(unsafe.Add(a, uint32(dd))) = kM
-	if kM != 0 {
-		goto P
-	}
-	m.Env.X_Py_Dealloc(m, dd)
-	a = m.M
-P:
-	aA = *(*int32)(unsafe.Add(a, uint32(g)+8))
-	kN = *(*int32)(unsafe.Add(a, uint32(aA)))
-	if 1073741823 < kN {
-		goto cY
-	}
-	*(*int32)(unsafe.Add(a, uint32(aA))) = kN + 1
-cY:
-	kO = m.Env.PyObject_IsSubclass(m, n, aA)
-	a = m.M
-	if kO != -1 {
-		goto cZ
-	}
-	aW = aA
-	aX = 811
-	aY = 0
-f:
-	eY = 0
-	lQ = s
-	lR = aW
-	lS = eY
-	lT = eY
-	lU = aX
-	lV = h
-	lW = c
-	lX = d
-	lY = aY
-	lZ = eY
-	goto aQ
-aY:
-	oS = *(*int32)(unsafe.Add(a, uint32(hk)+12))
-	*(*int32)(unsafe.Add(a, uint32(b)+48)) = oS
-	oT = m.G1
-	oU = m.G16
-	oV = *(*int32)(unsafe.Add(a, uint32(oU)))
-	oW = m.Env.PyErr_Format(m, oV, oT+71107, b+48)
-	a = m.M
-	eZ = 809
-	e0 = 0
-	goto N
-aM:
-	oN = *(*int32)(unsafe.Add(a, uint32(g7)+12))
-	*(*int32)(unsafe.Add(a, uint32(b)+32)) = oN
-	oO = m.G1
-	oP = m.G16
-	oQ = *(*int32)(unsafe.Add(a, uint32(oP)))
-	oR = m.Env.PyErr_Format(m, oQ, oO+71107, b+32)
-	a = m.M
-	e1 = 807
-	e2 = 0
-	goto K
-aZ:
-	if 1073741823 < ed {
-		d = cZ
-		goto L
-	}
-	hh = ed + -1
-	*(*int32)(unsafe.Add(a, uint32(w))) = hh
-	if hh != 0 {
-		d = cZ
-		goto L
-	}
-	m.Env.X_Py_Dealloc(m, w)
-	a = m.M
-	d = cZ
-	goto L
-aP:
-	hg = m.Env.PySequence_List(m, w)
-	a = m.M
-	if hg != 0 {
-		goto c0
-	}
-	Z = 0
-	cl = w
-	cm = b
-	cn = k
-	co = g
-	cp = e
-	cq = Z
-	cr = 807
-	cs = Z
-	ct = Z
-	cu = Z
-	cv = Z
-	cw = Z
-	cx = j
-	cy = Z
-	cz = Z
-	goto aq
-cT:
-	hf = he + 1
-	*(*int32)(unsafe.Add(a, uint32(w))) = hf
-	ed = hf
-	cZ = w
-	goto aZ
-c0:
-	oz = *(*int32)(unsafe.Add(a, uint32(w)))
-	ed = oz
-	cZ = hg
-	goto aZ
-cU:
-	oA = m.G1
-	hi = *(*int32)(unsafe.Add(a, uint32(oA)+uint32(_consts[125])))
-	oB = *(*int32)(unsafe.Add(a, uint32(n)+4))
-	hj = *(*int32)(unsafe.Add(a, uint32(oB)+72))
-	if hj == 0 {
-		goto c1
-	}
-	oC = m.T0[hj].(func(*base.Module, int32, int32) int32)(m, n, hi)
-	a = m.M
-	aa = oC
-c2:
-	if aa != 0 {
-		goto c3
-	}
-	ef = 0
-	C = ef
-	D = ee
-	E = b
-	F = k
-	G = g
-	H = e
-	I = j
-	J = 809
-	K = ef
-	L = ef
-	N = c
-	O = d
-	goto a
-c1:
-	oD = m.Env.PyObject_GetAttr(m, n, hi)
-	a = m.M
-	aa = oD
-	goto c2
-c3:
-	hk = *(*int32)(unsafe.Add(a, uint32(aa)+4))
-	eg = *(*int32)(unsafe.Add(a, uint32(hk)+56))
-	if eg == 0 {
-		goto aY
-	}
-	oE = *(*int32)(unsafe.Add(a, uint32(eg)+4))
-	if oE == 0 {
-		goto aY
-	}
-	hl = 809
-	eh = 0
-	hm = m.G5
-	bm = m.Env.PySlice_New(m, j, hm, hm)
-	a = m.M
-	if bm == eh {
-		eZ = hl
-		e0 = eh
-		goto N
-	}
-	oF = *(*int32)(unsafe.Add(a, uint32(eg)+4))
-	x = m.T0[oF].(func(*base.Module, int32, int32) int32)(m, aa, bm)
-	a = m.M
-	hn = *(*int32)(unsafe.Add(a, uint32(bm)))
-	if 1073741823 < hn {
-		goto a0
-	}
-	ho = hn + -1
-	*(*int32)(unsafe.Add(a, uint32(bm))) = ho
-	if ho != 0 {
-		goto a0
-	}
-	m.Env.X_Py_Dealloc(m, bm)
-	a = m.M
-a0:
-	if x == 0 {
-		eZ = hl
-		e0 = eh
-		goto N
-	}
-	hp = *(*int32)(unsafe.Add(a, uint32(aa)))
-	if 1073741823 < hp {
-		goto a1
-	}
-	hq = hp + -1
-	*(*int32)(unsafe.Add(a, uint32(aa))) = hq
-	if hq != 0 {
-		goto a1
-	}
-	m.Env.X_Py_Dealloc(m, aa)
-	a = m.M
-a1:
-	oG = *(*int32)(unsafe.Add(a, uint32(x)+4))
-	oH = m.G11
-	if oG != oH {
-		goto a2
-	}
-	oI = m.Env.PyUnstable_Object_IsUniquelyReferenced(m, x)
-	a = m.M
-	if oI == 0 {
-		goto a2
-	}
-	hr = *(*int32)(unsafe.Add(a, uint32(x)))
-	if hr <= 1073741823 {
-		goto c4
-	}
-	h = x
-Q:
-	hv = *(*int32)(unsafe.Add(a, uint32(e)+4))
-	oK = m.G11
-	if hv == oK {
-		goto c5
-	}
-	oL = m.G13
-	if hv != oL {
-		goto c6
-	}
-c5:
-	hw = 0
-	hx = *(*int32)(unsafe.Add(a, uint32(e)))
-	if 1073741823 < hx {
-		s = e
-		c3 = hw
-		ej = hw
-		goto O
-	}
-	*(*int32)(unsafe.Add(a, uint32(e))) = hx + 1
-	hy = 0
-	s = e
-	c3 = hy
-	ej = hy
-	goto O
-a3:
-	if 1073741823 < ei {
-		h = c1
-		goto Q
-	}
-	hu = ei + -1
-	*(*int32)(unsafe.Add(a, uint32(x))) = hu
-	if hu != 0 {
-		h = c1
-		goto Q
-	}
-	m.Env.X_Py_Dealloc(m, x)
-	a = m.M
-	h = c1
-	goto Q
-a2:
-	ht = m.Env.PySequence_List(m, x)
-	a = m.M
-	if ht != 0 {
-		goto c7
-	}
-	aM = 0
-	cl = x
-	cm = b
-	cn = k
-	co = g
-	cp = e
-	cq = aM
-	cr = 809
-	cs = aM
-	ct = d
-	cu = aM
-	cv = c
-	cw = aM
-	cx = j
-	cy = aM
-	cz = aM
-	goto aq
-c4:
-	hs = hr + 1
-	*(*int32)(unsafe.Add(a, uint32(x))) = hs
-	ei = hs
-	c1 = x
-	goto a3
-c7:
-	oJ = *(*int32)(unsafe.Add(a, uint32(x)))
-	ei = oJ
-	c1 = ht
-	goto a3
-c6:
-	c2 = m.Env.PyObject_GetIter(m, e)
-	a = m.M
-	if c2 == 0 {
-		lp = 0
-		lq = 810
-		goto aV
-	}
-	oM = *(*int32)(unsafe.Add(a, uint32(c2)+4))
-	hz = *(*int32)(unsafe.Add(a, uint32(oM)+112))
-	if hz != 0 {
-		s = c2
-		c3 = hz
-		ej = -1
-		goto O
-	}
-	ls = c2
-	goto aU
-o:
-	hG = *(*int32)(unsafe.Add(a, uint32(s)))
-	if 1073741823 < hG {
-		goto a4
-	}
-	hH = hG + -1
-	*(*int32)(unsafe.Add(a, uint32(s))) = hH
-	if hH != 0 {
-		goto a4
-	}
-	m.Env.X_Py_Dealloc(m, s)
-	a = m.M
-a4:
-	eo = *(*int32)(unsafe.Add(a, uint32(c)))
-	if 1073741823 < eo {
-		hJ = eo
-		goto c8
-	}
-	hI = eo + 1
-	*(*int32)(unsafe.Add(a, uint32(c))) = hI
-	hJ = hI
-c8:
-	o3 = *(*int32)(unsafe.Add(a, uint32(c)+8))
-	if o3 < 1 {
-		er = hJ
-		goto a5
-	}
-	hK = 0
-	ep = hK
-	hL = hK
-c9:
-	o4 = *(*int32)(unsafe.Add(a, uint32(c)+12))
-	eq = *(*int32)(unsafe.Add(a, uint32(o4+ep)))
-	hM = *(*int32)(unsafe.Add(a, uint32(eq)))
-	if 1073741823 < hM {
-		goto da
-	}
-	*(*int32)(unsafe.Add(a, uint32(eq))) = hM + 1
-da:
-	c4 = *(*int32)(unsafe.Add(a, uint32(g)+8))
-	*(*int32)(unsafe.Add(a, uint32(g)+8)) = eq
-	if c4 == 0 {
-		goto R
-	}
-	hN = *(*int32)(unsafe.Add(a, uint32(c4)))
-	if 1073741823 < hN {
-		goto R
-	}
-	hO = hN + -1
-	*(*int32)(unsafe.Add(a, uint32(c4))) = hO
-	if hO != 0 {
-		goto R
-	}
-	m.Env.X_Py_Dealloc(m, c4)
-	a = m.M
-R:
-	hP = *(*int32)(unsafe.Add(a, uint32(e)))
-	if 1073741823 < hP {
-		goto db
-	}
-	*(*int32)(unsafe.Add(a, uint32(e))) = hP + 1
-db:
-	o5 = *(*int32)(unsafe.Add(a, uint32(g)+8))
-	*(*int32)(unsafe.Add(a, uint32(b)+116)) = o5
-	o6 = m.G1
-	o7 = *(*int32)(unsafe.Add(a, uint32(o6)+uint32(_consts[131])))
-	*(*int32)(unsafe.Add(a, uint32(b)+112)) = e
-	c5 = m.Env.PyObject_VectorcallMethod(m, o7, b+112, int32(-2147483646), int32(0))
-	a = m.M
-	hQ = *(*int32)(unsafe.Add(a, uint32(e)))
-	if 1073741823 < hQ {
-		goto a6
-	}
-	hR = hQ + -1
-	*(*int32)(unsafe.Add(a, uint32(e))) = hR
-	if hR != 0 {
-		goto a6
-	}
-	m.Env.X_Py_Dealloc(m, e)
-	a = m.M
-a6:
-	if c5 != 0 {
-		goto dc
-	}
-	hS = 0
-	lz = c
-	lA = 818
-	lB = h
-	lC = c
-	lD = d
-	lE = hS
-	lF = hS
-	goto aS
-cV:
-	hE = m.T0[c3].(func(*base.Module, int32) int32)(m, s)
-	a = m.M
-	if hE != 0 {
-		kK = hE
-		aU = z
-		goto cX
-	}
-	hF = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if hF == 0 {
-		goto o
-	}
-	o0 = m.G15
-	o1 = *(*int32)(unsafe.Add(a, uint32(o0)))
-	o2 = Fn8848(m, hF, o1)
-	a = m.M
-	if o2 == 0 {
-		ls = s
-		goto aU
-	}
-	m.Env.PyErr_Clear(m)
-	a = m.M
-	goto o
-aW:
-	*(*int32)(unsafe.Add(a, uint32(em))) = hD + 1
-	en = em
-	goto aX
-cW:
-	if hA <= z {
-		goto o
-	}
-	el = *(*int32)(unsafe.Add(a, uint32(s+16+z<<2)))
-	hC = *(*int32)(unsafe.Add(a, uint32(el)))
-	if 1073741823 < hC {
-		en = el
-		goto aX
-	}
-	hD = hC
-	em = el
-	goto aW
-a5:
-	if 1073741823 < er {
-		goto a7
-	}
-	hW = er + -1
-	*(*int32)(unsafe.Add(a, uint32(c))) = hW
-	if hW != 0 {
-		goto a7
-	}
-	m.Env.X_Py_Dealloc(m, c)
-	a = m.M
-a7:
-	hX = 0
-	o = m.Env.PyList_New(m, hX)
-	a = m.M
-	if o != 0 {
-		goto dd
-	}
-	lp = hX
-	lq = 819
-	goto aV
-de:
-	o9 = *(*int32)(unsafe.Add(a, uint32(c)))
-	er = o9
-	goto a5
-dc:
-	hT = *(*int32)(unsafe.Add(a, uint32(c5)))
-	if 1073741823 < hT {
-		goto a8
-	}
-	hU = hT + -1
-	*(*int32)(unsafe.Add(a, uint32(c5))) = hU
-	if hU != 0 {
-		goto a8
-	}
-	m.Env.X_Py_Dealloc(m, c5)
-	a = m.M
-a8:
-	hV = hL + 1
-	o8 = *(*int32)(unsafe.Add(a, uint32(c)+8))
-	if hV < o8 {
-		ep = ep + 4
-		hL = hV
-		goto c9
-	}
-	goto de
-dd:
-	hY = *(*int32)(unsafe.Add(a, uint32(d)))
-	if 1073741823 < hY {
-		goto df
-	}
-	*(*int32)(unsafe.Add(a, uint32(d))) = hY + 1
-df:
-	hZ = 0
-	es = hZ
-	P = hZ
-	h0 = -1
-dg:
-	h1 = h0 + 1
-	pa = *(*int32)(unsafe.Add(a, uint32(d)+8))
-	if pa <= h1 {
-		goto dh
-	}
-	pb = *(*int32)(unsafe.Add(a, uint32(d)+12))
-	ai = *(*int32)(unsafe.Add(a, uint32(pb+es)))
-	h2 = *(*int32)(unsafe.Add(a, uint32(ai)))
-	if 1073741823 < h2 {
-		goto di
-	}
-	*(*int32)(unsafe.Add(a, uint32(ai))) = h2 + 1
-di:
-	if P == 0 {
-		goto S
-	}
-	h3 = *(*int32)(unsafe.Add(a, uint32(P)))
-	if 1073741823 < h3 {
-		goto S
-	}
-	h4 = h3 + -1
-	*(*int32)(unsafe.Add(a, uint32(P))) = h4
-	if h4 != 0 {
-		goto S
-	}
-	m.Env.X_Py_Dealloc(m, P)
-	a = m.M
-S:
-	h5 = m.G1
-	pc = *(*int32)(unsafe.Add(a, uint32(h5)+uint32(_consts[132])))
-	et = *(*int32)(unsafe.Add(a, uint32(h5)+uint32(_consts[133])))
-	pd = *(*int32)(unsafe.Add(a, uint32(et)+12))
-	bn = m.Env.X_PyDict_GetItem_KnownHash(m, pc, et, pd)
-	a = m.M
-	if bn == 0 {
-		goto dj
-	}
-	h6 = *(*int32)(unsafe.Add(a, uint32(bn)))
-	if 1073741823 < h6 {
-		Q = bn
-		goto a9
-	}
-	*(*int32)(unsafe.Add(a, uint32(bn))) = h6 + 1
-	Q = bn
-a9:
-	ph = *(*int32)(unsafe.Add(a, uint32(Q)+4))
-	pi = m.G32
-	if ph == pi {
-		goto dk
-	}
-	aj = 0
-	id = -2147483647
-	aN = Q
-	ie = cX
-dl:
-	*(*int32)(unsafe.Add(a, uint32(b)+120)) = e
-	*(*int32)(unsafe.Add(a, uint32(b)+116)) = ai
-	*(*int32)(unsafe.Add(a, uint32(b)+112)) = aj
-	pj = m.G1
-	ak = *(*int32)(unsafe.Add(a, uint32(pj)+uint32(_consts[134])))
-	if ak == 0 {
-		io = aj
-		ip = aN
-		goto dm
-	}
-	ig = *(*int32)(unsafe.Add(a, uint32(ak)))
-	if 1073741823 < ig {
-		goto dn
-	}
-	*(*int32)(unsafe.Add(a, uint32(ak))) = ig + 1
-dn:
-	al = m.Env.PyObject_Vectorcall(m, aN, ie, id, ak)
-	a = m.M
-	if aj == 0 {
-		goto T
-	}
-	ih = *(*int32)(unsafe.Add(a, uint32(aj)))
-	if 1073741823 < ih {
-		goto T
-	}
-	ii = ih + -1
-	*(*int32)(unsafe.Add(a, uint32(aj))) = ii
-	if ii != 0 {
-		goto T
-	}
-	m.Env.X_Py_Dealloc(m, aj)
-	a = m.M
-T:
-	ij = *(*int32)(unsafe.Add(a, uint32(ak)))
-	if 1073741823 < ij {
-		goto ba
-	}
-	ik = ij + -1
-	*(*int32)(unsafe.Add(a, uint32(ak))) = ik
-	if ik != 0 {
-		goto ba
-	}
-	m.Env.X_Py_Dealloc(m, ak)
-	a = m.M
-ba:
-	il = *(*int32)(unsafe.Add(a, uint32(aN)))
+	ot = *(*int32)(unsafe.Add(a, uint32(T)+4))
+	ou = m.G32
+	if ot == ou {
+		goto dl
+	}
+	bO = T
+	ex = 0
+	ii = b + 148
+	ij = -2147483648
+dm:
+	ik = 0
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = ik
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = ex
+	D = Fn8153(m, bO, ii, ij, ik)
+	a = m.M
+	Fn8127(m, ex)
+	a = m.M
+	il = *(*int32)(unsafe.Add(a, uint32(bO)))
 	if 1073741823 < il {
-		goto bb
+		goto a5
 	}
 	im = il + -1
-	*(*int32)(unsafe.Add(a, uint32(aN))) = im
+	*(*int32)(unsafe.Add(a, uint32(bO))) = im
 	if im != 0 {
-		goto bb
+		goto a5
 	}
-	m.Env.X_Py_Dealloc(m, aN)
+	m.Env.X_Py_Dealloc(m, bO)
 	a = m.M
-bb:
-	if al != 0 {
+a5:
+	if D != 0 {
+		goto dn
+	}
+	H = 124
+	I = h
+	J = 0
+	goto c
+dl:
+	ev = *(*int32)(unsafe.Add(a, uint32(T)+8))
+	ew = *(*int32)(unsafe.Add(a, uint32(T)+12))
+	id = *(*int32)(unsafe.Add(a, uint32(ew)))
+	if 1073741823 < id {
 		goto do
 	}
-	in = 0
-	io = in
-	ip = in
-dm:
-	eS = io
-	eT = 0
-	eU = ip
-bc:
-	kH = *(*int32)(unsafe.Add(a, uint32(ai)))
-	if 1073741823 < kH {
-		goto bd
-	}
-	kI = kH + -1
-	*(*int32)(unsafe.Add(a, uint32(ai))) = kI
-	if kI != 0 {
-		goto bd
-	}
-	m.Env.X_Py_Dealloc(m, ai)
-	a = m.M
-bd:
-	kJ = 0
-	ac = o
-	a3 = d
-	a4 = eS
-	a5 = k
-	a6 = eT
-	a7 = e
-	a8 = j
-	a9 = 819
-	ba = h
-	bb = c
-	bc = d
-	bd = eU
-	be = kJ
-	bf = 0
-	bg = kJ
-	goto c
-be:
-	eR = 0
-	eS = eR
-	eT = eR
-	eU = eR
-	goto bc
-dh:
-	it = *(*int32)(unsafe.Add(a, uint32(d)))
-	if 1073741823 < it {
-		goto bf
-	}
-	iu = it + -1
-	*(*int32)(unsafe.Add(a, uint32(d))) = iu
-	if iu != 0 {
-		goto bf
-	}
-	m.Env.X_Py_Dealloc(m, d)
-	a = m.M
-bf:
-	if P == 0 {
-		goto U
-	}
-	iv = *(*int32)(unsafe.Add(a, uint32(P)))
-	if 1073741823 < iv {
-		goto U
-	}
-	iw = iv + -1
-	*(*int32)(unsafe.Add(a, uint32(P))) = iw
-	if iw != 0 {
-		goto U
-	}
-	m.Env.X_Py_Dealloc(m, P)
-	a = m.M
-U:
-	ix = 0
-	r = m.Env.PyList_New(m, ix)
-	a = m.M
-	if r != 0 {
+	*(*int32)(unsafe.Add(a, uint32(ew))) = id + 1
+do:
+	ie = *(*int32)(unsafe.Add(a, uint32(ev)))
+	if 1073741823 < ie {
 		goto dp
 	}
-	C = o
-	D = ix
-	E = b
-	F = k
-	G = g
-	H = e
-	I = j
-	J = 820
-	K = 0
-	L = h
-	N = c
-	O = d
-	goto a
-dq:
-	is = 0
-	eS = is
-	eT = al
-	eU = is
-	goto bc
-dj:
-	h7 = m.Env.PyErr_Occurred(m)
+	*(*int32)(unsafe.Add(a, uint32(ev))) = ie + 1
+dp:
+	ig = *(*int32)(unsafe.Add(a, uint32(T)))
+	if 1073741823 < ig {
+		goto a6
+	}
+	ih = ig + -1
+	*(*int32)(unsafe.Add(a, uint32(T))) = ih
+	if ih != 0 {
+		goto a6
+	}
+	m.Env.X_Py_Dealloc(m, T)
 	a = m.M
-	if h7 == 0 {
+a6:
+	bO = ev
+	ex = ew
+	ii = b + 144
+	ij = 1
+	goto dm
+dn:
+	in = *(*int32)(unsafe.Add(a, uint32(D)))
+	if 1073741823 < in {
+		goto dq
+	}
+	*(*int32)(unsafe.Add(a, uint32(D))) = in + 1
+dq:
+	io = *(*int32)(unsafe.Add(a, uint32(k)))
+	if 1073741823 < io {
 		goto dr
 	}
-	pe = m.G20
-	pf = *(*int32)(unsafe.Add(a, uint32(pe)))
-	pg = m.Env.PyErr_GivenExceptionMatches(m, h7, pf)
-	a = m.M
-	if pg == 0 {
-		goto be
-	}
-	m.Env.PyErr_Clear(m)
-	a = m.M
+	*(*int32)(unsafe.Add(a, uint32(k))) = io + 1
 dr:
-	h8 = Fn8822(m, et)
+	*(*int32)(unsafe.Add(a, uint32(b)+156)) = h
+	*(*int32)(unsafe.Add(a, uint32(b)+152)) = d
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = f
+	ov = m.G1
+	ow = *(*int32)(unsafe.Add(a, uint32(ov)+uint32(_consts[41])))
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = k
+	ip = 0
+	bP = m.Env.PyObject_VectorcallMethod(m, ow, b+144, int32(-2147483644), ip)
 	a = m.M
-	if h8 == 0 {
-		goto be
-	}
-	Q = h8
-	goto a9
-dk:
-	eu = *(*int32)(unsafe.Add(a, uint32(Q)+8))
-	ev = *(*int32)(unsafe.Add(a, uint32(Q)+12))
-	h9 = *(*int32)(unsafe.Add(a, uint32(ev)))
-	if 1073741823 < h9 {
-		goto ds
-	}
-	*(*int32)(unsafe.Add(a, uint32(ev))) = h9 + 1
-ds:
-	ia = *(*int32)(unsafe.Add(a, uint32(eu)))
-	if 1073741823 < ia {
-		goto dt
-	}
-	*(*int32)(unsafe.Add(a, uint32(eu))) = ia + 1
-dt:
-	ib = *(*int32)(unsafe.Add(a, uint32(Q)))
-	if 1073741823 < ib {
-		goto bg
-	}
-	ic = ib + -1
-	*(*int32)(unsafe.Add(a, uint32(Q))) = ic
-	if ic != 0 {
-		goto bg
-	}
-	m.Env.X_Py_Dealloc(m, Q)
-	a = m.M
-bg:
-	aj = ev
-	id = 2
-	aN = eu
-	ie = b + 112
-	goto dl
-do:
-	pk = *(*int32)(unsafe.Add(a, uint32(o)+16))
-	ew = *(*int32)(unsafe.Add(a, uint32(o)+8))
-	if pk <= ew {
-		goto du
-	}
-	*(*int32)(unsafe.Add(a, uint32(o)+8)) = ew + 1
-	pl = *(*int32)(unsafe.Add(a, uint32(o)+12))
-	*(*int32)(unsafe.Add(a, uint32(pl+ew<<2))) = al
-	c6 = 0
-V:
-	if c6 == 0 {
-		es = es + 4
-		P = ai
-		h0 = h1
-		goto dg
-	}
-	goto dq
-du:
-	ex = m.Env.PyList_Append(m, o, al)
-	a = m.M
-	iq = *(*int32)(unsafe.Add(a, uint32(al)))
+	iq = *(*int32)(unsafe.Add(a, uint32(k)))
 	if 1073741823 < iq {
-		c6 = ex
-		goto V
+		goto a7
 	}
 	ir = iq + -1
-	*(*int32)(unsafe.Add(a, uint32(al))) = ir
+	*(*int32)(unsafe.Add(a, uint32(k))) = ir
 	if ir != 0 {
-		c6 = ex
-		goto V
+		goto a7
 	}
-	m.Env.X_Py_Dealloc(m, al)
+	m.Env.X_Py_Dealloc(m, k)
 	a = m.M
-	c6 = ex
-	goto V
-dp:
-	iy = *(*int32)(unsafe.Add(a, uint32(c)))
-	if 1073741823 < iy {
+a7:
+	if bP == 0 {
+		k6 = h
+		k7 = 124
+		k8 = ip
+		e8 = D
+		goto as
+	}
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = bP
+	ox = m.G1
+	oy = *(*int32)(unsafe.Add(a, uint32(ox)+uint32(_consts[42])))
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = D
+	o = m.Env.PyObject_VectorcallMethod(m, oy, b+144, int32(-2147483646), int32(0))
+	a = m.M
+	is = *(*int32)(unsafe.Add(a, uint32(D)))
+	if 1073741823 < is {
+		goto a8
+	}
+	it = is + -1
+	*(*int32)(unsafe.Add(a, uint32(D))) = it
+	if it != 0 {
+		goto a8
+	}
+	m.Env.X_Py_Dealloc(m, D)
+	a = m.M
+a8:
+	iu = *(*int32)(unsafe.Add(a, uint32(bP)))
+	if 1073741823 < iu {
+		goto a9
+	}
+	iv = iu + -1
+	*(*int32)(unsafe.Add(a, uint32(bP))) = iv
+	if iv != 0 {
+		goto a9
+	}
+	m.Env.X_Py_Dealloc(m, bP)
+	a = m.M
+a9:
+	iw = *(*int32)(unsafe.Add(a, uint32(D)))
+	if 1073741823 < iw {
+		goto ba
+	}
+	ix = iw + -1
+	*(*int32)(unsafe.Add(a, uint32(D))) = ix
+	if ix != 0 {
+		goto ba
+	}
+	m.Env.X_Py_Dealloc(m, D)
+	a = m.M
+ba:
+	ey = 0
+	if o == ey {
+		la = ey
+		goto ar
+	}
+	oz = m.G1
+	iy = *(*int32)(unsafe.Add(a, uint32(oz)+uint32(_consts[43])))
+	oA = *(*int32)(unsafe.Add(a, uint32(k)+4))
+	iz = *(*int32)(unsafe.Add(a, uint32(oA)+72))
+	if iz == 0 {
+		goto ds
+	}
+	oB = m.T0[iz].(func(*base.Module, int32, int32) int32)(m, k, iy)
+	a = m.M
+	E = oB
+dt:
+	iA = 125
+	if E != 0 {
+		goto du
+	}
+	aw = iA
+	ax = h
+	ay = i
+	az = ey
+	aA = o
+	aB = 0
+	aC = d
+	goto d
+ds:
+	oC = m.Env.PyObject_GetAttr(m, k, iy)
+	a = m.M
+	E = oC
+	goto dt
+du:
+	iB = *(*int32)(unsafe.Add(a, uint32(E)))
+	if 1073741823 < iB {
 		goto dv
 	}
-	*(*int32)(unsafe.Add(a, uint32(c))) = iy + 1
+	*(*int32)(unsafe.Add(a, uint32(E))) = iB + 1
 dv:
-	iz = 0
-	R = iz
-	iA = -1
-	ey = iz
-dw:
-	iB = iA + 1
-	pm = *(*int32)(unsafe.Add(a, uint32(c)+8))
-	if pm <= iB {
-		goto dx
-	}
-	pn = *(*int32)(unsafe.Add(a, uint32(c)+12))
-	am = *(*int32)(unsafe.Add(a, uint32(pn+ey)))
-	iC = *(*int32)(unsafe.Add(a, uint32(am)))
-	if 1073741823 < iC {
-		goto dy
-	}
-	*(*int32)(unsafe.Add(a, uint32(am))) = iC + 1
-dy:
-	if R == 0 {
-		goto W
-	}
-	iD = *(*int32)(unsafe.Add(a, uint32(R)))
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = o
+	oD = m.G1
+	oE = *(*int32)(unsafe.Add(a, uint32(oD)+uint32(_consts[44])))
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = E
+	iC = 0
+	c0 = m.Env.PyObject_VectorcallMethod(m, oE, b+144, int32(-2147483646), iC)
+	a = m.M
+	iD = *(*int32)(unsafe.Add(a, uint32(E)))
 	if 1073741823 < iD {
-		goto W
-	}
-	iE = iD + -1
-	*(*int32)(unsafe.Add(a, uint32(R))) = iE
-	if iE != 0 {
-		goto W
-	}
-	m.Env.X_Py_Dealloc(m, R)
-	a = m.M
-W:
-	iF = m.G1
-	po = *(*int32)(unsafe.Add(a, uint32(iF)+uint32(_consts[132])))
-	ez = *(*int32)(unsafe.Add(a, uint32(iF)+uint32(_consts[133])))
-	pp = *(*int32)(unsafe.Add(a, uint32(ez)+12))
-	bo = m.Env.X_PyDict_GetItem_KnownHash(m, po, ez, pp)
-	a = m.M
-	if bo == 0 {
-		goto dz
-	}
-	iG = *(*int32)(unsafe.Add(a, uint32(bo)))
-	if 1073741823 < iG {
-		S = bo
-		goto bh
-	}
-	*(*int32)(unsafe.Add(a, uint32(bo))) = iG + 1
-	S = bo
-bh:
-	pt = *(*int32)(unsafe.Add(a, uint32(S)+4))
-	pu = m.G32
-	if pt == pu {
-		goto dA
-	}
-	iN = -2147483647
-	iO = cX
-	an = 0
-	aO = S
-dB:
-	*(*int32)(unsafe.Add(a, uint32(b)+120)) = e
-	*(*int32)(unsafe.Add(a, uint32(b)+116)) = am
-	*(*int32)(unsafe.Add(a, uint32(b)+112)) = an
-	pv = m.G1
-	ao = *(*int32)(unsafe.Add(a, uint32(pv)+uint32(_consts[134])))
-	if ao == 0 {
-		iX = an
-		iY = aO
-		goto dC
-	}
-	iP = *(*int32)(unsafe.Add(a, uint32(ao)))
-	if 1073741823 < iP {
-		goto dD
-	}
-	*(*int32)(unsafe.Add(a, uint32(ao))) = iP + 1
-dD:
-	ap = m.Env.PyObject_Vectorcall(m, aO, iO, iN, ao)
-	a = m.M
-	if an == 0 {
 		goto X
 	}
-	iQ = *(*int32)(unsafe.Add(a, uint32(an)))
-	if 1073741823 < iQ {
-		goto X
-	}
-	iR = iQ + -1
-	*(*int32)(unsafe.Add(a, uint32(an))) = iR
-	if iR != 0 {
-		goto X
-	}
-	m.Env.X_Py_Dealloc(m, an)
-	a = m.M
-X:
-	iS = *(*int32)(unsafe.Add(a, uint32(ao)))
-	if 1073741823 < iS {
-		goto bi
-	}
-	iT = iS + -1
-	*(*int32)(unsafe.Add(a, uint32(ao))) = iT
-	if iT != 0 {
-		goto bi
-	}
-	m.Env.X_Py_Dealloc(m, ao)
-	a = m.M
-bi:
-	iU = *(*int32)(unsafe.Add(a, uint32(aO)))
-	if 1073741823 < iU {
-		goto bj
-	}
-	iV = iU + -1
-	*(*int32)(unsafe.Add(a, uint32(aO))) = iV
-	if iV != 0 {
-		goto bj
-	}
-	m.Env.X_Py_Dealloc(m, aO)
-	a = m.M
-bj:
-	if ap != 0 {
-		goto dE
-	}
-bk:
-	iW = 0
-	iX = iW
-	iY = iW
-dC:
-	kC = 0
-	kD = iX
-	kE = iY
-dF:
-	kF = *(*int32)(unsafe.Add(a, uint32(am)))
-	if 1073741823 < kF {
-		goto bl
-	}
-	kG = kF + -1
-	*(*int32)(unsafe.Add(a, uint32(am))) = kG
-	if kG != 0 {
-		goto bl
-	}
-	m.Env.X_Py_Dealloc(m, am)
-	a = m.M
-bl:
-	ac = r
-	a3 = c
-	a4 = 0
-	a5 = k
-	a6 = kC
-	a7 = e
-	a8 = j
-	a9 = 820
-	ba = h
-	bb = c
-	bc = d
-	bd = kD
-	be = kE
-	bf = o
-	bg = 0
-	goto c
-dx:
-	i2 = *(*int32)(unsafe.Add(a, uint32(c)))
-	if 1073741823 < i2 {
-		goto bm
-	}
-	i3 = i2 + -1
-	*(*int32)(unsafe.Add(a, uint32(c))) = i3
-	if i3 != 0 {
-		goto bm
-	}
-	m.Env.X_Py_Dealloc(m, c)
-	a = m.M
-bm:
-	if R == 0 {
-		goto Y
-	}
-	i4 = *(*int32)(unsafe.Add(a, uint32(R)))
-	if 1073741823 < i4 {
-		goto Y
-	}
-	i5 = i4 + -1
-	*(*int32)(unsafe.Add(a, uint32(R))) = i5
-	if i5 != 0 {
-		goto Y
-	}
-	m.Env.X_Py_Dealloc(m, R)
-	a = m.M
-Y:
-	i6 = 0
-	t = m.Env.PyList_New(m, i6)
-	a = m.M
-	if t != 0 {
-		goto dG
-	}
-	C = o
-	D = i6
-	E = b
-	F = k
-	G = g
-	H = e
-	I = j
-	J = 821
-	K = r
-	L = h
-	N = c
-	O = d
-	goto a
-dH:
-	i1 = 0
-	kC = ap
-	kD = i1
-	kE = i1
-	goto dF
-dE:
-	pw = *(*int32)(unsafe.Add(a, uint32(r)+16))
-	eC = *(*int32)(unsafe.Add(a, uint32(r)+8))
-	if pw <= eC {
-		goto dI
-	}
-	*(*int32)(unsafe.Add(a, uint32(r)+8)) = eC + 1
-	px = *(*int32)(unsafe.Add(a, uint32(r)+12))
-	*(*int32)(unsafe.Add(a, uint32(px+eC<<2))) = ap
-	c7 = 0
-Z:
-	if c7 == 0 {
-		R = am
-		iA = iB
-		ey = ey + 4
+	ez = iD + -1
+	*(*int32)(unsafe.Add(a, uint32(E))) = ez
+	if ez != 0 {
+		iF = ez
 		goto dw
 	}
-	goto dH
-dz:
-	iH = m.Env.PyErr_Occurred(m)
+	m.Env.X_Py_Dealloc(m, E)
 	a = m.M
-	if iH == 0 {
-		goto dJ
+	iE = *(*int32)(unsafe.Add(a, uint32(E)))
+	if 1073741823 < iE {
+		goto X
 	}
-	pq = m.G20
-	pr = *(*int32)(unsafe.Add(a, uint32(pq)))
-	ps = m.Env.PyErr_GivenExceptionMatches(m, iH, pr)
-	a = m.M
-	if ps == 0 {
-		goto bk
+	iF = iE
+dw:
+	iG = iF + -1
+	*(*int32)(unsafe.Add(a, uint32(E))) = iG
+	if iG != 0 {
+		goto X
 	}
-	m.Env.PyErr_Clear(m)
+	m.Env.X_Py_Dealloc(m, E)
 	a = m.M
-dJ:
-	iI = Fn8822(m, ez)
-	a = m.M
-	if iI == 0 {
-		goto bk
+X:
+	if c0 == 0 {
+		aw = iA
+		ax = h
+		ay = i
+		az = iC
+		aA = o
+		aB = 0
+		aC = d
+		goto d
 	}
-	S = iI
-	goto bh
-dA:
-	eA = *(*int32)(unsafe.Add(a, uint32(S)+8))
-	eB = *(*int32)(unsafe.Add(a, uint32(S)+12))
-	iJ = *(*int32)(unsafe.Add(a, uint32(eB)))
+	iH = *(*int32)(unsafe.Add(a, uint32(c0)))
+	if 1073741823 < iH {
+		goto bb
+	}
+	iI = iH + -1
+	*(*int32)(unsafe.Add(a, uint32(c0))) = iI
+	if iI != 0 {
+		goto bb
+	}
+	m.Env.X_Py_Dealloc(m, c0)
+	a = m.M
+bb:
+	iJ = *(*int32)(unsafe.Add(a, uint32(o)))
 	if 1073741823 < iJ {
-		goto dK
+		goto dx
 	}
-	*(*int32)(unsafe.Add(a, uint32(eB))) = iJ + 1
-dK:
-	iK = *(*int32)(unsafe.Add(a, uint32(eA)))
-	if 1073741823 < iK {
-		goto dL
+	*(*int32)(unsafe.Add(a, uint32(o))) = iJ + 1
+dx:
+	oF = m.G1
+	iK = *(*int32)(unsafe.Add(a, uint32(oF)+uint32(_consts[43])))
+	oG = *(*int32)(unsafe.Add(a, uint32(k)+4))
+	iL = *(*int32)(unsafe.Add(a, uint32(oG)+72))
+	if iL == 0 {
+		goto dy
 	}
-	*(*int32)(unsafe.Add(a, uint32(eA))) = iK + 1
-dL:
-	iL = *(*int32)(unsafe.Add(a, uint32(S)))
-	if 1073741823 < iL {
-		goto bn
-	}
-	iM = iL + -1
-	*(*int32)(unsafe.Add(a, uint32(S))) = iM
-	if iM != 0 {
-		goto bn
-	}
-	m.Env.X_Py_Dealloc(m, S)
+	oH = m.T0[iL].(func(*base.Module, int32, int32) int32)(m, k, iK)
 	a = m.M
-bn:
-	iN = 2
-	iO = b + 112
-	an = eB
-	aO = eA
-	goto dB
-dI:
-	eD = m.Env.PyList_Append(m, r, ap)
+	U = oH
+dz:
+	iM = 0
+	iN = 126
+	if U != 0 {
+		goto dA
+	}
+	iO = 0
+	aD = o
+	aE = h
+	aF = c
+	aG = i
+	aH = iM
+	aI = iN
+	aJ = o
+	aK = iO
+	aL = g
+	aM = f
+	aN = d
+	aO = iO
+	goto s
+dy:
+	oI = m.Env.PyObject_GetAttr(m, k, iK)
 	a = m.M
-	iZ = *(*int32)(unsafe.Add(a, uint32(ap)))
-	if 1073741823 < iZ {
-		c7 = eD
-		goto Z
+	U = oI
+	goto dz
+dA:
+	oJ = m.G1
+	iP = *(*int32)(unsafe.Add(a, uint32(oJ)+uint32(_consts[45])))
+	oK = *(*int32)(unsafe.Add(a, uint32(U)+4))
+	iQ = *(*int32)(unsafe.Add(a, uint32(oK)+72))
+	if iQ == 0 {
+		goto dB
 	}
-	i0 = iZ + -1
-	*(*int32)(unsafe.Add(a, uint32(ap))) = i0
-	if i0 != 0 {
-		c7 = eD
-		goto Z
-	}
-	m.Env.X_Py_Dealloc(m, ap)
+	oL = m.T0[iQ].(func(*base.Module, int32, int32) int32)(m, U, iP)
 	a = m.M
-	c7 = eD
-	goto Z
-dG:
-	i7 = *(*int32)(unsafe.Add(a, uint32(h)))
-	if 1073741823 < i7 {
-		goto dM
+	a2 = oL
+dC:
+	if a2 != 0 {
+		goto dD
 	}
-	*(*int32)(unsafe.Add(a, uint32(h))) = i7 + 1
-dM:
-	i8 = 0
-	i9 = -1
-	eE = i8
-	T = i8
-dN:
-	ja = i9 + 1
-	py = *(*int32)(unsafe.Add(a, uint32(h)+8))
-	if py <= ja {
-		goto dO
-	}
-	pz = *(*int32)(unsafe.Add(a, uint32(h)+12))
-	aq = *(*int32)(unsafe.Add(a, uint32(pz+eE)))
-	jb = *(*int32)(unsafe.Add(a, uint32(aq)))
-	if 1073741823 < jb {
-		goto dP
-	}
-	*(*int32)(unsafe.Add(a, uint32(aq))) = jb + 1
-dP:
-	if T == 0 {
-		goto aa
-	}
-	jc = *(*int32)(unsafe.Add(a, uint32(T)))
-	if 1073741823 < jc {
-		goto aa
-	}
-	jd = jc + -1
-	*(*int32)(unsafe.Add(a, uint32(T))) = jd
-	if jd != 0 {
-		goto aa
-	}
-	m.Env.X_Py_Dealloc(m, T)
+	aD = o
+	aE = h
+	aF = c
+	aG = i
+	aH = iM
+	aI = iN
+	aJ = o
+	aK = 0
+	aL = g
+	aM = f
+	aN = d
+	aO = U
+	goto s
+dB:
+	oM = m.Env.PyObject_GetAttr(m, U, iP)
 	a = m.M
-aa:
-	je = m.G1
-	pA = *(*int32)(unsafe.Add(a, uint32(je)+uint32(_consts[132])))
-	eF = *(*int32)(unsafe.Add(a, uint32(je)+uint32(_consts[133])))
-	pB = *(*int32)(unsafe.Add(a, uint32(eF)+12))
-	bp = m.Env.X_PyDict_GetItem_KnownHash(m, pA, eF, pB)
-	a = m.M
-	if bp == 0 {
-		goto dQ
+	a2 = oM
+	goto dC
+dD:
+	iR = *(*int32)(unsafe.Add(a, uint32(U)))
+	if 1073741823 < iR {
+		goto bc
 	}
-	jf = *(*int32)(unsafe.Add(a, uint32(bp)))
-	if 1073741823 < jf {
-		U = bp
-		goto bo
-	}
-	*(*int32)(unsafe.Add(a, uint32(bp))) = jf + 1
-	U = bp
-bo:
-	pF = *(*int32)(unsafe.Add(a, uint32(U)+4))
-	pG = m.G32
-	if pF == pG {
-		goto dR
-	}
-	aP = U
-	jm = -2147483647
-	jn = cX
-	ar = 0
-dS:
-	*(*int32)(unsafe.Add(a, uint32(b)+120)) = e
-	*(*int32)(unsafe.Add(a, uint32(b)+116)) = aq
-	*(*int32)(unsafe.Add(a, uint32(b)+112)) = ar
-	pH = m.G1
-	as = *(*int32)(unsafe.Add(a, uint32(pH)+uint32(_consts[134])))
-	if as == 0 {
-		jw = aP
-		jx = ar
-		goto dT
-	}
-	jo = *(*int32)(unsafe.Add(a, uint32(as)))
-	if 1073741823 < jo {
-		goto dU
-	}
-	*(*int32)(unsafe.Add(a, uint32(as))) = jo + 1
-dU:
-	at = m.Env.PyObject_Vectorcall(m, aP, jn, jm, as)
-	a = m.M
-	if ar == 0 {
-		goto ab
-	}
-	jp = *(*int32)(unsafe.Add(a, uint32(ar)))
-	if 1073741823 < jp {
-		goto ab
-	}
-	jq = jp + -1
-	*(*int32)(unsafe.Add(a, uint32(ar))) = jq
-	if jq != 0 {
-		goto ab
-	}
-	m.Env.X_Py_Dealloc(m, ar)
-	a = m.M
-ab:
-	jr = *(*int32)(unsafe.Add(a, uint32(as)))
-	if 1073741823 < jr {
-		goto bp
-	}
-	js = jr + -1
-	*(*int32)(unsafe.Add(a, uint32(as))) = js
-	if js != 0 {
-		goto bp
-	}
-	m.Env.X_Py_Dealloc(m, as)
-	a = m.M
-bp:
-	jt = *(*int32)(unsafe.Add(a, uint32(aP)))
-	if 1073741823 < jt {
-		goto bq
-	}
-	ju = jt + -1
-	*(*int32)(unsafe.Add(a, uint32(aP))) = ju
-	if ju != 0 {
-		goto bq
-	}
-	m.Env.X_Py_Dealloc(m, aP)
-	a = m.M
-bq:
-	if at != 0 {
-		goto dV
-	}
-	jv = 0
-	jw = jv
-	jx = jv
-dT:
-	eO = jw
-	eP = 0
-	eQ = jx
-br:
-	kA = *(*int32)(unsafe.Add(a, uint32(aq)))
-	if 1073741823 < kA {
-		goto bs
-	}
-	kB = kA + -1
-	*(*int32)(unsafe.Add(a, uint32(aq))) = kB
-	if kB != 0 {
-		goto bs
-	}
-	m.Env.X_Py_Dealloc(m, aq)
-	a = m.M
-bs:
-	ac = t
-	a3 = h
-	a4 = eO
-	a5 = k
-	a6 = eP
-	a7 = e
-	a8 = j
-	a9 = 821
-	ba = h
-	bb = c
-	bc = d
-	bd = 0
-	be = eQ
-	bf = o
-	bg = r
-	goto c
-bt:
-	eN = 0
-	eO = eN
-	eP = eN
-	eQ = eN
-	goto br
-dO:
-	jB = *(*int32)(unsafe.Add(a, uint32(h)))
-	if 1073741823 < jB {
-		goto bu
-	}
-	jC = jB + -1
-	*(*int32)(unsafe.Add(a, uint32(h))) = jC
-	if jC != 0 {
-		goto bu
-	}
-	m.Env.X_Py_Dealloc(m, h)
-	a = m.M
-bu:
-	if T == 0 {
-		goto ac
-	}
-	jD = *(*int32)(unsafe.Add(a, uint32(T)))
-	if 1073741823 < jD {
-		goto ac
-	}
-	jE = jD + -1
-	*(*int32)(unsafe.Add(a, uint32(T))) = jE
-	if jE != 0 {
-		goto ac
-	}
-	m.Env.X_Py_Dealloc(m, T)
-	a = m.M
-ac:
-	jF = m.G1
-	pK = *(*int32)(unsafe.Add(a, uint32(jF)+uint32(_consts[132])))
-	eK = *(*int32)(unsafe.Add(a, uint32(jF)+uint32(_consts[135])))
-	pL = *(*int32)(unsafe.Add(a, uint32(eK)+12))
-	bq = m.Env.X_PyDict_GetItem_KnownHash(m, pK, eK, pL)
-	a = m.M
-	if bq == 0 {
-		goto dW
-	}
-	jG = *(*int32)(unsafe.Add(a, uint32(bq)))
-	if 1073741823 < jG {
-		y = bq
-		goto bv
-	}
-	*(*int32)(unsafe.Add(a, uint32(bq))) = jG + 1
-	y = bq
-bv:
-	c9 = m.Env.PyList_New(m, int32(1))
-	a = m.M
-	if c9 != 0 {
-		goto dX
-	}
-	jJ = 0
-	kx = jJ
-	ky = jJ
-	kz = 823
-dY:
-	bQ = kx
-	bR = b
-	bS = k
-	bT = g
-	bU = e
-	bV = ky
-	bW = kz
-	bX = r
-	bY = d
-	bZ = y
-	b0 = 0
-	b1 = c
-	b2 = h
-	b3 = j
-	b4 = t
-	b5 = o
-	goto ap
-dZ:
-	jA = 0
-	eO = jA
-	eP = at
-	eQ = jA
-	goto br
-dQ:
-	jg = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if jg == 0 {
-		goto d0
-	}
-	pC = m.G20
-	pD = *(*int32)(unsafe.Add(a, uint32(pC)))
-	pE = m.Env.PyErr_GivenExceptionMatches(m, jg, pD)
-	a = m.M
-	if pE == 0 {
-		goto bt
-	}
-	m.Env.PyErr_Clear(m)
-	a = m.M
-d0:
-	jh = Fn8822(m, eF)
-	a = m.M
-	if jh == 0 {
-		goto bt
-	}
-	U = jh
-	goto bo
-dR:
-	eG = *(*int32)(unsafe.Add(a, uint32(U)+8))
-	eH = *(*int32)(unsafe.Add(a, uint32(U)+12))
-	ji = *(*int32)(unsafe.Add(a, uint32(eH)))
-	if 1073741823 < ji {
-		goto d1
-	}
-	*(*int32)(unsafe.Add(a, uint32(eH))) = ji + 1
-d1:
-	jj = *(*int32)(unsafe.Add(a, uint32(eG)))
-	if 1073741823 < jj {
-		goto d2
-	}
-	*(*int32)(unsafe.Add(a, uint32(eG))) = jj + 1
-d2:
-	jk = *(*int32)(unsafe.Add(a, uint32(U)))
-	if 1073741823 < jk {
-		goto bw
-	}
-	jl = jk + -1
-	*(*int32)(unsafe.Add(a, uint32(U))) = jl
-	if jl != 0 {
-		goto bw
+	iS = iR + -1
+	*(*int32)(unsafe.Add(a, uint32(U))) = iS
+	if iS != 0 {
+		goto bc
 	}
 	m.Env.X_Py_Dealloc(m, U)
 	a = m.M
-bw:
-	aP = eG
-	jm = 2
-	jn = b + 112
-	ar = eH
-	goto dS
-dV:
-	pI = *(*int32)(unsafe.Add(a, uint32(t)+16))
-	eI = *(*int32)(unsafe.Add(a, uint32(t)+8))
-	if pI <= eI {
-		goto d3
-	}
-	*(*int32)(unsafe.Add(a, uint32(t)+8)) = eI + 1
-	pJ = *(*int32)(unsafe.Add(a, uint32(t)+12))
-	*(*int32)(unsafe.Add(a, uint32(pJ+eI<<2))) = at
-	c8 = 0
-ad:
-	if c8 == 0 {
-		i9 = ja
-		eE = eE + 4
-		T = aq
-		goto dN
-	}
-	goto dZ
-d3:
-	eJ = m.Env.PyList_Append(m, t, at)
+bc:
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = a2
+	oN = m.G1
+	oO = *(*int32)(unsafe.Add(a, uint32(oN)+uint32(_consts[46])))
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = o
+	c1 = m.Env.PyObject_VectorcallMethod(m, oO, b+144, int32(-2147483646), int32(0))
 	a = m.M
-	jy = *(*int32)(unsafe.Add(a, uint32(at)))
-	if 1073741823 < jy {
-		c8 = eJ
-		goto ad
+	iT = *(*int32)(unsafe.Add(a, uint32(o)))
+	if 1073741823 < iT {
+		goto bd
 	}
-	jz = jy + -1
-	*(*int32)(unsafe.Add(a, uint32(at))) = jz
-	if jz != 0 {
-		c8 = eJ
-		goto ad
+	iU = iT + -1
+	*(*int32)(unsafe.Add(a, uint32(o))) = iU
+	if iU != 0 {
+		goto bd
 	}
-	m.Env.X_Py_Dealloc(m, at)
+	m.Env.X_Py_Dealloc(m, o)
 	a = m.M
-	c8 = eJ
-	goto ad
-ae:
-	C = o
-	D = t
-	E = b
-	F = k
-	G = g
-	H = e
-	I = j
-	J = 822
-	K = r
-	L = h
-	N = c
-	O = d
-	goto a
-dW:
-	jH = m.Env.PyErr_Occurred(m)
-	a = m.M
-	if jH == 0 {
-		goto d4
+bd:
+	iV = *(*int32)(unsafe.Add(a, uint32(a2)))
+	if 1073741823 < iV {
+		goto be
 	}
-	pM = m.G20
-	pN = *(*int32)(unsafe.Add(a, uint32(pM)))
-	pO = m.Env.PyErr_GivenExceptionMatches(m, jH, pN)
+	iW = iV + -1
+	*(*int32)(unsafe.Add(a, uint32(a2))) = iW
+	if iW != 0 {
+		goto be
+	}
+	m.Env.X_Py_Dealloc(m, a2)
 	a = m.M
-	if pO == 0 {
-		goto ae
+be:
+	if c1 == 0 {
+		iX = 0
+		aw = 126
+		ax = h
+		ay = i
+		az = iX
+		aA = o
+		aB = iX
+		aC = d
+		goto d
+	}
+	iY = *(*int32)(unsafe.Add(a, uint32(c1)))
+	if !(iY <= 1073741823) {
+		iZ = 0
+		u = h
+		v = iZ
+		w = o
+		x = iZ
+		goto b
+	}
+	i0 = iY + -1
+	*(*int32)(unsafe.Add(a, uint32(c1))) = i0
+	bQ = 0
+	if i0 == bQ {
+		b0 = c1
+		b1 = h
+		b2 = bQ
+		b3 = o
+		b4 = bQ
+		goto j
+	}
+	u = h
+	v = bQ
+	w = o
+	x = bQ
+	goto b
+c1:
+	if i1 == 0 {
+		goto b8
+	}
+	i2 = m.G1
+	oR = *(*int32)(unsafe.Add(a, uint32(i2)+uint32(_consts[21])))
+	eB = *(*int32)(unsafe.Add(a, uint32(i2)+uint32(_consts[47])))
+	oS = *(*int32)(unsafe.Add(a, uint32(eB)+12))
+	bR = m.Env.X_PyDict_GetItem_KnownHash(m, oR, eB, oS)
+	a = m.M
+	if bR == 0 {
+		goto dE
+	}
+	i3 = *(*int32)(unsafe.Add(a, uint32(bR)))
+	if 1073741823 < i3 {
+		V = bR
+		goto bf
+	}
+	*(*int32)(unsafe.Add(a, uint32(bR))) = i3 + 1
+	V = bR
+bf:
+	oW = m.G1
+	i6 = *(*int32)(unsafe.Add(a, uint32(oW)+uint32(_consts[48])))
+	oX = *(*int32)(unsafe.Add(a, uint32(V)+4))
+	i7 = *(*int32)(unsafe.Add(a, uint32(oX)+72))
+	if i7 == 0 {
+		goto dF
+	}
+	oY = m.T0[i7].(func(*base.Module, int32, int32) int32)(m, V, i6)
+	a = m.M
+	W = oY
+dG:
+	if W != 0 {
+		goto dH
+	}
+	bS = 0
+	aD = V
+	aE = bS
+	aF = c
+	aG = i
+	aH = bS
+	aI = 128
+	aJ = bS
+	aK = bS
+	aL = g
+	aM = f
+	aN = d
+	aO = bS
+	goto s
+dE:
+	i4 = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if i4 == 0 {
+		goto dI
+	}
+	oT = m.G20
+	oU = *(*int32)(unsafe.Add(a, uint32(oT)))
+	oV = m.Env.PyErr_GivenExceptionMatches(m, i4, oU)
+	a = m.M
+	if oV == 0 {
+		goto at
 	}
 	m.Env.PyErr_Clear(m)
 	a = m.M
-d4:
-	jI = Fn8822(m, eK)
+dI:
+	i5 = Fn8163(m, eB)
 	a = m.M
-	if jI == 0 {
-		goto ae
+	if i5 == 0 {
+		goto at
 	}
-	y = jI
-	goto bv
-dX:
-	jK = *(*int32)(unsafe.Add(a, uint32(n)))
-	if 1073741823 < jK {
-		goto d5
-	}
-	*(*int32)(unsafe.Add(a, uint32(n))) = jK + 1
-d5:
-	pP = *(*int32)(unsafe.Add(a, uint32(c9)+12))
-	*(*int32)(unsafe.Add(a, uint32(pP))) = n
-	au = m.Env.PyList_New(m, int32(1))
+	V = i5
+	goto bf
+dF:
+	oZ = m.Env.PyObject_GetAttr(m, V, i6)
 	a = m.M
-	if au != 0 {
-		goto d6
+	W = oZ
+	goto dG
+dH:
+	i8 = *(*int32)(unsafe.Add(a, uint32(V)))
+	if 1073741823 < i8 {
+		goto bg
 	}
-	da = c9
-	db = 823
-	dc = 0
-af:
-	ka = da
-	kb = 0
-	kc = db
-	kd = dc
-d7:
-	dk = 0
-	dl = ka
-	dm = b
-	dn = k
-	do = g
-	dp = e
-	dq = kb
-	dr = kc
-	ds = r
-	dt = d
-	du = y
-	dv = kd
-	dw = c
-	dx = h
-	dy = j
-	dz = t
-	dA = o
-	goto b8
-bx:
-	kx = 0
-	ky = kv
-	kz = kw
-	goto dY
-d8:
-	ke = *(*int32)(unsafe.Add(a, uint32(ay)))
-	if 1073741823 < ke {
-		goto by
-	}
-	kf = ke + -1
-	*(*int32)(unsafe.Add(a, uint32(ay))) = kf
-	if kf != 0 {
-		goto by
-	}
-	m.Env.X_Py_Dealloc(m, ay)
-	a = m.M
-by:
-	kg = *(*int32)(unsafe.Add(a, uint32(az)))
-	if 1073741823 < kg {
-		goto bz
-	}
-	kh = kg + -1
-	*(*int32)(unsafe.Add(a, uint32(az))) = kh
-	if kh != 0 {
-		goto bz
-	}
-	m.Env.X_Py_Dealloc(m, az)
-	a = m.M
-bz:
-	pU = *(*int32)(unsafe.Add(a, uint32(y)+4))
-	pV = m.G32
-	if pU == pV {
-		goto d9
-	}
-	aT = 0
-	km = -2147483647
-	bs = y
-	kn = cX
-ea:
-	*(*int32)(unsafe.Add(a, uint32(b)+116)) = br
-	*(*int32)(unsafe.Add(a, uint32(b)+112)) = aT
-	ko = Fn8812(m, bs, kn, km)
-	a = m.M
-	if aT == 0 {
-		goto ag
-	}
-	kp = *(*int32)(unsafe.Add(a, uint32(aT)))
-	if 1073741823 < kp {
-		goto ag
-	}
-	kq = kp + -1
-	*(*int32)(unsafe.Add(a, uint32(aT))) = kq
-	if kq != 0 {
-		goto ag
-	}
-	m.Env.X_Py_Dealloc(m, aT)
-	a = m.M
-ag:
-	kr = *(*int32)(unsafe.Add(a, uint32(br)))
-	if 1073741823 < kr {
-		goto bA
-	}
-	ks = kr + -1
-	*(*int32)(unsafe.Add(a, uint32(br))) = ks
-	if ks != 0 {
-		goto bA
-	}
-	m.Env.X_Py_Dealloc(m, br)
-	a = m.M
-bA:
-	kt = *(*int32)(unsafe.Add(a, uint32(bs)))
-	if 1073741823 < kt {
-		goto bB
-	}
-	ku = kt + -1
-	*(*int32)(unsafe.Add(a, uint32(bs))) = ku
-	if ku != 0 {
-		goto bB
-	}
-	m.Env.X_Py_Dealloc(m, bs)
-	a = m.M
-bB:
-	if ko == 0 {
-		goto ae
-	}
-	cA = o
-	cB = t
-	cC = ko
-	aD = b
-	cD = k
-	dN = g
-	cE = e
-	cF = j
-	cG = r
-	cH = h
-	cI = c
-	cJ = d
-	goto al
-bC:
-	ka = j6
-	kb = j7
-	kc = j8
-	kd = j9
-	goto d7
-eb:
-	j5 = *(*int32)(unsafe.Add(a, uint32(h)))
-	if 1073741823 < j5 {
-		goto ec
-	}
-	*(*int32)(unsafe.Add(a, uint32(h))) = j5 + 1
-ec:
-	pT = *(*int32)(unsafe.Add(a, uint32(az)+12))
-	*(*int32)(unsafe.Add(a, uint32(pT))) = h
-	br = m.Env.PyNumber_Add(m, ay, az)
-	a = m.M
-	if br != 0 {
-		goto d8
-	}
-	j6 = ay
-	j7 = az
-	j8 = j4
-	j9 = j3
-	goto bC
-d6:
-	pQ = *(*int32)(unsafe.Add(a, uint32(au)+12))
-	*(*int32)(unsafe.Add(a, uint32(pQ))) = c9
-	aQ = m.Env.PyNumber_Add(m, au, o)
-	a = m.M
-	if aQ == 0 {
-		kv = au
-		kw = 823
-		goto bx
-	}
-	jL = *(*int32)(unsafe.Add(a, uint32(au)))
-	if 1073741823 < jL {
-		goto bD
-	}
-	jM = jL + -1
-	*(*int32)(unsafe.Add(a, uint32(au))) = jM
-	if jM != 0 {
-		goto bD
-	}
-	m.Env.X_Py_Dealloc(m, au)
-	a = m.M
-bD:
-	aR = m.Env.PyNumber_Add(m, aQ, r)
-	a = m.M
-	if aR == 0 {
-		da = aQ
-		db = 824
-		dc = 0
-		goto af
-	}
-	jN = *(*int32)(unsafe.Add(a, uint32(aQ)))
-	if 1073741823 < jN {
-		goto bE
-	}
-	jO = jN + -1
-	*(*int32)(unsafe.Add(a, uint32(aQ))) = jO
-	if jO != 0 {
-		goto bE
-	}
-	m.Env.X_Py_Dealloc(m, aQ)
-	a = m.M
-bE:
-	av = m.Env.PyNumber_Add(m, aR, t)
-	a = m.M
-	if av == 0 {
-		kv = aR
-		kw = 824
-		goto bx
-	}
-	jP = *(*int32)(unsafe.Add(a, uint32(aR)))
-	if 1073741823 < jP {
-		goto bF
-	}
-	jQ = jP + -1
-	*(*int32)(unsafe.Add(a, uint32(aR))) = jQ
-	if jQ != 0 {
-		goto bF
-	}
-	m.Env.X_Py_Dealloc(m, aR)
-	a = m.M
-bF:
-	jR = 0
-	aw = m.Env.PyList_New(m, int32(1))
-	a = m.M
-	if aw == 0 {
-		da = av
-		db = 825
-		dc = jR
-		goto af
-	}
-	jS = *(*int32)(unsafe.Add(a, uint32(d)))
-	if 1073741823 < jS {
-		goto ed
-	}
-	*(*int32)(unsafe.Add(a, uint32(d))) = jS + 1
-ed:
-	pR = *(*int32)(unsafe.Add(a, uint32(aw)+12))
-	*(*int32)(unsafe.Add(a, uint32(pR))) = d
-	aS = m.Env.PyNumber_Add(m, av, aw)
-	a = m.M
-	if aS == 0 {
-		j6 = av
-		j7 = aw
-		j8 = 824
-		j9 = jR
-		goto bC
-	}
-	jT = *(*int32)(unsafe.Add(a, uint32(av)))
-	if 1073741823 < jT {
-		goto bG
-	}
-	jU = jT + -1
-	*(*int32)(unsafe.Add(a, uint32(av))) = jU
-	if jU != 0 {
-		goto bG
-	}
-	m.Env.X_Py_Dealloc(m, av)
-	a = m.M
-bG:
-	jV = *(*int32)(unsafe.Add(a, uint32(aw)))
-	if 1073741823 < jV {
-		goto bH
-	}
-	jW = jV + -1
-	*(*int32)(unsafe.Add(a, uint32(aw))) = jW
-	if jW != 0 {
-		goto bH
-	}
-	m.Env.X_Py_Dealloc(m, aw)
-	a = m.M
-bH:
-	ax = m.Env.PyList_New(m, int32(1))
-	a = m.M
-	if ax != 0 {
-		goto ee
-	}
-	jY = 0
-ef:
-	bQ = 0
-	bR = b
-	bS = k
-	bT = g
-	bU = e
-	bV = jY
-	bW = 825
-	bX = r
-	bY = d
-	bZ = y
-	b0 = aS
-	b1 = c
-	b2 = h
-	b3 = j
-	b4 = t
-	b5 = o
-	goto ap
-eg:
-	jZ = *(*int32)(unsafe.Add(a, uint32(aS)))
-	if 1073741823 < jZ {
-		goto bI
-	}
-	j0 = jZ + -1
-	*(*int32)(unsafe.Add(a, uint32(aS))) = j0
-	if j0 != 0 {
-		goto bI
-	}
-	m.Env.X_Py_Dealloc(m, aS)
-	a = m.M
-bI:
-	j1 = *(*int32)(unsafe.Add(a, uint32(ax)))
-	if 1073741823 < j1 {
-		goto bJ
-	}
-	j2 = j1 + -1
-	*(*int32)(unsafe.Add(a, uint32(ax))) = j2
-	if j2 != 0 {
-		goto bJ
-	}
-	m.Env.X_Py_Dealloc(m, ax)
-	a = m.M
-bJ:
-	j3 = 0
-	j4 = 825
-	az = m.Env.PyList_New(m, int32(1))
-	a = m.M
-	if az != 0 {
-		goto eb
-	}
-	da = ay
-	db = j4
-	dc = j3
-	goto af
-ee:
-	jX = *(*int32)(unsafe.Add(a, uint32(c)))
-	if 1073741823 < jX {
-		goto eh
-	}
-	*(*int32)(unsafe.Add(a, uint32(c))) = jX + 1
-eh:
-	pS = *(*int32)(unsafe.Add(a, uint32(ax)+12))
-	*(*int32)(unsafe.Add(a, uint32(pS))) = c
-	ay = m.Env.PyNumber_Add(m, aS, ax)
-	a = m.M
-	if ay != 0 {
-		goto eg
-	}
-	jY = ax
-	goto ef
-d9:
-	eL = *(*int32)(unsafe.Add(a, uint32(y)+8))
-	eM = *(*int32)(unsafe.Add(a, uint32(y)+12))
-	ki = *(*int32)(unsafe.Add(a, uint32(eM)))
-	if 1073741823 < ki {
-		goto ei
-	}
-	*(*int32)(unsafe.Add(a, uint32(eM))) = ki + 1
-ei:
-	kj = *(*int32)(unsafe.Add(a, uint32(eL)))
-	if 1073741823 < kj {
-		goto ej
-	}
-	*(*int32)(unsafe.Add(a, uint32(eL))) = kj + 1
-ej:
-	kk = *(*int32)(unsafe.Add(a, uint32(y)))
-	if 1073741823 < kk {
-		goto bK
-	}
-	kl = kk + -1
-	*(*int32)(unsafe.Add(a, uint32(y))) = kl
-	if kl != 0 {
-		goto bK
-	}
-	m.Env.X_Py_Dealloc(m, y)
-	a = m.M
-bK:
-	aT = eM
-	km = 2
-	bs = eL
-	kn = b + 112
-	goto ea
-bL:
-	ln = *(*int32)(unsafe.Add(a, uint32(W)))
-	if 1073741823 < ln {
-		z = aU
-		goto e
-	}
-	lo = ln + -1
-	*(*int32)(unsafe.Add(a, uint32(W))) = lo
-	if lo != 0 {
-		z = aU
-		goto e
-	}
-	m.Env.X_Py_Dealloc(m, W)
-	a = m.M
-	z = aU
-	goto e
-cZ:
-	kP = *(*int32)(unsafe.Add(a, uint32(aA)))
-	if 1073741823 < kP {
-		goto bM
-	}
-	kQ = kP + -1
-	*(*int32)(unsafe.Add(a, uint32(aA))) = kQ
-	if kQ != 0 {
-		goto bM
-	}
-	m.Env.X_Py_Dealloc(m, aA)
-	a = m.M
-bM:
-	if kO == 0 {
-		z = aU
-		goto e
-	}
-	pW = m.G1
-	kR = *(*int32)(unsafe.Add(a, uint32(pW)+uint32(_consts[125])))
-	pX = *(*int32)(unsafe.Add(a, uint32(n)+4))
-	kS = *(*int32)(unsafe.Add(a, uint32(pX)+72))
-	if kS == 0 {
-		goto ek
-	}
-	pY = m.T0[kS].(func(*base.Module, int32, int32) int32)(m, n, kR)
-	a = m.M
-	A = pY
-el:
-	eV = 812
-	bt = 0
-	if A != 0 {
-		goto em
-	}
-	e3 = s
-	e4 = eV
-	e5 = h
-	e6 = c
-	e7 = d
-	e8 = bt
-	goto M
-ek:
-	pZ = m.Env.PyObject_GetAttr(m, n, kR)
-	a = m.M
-	A = pZ
-	goto el
-em:
-	kT = m.G1
-	de = *(*int32)(unsafe.Add(a, uint32(kT)+uint32(_consts[136])))
-	kU = *(*int32)(unsafe.Add(a, uint32(kT)+uint32(_consts[137])))
-	if kU < 1 {
-		goto bN
-	}
-	p0 = *(*int32)(unsafe.Add(a, uint32(de)+16))
-	if p0 != 20 {
-		goto bN
-	}
-	kV = m.G1
-	kW = kU + -1
-	*(*int32)(unsafe.Add(a, uint32(kV)+uint32(_consts[137]))) = kW
-	aV = *(*int32)(unsafe.Add(a, uint32(kV+980980+kW<<2)+2796))
-	*(*int32)(unsafe.Add(a, uint32(aV)+16)) = 0
-	mY = 0
-	*(*int64)(unsafe.Add(a, uint32(aV)+8)) = mY
-	*(*int64)(unsafe.Add(a, uint32(aV))) = mY
-	p1 = m.Env.PyObject_Init(m, aV, de)
-	a = m.M
-	m.Env.PyObject_GC_Track(m, aV)
-	a = m.M
-	ab = aV
-en:
-	*(*int32)(unsafe.Add(a, uint32(ab)+8)) = g
-	k1 = *(*int32)(unsafe.Add(a, uint32(g)))
-	if 1073741823 < k1 {
-		goto eo
-	}
-	*(*int32)(unsafe.Add(a, uint32(g))) = k1 + 1
-eo:
-	*(*int32)(unsafe.Add(a, uint32(ab)+12)) = A
-	k2 = *(*int32)(unsafe.Add(a, uint32(A)))
-	if 1073741823 < k2 {
-		goto ep
-	}
-	*(*int32)(unsafe.Add(a, uint32(A))) = k2 + 1
-ep:
-	p3 = m.G2
-	bu = m.G1
-	p4 = *(*int32)(unsafe.Add(a, uint32(bu)+uint32(_consts[138])))
-	p5 = *(*int32)(unsafe.Add(a, uint32(bu)+uint32(_consts[139])))
-	p6 = *(*int32)(unsafe.Add(a, uint32(bu)+uint32(_consts[140])))
-	p7 = *(*int32)(unsafe.Add(a, uint32(bu)+uint32(_consts[141])))
-	p8 = *(*int32)(unsafe.Add(a, uint32(bu)+uint32(_consts[142])))
-	V = Fn9058(m, p4, p3+5027, p5, ab, p6, p7, p8)
-	a = m.M
-	if V == 0 {
-		bv = ab
-		goto ah
-	}
-	k3 = *(*int32)(unsafe.Add(a, uint32(ab)))
-	if 1073741823 < k3 {
-		goto bO
-	}
-	k4 = k3 + -1
-	*(*int32)(unsafe.Add(a, uint32(ab))) = k4
-	if k4 != 0 {
-		goto bO
-	}
-	m.Env.X_Py_Dealloc(m, ab)
-	a = m.M
-bO:
-	k5 = *(*int32)(unsafe.Add(a, uint32(A)))
-	if 1073741823 < k5 {
-		goto bP
-	}
-	k6 = k5 + -1
-	*(*int32)(unsafe.Add(a, uint32(A))) = k6
-	if k6 != 0 {
-		goto bP
-	}
-	m.Env.X_Py_Dealloc(m, A)
-	a = m.M
-bP:
-	p9 = int32(*(*uint8)(unsafe.Add(a, uint32(V)+60)))
-	qa = 1
-	*(*uint8)(unsafe.Add(a, uint32(V)+60)) = uint8(qa)
-	k7 = 0
-	*(*int32)(unsafe.Add(a, uint32(b)+112)) = k7
-	if p9 == k7 {
-		goto eq
-	}
-	qb = m.G1
-	qc = m.G34
-	qd = *(*int32)(unsafe.Add(a, uint32(qc)))
-	m.Env.PyErr_SetString(m, qd, qb+57650)
-	a = m.M
-	lc = bt
-er:
-	ld = 0
-	lH = s
-	lI = ld
-	lJ = V
-	lK = eV
-	lL = h
-	lM = c
-	lN = d
-	lO = lc
-	lP = ld
-	goto aR
-es:
-	le = *(*int32)(unsafe.Add(a, uint32(V)))
-	if 1073741823 < le {
-		goto bQ
-	}
-	lf = le + -1
-	*(*int32)(unsafe.Add(a, uint32(V))) = lf
-	if lf != 0 {
-		goto bQ
+	i9 = i8 + -1
+	*(*int32)(unsafe.Add(a, uint32(V))) = i9
+	if i9 != 0 {
+		goto bg
 	}
 	m.Env.X_Py_Dealloc(m, V)
 	a = m.M
-bQ:
-	qg = m.G26
-	if B == qg {
-		goto bR
+bg:
+	o0 = *(*int32)(unsafe.Add(a, uint32(W)+4))
+	o1 = m.G32
+	if o0 == o1 {
+		goto dJ
 	}
-	qh = m.G14
-	if B == qh {
-		goto bR
-	}
-	qi = m.G5
-	if B != qi {
-		goto et
-	}
-bR:
-	qj = m.G26
-	li = base.B2i32(B == qj)
-eu:
-	lj = *(*int32)(unsafe.Add(a, uint32(B)))
-	if 1073741823 < lj {
-		goto bS
-	}
-	lk = lj + -1
-	*(*int32)(unsafe.Add(a, uint32(B))) = lk
-	if lk != 0 {
-		goto bS
-	}
-	m.Env.X_Py_Dealloc(m, B)
+	a3 = 0
+	je = b + 148
+	bT = W
+	jf = -2147483646
+dK:
+	o2 = m.G5
+	*(*int32)(unsafe.Add(a, uint32(b)+152)) = o2
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = f
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = a3
+	jg = 0
+	j = Fn8153(m, bT, je, jf, jg)
 	a = m.M
-bS:
-	if li != 0 {
-		z = aU
-		goto e
+	if a3 == jg {
+		goto Y
 	}
-	W = *(*int32)(unsafe.Add(a, uint32(g)+8))
-	eW = *(*int32)(unsafe.Add(a, uint32(W)))
-	if 1073741823 < eW {
-		eX = eW
-		goto ev
+	jh = *(*int32)(unsafe.Add(a, uint32(a3)))
+	if 1073741823 < jh {
+		goto Y
 	}
-	ll = eW + 1
-	*(*int32)(unsafe.Add(a, uint32(W))) = ll
-	eX = ll
-ev:
-	lm = *(*int32)(unsafe.Add(a, uint32(c)+16))
-	dg = *(*int32)(unsafe.Add(a, uint32(c)+8))
-	if lm <= dg {
-		goto bT
+	ji = jh + -1
+	*(*int32)(unsafe.Add(a, uint32(a3))) = ji
+	if ji != 0 {
+		goto Y
 	}
-	if dg <= lm>>1 {
-		goto bT
-	}
-	if 1073741823 < eX {
-		goto ew
-	}
-	*(*int32)(unsafe.Add(a, uint32(W))) = eX + 1
-ew:
-	*(*int32)(unsafe.Add(a, uint32(c)+8)) = dg + 1
-	qk = *(*int32)(unsafe.Add(a, uint32(c)+12))
-	*(*int32)(unsafe.Add(a, uint32(qk+dg<<2))) = W
-	goto bL
-eq:
-	qe = m.G5
-	qf = Fn8842(m, V, qe, b+112)
+	m.Env.X_Py_Dealloc(m, a3)
 	a = m.M
-	lb = 0
-	*(*uint8)(unsafe.Add(a, uint32(V)+60)) = uint8(lb)
-	B = *(*int32)(unsafe.Add(a, uint32(b)+112))
-	if B != 0 {
-		goto es
+Y:
+	jj = *(*int32)(unsafe.Add(a, uint32(bT)))
+	if 1073741823 < jj {
+		goto bh
 	}
-	lc = lb
-	goto er
-ah:
-	df = 812
-	k8 = m.G1
-	Fn8824(m, k8+35299, df, k8+1770)
-	a = m.M
-	k9 = *(*int32)(unsafe.Add(a, uint32(bv)))
-	if 1073741823 < k9 {
-		aW = A
-		aX = df
-		aY = bt
-		goto f
+	jk = jj + -1
+	*(*int32)(unsafe.Add(a, uint32(bT))) = jk
+	if jk != 0 {
+		goto bh
 	}
-	la = k9 + -1
-	*(*int32)(unsafe.Add(a, uint32(bv))) = la
-	if la != 0 {
-		aW = A
-		aX = df
-		aY = bt
-		goto f
+	m.Env.X_Py_Dealloc(m, bT)
+	a = m.M
+bh:
+	if j != 0 {
+		goto dL
 	}
-	m.Env.X_Py_Dealloc(m, bv)
+	jl = 0
+	y = 128
+	z = jl
+	A = jl
+	goto a
+dJ:
+	eC = *(*int32)(unsafe.Add(a, uint32(W)+8))
+	eD = *(*int32)(unsafe.Add(a, uint32(W)+12))
+	ja = *(*int32)(unsafe.Add(a, uint32(eD)))
+	if 1073741823 < ja {
+		goto dM
+	}
+	*(*int32)(unsafe.Add(a, uint32(eD))) = ja + 1
+dM:
+	jb = *(*int32)(unsafe.Add(a, uint32(eC)))
+	if 1073741823 < jb {
+		goto dN
+	}
+	*(*int32)(unsafe.Add(a, uint32(eC))) = jb + 1
+dN:
+	jc = *(*int32)(unsafe.Add(a, uint32(W)))
+	if 1073741823 < jc {
+		goto bi
+	}
+	jd = jc + -1
+	*(*int32)(unsafe.Add(a, uint32(W))) = jd
+	if jd != 0 {
+		goto bi
+	}
+	m.Env.X_Py_Dealloc(m, W)
 	a = m.M
-	aW = A
-	aX = df
-	aY = bt
-	goto f
-bN:
-	p2 = *(*int32)(unsafe.Add(a, uint32(de)+152))
-	kX = m.T0[p2].(func(*base.Module, int32, int32) int32)(m, de, 0)
+bi:
+	a3 = eD
+	je = b + 144
+	bT = eC
+	jf = 3
+	goto dK
+dL:
+	jm = m.G5
+	if j == jm {
+		a7 = 0
+		a8 = jm
+		goto g
+	}
+	jn = *(*int32)(unsafe.Add(a, uint32(j)))
+	if 1073741823 < jn {
+		goto dO
+	}
+	*(*int32)(unsafe.Add(a, uint32(j))) = jn + 1
+dO:
+	eE = 0
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = eE
+	o3 = m.G1
+	o4 = *(*int32)(unsafe.Add(a, uint32(o3)+uint32(_consts[49])))
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = j
+	L = m.Env.PyObject_VectorcallMethod(m, o4, b+144, int32(-2147483647), eE)
 	a = m.M
-	if kX != 0 {
-		ab = kX
+	jo = *(*int32)(unsafe.Add(a, uint32(j)))
+	if 1073741823 < jo {
+		goto bj
+	}
+	jp = jo + -1
+	*(*int32)(unsafe.Add(a, uint32(j))) = jp
+	if jp != 0 {
+		goto bj
+	}
+	m.Env.X_Py_Dealloc(m, j)
+	a = m.M
+bj:
+	if L == 0 {
+		y = 129
+		z = eE
+		A = j
+		goto a
+	}
+	o5 = m.G26
+	if L == o5 {
+		goto bk
+	}
+	o6 = m.G14
+	if L == o6 {
+		goto bk
+	}
+	o7 = m.G5
+	if L != o7 {
+		goto dP
+	}
+bk:
+	o8 = m.G26
+	kP = base.B2i32(L == o8)
+	goto av
+dP:
+	jq = 0
+	jr = m.Env.PyObject_IsTrue(m, L)
+	a = m.M
+	if jq <= jr {
+		kP = jr
+		goto av
+	}
+	js = 0
+	eF = jq
+	bU = L
+	eG = c
+	eH = i
+	eI = js
+	eJ = 129
+	eK = js
+	eL = j
+	eM = g
+	eN = f
+	eO = d
+	goto ai
+b9:
+	if jw == 0 {
+		goto dQ
+	}
+	pb = m.G1
+	pc = *(*int32)(unsafe.Add(a, uint32(pb)+uint32(_consts[50])))
+	aa = Fn8152(m, pc)
+	a = m.M
+	if aa != 0 {
+		goto dR
+	}
+	y = 132
+	z = c2
+	A = 0
+	goto a
+dQ:
+	pm = m.G1
+	jY = *(*int32)(unsafe.Add(a, uint32(pm)+uint32(_consts[31])))
+	pn = *(*int32)(unsafe.Add(a, uint32(k)+4))
+	jZ = *(*int32)(unsafe.Add(a, uint32(pn)+72))
+	if jZ == 0 {
+		goto dS
+	}
+	po = m.T0[jZ].(func(*base.Module, int32, int32) int32)(m, k, jY)
+	a = m.M
+	F = po
+dT:
+	if F == 0 {
+		kO = c2
+		goto ax
+	}
+	j0 = *(*int32)(unsafe.Add(a, uint32(F)))
+	if 1073741823 < j0 {
+		goto dU
+	}
+	*(*int32)(unsafe.Add(a, uint32(F))) = j0 + 1
+dU:
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = f
+	pq = m.G1
+	pr = *(*int32)(unsafe.Add(a, uint32(pq)+uint32(_consts[51])))
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = F
+	j1 = 0
+	e = m.Env.PyObject_VectorcallMethod(m, pr, b+144, int32(-2147483646), j1)
+	a = m.M
+	j2 = *(*int32)(unsafe.Add(a, uint32(F)))
+	if 1073741823 < j2 {
+		goto Z
+	}
+	eW = j2 + -1
+	*(*int32)(unsafe.Add(a, uint32(F))) = eW
+	if eW != 0 {
+		j4 = eW
+		goto dV
+	}
+	m.Env.X_Py_Dealloc(m, F)
+	a = m.M
+	j3 = *(*int32)(unsafe.Add(a, uint32(F)))
+	if 1073741823 < j3 {
+		goto Z
+	}
+	j4 = j3
+dV:
+	j5 = j4 + -1
+	*(*int32)(unsafe.Add(a, uint32(F))) = j5
+	if j5 != 0 {
+		goto Z
+	}
+	m.Env.X_Py_Dealloc(m, F)
+	a = m.M
+Z:
+	if e == 0 {
+		kO = j1
+		goto ax
+	}
+	bZ = *(*int32)(unsafe.Add(a, uint32(e)))
+	if bZ < 1073741824 {
+		goto dW
+	}
+	j6 = m.G5
+	if e != j6 {
+		goto aa
+	}
+	eX = 0
+	u = j6
+	v = eX
+	w = eX
+	x = eX
+	goto b
+dR:
+	pd = m.G1
+	jx = *(*int32)(unsafe.Add(a, uint32(pd)+uint32(_consts[51])))
+	pe = *(*int32)(unsafe.Add(a, uint32(aa)+4))
+	jy = *(*int32)(unsafe.Add(a, uint32(pe)+72))
+	if jy == 0 {
+		goto dX
+	}
+	pf = m.T0[jy].(func(*base.Module, int32, int32) int32)(m, aa, jx)
+	a = m.M
+	X = pf
+dY:
+	if X != 0 {
+		goto dZ
+	}
+	eP = 0
+	dD = eP
+	dE = c
+	dF = i
+	dG = 132
+	dH = eP
+	dI = eP
+	dJ = g
+	dK = f
+	dL = d
+	dM = aa
+	goto b2
+dX:
+	pg = m.Env.PyObject_GetAttr(m, aa, jx)
+	a = m.M
+	X = pg
+	goto dY
+dZ:
+	jz = *(*int32)(unsafe.Add(a, uint32(aa)))
+	if 1073741823 < jz {
+		goto bl
+	}
+	jA = jz + -1
+	*(*int32)(unsafe.Add(a, uint32(aa))) = jA
+	if jA != 0 {
+		goto bl
+	}
+	m.Env.X_Py_Dealloc(m, aa)
+	a = m.M
+bl:
+	ph = *(*int32)(unsafe.Add(a, uint32(X)+4))
+	pi = m.G32
+	if ph == pi {
+		goto d0
+	}
+	eS = 0
+	jF = b + 148
+	bV = X
+	jG = -2147483647
+d1:
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = f
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = eS
+	l = Fn8153(m, bV, jF, jG, 0)
+	a = m.M
+	Fn8127(m, eS)
+	a = m.M
+	jH = *(*int32)(unsafe.Add(a, uint32(bV)))
+	if 1073741823 < jH {
+		goto bm
+	}
+	jI = jH + -1
+	*(*int32)(unsafe.Add(a, uint32(bV))) = jI
+	if jI != 0 {
+		goto bm
+	}
+	m.Env.X_Py_Dealloc(m, bV)
+	a = m.M
+bm:
+	if l != 0 {
+		goto d2
+	}
+	jJ = 0
+	y = 132
+	z = jJ
+	A = jJ
+	goto a
+d0:
+	eQ = *(*int32)(unsafe.Add(a, uint32(X)+8))
+	eR = *(*int32)(unsafe.Add(a, uint32(X)+12))
+	jB = *(*int32)(unsafe.Add(a, uint32(eR)))
+	if 1073741823 < jB {
+		goto d3
+	}
+	*(*int32)(unsafe.Add(a, uint32(eR))) = jB + 1
+d3:
+	jC = *(*int32)(unsafe.Add(a, uint32(eQ)))
+	if 1073741823 < jC {
+		goto d4
+	}
+	*(*int32)(unsafe.Add(a, uint32(eQ))) = jC + 1
+d4:
+	jD = *(*int32)(unsafe.Add(a, uint32(X)))
+	if 1073741823 < jD {
+		goto bn
+	}
+	jE = jD + -1
+	*(*int32)(unsafe.Add(a, uint32(X))) = jE
+	if jE != 0 {
+		goto bn
+	}
+	m.Env.X_Py_Dealloc(m, X)
+	a = m.M
+bn:
+	eS = eR
+	jF = b + 144
+	bV = eQ
+	jG = 2
+	goto d1
+d2:
+	jK = 1073741824
+	a4 = *(*int32)(unsafe.Add(a, uint32(l)))
+	if a4 < jK {
+		goto d5
+	}
+	jL = m.G5
+	if l == jL {
+		a7 = jL
+		a8 = 0
+		goto g
+	}
+bo:
+	pk = *(*int32)(unsafe.Add(a, uint32(l)+4))
+	pl = m.G32
+	if pk == pl {
+		goto d6
+	}
+	c3 = b + 148
+	bY = 0
+	aq = l
+	c4 = -2147483648
+ab:
+	jT = 0
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = jT
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = bY
+	c5 = Fn8153(m, aq, c3, c4, jT)
+	a = m.M
+	Fn8127(m, bY)
+	a = m.M
+	jU = *(*int32)(unsafe.Add(a, uint32(aq)))
+	if 1073741823 < jU {
+		goto bp
+	}
+	jV = jU + -1
+	*(*int32)(unsafe.Add(a, uint32(aq))) = jV
+	if jV != 0 {
+		goto bp
+	}
+	m.Env.X_Py_Dealloc(m, aq)
+	a = m.M
+bp:
+	if c5 != 0 {
+		goto d7
+	}
+	y = 133
+	z = l
+	A = 0
+	goto a
+d5:
+	*(*int32)(unsafe.Add(a, uint32(l))) = a4 + 1
+	if a4 == 1073741823 {
+		jN = jK
+		goto bq
+	}
+	*(*int32)(unsafe.Add(a, uint32(l))) = a4
+	if a4 != 0 {
+		jN = a4
+		goto bq
+	}
+	m.Env.X_Py_Dealloc(m, l)
+	a = m.M
+	jM = m.G5
+	if l != jM {
+		goto d8
+	}
+	a7 = jM
+	a8 = 0
+	goto g
+br:
+	if 1073741823 < eT {
+		goto bo
+	}
+	*(*int32)(unsafe.Add(a, uint32(l))) = eT + 1
+	goto bo
+d8:
+	pj = *(*int32)(unsafe.Add(a, uint32(l)))
+	eT = pj
+	goto br
+bq:
+	jO = m.G5
+	if l != jO {
+		eT = jN
+		goto br
+	}
+	a7 = jO
+	a8 = 0
+	goto g
+d6:
+	bW = *(*int32)(unsafe.Add(a, uint32(l)+8))
+	bX = *(*int32)(unsafe.Add(a, uint32(l)+12))
+	jP = *(*int32)(unsafe.Add(a, uint32(bX)))
+	if 1073741823 < jP {
+		goto d9
+	}
+	*(*int32)(unsafe.Add(a, uint32(bX))) = jP + 1
+d9:
+	jQ = *(*int32)(unsafe.Add(a, uint32(bW)))
+	if 1073741823 < jQ {
+		goto ea
+	}
+	*(*int32)(unsafe.Add(a, uint32(bW))) = jQ + 1
+ea:
+	eU = 1
+	eV = b + 144
+	jR = *(*int32)(unsafe.Add(a, uint32(l)))
+	if 1073741823 < jR {
+		c3 = eV
+		bY = bX
+		aq = bW
+		c4 = eU
+		goto ab
+	}
+	jS = jR + -1
+	*(*int32)(unsafe.Add(a, uint32(l))) = jS
+	if jS != 0 {
+		c3 = eV
+		bY = bX
+		aq = bW
+		c4 = eU
+		goto ab
+	}
+	m.Env.X_Py_Dealloc(m, l)
+	a = m.M
+	c3 = eV
+	bY = bX
+	aq = bW
+	c4 = eU
+	goto ab
+d7:
+	jW = *(*int32)(unsafe.Add(a, uint32(c5)))
+	if !(jW <= 1073741823) {
+		a7 = l
+		a8 = 0
+		goto g
+	}
+	jX = jW + -1
+	*(*int32)(unsafe.Add(a, uint32(c5))) = jX
+	ar = 0
+	if jX == ar {
+		b0 = c5
+		b1 = ar
+		b2 = l
+		b3 = ar
+		b4 = ar
+		goto j
+	}
+	u = ar
+	v = l
+	w = ar
+	x = ar
+	goto b
+dS:
+	pp = m.Env.PyObject_GetAttr(m, k, jY)
+	a = m.M
+	F = pp
+	goto dT
+aa:
+	c6 = 0
+	ps = m.G1
+	pt = *(*int32)(unsafe.Add(a, uint32(ps)+uint32(_consts[52])))
+	j9 = Fn8360(m, g, pt)
+	a = m.M
+	if c6 <= j9 {
+		goto eb
+	}
+	H = 135
+	I = e
+	J = c6
+	goto c
+dW:
+	*(*int32)(unsafe.Add(a, uint32(e))) = bZ + 1
+	if bZ == 1073741823 {
+		goto bs
+	}
+	*(*int32)(unsafe.Add(a, uint32(e))) = bZ
+	if bZ != 0 {
+		goto bs
+	}
+	m.Env.X_Py_Dealloc(m, e)
+	a = m.M
+	j7 = m.G5
+	if e != j7 {
+		goto aa
+	}
+	eY = 0
+	u = j7
+	v = eY
+	w = eY
+	x = eY
+	goto b
+bs:
+	j8 = m.G5
+	if e != j8 {
+		goto aa
+	}
+	eZ = 0
+	u = j8
+	v = eZ
+	w = eZ
+	x = eZ
+	goto b
+eb:
+	pu = *(*int32)(unsafe.Add(a, uint32(e)+4))
+	c7 = *(*int32)(unsafe.Add(a, uint32(pu)+72))
+	if j9 == 0 {
+		goto ec
+	}
+	pv = m.G1
+	ka = *(*int32)(unsafe.Add(a, uint32(pv)+uint32(_consts[32])))
+	if c7 == 0 {
+		goto ed
+	}
+	pw = m.T0[c7].(func(*base.Module, int32, int32) int32)(m, e, ka)
+	a = m.M
+	t = pw
+ee:
+	if t != 0 {
+		goto ef
+	}
+	H = 136
+	I = e
+	J = c6
+	goto c
+ec:
+	pO = m.G1
+	kr = *(*int32)(unsafe.Add(a, uint32(pO)+uint32(_consts[53])))
+	if c7 == 0 {
+		goto eg
+	}
+	pP = m.T0[c7].(func(*base.Module, int32, int32) int32)(m, e, kr)
+	a = m.M
+	G = pP
+eh:
+	ks = 138
+	if G == 0 {
+		H = ks
+		I = e
+		J = c6
+		goto c
+	}
+	kt = *(*int32)(unsafe.Add(a, uint32(G)))
+	if 1073741823 < kt {
+		goto ei
+	}
+	*(*int32)(unsafe.Add(a, uint32(G))) = kt + 1
+ei:
+	c9 = 0
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = c9
+	pR = m.G1
+	pS = *(*int32)(unsafe.Add(a, uint32(pR)+uint32(_consts[20])))
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = G
+	da = m.Env.PyObject_VectorcallMethod(m, pS, b+144, int32(-2147483647), c9)
+	a = m.M
+	ku = *(*int32)(unsafe.Add(a, uint32(G)))
+	if 1073741823 < ku {
+		goto ac
+	}
+	e2 = ku + -1
+	*(*int32)(unsafe.Add(a, uint32(G))) = e2
+	if e2 != 0 {
+		kw = e2
+		goto ej
+	}
+	m.Env.X_Py_Dealloc(m, G)
+	a = m.M
+	kv = *(*int32)(unsafe.Add(a, uint32(G)))
+	if 1073741823 < kv {
+		goto ac
+	}
+	kw = kv
+ej:
+	kx = kw + -1
+	*(*int32)(unsafe.Add(a, uint32(G))) = kx
+	if kx != 0 {
+		goto ac
+	}
+	m.Env.X_Py_Dealloc(m, G)
+	a = m.M
+ac:
+	if da == 0 {
+		H = ks
+		I = e
+		J = c9
+		goto c
+	}
+	ky = *(*int32)(unsafe.Add(a, uint32(da)))
+	if 1073741823 < ky {
+		goto bt
+	}
+	kz = ky + -1
+	*(*int32)(unsafe.Add(a, uint32(da))) = kz
+	if kz != 0 {
+		goto bt
+	}
+	m.Env.X_Py_Dealloc(m, da)
+	a = m.M
+bt:
+	pT = m.G1
+	kA = *(*int32)(unsafe.Add(a, uint32(pT)+uint32(_consts[32])))
+	pU = *(*int32)(unsafe.Add(a, uint32(e)+4))
+	kB = *(*int32)(unsafe.Add(a, uint32(pU)+72))
+	if kB == 0 {
+		goto ek
+	}
+	pV = m.T0[kB].(func(*base.Module, int32, int32) int32)(m, e, kA)
+	a = m.M
+	r = pV
+el:
+	if r != 0 {
+		goto em
+	}
+	H = 139
+	I = e
+	J = c9
+	goto c
+ed:
+	px = m.Env.PyObject_GetAttr(m, e, ka)
+	a = m.M
+	t = px
+	goto ee
+ef:
+	kb = *(*int32)(unsafe.Add(a, uint32(t)))
+	if 1073741823 < kb {
 		goto en
 	}
-	kY = m.G5
-	kZ = *(*int32)(unsafe.Add(a, uint32(kY)))
-	if 1073741823 < kZ {
-		bv = kY
-		goto ah
-	}
-	k0 = m.G5
-	*(*int32)(unsafe.Add(a, uint32(k0))) = kZ + 1
-	bv = k0
-	goto ah
-et:
-	lg = 0
-	lh = m.Env.PyObject_IsTrue(m, B)
+	*(*int32)(unsafe.Add(a, uint32(t))) = kb + 1
+en:
+	N = m.Env.PyDict_New(m)
 	a = m.M
-	if lh < lg {
-		aW = B
-		aX = eV
-		aY = lg
+	if N == 0 {
+		e0 = 0
+		e5 = e0
+		e6 = e0
+		e7 = e0
+		goto O
+	}
+	kc = 0
+	kd = m.G1
+	py = *(*int32)(unsafe.Add(a, uint32(kd)+uint32(_consts[33])))
+	pz = *(*int32)(unsafe.Add(a, uint32(kd)+uint32(_consts[34])))
+	pA = m.Env.PyDict_SetItem(m, N, py, pz)
+	a = m.M
+	if pA < kc {
+		e4 = kc
+		goto P
+	}
+	e1 = 0
+	pB = m.G1
+	pC = *(*int32)(unsafe.Add(a, uint32(pB)+uint32(_consts[35])))
+	pD = m.Env.PyDict_SetItem(m, N, pC, i)
+	a = m.M
+	if pD < e1 {
+		e4 = e1
+		goto P
+	}
+	ke = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	pE = m.G9
+	pF = m.G1
+	kf = *(*int32)(unsafe.Add(a, uint32(pF)+uint32(_consts[36])))
+	if ke == pE {
+		goto eo
+	}
+	pG = m.G10
+	if ke != pG {
+		goto ep
+	}
+eo:
+	pH = Fn8361(m, d, kf)
+	a = m.M
+	as = pH
+eq:
+	if as == 0 {
+		e4 = e1
+		goto P
+	}
+	kg = 0
+	pJ = m.G1
+	pK = *(*int32)(unsafe.Add(a, uint32(pJ)+uint32(_consts[37])))
+	pL = m.Env.PyDict_SetItem(m, N, pK, as)
+	a = m.M
+	if pL < kg {
+		e5 = as
+		e6 = kg
+		e7 = N
+		goto O
+	}
+	kh = *(*int32)(unsafe.Add(a, uint32(as)))
+	if 1073741823 < kh {
+		goto bu
+	}
+	ki = kh + -1
+	*(*int32)(unsafe.Add(a, uint32(as))) = ki
+	if ki != 0 {
+		goto bu
+	}
+	m.Env.X_Py_Dealloc(m, as)
+	a = m.M
+bu:
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = N
+	pM = m.G1
+	pN = *(*int32)(unsafe.Add(a, uint32(pM)+uint32(_consts[38])))
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = t
+	c8 = m.Env.PyObject_VectorcallMethod(m, pN, b+144, int32(-2147483646), int32(0))
+	a = m.M
+	kj = *(*int32)(unsafe.Add(a, uint32(t)))
+	if 1073741823 < kj {
+		goto bv
+	}
+	kk = kj + -1
+	*(*int32)(unsafe.Add(a, uint32(t))) = kk
+	if kk != 0 {
+		goto bv
+	}
+	m.Env.X_Py_Dealloc(m, t)
+	a = m.M
+bv:
+	kl = *(*int32)(unsafe.Add(a, uint32(N)))
+	if 1073741823 < kl {
+		goto bw
+	}
+	km = kl + -1
+	*(*int32)(unsafe.Add(a, uint32(N))) = km
+	if km != 0 {
+		goto bw
+	}
+	m.Env.X_Py_Dealloc(m, N)
+	a = m.M
+bw:
+	kn = *(*int32)(unsafe.Add(a, uint32(t)))
+	if 1073741823 < kn {
+		goto bx
+	}
+	ko = kn + -1
+	*(*int32)(unsafe.Add(a, uint32(t))) = ko
+	if ko != 0 {
+		goto bx
+	}
+	m.Env.X_Py_Dealloc(m, t)
+	a = m.M
+bx:
+	if c8 != 0 {
+		goto er
+	}
+	H = 136
+	I = e
+	J = 0
+	goto c
+ep:
+	pI = m.Env.PyObject_GetItem(m, d, kf)
+	a = m.M
+	as = pI
+	goto eq
+er:
+	kp = *(*int32)(unsafe.Add(a, uint32(c8)))
+	if 1073741823 < kp {
+		goto ay
+	}
+	kq = kp + -1
+	*(*int32)(unsafe.Add(a, uint32(c8))) = kq
+	at = 0
+	if kq == at {
+		b0 = c8
+		b1 = e
+		b2 = at
+		b3 = at
+		b4 = at
+		goto j
+	}
+	u = e
+	v = at
+	w = at
+	x = at
+	goto b
+eg:
+	pQ = m.Env.PyObject_GetAttr(m, e, kr)
+	a = m.M
+	G = pQ
+	goto eh
+ek:
+	pW = m.Env.PyObject_GetAttr(m, e, kA)
+	a = m.M
+	r = pW
+	goto el
+em:
+	kC = *(*int32)(unsafe.Add(a, uint32(r)))
+	if 1073741823 < kC {
+		goto es
+	}
+	*(*int32)(unsafe.Add(a, uint32(r))) = kC + 1
+es:
+	kD = 139
+	au = m.Env.PyDict_New(m)
+	a = m.M
+	if au == 0 {
+		k6 = e
+		k7 = kD
+		k8 = 0
+		e8 = r
+		goto as
+	}
+	kE = 0
+	kF = m.G1
+	pX = *(*int32)(unsafe.Add(a, uint32(kF)+uint32(_consts[33])))
+	pY = *(*int32)(unsafe.Add(a, uint32(kF)+uint32(_consts[54])))
+	pZ = m.Env.PyDict_SetItem(m, au, pX, pY)
+	a = m.M
+	if !(kE <= pZ) {
+		ac = r
+		ad = au
+		ae = e
+		af = c
+		ag = i
+		ah = 0
+		ai = kD
+		aj = kE
+		ak = g
+		al = f
+		am = d
+		an = r
 		goto f
 	}
-	li = lh
-	goto eu
-bT:
-	ql = m.Env.PyList_Append(m, c, W)
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = au
+	p0 = m.G1
+	p1 = *(*int32)(unsafe.Add(a, uint32(p0)+uint32(_consts[38])))
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = r
+	db = m.Env.PyObject_VectorcallMethod(m, p1, b+144, int32(-2147483646), int32(0))
 	a = m.M
-	if ql != -1 {
+	kG = *(*int32)(unsafe.Add(a, uint32(r)))
+	if 1073741823 < kG {
+		goto by
+	}
+	kH = kG + -1
+	*(*int32)(unsafe.Add(a, uint32(r))) = kH
+	if kH != 0 {
+		goto by
+	}
+	m.Env.X_Py_Dealloc(m, r)
+	a = m.M
+by:
+	kI = *(*int32)(unsafe.Add(a, uint32(au)))
+	if 1073741823 < kI {
+		goto bz
+	}
+	kJ = kI + -1
+	*(*int32)(unsafe.Add(a, uint32(au))) = kJ
+	if kJ != 0 {
+		goto bz
+	}
+	m.Env.X_Py_Dealloc(m, au)
+	a = m.M
+bz:
+	kK = *(*int32)(unsafe.Add(a, uint32(r)))
+	if 1073741823 < kK {
+		goto bA
+	}
+	kL = kK + -1
+	*(*int32)(unsafe.Add(a, uint32(r))) = kL
+	if kL != 0 {
+		goto bA
+	}
+	m.Env.X_Py_Dealloc(m, r)
+	a = m.M
+bA:
+	if db == 0 {
+		H = 139
+		I = e
+		J = 0
+		goto c
+	}
+	kM = *(*int32)(unsafe.Add(a, uint32(db)))
+	if 1073741823 < kM {
+		goto ay
+	}
+	kN = kM + -1
+	*(*int32)(unsafe.Add(a, uint32(db))) = kN
+	a5 = 0
+	if kN != 0 {
+		u = e
+		v = a5
+		w = a5
+		x = a5
+		goto b
+	}
+	b0 = db
+	b1 = e
+	b2 = a5
+	b3 = a5
+	b4 = a5
+	goto j
+b7:
+	kU = *(*int32)(unsafe.Add(a, uint32(d)))
+	if 1073741823 < kU {
+		goto et
+	}
+	*(*int32)(unsafe.Add(a, uint32(d))) = kU + 1
+et:
+	*(*int32)(unsafe.Add(a, uint32(av)+16)) = d
+	kV = *(*int32)(unsafe.Add(a, uint32(i)))
+	if 1073741823 < kV {
+		goto eu
+	}
+	*(*int32)(unsafe.Add(a, uint32(i))) = kV + 1
+eu:
+	*(*int32)(unsafe.Add(a, uint32(av)+20)) = i
+	*(*int32)(unsafe.Add(a, uint32(b)+148)) = av
+	p7 = m.G1
+	p8 = *(*int32)(unsafe.Add(a, uint32(p7)+uint32(_consts[55])))
+	*(*int32)(unsafe.Add(a, uint32(b)+144)) = j
+	dc = m.Env.PyObject_VectorcallMethod(m, p8, b+144, int32(-2147483646), int32(0))
+	a = m.M
+	kW = *(*int32)(unsafe.Add(a, uint32(j)))
+	if 1073741823 < kW {
+		goto bB
+	}
+	kX = kW + -1
+	*(*int32)(unsafe.Add(a, uint32(j))) = kX
+	if kX != 0 {
+		goto bB
+	}
+	m.Env.X_Py_Dealloc(m, j)
+	a = m.M
+bB:
+	kY = *(*int32)(unsafe.Add(a, uint32(av)))
+	if 1073741823 < kY {
+		goto bC
+	}
+	kZ = kY + -1
+	*(*int32)(unsafe.Add(a, uint32(av))) = kZ
+	if kZ != 0 {
+		goto bC
+	}
+	m.Env.X_Py_Dealloc(m, av)
+	a = m.M
+bC:
+	if dc == 0 {
+		y = 130
+		z = 0
+		A = j
+		goto a
+	}
+	k0 = *(*int32)(unsafe.Add(a, uint32(dc)))
+	if 1073741823 < k0 {
+		goto au
+	}
+	k1 = k0 + -1
+	*(*int32)(unsafe.Add(a, uint32(dc))) = k1
+	a6 = 0
+	if k1 != 0 {
+		u = a6
+		v = a6
+		w = a6
+		x = j
+		goto b
+	}
+	b0 = dc
+	b1 = a6
+	b2 = a6
+	b3 = a6
+	b4 = j
+	goto j
+}
+func Fn8706(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+	a := m.M
+	var bP, lt, b, ez, c7, c8, eA, c9, eB, da, eC, lu, lv, eD, lw, bQ int32
+	var eE, db, eF, lx, eG, ly, eH, dc, lz, bR, lA, lB, lC, bS, eI, eJ int32
+	var bT, eK, eL, bU, eM, dd, de, df, eN, lD, bV, eO, dg, lE, eP, lF int32
+	var eQ, d, g, eR, eS, eT, eU, lG, dh, lH, bv, eV, aQ, lI, eW, eX int32
+	var eY, lJ, lK, lL, bW, eZ, e0, bX, e1, e2, e3, e4, lM, lN, lO, e5 int32
+	var aR, e6, e7, bY, di, lP, lQ, lR, e8, e9, lS, lT, T, fa, fb, fc int32
+	var lU, lV, e, fd, dj, fe, ff, fg, lW, bZ, lX, lY, fh, lZ, fi, l4 int32
+	var l5, fj, fk, l6, fl, fm, fn, l7, fo, l8, l9, fp, fq, ma, fr, fs int32
+	var mb, mc, md, me, mf, ft, mg, fu, mh, mi, mj, mk, b0, fv, dk, ml int32
+	var mm, s, fw, fx, mn, fy, mo, mp, fz, fA, b1, fB, mq, fC, dl, fD int32
+	var fE, bw, mr, ms, mt, mu, mv, dm, fF, mw, fG, fH, mx, my, mz, mA int32
+	var b2, fI, dn, fJ, fK, do, fL, bx, by, fM, fN, mB, S, fO, fP, mC int32
+	var dp, au, bz, fQ, mD, mE, mF, fR, fS, fT, fU, fV, U, V, mG, fW int32
+	var mH, fX, mI, mJ, fY, fZ, mK, f0, f1, f2, mL, f3, mM, f4, mN, mO int32
+	var f5, f6, mP, f7, f8, f9, ga, gb, mQ, mR, mS, mT, gc, gd, mU, dq int32
+	var mV, bA, ge, gf, mW, mX, mY, mZ, m0, gg, X, m1, gh, m2, gi, m3 int32
+	var m4, Y, m5, bB, gj, gk, m6, m7, dr, ds, gl, gm, gn, gp, gq, bC int32
+	var aS, gr, c, gs, gt, gu, gv, gw, m8, m9, na, dt, nb, gx, nc, nd int32
+	var ne, nf, aT, ng, gy, nh, ni, bD, gz, gA, nj, du, gB, nk, gC, gD int32
+	var aj, b3, gE, gF, nl, nm, gG, x, gH, gI, nn, no, np, nq, nr, gJ int32
+	var gK, ns, dv, nt, nu, nv, ak, gL, nw, gM, nx, gN, ny, nz, av, nA int32
+	var gO, gP, gQ, nB, gR, gS, nC, gT, nD, gU, nE, nF, al, nG, gV, nH int32
+	var gW, nI, gX, nJ, nK, gY, gZ, nL, g0, g1, nM, g2, nN, g3, nO, nP int32
+	var am, nQ, g4, nR, g5, nS, g6, nT, nU, g7, g8, nV, g9, ha, hb, hc int32
+	var nW, nX, dw, nY, nZ, n0, n1, bE, hd, n2, dx, he, n3, hf, hg, W int32
+	var hh, n4, n5, n6, b4, hi, n7, dy, n8, bF, hj, hk, n9, oa, ob, hl int32
+	var Z, oc, hm, od, hn, oe, of, aw, ho, hp, hq, hr, hs, ht, hu, og int32
+	var dz, oh, bG, hv, hw, oi, oj, ok, hx, aa, ol, hy, om, hz, on, oo int32
+	var ax, hA, hB, hC, hD, hE, op, hF, oq, hG, or, os, an, hH, ot, hI int32
+	var ou, hJ, ov, ow, ay, hK, dA, dB, hL, aU, b5, hM, hN, hO, hP, ox int32
+	var hQ, oy, hR, oz, oA, ao, oB, hS, oC, hT, oD, oE, az, hU, b6, hV int32
+	var b7, dC, hW, hX, hY, hZ, h0, h1, h2, b8, dD, oF, oG, h3, oH, oI int32
+	var bH, dE, h4, h5, h6, ab, h7, ap, h8, b9, ca, cb, h9, dF, dG, dH int32
+	var dI, dJ, ia, aV, aW, cc, ib, aA, ic, oJ, dK, id, oK, oL, C, oM int32
+	var oN, ie, ig, oO, ih, oP, dL, cd, ii, q, ij, ik, il, im, oQ, oR int32
+	var dM, f, in, io, oS, dN, oT, oU, oV, oW, ip, iq, oX, ir, is, oY int32
+	var oZ, it, o0, iu, iv, o1, dO, iw, o2, o3, D, o4, ix, o5, iy, o6 int32
+	var iz, iA, o7, o8, dP, A, iB, iC, iD, o9, pa, pb, pc, iE, iF, iG int32
+	var pd, iH, pe, iI, pf, pg, aB, ph, pi, E, dQ, iJ, iK, iL, iM, iN int32
+	var aX, iO, dR, aC, iP, iQ, pj, pk, iR, iS, dS, aD, ce, iT, iU, iV int32
+	var iW, iX, iY, aY, iZ, i0, i1, i2, i3, u, y, v, i4, i5, pl, pm int32
+	var dT, w, i6, i7, pn, po, pp, pq, i8, i9, pr, ps, ja, jb, jc, pt int32
+	var jd, dU, je, B, cf, pu, pv, jf, pw, px, py, aZ, cg, jg, jh, ji int32
+	var jj, a0, pz, pA, pB, a1, jk, jl, ch, jm, jn, jo, jp, jq, jr, js int32
+	var jt, bI, pC, ju, jv, jw, ci, dV, dW, dX, dY, dZ, F, P, Q, R int32
+	var jx, jy, pD, pE, jz, z, jA, jB, pF, jC, pG, pH, pI, pJ, bJ, d0 int32
+	var jD, jE, pK, jF, pL, pM, pN, pO, pP, jG, pQ, jH, pR, bK, jI, pS int32
+	var jJ, cj, jK, jL, ck, jM, jN, jO, jP, jQ, jR, jS, jT, jU, G, H int32
+	var I, J, r, t, pT, jV, jW, pU, pV, pW, jX, pX, jY, d1, pY, d2 int32
+	var pZ, jZ, p0, p1, p2, p3, a2, d3, j0, p4, p5, bL, j1, j2, cl, j3 int32
+	var j4, j5, j6, p6, d4, p7, bM, j7, j8, p8, p9, qa, j9, ac, qb, ka int32
+	var qc, kb, qd, qe, ad, kc, kd, ke, qf, qg, d5, d6, kf, kg, kh, ki int32
+	var kj, kk, bN, a3, aq, kl, km, kn, ko, qh, qi, kp, cm, kq, kr, ae int32
+	var aE, ks, kt, a4, ku, kv, kw, kx, qj, ky, qk, kz, ql, qm, kA, qn int32
+	var kB, qo, kC, qp, qq, kD, kE, aF, aG, cn, co, cp, cq, cr, cs, ct int32
+	var cu, kF, cv, d7, kG, kH, K, L, N, O, d8, h, i, j, k, l int32
+	var n, o, p, kI, d9, ea, eb, ec, ed, ee, ef, kJ, kK, kL, qr, qs int32
+	var kM, kN, qt, qu, qv, qw, kO, cw, af, ag, ah, ai, eg, cx, cy, cz int32
+	var cA, cB, cC, cD, cE, kP, cF, a5, cG, cH, cI, cJ, cK, cL, cM, cN int32
+	var kQ, kR, eh, ei, ej, ek, el, em, en, eo, ep, a6, a7, a8, ar, a9 int32
+	var ba, bb, bc, bd, be, kS, kT, eq, er, es, et, eu, ev, ew, ex, ey int32
+	var cO, cP, cQ, cR, cS, cT, cU, cV, cW, kU, kV, aH, aI, aJ, aK, aL int32
+	var aM, aN, aO, bf, bg, bh, bi, bj, bk, bl, bm, kW, kX, cX, cY, cZ int32
+	var c0, c1, c2, c3, kY, kZ, k0, k1, k2, k3, k4, k5, bn, bo, bp, bq int32
+	var br, bs, bt, bu, k6, k7, k8, k9, la, lb, lc, ld, le, lf, lg, lh int32
+	var as, aP, at, li, lj, lk, ll, c4, lm, ln, c5, lo, lp, c6, lq, lr int32
+	var bO int32
+	var qx, qy int64
+	var ls, qz float64
+	_, _, _, _, _, _ = lC, lI, lL, mu, mz, qv
+	bP = 0
+	lt = m.G0
+	b = lt - 144
+	m.G0 = b
+	*(*int32)(unsafe.Add(a, uint32(b)+136)) = bP
+	*(*int64)(unsafe.Add(a, uint32(b)+128)) = 0
+	ez = m.G1
+	qx = *(*int64)(unsafe.Add(a, uint32(ez)+uint32(_consts[56])))
+	*(*int64)(unsafe.Add(a, uint32(b)+120)) = qx
+	qy = *(*int64)(unsafe.Add(a, uint32(ez)+uint32(_consts[57])))
+	*(*int64)(unsafe.Add(a, uint32(b)+112)) = qy
+	if l3 == bP {
+		goto U
+	}
+	c7 = *(*int32)(unsafe.Add(a, uint32(l3)+8))
+	if c7 < 0 {
+		goto x
+	}
+	if c7 == 0 {
+		goto U
+	}
+	switch l2 {
+	case 0:
+		goto V
+	case 1:
+		goto W
+	case 2:
+		goto X
+	case 3:
+		goto bD
+	default:
+	}
+bE:
+	*(*int32)(unsafe.Add(a, uint32(b+16))) = l2
+	aQ = m.G1
+	*(*int32)(unsafe.Add(a, uint32(b))) = aQ + 81598
+	lI = base.B2i32(l2 < 1)
+	if l2 < 1 {
+		goto bF
+	}
+	eW = aQ + 7868
+bG:
+	*(*int32)(unsafe.Add(a, uint32(b)+4)) = eW
+	if l2 < 1 {
+		goto bH
+	}
+	eX = 3
+bI:
+	*(*int32)(unsafe.Add(a, uint32(b)+8)) = eX
+	if l2 < 1 {
+		goto bJ
+	}
+	eY = aQ + 29262
+bK:
+	*(*int32)(unsafe.Add(a, uint32(b)+12)) = eY
+	lJ = m.G16
+	lK = *(*int32)(unsafe.Add(a, uint32(lJ)))
+	lL = m.Env.PyErr_Format(m, lK, aQ+106450, b)
+	a = m.M
+l:
+	bW = *(*int32)(unsafe.Add(a, uint32(b)+132))
+	if bW == 0 {
+		goto y
+	}
+	eZ = *(*int32)(unsafe.Add(a, uint32(bW)))
+	if 1073741823 < eZ {
+		goto y
+	}
+	e0 = eZ + -1
+	*(*int32)(unsafe.Add(a, uint32(bW))) = e0
+	if e0 != 0 {
+		goto y
+	}
+	m.Env.X_Py_Dealloc(m, bW)
+	a = m.M
+y:
+	bX = *(*int32)(unsafe.Add(a, uint32(b)+136))
+	if bX == 0 {
+		goto z
+	}
+	e1 = *(*int32)(unsafe.Add(a, uint32(bX)))
+	if 1073741823 < e1 {
+		goto z
+	}
+	e2 = e1 + -1
+	*(*int32)(unsafe.Add(a, uint32(bX))) = e2
+	if e2 != 0 {
+		goto z
+	}
+	m.Env.X_Py_Dealloc(m, bX)
+	a = m.M
+z:
+	e3 = m.G1
+	Fn8579(m, e3+81395, 206, e3+1614)
+	a = m.M
+	bO = 0
+m:
+	m.G0 = b + 144
+	return bO
+j:
+	li = *(*int32)(unsafe.Add(a, uint32(aP)))
+	if 1073741823 < li {
+		goto Y
+	}
+	lj = li + -1
+	*(*int32)(unsafe.Add(a, uint32(aP))) = lj
+	if lj != 0 {
+		goto Y
+	}
+	m.Env.X_Py_Dealloc(m, aP)
+	a = m.M
+Y:
+	if at == 0 {
+		goto A
+	}
+	lk = *(*int32)(unsafe.Add(a, uint32(at)))
+	if 1073741823 < lk {
+		goto A
+	}
+	ll = lk + -1
+	*(*int32)(unsafe.Add(a, uint32(at))) = ll
+	if ll != 0 {
+		goto A
+	}
+	m.Env.X_Py_Dealloc(m, at)
+	a = m.M
+A:
+	c4 = *(*int32)(unsafe.Add(a, uint32(b)+128))
+	if c4 == 0 {
+		goto B
+	}
+	lm = *(*int32)(unsafe.Add(a, uint32(c4)))
+	if 1073741823 < lm {
+		goto B
+	}
+	ln = lm + -1
+	*(*int32)(unsafe.Add(a, uint32(c4))) = ln
+	if ln != 0 {
+		goto B
+	}
+	m.Env.X_Py_Dealloc(m, c4)
+	a = m.M
+B:
+	c5 = *(*int32)(unsafe.Add(a, uint32(b)+132))
+	if c5 == 0 {
+		goto C
+	}
+	lo = *(*int32)(unsafe.Add(a, uint32(c5)))
+	if 1073741823 < lo {
+		goto C
+	}
+	lp = lo + -1
+	*(*int32)(unsafe.Add(a, uint32(c5))) = lp
+	if lp != 0 {
+		goto C
+	}
+	m.Env.X_Py_Dealloc(m, c5)
+	a = m.M
+C:
+	c6 = *(*int32)(unsafe.Add(a, uint32(b)+136))
+	if c6 == 0 {
+		bO = as
+		goto m
+	}
+	lq = *(*int32)(unsafe.Add(a, uint32(c6)))
+	if 1073741823 < lq {
+		bO = as
+		goto m
+	}
+	lr = lq + -1
+	*(*int32)(unsafe.Add(a, uint32(c6))) = lr
+	if lr != 0 {
+		bO = as
+		goto m
+	}
+	m.Env.X_Py_Dealloc(m, c6)
+	a = m.M
+	bO = as
+	goto m
+D:
+	k6 = *(*int32)(unsafe.Add(a, uint32(e)))
+	if 1073741823 < k6 {
+		goto Z
+	}
+	k7 = k6 + -1
+	*(*int32)(unsafe.Add(a, uint32(e))) = k7
+	if k7 != 0 {
+		goto Z
+	}
+	m.Env.X_Py_Dealloc(m, e)
+	a = m.M
+Z:
+	if bq == 0 {
+		goto E
+	}
+	k8 = *(*int32)(unsafe.Add(a, uint32(bq)))
+	if 1073741823 < k8 {
+		goto E
+	}
+	k9 = k8 + -1
+	*(*int32)(unsafe.Add(a, uint32(bq))) = k9
+	if k9 != 0 {
+		goto E
+	}
+	m.Env.X_Py_Dealloc(m, bq)
+	a = m.M
+E:
+	if bt == 0 {
+		goto F
+	}
+	la = *(*int32)(unsafe.Add(a, uint32(bt)))
+	if 1073741823 < la {
+		goto F
+	}
+	lb = la + -1
+	*(*int32)(unsafe.Add(a, uint32(bt))) = lb
+	if lb != 0 {
+		goto F
+	}
+	m.Env.X_Py_Dealloc(m, bt)
+	a = m.M
+F:
+	if bu == 0 {
+		goto G
+	}
+	lc = *(*int32)(unsafe.Add(a, uint32(bu)))
+	if 1073741823 < lc {
+		goto G
+	}
+	ld = lc + -1
+	*(*int32)(unsafe.Add(a, uint32(bu))) = ld
+	if ld != 0 {
+		goto G
+	}
+	m.Env.X_Py_Dealloc(m, bu)
+	a = m.M
+G:
+	if bs == 0 {
+		goto H
+	}
+	le = *(*int32)(unsafe.Add(a, uint32(bs)))
+	if 1073741823 < le {
+		goto H
+	}
+	lf = le + -1
+	*(*int32)(unsafe.Add(a, uint32(bs))) = lf
+	if lf != 0 {
+		goto H
+	}
+	m.Env.X_Py_Dealloc(m, bs)
+	a = m.M
+H:
+	if br == 0 {
+		as = bn
+		aP = bo
+		at = bp
+		goto j
+	}
+	lg = *(*int32)(unsafe.Add(a, uint32(br)))
+	if 1073741823 < lg {
+		as = bn
+		aP = bo
+		at = bp
+		goto j
+	}
+	lh = lg + -1
+	*(*int32)(unsafe.Add(a, uint32(br))) = lh
+	if lh != 0 {
+		as = bn
+		aP = bo
+		at = bp
+		goto j
+	}
+	m.Env.X_Py_Dealloc(m, br)
+	a = m.M
+	as = bn
+	aP = bo
+	at = bp
+	goto j
+aa:
+	bn = 0
+	bo = kZ
+	bp = k0
+	bq = k1
+	br = k2
+	bs = k3
+	bt = k4
+	bu = k5
+	goto D
+n:
+	kY = m.G1
+	Fn8579(m, kY+81395, c3, kY+1614)
+	a = m.M
+	kZ = cX
+	k0 = cY
+	k1 = cZ
+	k2 = 0
+	k3 = c0
+	k4 = c1
+	k5 = c2
+	goto aa
+o:
+	kW = *(*int32)(unsafe.Add(a, uint32(bf)))
+	if 1073741823 < kW {
+		cX = bg
+		cY = bh
+		cZ = bi
+		c0 = bj
+		c1 = bk
+		c2 = bl
+		c3 = bm
+		goto n
+	}
+	kX = kW + -1
+	*(*int32)(unsafe.Add(a, uint32(bf))) = kX
+	if kX != 0 {
+		cX = bg
+		cY = bh
+		cZ = bi
+		c0 = bj
+		c1 = bk
+		c2 = bl
+		c3 = bm
+		goto n
+	}
+	m.Env.X_Py_Dealloc(m, bf)
+	a = m.M
+	cX = bg
+	cY = bh
+	cZ = bi
+	c0 = bj
+	c1 = bk
+	c2 = bl
+	c3 = bm
+	goto n
+f:
+	if aH == 0 {
+		cX = aI
+		cY = aJ
+		cZ = aK
+		c0 = aL
+		c1 = aM
+		c2 = aN
+		c3 = aO
+		goto n
+	}
+	bf = aH
+	bg = aI
+	bh = aJ
+	bi = aK
+	bj = aL
+	bk = aM
+	bl = aN
+	bm = aO
+	goto o
+ab:
+	kU = *(*int32)(unsafe.Add(a, uint32(cV)))
+	if 1073741823 < kU {
+		aH = cO
+		aI = cP
+		aJ = cQ
+		aK = cR
+		aL = cS
+		aM = cT
+		aN = cU
+		aO = cW
+		goto f
+	}
+	kV = kU + -1
+	*(*int32)(unsafe.Add(a, uint32(cV))) = kV
+	if kV != 0 {
+		aH = cO
+		aI = cP
+		aJ = cQ
+		aK = cR
+		aL = cS
+		aM = cT
+		aN = cU
+		aO = cW
+		goto f
+	}
+	m.Env.X_Py_Dealloc(m, cV)
+	a = m.M
+	aH = cO
+	aI = cP
+	aJ = cQ
+	aK = cR
+	aL = cS
+	aM = cT
+	aN = cU
+	aO = cW
+	goto f
+ac:
+	if ex == 0 {
+		aH = eq
+		aI = er
+		aJ = es
+		aK = et
+		aL = eu
+		aM = ev
+		aN = ew
+		aO = ey
+		goto f
+	}
+	cO = eq
+	cP = er
+	cQ = es
+	cR = et
+	cS = eu
+	cT = ev
+	cU = ew
+	cV = ex
+	cW = ey
+	goto ab
+g:
+	kS = *(*int32)(unsafe.Add(a, uint32(ar)))
+	if 1073741823 < kS {
+		goto ad
+	}
+	kT = kS + -1
+	*(*int32)(unsafe.Add(a, uint32(ar))) = kT
+	if kT != 0 {
+		goto ad
+	}
+	m.Env.X_Py_Dealloc(m, ar)
+	a = m.M
+ad:
+	eq = a6
+	er = a7
+	es = be
+	et = a8
+	eu = a9
+	ev = ba
+	ew = bb
+	ex = bc
+	ey = bd
+	goto ac
+ae:
+	if ei != 0 {
 		goto bL
 	}
-	aW = W
-	aX = 816
-	aY = 0
+	aH = eh
+	aI = ej
+	aJ = ep
+	aK = ek
+	aL = el
+	aM = em
+	aN = en
+	aO = eo
 	goto f
+p:
+	kQ = *(*int32)(unsafe.Add(a, uint32(a5)))
+	if 1073741823 < kQ {
+		goto af
+	}
+	kR = kQ + -1
+	*(*int32)(unsafe.Add(a, uint32(a5))) = kR
+	if kR != 0 {
+		goto af
+	}
+	m.Env.X_Py_Dealloc(m, a5)
+	a = m.M
+af:
+	eh = cF
+	ei = cN
+	ej = cG
+	ek = cH
+	el = cI
+	em = cJ
+	en = cK
+	eo = cL
+	ep = cM
+	goto ae
+q:
+	kP = 0
+	cF = kP
+	a5 = cx
+	cG = cy
+	cH = cz
+	cI = cA
+	cJ = cB
+	cK = cC
+	cL = cD
+	cM = cE
+	cN = kP
+	goto p
+c:
+	eg = 0
+	cx = af
+	cy = d
+	cz = ag
+	cA = eg
+	cB = eg
+	cC = eg
+	cD = ah
+	cE = ai
+	goto q
+ag:
+	kK = *(*int32)(unsafe.Add(a, uint32(S)))
+	if 1073741823 < kK {
+		goto ah
+	}
+	kL = kK + -1
+	*(*int32)(unsafe.Add(a, uint32(S))) = kL
+	if kL != 0 {
+		goto ah
+	}
+	m.Env.X_Py_Dealloc(m, S)
+	a = m.M
+ah:
+	qr = m.G5
+	qs = Fn8578(m)
+	a = m.M
+	if qs != 0 {
+		kO = qr
+		goto bM
+	}
+	*(*int32)(unsafe.Add(a, uint32(b)+64)) = kJ
+	kM = m.G1
+	if au != 0 {
+		goto bN
+	}
+	kN = 29262
+bO:
+	*(*int32)(unsafe.Add(a, uint32(b)+68)) = kM + kN
+	qt = m.G34
+	qu = *(*int32)(unsafe.Add(a, uint32(qt)))
+	qv = m.Env.PyErr_Format(m, qu, kM+55352, b+64)
+	a = m.M
+	qw = m.G5
+	kO = qw
+bM:
+	cw = 0
+	eq = 0
+	er = d
+	es = kO
+	et = cw
+	eu = cw
+	ev = cw
+	ew = cw
+	ex = au
+	ey = 249
+	goto ac
+I:
+	ef = 0
+	a6 = d9
+	a7 = d
+	a8 = ef
+	ar = ea
+	a9 = eb
+	ba = ef
+	bb = ef
+	bc = ec
+	bd = ed
+	be = ee
+	goto g
+a:
+	kI = m.G1
+	Fn8579(m, kI+81395, h, kI+1614)
+	a = m.M
+	kZ = i
+	k0 = j
+	k1 = k
+	k2 = l
+	k3 = n
+	k4 = o
+	k5 = p
+	goto aa
+b:
+	d8 = 0
+	h = K
+	i = d
+	j = L
+	k = N
+	l = d8
+	n = d8
+	o = O
+	p = d8
+	goto a
+ai:
+	kH = 0
+	K = 254
+	L = kG
+	N = kH
+	O = kH
+	goto b
+J:
+	K = 256
+	L = cv
+	N = cv
+	O = d7
+	goto b
+aj:
+	h = kF
+	i = F
+	j = R
+	k = c
+	l = jz
+	n = P
+	o = f
+	p = Q
+	goto a
+r:
+	m.Env.X_Py_Dealloc(m, cn)
+	a = m.M
+	h = co
+	i = cp
+	j = cq
+	k = cr
+	l = 0
+	n = cs
+	o = ct
+	p = cu
+	goto a
+d:
+	pT = m.G1
+	jV = *(*int32)(unsafe.Add(a, uint32(pT)+uint32(_consts[58])))
+	if r == jV {
+		goto bP
+	}
+	jW = *(*int32)(unsafe.Add(a, uint32(r)+4))
+	pU = m.G27
+	if jW != pU {
+		goto bQ
+	}
+	pV = *(*int32)(unsafe.Add(a, uint32(r)+8))
+	d1 = pV & 1
+ak:
+	if d1 == 0 {
+		goto bR
+	}
+bP:
+	pY = m.G1
+	d2 = *(*int32)(unsafe.Add(a, uint32(pY)+uint32(_consts[63])))
+	pZ = m.G5
+	if d2 == pZ {
+		goto bS
+	}
+	jZ = *(*int32)(unsafe.Add(a, uint32(t)+4))
+	p0 = *(*int32)(unsafe.Add(a, uint32(jZ)+84))
+	p1 = m.G33
+	if jZ == p1 {
+		goto al
+	}
+	if p0&268435456 == 0 {
+		goto al
+	}
+bS:
+	p2 = m.Env.PyNumber_Remainder(m, d2, t)
+	a = m.M
+	a2 = p2
+bT:
+	d3 = 303
+	if a2 != 0 {
+		goto bU
+	}
+	aF = d3
+	aG = 0
+h:
+	h = aF
+	i = t
+	j = r
+	k = G
+	l = aG
+	n = H
+	o = I
+	p = J
+	goto a
+am:
+	m.Env.X_Py_Dealloc(m, jO)
+	a = m.M
+	G = jP
+	H = jQ
+	I = jR
+	J = jS
+	r = jT
+	t = jU
+	goto d
+an:
+	aA = *(*int32)(unsafe.Add(a, uint32(x)))
+	if ib != 0 {
+		goto bV
+	}
+	if 1073741823 < aA {
+		goto ao
+	}
+	ic = aA + -1
+	*(*int32)(unsafe.Add(a, uint32(x))) = ic
+	if ic != 0 {
+		goto ao
+	}
+	m.Env.X_Py_Dealloc(m, x)
+	a = m.M
+ao:
+	oJ = m.G1
+	dK = *(*int32)(unsafe.Add(a, uint32(oJ)+uint32(_consts[64])))
+	id = *(*int32)(unsafe.Add(a, uint32(dK)))
+	if 1073741823 < id {
+		C = dK
+		goto k
+	}
+	*(*int32)(unsafe.Add(a, uint32(dK))) = id + 1
+	oK = m.G1
+	oL = *(*int32)(unsafe.Add(a, uint32(oK)+uint32(_consts[64])))
+	C = oL
+k:
+	oM = *(*int32)(unsafe.Add(a, uint32(C)+4))
+	oN = m.G27
+	if oM != oN {
+		goto bW
+	}
+	ie = *(*int32)(unsafe.Add(a, uint32(C)))
+	if ie <= 1073741823 {
+		goto bX
+	}
+	q = C
+K:
+	ij = *(*int32)(unsafe.Add(a, uint32(d)))
+	if 1073741823 < ij {
+		goto ap
+	}
+	ik = ij + -1
+	*(*int32)(unsafe.Add(a, uint32(d))) = ik
+	if ik != 0 {
+		goto ap
+	}
+	m.Env.X_Py_Dealloc(m, d)
+	a = m.M
+ap:
+	il = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < il {
+		goto bY
+	}
+	*(*int32)(unsafe.Add(a, uint32(c))) = il + 1
+bY:
+	im = m.G1
+	oQ = *(*int32)(unsafe.Add(a, uint32(im)+uint32(_consts[65])))
+	*(*int32)(unsafe.Add(a, uint32(b)+116)) = oQ
+	oR = *(*int32)(unsafe.Add(a, uint32(im)+uint32(_consts[66])))
+	*(*int32)(unsafe.Add(a, uint32(b)+112)) = c
+	dM = 0
+	f = m.Env.PyObject_VectorcallMethod(m, oR, b+112, int32(-2147483646), dM)
+	a = m.M
+	in = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < in {
+		goto aq
+	}
+	io = in + -1
+	*(*int32)(unsafe.Add(a, uint32(c))) = io
+	if io != 0 {
+		goto aq
+	}
+	m.Env.X_Py_Dealloc(m, c)
+	a = m.M
+aq:
+	oS = m.G5
+	if f != 0 {
+		goto bZ
+	}
+	dN = 0
+	h = 259
+	i = q
+	j = oS
+	k = c
+	l = dN
+	n = dN
+	o = dN
+	p = dM
+	goto a
+i:
+	cc = 0
+	bn = e
+	bo = d
+	bp = aV
+	bq = aW
+	br = cc
+	bs = cc
+	bt = cc
+	bu = cc
+	goto D
+ar:
+	ia = 0
+	K = 292
+	L = g
+	N = ia
+	O = ia
+	goto b
+L:
+	dJ = 0
+	bf = dF
+	bg = d
+	bh = dG
+	bi = dJ
+	bj = dH
+	bk = dJ
+	bl = dJ
+	bm = dI
+	goto o
+as:
+	h9 = 0
+	K = 293
+	L = g
+	N = h9
+	O = h9
+	goto b
+s:
+	K = b9
+	L = ca
+	N = cb
+	O = 0
+	goto b
+t:
+	h8 = m.G1
+	Fn8579(m, h8+81395, 237, h8+1614)
+	a = m.M
+	as = 0
+	aP = d
+	at = g
+	goto j
+M:
+	*(*int32)(unsafe.Add(a, uint32(b)+120)) = eR
+	*(*int32)(unsafe.Add(a, uint32(b)+116)) = aR
+	*(*int32)(unsafe.Add(a, uint32(b)+112)) = 0
+	e6 = b + 116
+	e7 = m.G1
+	bY = *(*int32)(unsafe.Add(a, uint32(e7)+uint32(_consts[61])))
+	di = *(*int32)(unsafe.Add(a, uint32(bY)+4))
+	lP = *(*int32)(unsafe.Add(a, uint32(e7)+uint32(_consts[62])))
+	if di != lP {
+		goto b0
+	}
+	e8 = 24
+b1:
+	e9 = *(*int32)(unsafe.Add(a, uint32(bY+e8)))
+	if e9 == 0 {
+		goto at
+	}
+	lS = m.T0[e9].(func(*base.Module, int32, int32, int32, int32) int32)(m, bY, e6, -2147483646, 0)
+	a = m.M
+	T = lS
+b2:
+	fa = *(*int32)(unsafe.Add(a, uint32(aR)))
+	if 1073741823 < fa {
+		goto au
+	}
+	fb = fa + -1
+	*(*int32)(unsafe.Add(a, uint32(aR))) = fb
+	if fb != 0 {
+		goto au
+	}
+	m.Env.X_Py_Dealloc(m, aR)
+	a = m.M
+au:
+	if T == 0 {
+		goto t
+	}
+	fc = *(*int32)(unsafe.Add(a, uint32(T)))
+	if 1073741823 < fc {
+		goto b3
+	}
+	*(*int32)(unsafe.Add(a, uint32(T))) = fc + 1
+b3:
+	*(*int32)(unsafe.Add(a, uint32(b)+116)) = eR
+	lU = m.G1
+	lV = *(*int32)(unsafe.Add(a, uint32(lU)+uint32(_consts[67])))
+	*(*int32)(unsafe.Add(a, uint32(b)+112)) = T
+	e = m.Env.PyObject_VectorcallMethod(m, lV, b+112, int32(-2147483646), int32(0))
+	a = m.M
+	fd = *(*int32)(unsafe.Add(a, uint32(T)))
+	if 1073741823 < fd {
+		goto N
+	}
+	dj = fd + -1
+	*(*int32)(unsafe.Add(a, uint32(T))) = dj
+	if dj != 0 {
+		ff = dj
+		goto b4
+	}
+	m.Env.X_Py_Dealloc(m, T)
+	a = m.M
+	fe = *(*int32)(unsafe.Add(a, uint32(T)))
+	if 1073741823 < fe {
+		goto N
+	}
+	ff = fe
+b4:
+	fg = ff + -1
+	*(*int32)(unsafe.Add(a, uint32(T))) = fg
+	if fg != 0 {
+		goto N
+	}
+	m.Env.X_Py_Dealloc(m, T)
+	a = m.M
+N:
+	if e == 0 {
+		goto t
+	}
+	lW = m.G5
+	bZ = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	if g != lW {
+		goto b5
+	}
+	lX = m.G27
+	if bZ != lX {
+		goto b6
+	}
+	lY = m.G1
+	fh = *(*int32)(unsafe.Add(a, uint32(lY)+uint32(_consts[68])))
+	lZ = *(*int32)(unsafe.Add(a, uint32(e)+4))
+	fi = *(*int32)(unsafe.Add(a, uint32(lZ)+76))
+	if fi == 0 {
+		goto b7
+	}
+	l4 = m.T0[fi].(func(*base.Module, int32, int32, int32) int32)(m, e, fh, d)
+	a = m.M
+	fj = l4
+b8:
+	fk = 0
+	l6 = m.G5
+	if fk <= fj {
+		goto b9
+	}
+	K = 241
+	L = l6
+	N = fk
+	O = 0
+	goto b
+ca:
+	e4 = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if e4 == 0 {
+		goto cb
+	}
+	lM = m.G20
+	lN = *(*int32)(unsafe.Add(a, uint32(lM)))
+	lO = m.Env.PyErr_GivenExceptionMatches(m, e4, lN)
+	a = m.M
+	if lO == 0 {
+		goto t
+	}
+	m.Env.PyErr_Clear(m)
+	a = m.M
+cb:
+	e5 = Fn8575(m, dh)
+	a = m.M
+	if e5 == 0 {
+		goto t
+	}
+	aR = e5
+	goto M
+u:
+	eR = *(*int32)(unsafe.Add(a, uint32(b)+128))
+	eS = *(*int32)(unsafe.Add(a, uint32(d)))
+	if 1073741823 < eS {
+		goto cc
+	}
+	*(*int32)(unsafe.Add(a, uint32(d))) = eS + 1
+cc:
+	eT = *(*int32)(unsafe.Add(a, uint32(g)))
+	if 1073741823 < eT {
+		goto cd
+	}
+	*(*int32)(unsafe.Add(a, uint32(g))) = eT + 1
+cd:
+	eU = m.G1
+	lG = *(*int32)(unsafe.Add(a, uint32(eU)+uint32(_consts[59])))
+	dh = *(*int32)(unsafe.Add(a, uint32(eU)+uint32(_consts[60])))
+	lH = *(*int32)(unsafe.Add(a, uint32(dh)+12))
+	bv = m.Env.X_PyDict_GetItem_KnownHash(m, lG, dh, lH)
+	a = m.M
+	if bv == 0 {
+		goto ca
+	}
+	eV = *(*int32)(unsafe.Add(a, uint32(bv)))
+	if 1073741823 < eV {
+		aR = bv
+		goto M
+	}
+	*(*int32)(unsafe.Add(a, uint32(bv))) = eV + 1
+	aR = bv
+	goto M
+U:
+	switch l2 + -1 {
+	case 0:
+		dd = 0
+		de = bP
+		goto av
+	case 1:
+		eL = bP
+		goto aw
+	case 2:
+		goto ce
+	default:
+		goto bE
+	}
+x:
+	bS = *(*int32)(unsafe.Add(a, uint32(b)+128))
+	if bS == 0 {
+		goto l
+	}
+	eI = *(*int32)(unsafe.Add(a, uint32(bS)))
+	if 1073741823 < eI {
+		goto l
+	}
+	eJ = eI + -1
+	*(*int32)(unsafe.Add(a, uint32(bS))) = eJ
+	if eJ != 0 {
+		goto l
+	}
+	m.Env.X_Py_Dealloc(m, bS)
+	a = m.M
+	goto l
+V:
+	lu = m.G1
+	lv = Fn8680(m, l3, l1+l2<<2, b+112, b+128, l2, c7, lu+81598)
+	a = m.M
+	if lv < 0 {
+		goto x
+	}
+	eD = *(*int32)(unsafe.Add(a, uint32(b)+132))
+	if eD != 0 {
+		db = eD
+		goto cf
+	}
+	lw = m.G1
+	bQ = *(*int32)(unsafe.Add(a, uint32(lw)+uint32(_consts[58])))
+	eE = *(*int32)(unsafe.Add(a, uint32(bQ)))
+	if 1073741823 < eE {
+		goto cg
+	}
+	*(*int32)(unsafe.Add(a, uint32(bQ))) = eE + 1
+cg:
+	*(*int32)(unsafe.Add(a, uint32(b)+132)) = bQ
+	db = bQ
+cf:
+	eF = *(*int32)(unsafe.Add(a, uint32(b)+136))
+	if eF != 0 {
+		dc = eF
+		goto ch
+	}
+	lx = m.G5
+	eG = *(*int32)(unsafe.Add(a, uint32(lx)))
+	if 1073741823 < eG {
+		goto ci
+	}
+	ly = m.G5
+	*(*int32)(unsafe.Add(a, uint32(ly))) = eG + 1
+ci:
+	eH = m.G5
+	*(*int32)(unsafe.Add(a, uint32(b)+136)) = eH
+	dc = eH
+ch:
+	if l2 != 0 {
+		d = db
+		g = dc
+		goto u
+	}
+	lz = *(*int32)(unsafe.Add(a, uint32(b)+128))
+	if lz != 0 {
+		d = db
+		g = dc
+		goto u
+	}
+	*(*int32)(unsafe.Add(a, uint32(b+96))) = 0
+	*(*int32)(unsafe.Add(a, uint32(b)+88)) = 1
+	bR = m.G1
+	*(*int32)(unsafe.Add(a, uint32(b)+80)) = bR + 81598
+	*(*int32)(unsafe.Add(a, uint32(b)+84)) = bR + 8549
+	*(*int32)(unsafe.Add(a, uint32(b)+92)) = bR + 107070
+	lA = m.G16
+	lB = *(*int32)(unsafe.Add(a, uint32(lA)))
+	lC = m.Env.PyErr_Format(m, lB, bR+106450, b+80)
+	a = m.M
+	goto x
+W:
+	da = *(*int32)(unsafe.Add(a, uint32(l1)))
+	eC = *(*int32)(unsafe.Add(a, uint32(da)))
+	if 1073741823 < eC {
+		goto cj
+	}
+	*(*int32)(unsafe.Add(a, uint32(da))) = eC + 1
+cj:
+	*(*int32)(unsafe.Add(a, uint32(b)+128)) = da
+	goto V
+X:
+	c9 = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	eB = *(*int32)(unsafe.Add(a, uint32(c9)))
+	if 1073741823 < eB {
+		goto ck
+	}
+	*(*int32)(unsafe.Add(a, uint32(c9))) = eB + 1
+ck:
+	*(*int32)(unsafe.Add(a, uint32(b)+132)) = c9
+	goto W
+bD:
+	c8 = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	eA = *(*int32)(unsafe.Add(a, uint32(c8)))
+	if 1073741823 < eA {
+		goto cl
+	}
+	*(*int32)(unsafe.Add(a, uint32(c8))) = eA + 1
+cl:
+	*(*int32)(unsafe.Add(a, uint32(b)+136)) = c8
+	goto X
+av:
+	df = *(*int32)(unsafe.Add(a, uint32(l1)))
+	eN = *(*int32)(unsafe.Add(a, uint32(df)))
+	if 1073741823 < eN {
+		goto cm
+	}
+	*(*int32)(unsafe.Add(a, uint32(df))) = eN + 1
+cm:
+	*(*int32)(unsafe.Add(a, uint32(b)+128)) = df
+	if dd != 0 {
+		dg = dd
+		goto cn
+	}
+	lD = m.G1
+	bV = *(*int32)(unsafe.Add(a, uint32(lD)+uint32(_consts[58])))
+	eO = *(*int32)(unsafe.Add(a, uint32(bV)))
+	if 1073741823 < eO {
+		goto co
+	}
+	*(*int32)(unsafe.Add(a, uint32(bV))) = eO + 1
+co:
+	*(*int32)(unsafe.Add(a, uint32(b)+132)) = bV
+	dg = bV
+cn:
+	if de != 0 {
+		d = dg
+		g = de
+		goto u
+	}
+	lE = m.G5
+	eP = *(*int32)(unsafe.Add(a, uint32(lE)))
+	if 1073741823 < eP {
+		goto cp
+	}
+	lF = m.G5
+	*(*int32)(unsafe.Add(a, uint32(lF))) = eP + 1
+cp:
+	eQ = m.G5
+	*(*int32)(unsafe.Add(a, uint32(b)+136)) = eQ
+	d = dg
+	g = eQ
+	goto u
+aw:
+	bU = *(*int32)(unsafe.Add(a, uint32(l1)+4))
+	eM = *(*int32)(unsafe.Add(a, uint32(bU)))
+	if 1073741823 < eM {
+		goto cq
+	}
+	*(*int32)(unsafe.Add(a, uint32(bU))) = eM + 1
+cq:
+	*(*int32)(unsafe.Add(a, uint32(b)+132)) = bU
+	dd = bU
+	de = eL
+	goto av
+ce:
+	bT = *(*int32)(unsafe.Add(a, uint32(l1)+8))
+	eK = *(*int32)(unsafe.Add(a, uint32(bT)))
+	if 1073741823 < eK {
+		goto cr
+	}
+	*(*int32)(unsafe.Add(a, uint32(bT))) = eK + 1
+cr:
+	*(*int32)(unsafe.Add(a, uint32(b)+136)) = bT
+	eL = bT
+	goto aw
+bF:
+	eW = aQ + 8549
+	goto bG
+bH:
+	eX = 1
+	goto bI
+bJ:
+	eY = aQ + 107070
+	goto bK
+at:
+	lT = m.Env.PyObject_VectorcallDict(m, bY, e6, int32(-2147483646), int32(0))
+	a = m.M
+	T = lT
+	goto b2
+b0:
+	lQ = int32(*(*uint8)(unsafe.Add(a, uint32(di)+85)))
+	if lQ&8 == 0 {
+		goto at
+	}
+	lR = *(*int32)(unsafe.Add(a, uint32(di)+28))
+	e8 = lR
+	goto b1
+b5:
+	n4 = m.G27
+	if bZ != n4 {
+		goto ax
+	}
+	n5 = *(*int32)(unsafe.Add(a, uint32(g)+4))
+	n6 = m.G27
+	if n5 != n6 {
+		goto ax
+	}
+	b4 = 0
+	G = b4
+	H = b4
+	I = b4
+	J = b4
+	r = g
+	t = d
+	goto d
+b6:
+	md = m.G25
+	if bZ == md {
+		goto ay
+	}
+	me = m.G25
+	mf = m.Env.PyType_IsSubtype(m, bZ, me)
+	a = m.M
+	if mf != 0 {
+		goto ay
+	}
+	ft = 0
+	mg = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	fu = *(*int32)(unsafe.Add(a, uint32(mg)+84))
+	if fu < ft {
+		gc = fu
+		goto az
+	}
+	mh = m.G1
+	mi = *(*int32)(unsafe.Add(a, uint32(mh)+uint32(_consts[69])))
+	mj = m.Env.PyObject_HasAttrWithError(m, d, mi)
+	a = m.M
+	mk = m.G5
+	b0 = 0
+	switch mj + 1 {
+	case 0:
+		h = 247
+		i = d
+		j = mk
+		k = ft
+		l = b0
+		n = b0
+		o = b0
+		p = b0
+		goto a
+	case 1:
+		goto cs
+	default:
+	}
+ay:
+	fv = *(*int32)(unsafe.Add(a, uint32(d)))
+	if 1073741823 < fv {
+		goto ct
+	}
+	*(*int32)(unsafe.Add(a, uint32(d))) = fv + 1
+ct:
+	dk = 0
+	*(*int32)(unsafe.Add(a, uint32(b)+116)) = dk
+	ml = m.G1
+	mm = *(*int32)(unsafe.Add(a, uint32(ml)+uint32(_consts[69])))
+	*(*int32)(unsafe.Add(a, uint32(b)+112)) = d
+	s = m.Env.PyObject_VectorcallMethod(m, mm, b+112, int32(-2147483647), dk)
+	a = m.M
+	fw = *(*int32)(unsafe.Add(a, uint32(d)))
+	if 1073741823 < fw {
+		goto aA
+	}
+	fx = fw + -1
+	*(*int32)(unsafe.Add(a, uint32(d))) = fx
+	if fx != 0 {
+		goto aA
+	}
+	m.Env.X_Py_Dealloc(m, d)
+	a = m.M
+aA:
+	mn = m.G5
+	if s != 0 {
+		goto cu
+	}
+	K = 249
+	L = mn
+	N = dk
+	O = 0
+	goto b
+b7:
+	l5 = m.Env.PyObject_SetAttr(m, e, fh, d)
+	a = m.M
+	fj = l5
+	goto b8
+b9:
+	fl = m.G1
+	fm = *(*int32)(unsafe.Add(a, uint32(fl)+uint32(_consts[70])))
+	fn = *(*int32)(unsafe.Add(a, uint32(fl)+uint32(_consts[71])))
+	l7 = *(*int32)(unsafe.Add(a, uint32(e)+4))
+	fo = *(*int32)(unsafe.Add(a, uint32(l7)+76))
+	if fo == 0 {
+		goto cv
+	}
+	l8 = m.T0[fo].(func(*base.Module, int32, int32, int32) int32)(m, e, fn, fm)
+	a = m.M
+	fp = l8
+cw:
+	fq = 0
+	ma = m.G5
+	if fq <= fp {
+		goto cx
+	}
+	K = 242
+	L = ma
+	N = fq
+	O = 0
+	goto b
+cv:
+	l9 = m.Env.PyObject_SetAttr(m, e, fn, fm)
+	a = m.M
+	fp = l9
+	goto cw
+cx:
+	fr = *(*int32)(unsafe.Add(a, uint32(e)))
+	fs = 0
+	mb = m.G5
+	if 1073741823 < fr {
+		aV = mb
+		aW = fs
+		goto i
+	}
+	*(*int32)(unsafe.Add(a, uint32(e))) = fr + 1
+	mc = m.G5
+	aV = mc
+	aW = fs
+	goto i
+az:
+	if gc&268435456 == 0 {
+		goto cy
+	}
+	gd = m.G1
+	mU = *(*int32)(unsafe.Add(a, uint32(gd)+uint32(_consts[59])))
+	dq = *(*int32)(unsafe.Add(a, uint32(gd)+uint32(_consts[72])))
+	mV = *(*int32)(unsafe.Add(a, uint32(dq)+12))
+	bA = m.Env.X_PyDict_GetItem_KnownHash(m, mU, dq, mV)
+	a = m.M
+	if bA == 0 {
+		goto cz
+	}
+	ge = *(*int32)(unsafe.Add(a, uint32(bA)))
+	if 1073741823 < ge {
+		X = bA
+		goto aB
+	}
+	*(*int32)(unsafe.Add(a, uint32(bA))) = ge + 1
+	X = bA
+aB:
+	m1 = m.G1
+	gh = *(*int32)(unsafe.Add(a, uint32(m1)+uint32(_consts[73])))
+	m2 = *(*int32)(unsafe.Add(a, uint32(X)+4))
+	gi = *(*int32)(unsafe.Add(a, uint32(m2)+72))
+	if gi == 0 {
+		goto cA
+	}
+	m3 = m.T0[gi].(func(*base.Module, int32, int32) int32)(m, X, gh)
+	a = m.M
+	Y = m3
+cB:
+	m5 = m.G5
+	if Y != 0 {
+		goto cC
+	}
+	bB = 0
+	cO = bB
+	cP = d
+	cQ = m5
+	cR = bB
+	cS = bB
+	cT = bB
+	cU = bB
+	cV = X
+	cW = 254
+	goto ab
+cs:
+	mS = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	mT = *(*int32)(unsafe.Add(a, uint32(mS)+84))
+	gc = mT
+	goto az
+cu:
+	fy = *(*int32)(unsafe.Add(a, uint32(s)+4))
+	mo = m.G13
+	if fy == mo {
+		goto cD
+	}
+	mp = m.G11
+	if fy != mp {
+		goto cE
+	}
+	fz = *(*int32)(unsafe.Add(a, uint32(s)+8))
+	if fz != 2 {
+		bw = fz
+		goto aC
+	}
+	fA = *(*int32)(unsafe.Add(a, uint32(s)+12))
+	b1 = *(*int32)(unsafe.Add(a, uint32(fA)))
+	fB = *(*int32)(unsafe.Add(a, uint32(b1)))
+	if 1073741823 < fB {
+		fC = fA
+		goto cF
+	}
+	*(*int32)(unsafe.Add(a, uint32(b1))) = fB + 1
+	mq = *(*int32)(unsafe.Add(a, uint32(s)+12))
+	fC = mq
+cF:
+	dl = *(*int32)(unsafe.Add(a, uint32(fC)+4))
+	fD = *(*int32)(unsafe.Add(a, uint32(dl)))
+	if fD <= 1073741823 {
+		fK = fD
+		do = dl
+		fL = b1
+		goto aD
+	}
+	bx = dl
+	by = b1
+aE:
+	fM = *(*int32)(unsafe.Add(a, uint32(s)))
+	if 1073741823 < fM {
+		U = bx
+		V = by
+		goto v
+	}
+	fN = fM + -1
+	*(*int32)(unsafe.Add(a, uint32(s))) = fN
+	if fN == 0 {
+		fT = s
+		fU = bx
+		fV = by
+		goto aF
+	}
+	U = bx
+	V = by
+v:
+	mG = m.G1
+	fW = *(*int32)(unsafe.Add(a, uint32(mG)+uint32(_consts[68])))
+	mH = *(*int32)(unsafe.Add(a, uint32(e)+4))
+	fX = *(*int32)(unsafe.Add(a, uint32(mH)+76))
+	if fX == 0 {
+		goto cG
+	}
+	mI = m.T0[fX].(func(*base.Module, int32, int32, int32) int32)(m, e, fW, V)
+	a = m.M
+	fY = mI
+cH:
+	fZ = 0
+	mK = m.G5
+	f0 = 249
+	if fZ <= fY {
+		goto cI
+	}
+	d9 = fZ
+	ea = U
+	eb = 0
+	ec = V
+	ed = f0
+	ee = mK
+	goto I
+aF:
+	m.Env.X_Py_Dealloc(m, fT)
+	a = m.M
+	U = fU
+	V = fV
+	goto v
+cE:
+	mB = m.G5
+	S = m.Env.PyObject_GetIter(m, s)
+	a = m.M
+	if S != 0 {
+		goto cJ
+	}
+	af = s
+	ag = 0
+	ah = 249
+	ai = mB
+	goto c
+aD:
+	*(*int32)(unsafe.Add(a, uint32(do))) = fK + 1
+	bx = do
+	by = fL
+	goto aE
+cK:
+	b2 = *(*int32)(unsafe.Add(a, uint32(s)+16))
+	fI = *(*int32)(unsafe.Add(a, uint32(b2)))
+	if 1073741823 < fI {
+		goto cL
+	}
+	*(*int32)(unsafe.Add(a, uint32(b2))) = fI + 1
+cL:
+	dn = *(*int32)(unsafe.Add(a, uint32(s)+20))
+	fJ = *(*int32)(unsafe.Add(a, uint32(dn)))
+	if 1073741824 <= fJ {
+		bx = dn
+		by = b2
+		goto aE
+	}
+	fK = fJ
+	do = dn
+	fL = b2
+	goto aD
+aC:
+	if bw < 3 {
+		goto cM
+	}
+	*(*int32)(unsafe.Add(a, uint32(b)+32)) = 2
+	mr = m.G1
+	ms = m.G34
+	mt = *(*int32)(unsafe.Add(a, uint32(ms)))
+	mu = m.Env.PyErr_Format(m, mt, mr+106534, b+32)
+	a = m.M
+	mv = m.G5
+	af = s
+	ag = 0
+	ah = 249
+	ai = mv
+	goto c
+cD:
+	fE = *(*int32)(unsafe.Add(a, uint32(s)+8))
+	if fE == 2 {
+		goto cK
+	}
+	bw = fE
+	goto aC
+cM:
+	dm = 0
+	fF = 249
+	mw = m.G5
+	if bw < dm {
+		af = s
+		ag = dm
+		ah = fF
+		ai = mw
+		goto c
+	}
+	*(*int32)(unsafe.Add(a, uint32(b)+48)) = bw
+	fG = m.G1
+	if bw == 1 {
+		goto cN
+	}
+	fH = 29262
+cO:
+	*(*int32)(unsafe.Add(a, uint32(b)+52)) = fG + fH
+	mx = m.G34
+	my = *(*int32)(unsafe.Add(a, uint32(mx)))
+	mz = m.Env.PyErr_Format(m, my, fG+55352, b+48)
+	a = m.M
+	mA = m.G5
+	af = s
+	ag = dm
+	ah = fF
+	ai = mA
+	goto c
+cN:
+	fH = 107070
+	goto cO
+cJ:
+	fO = *(*int32)(unsafe.Add(a, uint32(s)))
+	if 1073741823 < fO {
+		goto aG
+	}
+	fP = fO + -1
+	*(*int32)(unsafe.Add(a, uint32(s))) = fP
+	if fP != 0 {
+		goto aG
+	}
+	m.Env.X_Py_Dealloc(m, s)
+	a = m.M
+aG:
+	mC = *(*int32)(unsafe.Add(a, uint32(S)+4))
+	dp = *(*int32)(unsafe.Add(a, uint32(mC)+112))
+	au = m.T0[dp].(func(*base.Module, int32) int32)(m, S)
+	a = m.M
+	if au == 0 {
+		kJ = 0
+		goto ag
+	}
+	bz = m.T0[dp].(func(*base.Module, int32) int32)(m, S)
+	a = m.M
+	if bz == 0 {
+		kJ = 1
+		goto ag
+	}
+	fQ = 0
+	mD = m.T0[dp].(func(*base.Module, int32) int32)(m, S)
+	a = m.M
+	mE = Fn8573(m, mD, 2)
+	a = m.M
+	mF = m.G5
+	if !(fQ <= mE) {
+		d9 = S
+		ea = bz
+		eb = fQ
+		ec = au
+		ed = 249
+		ee = mF
+		goto I
+	}
+	fR = *(*int32)(unsafe.Add(a, uint32(S)))
+	if 1073741823 < fR {
+		U = bz
+		V = au
+		goto v
+	}
+	fS = fR + -1
+	*(*int32)(unsafe.Add(a, uint32(S))) = fS
+	if fS != 0 {
+		U = bz
+		V = au
+		goto v
+	}
+	fT = S
+	fU = bz
+	fV = au
+	goto aF
+cG:
+	mJ = m.Env.PyObject_SetAttr(m, e, fW, V)
+	a = m.M
+	fY = mJ
+	goto cH
+cI:
+	f1 = *(*int32)(unsafe.Add(a, uint32(V)))
+	if 1073741823 < f1 {
+		goto aH
+	}
+	f2 = f1 + -1
+	*(*int32)(unsafe.Add(a, uint32(V))) = f2
+	if f2 != 0 {
+		goto aH
+	}
+	m.Env.X_Py_Dealloc(m, V)
+	a = m.M
+aH:
+	mL = m.G1
+	f3 = *(*int32)(unsafe.Add(a, uint32(mL)+uint32(_consts[71])))
+	mM = *(*int32)(unsafe.Add(a, uint32(e)+4))
+	f4 = *(*int32)(unsafe.Add(a, uint32(mM)+76))
+	if f4 == 0 {
+		goto cP
+	}
+	mN = m.T0[f4].(func(*base.Module, int32, int32, int32) int32)(m, e, f3, U)
+	a = m.M
+	f5 = mN
+cQ:
+	f6 = 0
+	mP = m.G5
+	if f6 <= f5 {
+		goto cR
+	}
+	f7 = 0
+	d9 = f6
+	ea = U
+	eb = f7
+	ec = f7
+	ed = f0
+	ee = mP
+	goto I
+cP:
+	mO = m.Env.PyObject_SetAttr(m, e, f3, U)
+	a = m.M
+	f5 = mO
+	goto cQ
+cR:
+	f8 = *(*int32)(unsafe.Add(a, uint32(U)))
+	if 1073741823 < f8 {
+		goto aI
+	}
+	f9 = f8 + -1
+	*(*int32)(unsafe.Add(a, uint32(U))) = f9
+	if f9 != 0 {
+		goto aI
+	}
+	m.Env.X_Py_Dealloc(m, U)
+	a = m.M
+aI:
+	ga = *(*int32)(unsafe.Add(a, uint32(e)))
+	gb = 0
+	mQ = m.G5
+	if 1073741823 < ga {
+		aV = mQ
+		aW = gb
+		goto i
+	}
+	*(*int32)(unsafe.Add(a, uint32(e))) = ga + 1
+	mR = m.G5
+	aV = mR
+	aW = gb
+	goto i
+cy:
+	nt = m.G1
+	nu = *(*int32)(unsafe.Add(a, uint32(nt)+uint32(_consts[74])))
+	nv = m.G5
+	ak = Fn8563(m, nu)
+	a = m.M
+	if ak != 0 {
+		goto cS
+	}
+	gL = 0
+	K = 280
+	L = nv
+	N = gL
+	O = gL
+	goto b
+cz:
+	gf = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if gf == 0 {
+		goto cT
+	}
+	mW = m.G20
+	mX = *(*int32)(unsafe.Add(a, uint32(mW)))
+	mY = m.G5
+	mZ = m.Env.PyErr_GivenExceptionMatches(m, gf, mX)
+	a = m.M
+	if mZ == 0 {
+		kG = mY
+		goto ai
+	}
+	m.Env.PyErr_Clear(m)
+	a = m.M
+cT:
+	m0 = m.G5
+	gg = Fn8575(m, dq)
+	a = m.M
+	if gg == 0 {
+		kG = m0
+		goto ai
+	}
+	X = gg
+	goto aB
+cA:
+	m4 = m.Env.PyObject_GetAttr(m, X, gh)
+	a = m.M
+	Y = m4
+	goto cB
+cC:
+	gj = *(*int32)(unsafe.Add(a, uint32(X)))
+	if 1073741823 < gj {
+		goto aJ
+	}
+	gk = gj + -1
+	*(*int32)(unsafe.Add(a, uint32(X))) = gk
+	if gk != 0 {
+		goto aJ
+	}
+	m.Env.X_Py_Dealloc(m, X)
+	a = m.M
+aJ:
+	m6 = *(*int32)(unsafe.Add(a, uint32(Y)+4))
+	m7 = m.G32
+	if m6 == m7 {
+		goto cU
+	}
+	gq = b + 116
+	bC = Y
+	aS = 0
+	gr = -2147483647
+cV:
+	*(*int32)(unsafe.Add(a, uint32(b)+116)) = d
+	*(*int32)(unsafe.Add(a, uint32(b)+112)) = aS
+	c = Fn8565(m, bC, gq, gr)
+	a = m.M
+	if aS == 0 {
+		goto O
+	}
+	gs = *(*int32)(unsafe.Add(a, uint32(aS)))
+	if 1073741823 < gs {
+		goto O
+	}
+	gt = gs + -1
+	*(*int32)(unsafe.Add(a, uint32(aS))) = gt
+	if gt != 0 {
+		goto O
+	}
+	m.Env.X_Py_Dealloc(m, aS)
+	a = m.M
+O:
+	gu = *(*int32)(unsafe.Add(a, uint32(bC)))
+	if 1073741823 < gu {
+		goto aK
+	}
+	gv = gu + -1
+	*(*int32)(unsafe.Add(a, uint32(bC))) = gv
+	if gv != 0 {
+		goto aK
+	}
+	m.Env.X_Py_Dealloc(m, bC)
+	a = m.M
+aK:
+	gw = 0
+	m8 = m.G5
+	if c != 0 {
+		goto cW
+	}
+	K = 254
+	L = m8
+	N = 0
+	O = gw
+	goto b
+cU:
+	dr = *(*int32)(unsafe.Add(a, uint32(Y)+8))
+	ds = *(*int32)(unsafe.Add(a, uint32(Y)+12))
+	gl = *(*int32)(unsafe.Add(a, uint32(ds)))
+	if 1073741823 < gl {
+		goto cX
+	}
+	*(*int32)(unsafe.Add(a, uint32(ds))) = gl + 1
+cX:
+	gm = *(*int32)(unsafe.Add(a, uint32(dr)))
+	if 1073741823 < gm {
+		goto cY
+	}
+	*(*int32)(unsafe.Add(a, uint32(dr))) = gm + 1
+cY:
+	gn = *(*int32)(unsafe.Add(a, uint32(Y)))
+	if 1073741823 < gn {
+		goto aL
+	}
+	gp = gn + -1
+	*(*int32)(unsafe.Add(a, uint32(Y))) = gp
+	if gp != 0 {
+		goto aL
+	}
+	m.Env.X_Py_Dealloc(m, Y)
+	a = m.M
+aL:
+	gq = b + 112
+	bC = dr
+	aS = ds
+	gr = 2
+	goto cV
+cW:
+	m9 = m.G5
+	if c != m9 {
+		goto cZ
+	}
+	na = m.G1
+	dt = *(*int32)(unsafe.Add(a, uint32(na)+uint32(_consts[75])))
+	nb = m.G5
+	if dt == nb {
+		goto c0
+	}
+	gx = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	nc = *(*int32)(unsafe.Add(a, uint32(gx)+84))
+	nd = m.G33
+	if gx == nd {
+		goto aM
+	}
+	if nc&268435456 == 0 {
+		goto aM
+	}
+c0:
+	ne = m.Env.PyNumber_Remainder(m, dt, d)
+	a = m.M
+	aT = ne
+c1:
+	ng = m.G5
+	if aT == 0 {
+		cv = ng
+		d7 = gw
+		goto J
+	}
+	gy = 0
+	*(*int32)(unsafe.Add(a, uint32(b)+112)) = gy
+	*(*int32)(unsafe.Add(a, uint32(b)+116)) = aT
+	nh = m.G34
+	ni = *(*int32)(unsafe.Add(a, uint32(nh)))
+	bD = Fn8565(m, ni, b+116, -2147483647)
+	a = m.M
+	gz = *(*int32)(unsafe.Add(a, uint32(aT)))
+	if 1073741823 < gz {
+		goto aN
+	}
+	gA = gz + -1
+	*(*int32)(unsafe.Add(a, uint32(aT))) = gA
+	if gA != 0 {
+		goto aN
+	}
+	m.Env.X_Py_Dealloc(m, aT)
+	a = m.M
+aN:
+	nj = m.G5
+	if bD == 0 {
+		cv = nj
+		d7 = gy
+		goto J
+	}
+	du = 0
+	Fn8611(m, bD, du, du)
+	a = m.M
+	gB = *(*int32)(unsafe.Add(a, uint32(bD)))
+	nk = m.G5
+	if 1073741823 < gB {
+		cv = nk
+		d7 = du
+		goto J
+	}
+	gC = gB + -1
+	*(*int32)(unsafe.Add(a, uint32(bD))) = gC
+	gD = 256
+	aj = 0
+	b3 = m.G5
+	if gC == aj {
+		cn = bD
+		co = gD
+		cp = d
+		cq = b3
+		cr = b3
+		cs = aj
+		ct = aj
+		cu = aj
+		goto r
+	}
+	h = gD
+	i = d
+	j = b3
+	k = b3
+	l = aj
+	n = aj
+	o = aj
+	p = aj
+	goto a
+cZ:
+	gE = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < gE {
+		goto c2
+	}
+	*(*int32)(unsafe.Add(a, uint32(c))) = gE + 1
+c2:
+	gF = m.G1
+	nl = *(*int32)(unsafe.Add(a, uint32(gF)+uint32(_consts[76])))
+	*(*int32)(unsafe.Add(a, uint32(b)+116)) = nl
+	nm = *(*int32)(unsafe.Add(a, uint32(gF)+uint32(_consts[66])))
+	*(*int32)(unsafe.Add(a, uint32(b)+112)) = c
+	gG = 0
+	x = m.Env.PyObject_VectorcallMethod(m, nm, b+112, int32(-2147483646), gG)
+	a = m.M
+	gH = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < gH {
+		goto aO
+	}
+	gI = gH + -1
+	*(*int32)(unsafe.Add(a, uint32(c))) = gI
+	if gI != 0 {
+		goto aO
+	}
+	m.Env.X_Py_Dealloc(m, c)
+	a = m.M
+aO:
+	nn = m.G5
+	if x != 0 {
+		goto c3
+	}
+	K = 258
+	L = nn
+	N = c
+	O = gG
+	goto b
+aM:
+	nf = m.Env.PyUnicode_Format(m, dt, d)
+	a = m.M
+	aT = nf
+	goto c1
+c3:
+	no = m.G26
+	if x == no {
+		goto aP
+	}
+	np = m.G14
+	if x == np {
+		goto aP
+	}
+	nq = m.G5
+	if x != nq {
+		goto c4
+	}
+aP:
+	nr = m.G26
+	ib = base.B2i32(x == nr)
+	goto an
+c4:
+	gJ = 0
+	gK = m.Env.PyObject_IsTrue(m, x)
+	a = m.M
+	ns = m.G5
+	if gJ <= gK {
+		ib = gK
+		goto an
+	}
+	dv = 0
+	eh = dv
+	ei = x
+	ej = d
+	ek = c
+	el = dv
+	em = gJ
+	en = dv
+	eo = 258
+	ep = ns
+	goto ae
+cS:
+	nw = m.G1
+	gM = *(*int32)(unsafe.Add(a, uint32(nw)+uint32(_consts[77])))
+	nx = *(*int32)(unsafe.Add(a, uint32(ak)+4))
+	gN = *(*int32)(unsafe.Add(a, uint32(nx)+72))
+	if gN == 0 {
+		goto c5
+	}
+	ny = m.T0[gN].(func(*base.Module, int32, int32) int32)(m, ak, gM)
+	a = m.M
+	av = ny
+c6:
+	nA = m.G5
+	if av != 0 {
+		goto c7
+	}
+	dF = ak
+	dG = nA
+	dH = 0
+	dI = 280
+	goto L
+c5:
+	nz = m.Env.PyObject_GetAttr(m, ak, gM)
+	a = m.M
+	av = nz
+	goto c6
+c7:
+	gO = *(*int32)(unsafe.Add(a, uint32(ak)))
+	if 1073741823 < gO {
+		goto aQ
+	}
+	gP = gO + -1
+	*(*int32)(unsafe.Add(a, uint32(ak))) = gP
+	if gP != 0 {
+		goto aQ
+	}
+	m.Env.X_Py_Dealloc(m, ak)
+	a = m.M
+aQ:
+	gQ = m.Env.PyObject_IsInstance(m, d, av)
+	a = m.M
+	nB = m.G5
+	if gQ == -1 {
+		af = av
+		ag = 0
+		ah = 280
+		ai = nB
+		goto c
+	}
+	gR = *(*int32)(unsafe.Add(a, uint32(av)))
+	if 1073741823 < gR {
+		goto aR
+	}
+	gS = gR + -1
+	*(*int32)(unsafe.Add(a, uint32(av))) = gS
+	if gS != 0 {
+		goto aR
+	}
+	m.Env.X_Py_Dealloc(m, av)
+	a = m.M
+aR:
+	if gQ == 0 {
+		goto c8
+	}
+	nC = m.G1
+	gT = *(*int32)(unsafe.Add(a, uint32(nC)+uint32(_consts[78])))
+	nD = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	gU = *(*int32)(unsafe.Add(a, uint32(nD)+72))
+	if gU == 0 {
+		goto c9
+	}
+	nE = m.T0[gU].(func(*base.Module, int32, int32) int32)(m, d, gT)
+	a = m.M
+	al = nE
+da:
+	nG = m.G5
+	if al != 0 {
+		goto db
+	}
+	gV = 0
+	K = 281
+	L = nG
+	N = gV
+	O = gV
+	goto b
+c8:
+	dw = 0
+	*(*int32)(unsafe.Add(a, uint32(b)+112)) = dw
+	nY = m.G1
+	nZ = *(*int32)(unsafe.Add(a, uint32(nY)+uint32(_consts[79])))
+	*(*int32)(unsafe.Add(a, uint32(b)+116)) = nZ
+	n0 = m.G16
+	n1 = *(*int32)(unsafe.Add(a, uint32(n0)))
+	bE = Fn8565(m, n1, b+116, -2147483647)
+	a = m.M
+	hd = 286
+	n2 = m.G5
+	if bE == dw {
+		b9 = hd
+		ca = n2
+		cb = dw
+		goto s
+	}
+	dx = 0
+	Fn8611(m, bE, dx, dx)
+	a = m.M
+	he = *(*int32)(unsafe.Add(a, uint32(bE)))
+	n3 = m.G5
+	if 1073741823 < he {
+		b9 = hd
+		ca = n3
+		cb = dx
+		goto s
+	}
+	hf = he + -1
+	*(*int32)(unsafe.Add(a, uint32(bE))) = hf
+	hg = 286
+	W = 0
+	hh = m.G5
+	if hf == W {
+		cn = bE
+		co = hg
+		cp = d
+		cq = hh
+		cr = W
+		cs = W
+		ct = W
+		cu = W
+		goto r
+	}
+	h = hg
+	i = d
+	j = hh
+	k = W
+	l = W
+	n = W
+	o = W
+	p = W
+	goto a
+c9:
+	nF = m.Env.PyObject_GetAttr(m, d, gT)
+	a = m.M
+	al = nF
+	goto da
+db:
+	nH = m.G1
+	gW = *(*int32)(unsafe.Add(a, uint32(nH)+uint32(_consts[68])))
+	nI = *(*int32)(unsafe.Add(a, uint32(e)+4))
+	gX = *(*int32)(unsafe.Add(a, uint32(nI)+76))
+	if gX == 0 {
+		goto dc
+	}
+	nJ = m.T0[gX].(func(*base.Module, int32, int32, int32) int32)(m, e, gW, al)
+	a = m.M
+	gY = nJ
+dd:
+	gZ = 0
+	nL = m.G5
+	if gZ <= gY {
+		goto de
+	}
+	af = al
+	ag = gZ
+	ah = 281
+	ai = nL
+	goto c
+dc:
+	nK = m.Env.PyObject_SetAttr(m, e, gW, al)
+	a = m.M
+	gY = nK
+	goto dd
+de:
+	g0 = *(*int32)(unsafe.Add(a, uint32(al)))
+	if 1073741823 < g0 {
+		goto aS
+	}
+	g1 = g0 + -1
+	*(*int32)(unsafe.Add(a, uint32(al))) = g1
+	if g1 != 0 {
+		goto aS
+	}
+	m.Env.X_Py_Dealloc(m, al)
+	a = m.M
+aS:
+	nM = m.G1
+	g2 = *(*int32)(unsafe.Add(a, uint32(nM)+uint32(_consts[80])))
+	nN = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	g3 = *(*int32)(unsafe.Add(a, uint32(nN)+72))
+	if g3 == 0 {
+		goto df
+	}
+	nO = m.T0[g3].(func(*base.Module, int32, int32) int32)(m, d, g2)
+	a = m.M
+	am = nO
+dg:
+	nQ = m.G5
+	if am != 0 {
+		goto dh
+	}
+	g4 = 0
+	K = 282
+	L = nQ
+	N = g4
+	O = g4
+	goto b
+df:
+	nP = m.Env.PyObject_GetAttr(m, d, g2)
+	a = m.M
+	am = nP
+	goto dg
+dh:
+	nR = m.G1
+	g5 = *(*int32)(unsafe.Add(a, uint32(nR)+uint32(_consts[71])))
+	nS = *(*int32)(unsafe.Add(a, uint32(e)+4))
+	g6 = *(*int32)(unsafe.Add(a, uint32(nS)+76))
+	if g6 == 0 {
+		goto di
+	}
+	nT = m.T0[g6].(func(*base.Module, int32, int32, int32) int32)(m, e, g5, am)
+	a = m.M
+	g7 = nT
+dj:
+	g8 = 0
+	nV = m.G5
+	if g8 <= g7 {
+		goto dk
+	}
+	af = am
+	ag = g8
+	ah = 282
+	ai = nV
+	goto c
+di:
+	nU = m.Env.PyObject_SetAttr(m, e, g5, am)
+	a = m.M
+	g7 = nU
+	goto dj
+dk:
+	g9 = *(*int32)(unsafe.Add(a, uint32(am)))
+	if 1073741823 < g9 {
+		goto aT
+	}
+	ha = g9 + -1
+	*(*int32)(unsafe.Add(a, uint32(am))) = ha
+	if ha != 0 {
+		goto aT
+	}
+	m.Env.X_Py_Dealloc(m, am)
+	a = m.M
+aT:
+	hb = *(*int32)(unsafe.Add(a, uint32(e)))
+	hc = 0
+	nW = m.G5
+	if 1073741823 < hb {
+		aV = nW
+		aW = hc
+		goto i
+	}
+	*(*int32)(unsafe.Add(a, uint32(e))) = hb + 1
+	nX = m.G5
+	aV = nX
+	aW = hc
+	goto i
+ax:
+	hi = m.G1
+	n7 = *(*int32)(unsafe.Add(a, uint32(hi)+uint32(_consts[59])))
+	dy = *(*int32)(unsafe.Add(a, uint32(hi)+uint32(_consts[74])))
+	n8 = *(*int32)(unsafe.Add(a, uint32(dy)+12))
+	bF = m.Env.X_PyDict_GetItem_KnownHash(m, n7, dy, n8)
+	a = m.M
+	if bF == 0 {
+		goto dl
+	}
+	hj = *(*int32)(unsafe.Add(a, uint32(bF)))
+	if 1073741823 < hj {
+		Z = bF
+		goto aU
+	}
+	*(*int32)(unsafe.Add(a, uint32(bF))) = hj + 1
+	Z = bF
+aU:
+	oc = m.G1
+	hm = *(*int32)(unsafe.Add(a, uint32(oc)+uint32(_consts[77])))
+	od = *(*int32)(unsafe.Add(a, uint32(Z)+4))
+	hn = *(*int32)(unsafe.Add(a, uint32(od)+72))
+	if hn == 0 {
+		goto dm
+	}
+	oe = m.T0[hn].(func(*base.Module, int32, int32) int32)(m, Z, hm)
+	a = m.M
+	aw = oe
+dn:
+	if aw != 0 {
+		goto do
+	}
+	dA = Z
+	dB = 292
+aV:
+	af = dA
+	ag = 0
+	ah = dB
+	ai = g
+	goto c
+dl:
+	hk = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if hk == 0 {
+		goto dp
+	}
+	n9 = m.G20
+	oa = *(*int32)(unsafe.Add(a, uint32(n9)))
+	ob = m.Env.PyErr_GivenExceptionMatches(m, hk, oa)
+	a = m.M
+	if ob == 0 {
+		goto ar
+	}
+	m.Env.PyErr_Clear(m)
+	a = m.M
+dp:
+	hl = Fn8575(m, dy)
+	a = m.M
+	if hl == 0 {
+		goto ar
+	}
+	Z = hl
+	goto aU
+dm:
+	of = m.Env.PyObject_GetAttr(m, Z, hm)
+	a = m.M
+	aw = of
+	goto dn
+dq:
+	h7 = h2 + -1
+	*(*int32)(unsafe.Add(a, uint32(g))) = h7
+	ap = 0
+	if h7 != 0 {
+		G = ap
+		H = ap
+		I = ap
+		J = ap
+		r = b7
+		t = aU
+		goto d
+	}
+	jO = g
+	jP = ap
+	jQ = ap
+	jR = ap
+	jS = ap
+	jT = b7
+	jU = aU
+	goto am
+aW:
+	dD = 0
+	*(*int32)(unsafe.Add(a, uint32(b)+112)) = dD
+	oF = m.G1
+	oG = *(*int32)(unsafe.Add(a, uint32(oF)+uint32(_consts[81])))
+	*(*int32)(unsafe.Add(a, uint32(b)+116)) = oG
+	h3 = 299
+	oH = m.G16
+	oI = *(*int32)(unsafe.Add(a, uint32(oH)))
+	bH = Fn8565(m, oI, b+116, -2147483647)
+	a = m.M
+	if bH == dD {
+		b9 = h3
+		ca = g
+		cb = dD
+		goto s
+	}
+	dE = 0
+	Fn8611(m, bH, dE, dE)
+	a = m.M
+	h4 = *(*int32)(unsafe.Add(a, uint32(bH)))
+	if 1073741823 < h4 {
+		b9 = h3
+		ca = g
+		cb = dE
+		goto s
+	}
+	h5 = h4 + -1
+	*(*int32)(unsafe.Add(a, uint32(bH))) = h5
+	h6 = 299
+	ab = 0
+	if h5 != 0 {
+		h = h6
+		i = d
+		j = g
+		k = ab
+		l = ab
+		n = ab
+		o = ab
+		p = ab
+		goto a
+	}
+	cn = bH
+	co = h6
+	cp = d
+	cq = g
+	cr = ab
+	cs = ab
+	ct = ab
+	cu = ab
+	goto r
+dr:
+	hL = 0
+	aU = Fn8696(m, an, ay, hL)
+	a = m.M
+	if aU != 0 {
+		goto ds
+	}
+	b5 = 0
+	cF = ay
+	a5 = an
+	cG = d
+	cH = hL
+	cI = b5
+	cJ = b5
+	cK = b5
+	cL = hK
+	cM = g
+	cN = b5
+	goto p
+do:
+	ho = *(*int32)(unsafe.Add(a, uint32(Z)))
+	if 1073741823 < ho {
+		goto aX
+	}
+	hp = ho + -1
+	*(*int32)(unsafe.Add(a, uint32(Z))) = hp
+	if hp != 0 {
+		goto aX
+	}
+	m.Env.X_Py_Dealloc(m, Z)
+	a = m.M
+aX:
+	hq = 0
+	hr = m.Env.PyObject_IsInstance(m, d, aw)
+	a = m.M
+	if hr == -1 {
+		dF = aw
+		dG = g
+		dH = hq
+		dI = 292
+		goto L
+	}
+	hs = *(*int32)(unsafe.Add(a, uint32(aw)))
+	if 1073741823 < hs {
+		goto aY
+	}
+	ht = hs + -1
+	*(*int32)(unsafe.Add(a, uint32(aw))) = ht
+	if ht != 0 {
+		goto aY
+	}
+	m.Env.X_Py_Dealloc(m, aw)
+	a = m.M
+aY:
+	if hr == 0 {
+		goto aW
+	}
+	hu = m.G1
+	og = *(*int32)(unsafe.Add(a, uint32(hu)+uint32(_consts[59])))
+	dz = *(*int32)(unsafe.Add(a, uint32(hu)+uint32(_consts[74])))
+	oh = *(*int32)(unsafe.Add(a, uint32(dz)+12))
+	bG = m.Env.X_PyDict_GetItem_KnownHash(m, og, dz, oh)
+	a = m.M
+	if bG == 0 {
+		goto dt
+	}
+	hv = *(*int32)(unsafe.Add(a, uint32(bG)))
+	if 1073741823 < hv {
+		aa = bG
+		goto aZ
+	}
+	*(*int32)(unsafe.Add(a, uint32(bG))) = hv + 1
+	aa = bG
+aZ:
+	ol = m.G1
+	hy = *(*int32)(unsafe.Add(a, uint32(ol)+uint32(_consts[77])))
+	om = *(*int32)(unsafe.Add(a, uint32(aa)+4))
+	hz = *(*int32)(unsafe.Add(a, uint32(om)+72))
+	if hz == 0 {
+		goto du
+	}
+	on = m.T0[hz].(func(*base.Module, int32, int32) int32)(m, aa, hy)
+	a = m.M
+	ax = on
+dv:
+	if ax != 0 {
+		goto dw
+	}
+	dF = aa
+	dG = g
+	dH = hq
+	dI = 293
+	goto L
+dt:
+	hw = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if hw == 0 {
+		goto dx
+	}
+	oi = m.G20
+	oj = *(*int32)(unsafe.Add(a, uint32(oi)))
+	ok = m.Env.PyErr_GivenExceptionMatches(m, hw, oj)
+	a = m.M
+	if ok == 0 {
+		goto as
+	}
+	m.Env.PyErr_Clear(m)
+	a = m.M
+dx:
+	hx = Fn8575(m, dz)
+	a = m.M
+	if hx == 0 {
+		goto as
+	}
+	aa = hx
+	goto aZ
+du:
+	oo = m.Env.PyObject_GetAttr(m, aa, hy)
+	a = m.M
+	ax = oo
+	goto dv
+dw:
+	hA = *(*int32)(unsafe.Add(a, uint32(aa)))
+	if 1073741823 < hA {
+		goto a0
+	}
+	hB = hA + -1
+	*(*int32)(unsafe.Add(a, uint32(aa))) = hB
+	if hB != 0 {
+		goto a0
+	}
+	m.Env.X_Py_Dealloc(m, aa)
+	a = m.M
+a0:
+	hC = m.Env.PyObject_IsInstance(m, g, ax)
+	a = m.M
+	if hC == -1 {
+		dA = ax
+		dB = 293
+		goto aV
+	}
+	hD = *(*int32)(unsafe.Add(a, uint32(ax)))
+	if 1073741823 < hD {
+		goto a1
+	}
+	hE = hD + -1
+	*(*int32)(unsafe.Add(a, uint32(ax))) = hE
+	if hE != 0 {
+		goto a1
+	}
+	m.Env.X_Py_Dealloc(m, ax)
+	a = m.M
+a1:
+	if hC == 0 {
+		goto aW
+	}
+	op = m.G1
+	hF = *(*int32)(unsafe.Add(a, uint32(op)+uint32(_consts[78])))
+	oq = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	hG = *(*int32)(unsafe.Add(a, uint32(oq)+72))
+	if hG == 0 {
+		goto dy
+	}
+	or = m.T0[hG].(func(*base.Module, int32, int32) int32)(m, d, hF)
+	a = m.M
+	an = or
+dz:
+	if an != 0 {
+		goto dA
+	}
+	hH = 0
+	K = 295
+	L = g
+	N = hH
+	O = hH
+	goto b
+dy:
+	os = m.Env.PyObject_GetAttr(m, d, hF)
+	a = m.M
+	an = os
+	goto dz
+dA:
+	ot = m.G1
+	hI = *(*int32)(unsafe.Add(a, uint32(ot)+uint32(_consts[80])))
+	ou = *(*int32)(unsafe.Add(a, uint32(g)+4))
+	hJ = *(*int32)(unsafe.Add(a, uint32(ou)+72))
+	if hJ == 0 {
+		goto dB
+	}
+	ov = m.T0[hJ].(func(*base.Module, int32, int32) int32)(m, g, hI)
+	a = m.M
+	ay = ov
+dC:
+	hK = 295
+	if ay != 0 {
+		goto dr
+	}
+	dA = an
+	dB = hK
+	goto aV
+dB:
+	ow = m.Env.PyObject_GetAttr(m, g, hI)
+	a = m.M
+	ay = ow
+	goto dC
+ds:
+	hM = *(*int32)(unsafe.Add(a, uint32(an)))
+	if 1073741823 < hM {
+		goto a2
+	}
+	hN = hM + -1
+	*(*int32)(unsafe.Add(a, uint32(an))) = hN
+	if hN != 0 {
+		goto a2
+	}
+	m.Env.X_Py_Dealloc(m, an)
+	a = m.M
+a2:
+	hO = *(*int32)(unsafe.Add(a, uint32(ay)))
+	if 1073741823 < hO {
+		goto a3
+	}
+	hP = hO + -1
+	*(*int32)(unsafe.Add(a, uint32(ay))) = hP
+	if hP != 0 {
+		goto a3
+	}
+	m.Env.X_Py_Dealloc(m, ay)
+	a = m.M
+a3:
+	ox = m.G1
+	hQ = *(*int32)(unsafe.Add(a, uint32(ox)+uint32(_consts[78])))
+	oy = *(*int32)(unsafe.Add(a, uint32(g)+4))
+	hR = *(*int32)(unsafe.Add(a, uint32(oy)+72))
+	if hR == 0 {
+		goto dD
+	}
+	oz = m.T0[hR].(func(*base.Module, int32, int32) int32)(m, g, hQ)
+	a = m.M
+	ao = oz
+dE:
+	if ao != 0 {
+		goto dF
+	}
+	hU = 0
+dG:
+	b6 = 0
+	a6 = hU
+	a7 = d
+	a8 = b6
+	ar = aU
+	a9 = b6
+	ba = b6
+	bb = b6
+	bc = 0
+	bd = 296
+	be = g
+	goto g
+dD:
+	oA = m.Env.PyObject_GetAttr(m, g, hQ)
+	a = m.M
+	ao = oA
+	goto dE
+dH:
+	hV = 0
+	b7 = Fn8696(m, ao, az, hV)
+	a = m.M
+	if b7 != 0 {
+		goto dI
+	}
+	dC = 0
+	cF = ao
+	a5 = az
+	cG = d
+	cH = hV
+	cI = dC
+	cJ = dC
+	cK = dC
+	cL = 296
+	cM = g
+	cN = aU
+	goto p
+dF:
+	oB = m.G1
+	hS = *(*int32)(unsafe.Add(a, uint32(oB)+uint32(_consts[80])))
+	oC = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	hT = *(*int32)(unsafe.Add(a, uint32(oC)+72))
+	if hT == 0 {
+		goto dJ
+	}
+	oD = m.T0[hT].(func(*base.Module, int32, int32) int32)(m, d, hS)
+	a = m.M
+	az = oD
+dK:
+	if az != 0 {
+		goto dH
+	}
+	hU = ao
+	goto dG
+dJ:
+	oE = m.Env.PyObject_GetAttr(m, d, hS)
+	a = m.M
+	az = oE
+	goto dK
+dI:
+	hW = *(*int32)(unsafe.Add(a, uint32(ao)))
+	if 1073741823 < hW {
+		goto a4
+	}
+	hX = hW + -1
+	*(*int32)(unsafe.Add(a, uint32(ao))) = hX
+	if hX != 0 {
+		goto a4
+	}
+	m.Env.X_Py_Dealloc(m, ao)
+	a = m.M
+a4:
+	hY = *(*int32)(unsafe.Add(a, uint32(az)))
+	if 1073741823 < hY {
+		goto a5
+	}
+	hZ = hY + -1
+	*(*int32)(unsafe.Add(a, uint32(az))) = hZ
+	if hZ != 0 {
+		goto a5
+	}
+	m.Env.X_Py_Dealloc(m, az)
+	a = m.M
+a5:
+	h0 = *(*int32)(unsafe.Add(a, uint32(d)))
+	if 1073741823 < h0 {
+		goto a6
+	}
+	h1 = h0 + -1
+	*(*int32)(unsafe.Add(a, uint32(d))) = h1
+	if h1 != 0 {
+		goto a6
+	}
+	m.Env.X_Py_Dealloc(m, d)
+	a = m.M
+a6:
+	h2 = *(*int32)(unsafe.Add(a, uint32(g)))
+	if h2 <= 1073741823 {
+		goto dq
+	}
+	b8 = 0
+	G = b8
+	H = b8
+	I = b8
+	J = b8
+	r = b7
+	t = aU
+	goto d
+bV:
+	if 1073741823 < aA {
+		C = x
+		goto k
+	}
+	*(*int32)(unsafe.Add(a, uint32(x))) = aA + 1
+	if aA == 1073741823 {
+		C = x
+		goto k
+	}
+	*(*int32)(unsafe.Add(a, uint32(x))) = aA
+	if aA != 0 {
+		C = x
+		goto k
+	}
+	m.Env.X_Py_Dealloc(m, x)
+	a = m.M
+	C = x
+	goto k
+a7:
+	if 1073741823 < dL {
+		q = cd
+		goto K
+	}
+	ii = dL + -1
+	*(*int32)(unsafe.Add(a, uint32(C))) = ii
+	if ii != 0 {
+		q = cd
+		goto K
+	}
+	m.Env.X_Py_Dealloc(m, C)
+	a = m.M
+	q = cd
+	goto K
+bW:
+	oO = m.G5
+	ih = m.Env.PyNumber_Long(m, C)
+	a = m.M
+	if ih != 0 {
+		goto dL
+	}
+	af = C
+	ag = c
+	ah = 258
+	ai = oO
+	goto c
+bX:
+	ig = ie + 1
+	*(*int32)(unsafe.Add(a, uint32(C))) = ig
+	dL = ig
+	cd = C
+	goto a7
+dL:
+	oP = *(*int32)(unsafe.Add(a, uint32(C)))
+	dL = oP
+	cd = ih
+	goto a7
+bZ:
+	oT = m.G26
+	if f == oT {
+		goto a8
+	}
+	oU = m.G14
+	if f == oU {
+		goto a8
+	}
+	oV = m.G5
+	if f != oV {
+		goto dM
+	}
+a8:
+	oW = m.G26
+	is = base.B2i32(f == oW)
+dN:
+	if is == 0 {
+		goto dO
+	}
+	oY = *(*int32)(unsafe.Add(a, uint32(f)+4))
+	oZ = m.G27
+	if oY != oZ {
+		goto dP
+	}
+	it = *(*int32)(unsafe.Add(a, uint32(f)))
+	if 1073741823 < it {
+		bI = f
+		goto a9
+	}
+	*(*int32)(unsafe.Add(a, uint32(f))) = it + 1
+	bI = f
+a9:
+	pC = m.G5
+	ju = *(*int32)(unsafe.Add(a, uint32(pC)))
+	if ju <= 1073741823 {
+		goto dQ
+	}
+	F = q
+	P = 0
+	Q = 0
+	R = bI
+e:
+	jx = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < jx {
+		goto dR
+	}
+	*(*int32)(unsafe.Add(a, uint32(c))) = jx + 1
+dR:
+	jy = m.G1
+	pD = *(*int32)(unsafe.Add(a, uint32(jy)+uint32(_consts[82])))
+	*(*int32)(unsafe.Add(a, uint32(b)+116)) = pD
+	pE = *(*int32)(unsafe.Add(a, uint32(jy)+uint32(_consts[66])))
+	*(*int32)(unsafe.Add(a, uint32(b)+112)) = c
+	jz = 0
+	z = m.Env.PyObject_VectorcallMethod(m, pE, b+112, int32(-2147483646), jz)
+	a = m.M
+	jA = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < jA {
+		goto ba
+	}
+	jB = jA + -1
+	*(*int32)(unsafe.Add(a, uint32(c))) = jB
+	if jB != 0 {
+		goto ba
+	}
+	m.Env.X_Py_Dealloc(m, c)
+	a = m.M
+ba:
+	if z != 0 {
+		goto dS
+	}
+	kF = 277
+	goto aj
+dM:
+	ip = 0
+	iq = m.Env.PyObject_IsTrue(m, f)
+	a = m.M
+	oX = m.G5
+	if ip <= iq {
+		is = iq
+		goto dN
+	}
+	ir = 0
+	h = 260
+	i = q
+	j = oX
+	k = c
+	l = ir
+	n = ip
+	o = f
+	p = ir
+	goto a
+P:
+	m.Env.X_Py_Dealloc(m, dV)
+	a = m.M
+	F = dW
+	P = dX
+	Q = dY
+	R = dZ
+	goto e
+dO:
+	o1 = m.G1
+	dO = *(*int32)(unsafe.Add(a, uint32(o1)+uint32(_consts[70])))
+	iw = *(*int32)(unsafe.Add(a, uint32(dO)))
+	if 1073741823 < iw {
+		D = dO
+		goto dT
+	}
+	*(*int32)(unsafe.Add(a, uint32(dO))) = iw + 1
+	o2 = m.G1
+	o3 = *(*int32)(unsafe.Add(a, uint32(o2)+uint32(_consts[70])))
+	D = o3
+dT:
+	o4 = m.G5
+	ix = *(*int32)(unsafe.Add(a, uint32(o4)))
+	if 1073741823 < ix {
+		goto bb
+	}
+	o5 = m.G5
+	iy = ix + -1
+	*(*int32)(unsafe.Add(a, uint32(o5))) = iy
+	if iy != 0 {
+		goto bb
+	}
+	o6 = m.G5
+	m.Env.X_Py_Dealloc(m, o6)
+	a = m.M
+bb:
+	iz = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < iz {
+		goto dU
+	}
+	*(*int32)(unsafe.Add(a, uint32(c))) = iz + 1
+dU:
+	iA = m.G1
+	o7 = *(*int32)(unsafe.Add(a, uint32(iA)+uint32(_consts[83])))
+	*(*int32)(unsafe.Add(a, uint32(b)+116)) = o7
+	o8 = *(*int32)(unsafe.Add(a, uint32(iA)+uint32(_consts[66])))
+	*(*int32)(unsafe.Add(a, uint32(b)+112)) = c
+	dP = 0
+	A = m.Env.PyObject_VectorcallMethod(m, o8, b+112, int32(-2147483646), dP)
+	a = m.M
+	iB = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < iB {
+		goto bc
+	}
+	iC = iB + -1
+	*(*int32)(unsafe.Add(a, uint32(c))) = iC
+	if iC != 0 {
+		goto bc
+	}
+	m.Env.X_Py_Dealloc(m, c)
+	a = m.M
+bc:
+	if A != 0 {
+		goto dV
+	}
+	iD = 0
+	h = 264
+	i = q
+	j = D
+	k = c
+	l = iD
+	n = dP
+	o = f
+	p = iD
+	goto a
+dP:
+	o0 = m.G5
+	iu = m.Env.PyNumber_Long(m, f)
+	a = m.M
+	if iu != 0 {
+		bI = iu
+		goto a9
+	}
+	iv = 0
+	h = 261
+	i = q
+	j = o0
+	k = c
+	l = iv
+	n = iv
+	o = f
+	p = dM
+	goto a
+dV:
+	o9 = m.G26
+	if A == o9 {
+		goto bd
+	}
+	pa = m.G14
+	if A == pa {
+		goto bd
+	}
+	pb = m.G5
+	if A != pb {
+		goto dW
+	}
+bd:
+	pc = m.G26
+	iG = base.B2i32(A == pc)
+dX:
+	if iG != 0 {
+		goto dY
+	}
+	u = q
+	y = A
+	v = D
+dZ:
+	i4 = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < i4 {
+		goto d0
+	}
+	*(*int32)(unsafe.Add(a, uint32(c))) = i4 + 1
+d0:
+	i5 = m.G1
+	pl = *(*int32)(unsafe.Add(a, uint32(i5)+uint32(_consts[84])))
+	*(*int32)(unsafe.Add(a, uint32(b)+116)) = pl
+	pm = *(*int32)(unsafe.Add(a, uint32(i5)+uint32(_consts[66])))
+	*(*int32)(unsafe.Add(a, uint32(b)+112)) = c
+	dT = 0
+	w = m.Env.PyObject_VectorcallMethod(m, pm, b+112, int32(-2147483646), dT)
+	a = m.M
+	i6 = *(*int32)(unsafe.Add(a, uint32(c)))
+	if 1073741823 < i6 {
+		goto be
+	}
+	i7 = i6 + -1
+	*(*int32)(unsafe.Add(a, uint32(c))) = i7
+	if i7 != 0 {
+		goto be
+	}
+	m.Env.X_Py_Dealloc(m, c)
+	a = m.M
+be:
+	if w != 0 {
+		goto d1
+	}
+	h = 270
+	i = u
+	j = v
+	k = c
+	l = dT
+	n = 0
+	o = f
+	p = y
+	goto a
+dW:
+	iE = 0
+	iF = m.Env.PyObject_IsTrue(m, A)
+	a = m.M
+	if iE <= iF {
+		iG = iF
+		goto dX
+	}
+	h = 265
+	i = q
+	j = D
+	k = c
+	l = iE
+	n = 0
+	o = f
+	p = A
+	goto a
+bf:
+	h = jr
+	i = js
+	j = D
+	k = c
+	l = 0
+	n = jt
+	o = f
+	p = E
+	goto a
+bg:
+	jr = jq
+	js = q
+	jt = 0
+	goto bf
+dY:
+	pd = m.G1
+	iH = *(*int32)(unsafe.Add(a, uint32(pd)+uint32(_consts[85])))
+	pe = *(*int32)(unsafe.Add(a, uint32(A)+4))
+	iI = *(*int32)(unsafe.Add(a, uint32(pe)+72))
+	if iI == 0 {
+		goto d2
+	}
+	pf = m.T0[iI].(func(*base.Module, int32, int32) int32)(m, A, iH)
+	a = m.M
+	aB = pf
+d3:
+	if aB != 0 {
+		goto d4
+	}
+	h = 266
+	i = q
+	j = D
+	k = c
+	l = 0
+	n = dP
+	o = f
+	p = A
+	goto a
+d2:
+	pg = m.Env.PyObject_GetAttr(m, A, iH)
+	a = m.M
+	aB = pg
+	goto d3
+d4:
+	ph = m.G1
+	pi = *(*int32)(unsafe.Add(a, uint32(ph)+uint32(_consts[86])))
+	E = Fn8572(m, aB, pi)
+	a = m.M
+	if E == 0 {
+		dQ = 0
+		a6 = dQ
+		a7 = q
+		a8 = c
+		ar = aB
+		a9 = dQ
+		ba = f
+		bb = A
+		bc = dQ
+		bd = 266
+		be = D
+		goto g
+	}
+	iJ = *(*int32)(unsafe.Add(a, uint32(aB)))
+	if 1073741823 < iJ {
+		goto bh
+	}
+	iK = iJ + -1
+	*(*int32)(unsafe.Add(a, uint32(aB))) = iK
+	if iK != 0 {
+		goto bh
+	}
+	m.Env.X_Py_Dealloc(m, aB)
+	a = m.M
+bh:
+	iL = *(*int32)(unsafe.Add(a, uint32(A)))
+	if 1073741823 < iL {
+		goto bi
+	}
+	iM = iL + -1
+	*(*int32)(unsafe.Add(a, uint32(A))) = iM
+	if iM != 0 {
+		goto bi
+	}
+	m.Env.X_Py_Dealloc(m, A)
+	a = m.M
+bi:
+	iN = m.Env.PyObject_Size(m, E)
+	a = m.M
+	if iN == -1 {
+		jq = 267
+		goto bg
+	}
+	ls = m.Env.Pow(m, float64(10), base.F64_convert_i32_s(iN))
+	a = m.M
+	aX = m.Env.PyFloat_FromDouble(m, ls)
+	a = m.M
+	if aX == 0 {
+		jq = 268
+		goto bg
+	}
+	iO = 268
+	dR = 0
+	aC = Fn8707(m, q, aX, dR)
+	a = m.M
+	if aC == 0 {
+		cx = aX
+		cy = q
+		cz = c
+		cA = dR
+		cB = f
+		cC = E
+		cD = iO
+		cE = D
+		goto q
+	}
+	iP = *(*int32)(unsafe.Add(a, uint32(aX)))
+	if 1073741823 < iP {
+		goto bj
+	}
+	iQ = iP + -1
+	*(*int32)(unsafe.Add(a, uint32(aX))) = iQ
+	if iQ != 0 {
+		goto bj
+	}
+	m.Env.X_Py_Dealloc(m, aX)
+	a = m.M
+bj:
+	pj = *(*int32)(unsafe.Add(a, uint32(E)+4))
+	pk = m.G27
+	if pj != pk {
+		goto d5
+	}
+	iR = *(*int32)(unsafe.Add(a, uint32(E)))
+	if 1073741823 < iR {
+		aD = E
+		goto bk
+	}
+	*(*int32)(unsafe.Add(a, uint32(E))) = iR + 1
+	aD = E
+bk:
+	ce = Fn8708(m, aC, aD)
+	a = m.M
+	if ce != 0 {
+		goto d6
+	}
+	cF = 0
+	a5 = aD
+	cG = q
+	cH = c
+	cI = dR
+	cJ = f
+	cK = E
+	cL = iO
+	cM = D
+	cN = aC
+	goto p
+d5:
+	iS = m.Env.PyNumber_Long(m, E)
+	a = m.M
+	if iS != 0 {
+		aD = iS
+		goto bk
+	}
+	dS = 0
+	a6 = dS
+	a7 = q
+	a8 = c
+	ar = aC
+	a9 = dS
+	ba = f
+	bb = E
+	bc = dS
+	bd = 268
+	be = D
+	goto g
+d6:
+	iT = *(*int32)(unsafe.Add(a, uint32(aC)))
+	if 1073741823 < iT {
+		goto bl
+	}
+	iU = iT + -1
+	*(*int32)(unsafe.Add(a, uint32(aC))) = iU
+	if iU != 0 {
+		goto bl
+	}
+	m.Env.X_Py_Dealloc(m, aC)
+	a = m.M
+bl:
+	iV = *(*int32)(unsafe.Add(a, uint32(aD)))
+	if 1073741823 < iV {
+		goto bm
+	}
+	iW = iV + -1
+	*(*int32)(unsafe.Add(a, uint32(aD))) = iW
+	if iW != 0 {
+		goto bm
+	}
+	m.Env.X_Py_Dealloc(m, aD)
+	a = m.M
+bm:
+	iX = *(*int32)(unsafe.Add(a, uint32(q)))
+	if 1073741823 < iX {
+		goto bn
+	}
+	iY = iX + -1
+	*(*int32)(unsafe.Add(a, uint32(q))) = iY
+	if iY != 0 {
+		goto bn
+	}
+	m.Env.X_Py_Dealloc(m, q)
+	a = m.M
+bn:
+	aY = m.Env.PyFloat_FromDouble(m, ls)
+	a = m.M
+	if aY == 0 {
+		jr = 269
+		js = ce
+		jt = 0
+		goto bf
+	}
+	iZ = Fn8707(m, D, aY, 1)
+	a = m.M
+	if iZ == 0 {
+		bf = aY
+		bg = ce
+		bh = D
+		bi = c
+		bj = 0
+		bk = f
+		bl = E
+		bm = 269
+		goto o
+	}
+	i0 = *(*int32)(unsafe.Add(a, uint32(aY)))
+	if 1073741823 < i0 {
+		goto bo
+	}
+	i1 = i0 + -1
+	*(*int32)(unsafe.Add(a, uint32(aY))) = i1
+	if i1 != 0 {
+		goto bo
+	}
+	m.Env.X_Py_Dealloc(m, aY)
+	a = m.M
+bo:
+	i2 = *(*int32)(unsafe.Add(a, uint32(D)))
+	if 1073741823 < i2 {
+		goto bp
+	}
+	i3 = i2 + -1
+	*(*int32)(unsafe.Add(a, uint32(D))) = i3
+	if i3 != 0 {
+		goto bp
+	}
+	m.Env.X_Py_Dealloc(m, D)
+	a = m.M
+bp:
+	u = ce
+	y = E
+	v = iZ
+	goto dZ
+d1:
+	pn = m.G26
+	if w == pn {
+		goto bq
+	}
+	po = m.G14
+	if w == po {
+		goto bq
+	}
+	pp = m.G5
+	if w != pp {
+		goto d7
+	}
+bq:
+	pq = m.G26
+	i9 = base.B2i32(w == pq)
+d8:
+	if i9 != 0 {
+		goto d9
+	}
+	F = u
+	P = w
+	Q = y
+	R = v
+	goto e
+d7:
+	i8 = m.Env.PyObject_IsTrue(m, w)
+	a = m.M
+	if 0 <= i8 {
+		i9 = i8
+		goto d8
+	}
+	h = 271
+	i = u
+	j = v
+	k = c
+	l = 0
+	n = w
+	o = f
+	p = y
+	goto a
+d9:
+	pr = *(*int32)(unsafe.Add(a, uint32(w)+4))
+	ps = m.G27
+	if pr != ps {
+		goto ea
+	}
+	ja = *(*int32)(unsafe.Add(a, uint32(w)))
+	if 1073741823 < ja {
+		B = w
+		goto eb
+	}
+	jb = ja + 1
+	*(*int32)(unsafe.Add(a, uint32(w))) = jb
+	jd = w
+	dU = jb
+ec:
+	if 1073741823 < dU {
+		goto br
+	}
+	je = dU + -1
+	*(*int32)(unsafe.Add(a, uint32(w))) = je
+	if je != 0 {
+		goto br
+	}
+	m.Env.X_Py_Dealloc(m, w)
+	a = m.M
+br:
+	B = jd
+eb:
+	cf = 0
+	pu = m.G1
+	pv = *(*int32)(unsafe.Add(a, uint32(pu)+uint32(_consts[58])))
+	jf = Fn8686(m, B, pv)
+	a = m.M
+	if cf <= jf {
+		goto ed
+	}
+	h = 273
+	i = u
+	j = v
+	k = c
+	l = cf
+	n = B
+	o = f
+	p = y
+	goto a
+ea:
+	jc = m.Env.PyNumber_Long(m, w)
+	a = m.M
+	if jc == 0 {
+		h = 272
+		i = u
+		j = v
+		k = c
+		l = dT
+		n = w
+		o = f
+		p = y
+		goto a
+	}
+	pt = *(*int32)(unsafe.Add(a, uint32(w)))
+	jd = jc
+	dU = pt
+	goto ec
+ed:
+	if jf == 0 {
+		goto ee
+	}
+	pw = m.G1
+	px = *(*int32)(unsafe.Add(a, uint32(pw)+uint32(_consts[87])))
+	py = m.G5
+	aZ = m.Env.PyNumber_Power(m, px, B, py)
+	a = m.M
+	if aZ != 0 {
+		goto ef
+	}
+	h = 274
+	i = u
+	j = v
+	k = c
+	l = cf
+	n = B
+	o = f
+	p = y
+	goto a
+ee:
+	a0 = m.Env.PyNumber_Negative(m, B)
+	a = m.M
+	if a0 != 0 {
+		goto eg
+	}
+	h = 276
+	i = u
+	j = v
+	k = c
+	l = cf
+	n = B
+	o = f
+	p = y
+	goto a
+ef:
+	cg = Fn8696(m, u, aZ, 1)
+	a = m.M
+	if cg == 0 {
+		cx = aZ
+		cy = u
+		cz = c
+		cA = B
+		cB = f
+		cC = y
+		cD = 274
+		cE = v
+		goto q
+	}
+	jg = *(*int32)(unsafe.Add(a, uint32(aZ)))
+	if 1073741823 < jg {
+		goto bs
+	}
+	jh = jg + -1
+	*(*int32)(unsafe.Add(a, uint32(aZ))) = jh
+	if jh != 0 {
+		goto bs
+	}
+	m.Env.X_Py_Dealloc(m, aZ)
+	a = m.M
+bs:
+	ji = *(*int32)(unsafe.Add(a, uint32(u)))
+	if 1073741823 < ji {
+		F = cg
+		P = B
+		Q = y
+		R = v
+		goto e
+	}
+	jj = ji + -1
+	*(*int32)(unsafe.Add(a, uint32(u))) = jj
+	if jj == 0 {
+		dV = u
+		dW = cg
+		dX = B
+		dY = y
+		dZ = v
+		goto P
+	}
+	F = cg
+	P = B
+	Q = y
+	R = v
+	goto e
+eg:
+	pz = m.G1
+	pA = *(*int32)(unsafe.Add(a, uint32(pz)+uint32(_consts[87])))
+	pB = m.G5
+	a1 = m.Env.PyNumber_Power(m, pA, a0, pB)
+	a = m.M
+	if a1 == 0 {
+		bf = a0
+		bg = u
+		bh = v
+		bi = c
+		bj = B
+		bk = f
+		bl = y
+		bm = 276
+		goto o
+	}
+	jk = *(*int32)(unsafe.Add(a, uint32(a0)))
+	if 1073741823 < jk {
+		goto bt
+	}
+	jl = jk + -1
+	*(*int32)(unsafe.Add(a, uint32(a0))) = jl
+	if jl != 0 {
+		goto bt
+	}
+	m.Env.X_Py_Dealloc(m, a0)
+	a = m.M
+bt:
+	ch = Fn8696(m, v, a1, 1)
+	a = m.M
+	if ch == 0 {
+		cx = a1
+		cy = u
+		cz = c
+		cA = B
+		cB = f
+		cC = y
+		cD = 276
+		cE = v
+		goto q
+	}
+	jm = *(*int32)(unsafe.Add(a, uint32(a1)))
+	if 1073741823 < jm {
+		goto bu
+	}
+	jn = jm + -1
+	*(*int32)(unsafe.Add(a, uint32(a1))) = jn
+	if jn != 0 {
+		goto bu
+	}
+	m.Env.X_Py_Dealloc(m, a1)
+	a = m.M
+bu:
+	jo = *(*int32)(unsafe.Add(a, uint32(v)))
+	if !(jo <= 1073741823) {
+		F = u
+		P = B
+		Q = y
+		R = ch
+		goto e
+	}
+	jp = jo + -1
+	*(*int32)(unsafe.Add(a, uint32(v))) = jp
+	if jp != 0 {
+		F = u
+		P = B
+		Q = y
+		R = ch
+		goto e
+	}
+	dV = v
+	dW = u
+	dX = B
+	dY = y
+	dZ = ch
+	goto P
+dQ:
+	jv = m.G5
+	jw = ju + -1
+	*(*int32)(unsafe.Add(a, uint32(jv))) = jw
+	ci = 0
+	if jw != 0 {
+		F = q
+		P = ci
+		Q = ci
+		R = bI
+		goto e
+	}
+	dV = jv
+	dW = q
+	dX = ci
+	dY = ci
+	dZ = bI
+	goto P
+dS:
+	pF = m.G1
+	jC = *(*int32)(unsafe.Add(a, uint32(pF)+uint32(_consts[88])))
+	if z != jC {
+		goto eh
+	}
+	cj = 1
+Q:
+	jK = *(*int32)(unsafe.Add(a, uint32(z)))
+	if 1073741823 < jK {
+		goto bv
+	}
+	jL = jK + -1
+	*(*int32)(unsafe.Add(a, uint32(z))) = jL
+	if jL != 0 {
+		goto bv
+	}
+	m.Env.X_Py_Dealloc(m, z)
+	a = m.M
+bv:
+	if cj != 0 {
+		goto ei
+	}
+	G = c
+	H = P
+	I = f
+	J = Q
+	r = R
+	t = F
+	goto d
+eh:
+	pG = m.G5
+	if z == pG {
+		cj = 0
+		goto Q
+	}
+	pH = *(*int32)(unsafe.Add(a, uint32(z)+4))
+	pI = m.G33
+	if pH != pI {
+		goto ej
+	}
+	pJ = *(*int32)(unsafe.Add(a, uint32(z)+8))
+	if pJ != 1 {
+		goto ek
+	}
+	bJ = *(*int32)(unsafe.Add(a, uint32(z)+16))
+	d0 = bJ & 32
+	jD = int32(uint32(bJ)>>2) & 7
+	if jD == 1 {
+		goto el
+	}
+	if jD != 2 {
+		goto em
+	}
+	if d0 == 0 {
+		goto en
+	}
+	if bJ&64 != 0 {
+		goto eo
+	}
+	jE = 28
+ep:
+	pK = int32(*(*uint16)(unsafe.Add(a, uint32(z+jE))))
+	bK = pK
+w:
+	if bK == 45 {
+		jI = 1
+		goto eq
+	}
+ek:
+	jI = 0
+eq:
+	cj = jI
+	goto Q
+ej:
+	pS = m.Env.PyObject_RichCompare(m, z, jC, int32(2))
+	a = m.M
+	jJ = Fn8687(m, pS)
+	a = m.M
+	if 0 <= jJ {
+		cj = jJ
+		goto Q
+	}
+	aH = z
+	aI = F
+	aJ = R
+	aK = c
+	aL = P
+	aM = f
+	aN = Q
+	aO = 277
+	goto f
+em:
+	if d0 == 0 {
+		goto er
+	}
+	if bJ&64 != 0 {
+		goto es
+	}
+	jG = 28
+et:
+	jH = z + jG
+eu:
+	pR = *(*int32)(unsafe.Add(a, uint32(jH)))
+	bK = pR
+	goto w
+en:
+	pO = *(*int32)(unsafe.Add(a, uint32(z)+28))
+	pP = int32(*(*uint16)(unsafe.Add(a, uint32(pO))))
+	bK = pP
+	goto w
+el:
+	if d0 == 0 {
+		goto ev
+	}
+	if bJ&64 != 0 {
+		goto ew
+	}
+	jF = 28
+ex:
+	pL = int32(*(*uint8)(unsafe.Add(a, uint32(z+jF))))
+	bK = pL
+	goto w
+eo:
+	jE = 20
+	goto ep
+ev:
+	pM = *(*int32)(unsafe.Add(a, uint32(z)+28))
+	pN = int32(*(*uint8)(unsafe.Add(a, uint32(pM))))
+	bK = pN
+	goto w
+ew:
+	jF = 20
+	goto ex
+er:
+	pQ = *(*int32)(unsafe.Add(a, uint32(z)+28))
+	jH = pQ
+	goto eu
+es:
+	jG = 20
+	goto et
+ei:
+	ck = m.Env.PyNumber_Negative(m, F)
+	a = m.M
+	if ck == 0 {
+		kF = 278
+		goto aj
+	}
+	jM = *(*int32)(unsafe.Add(a, uint32(F)))
+	if 1073741823 < jM {
+		G = c
+		H = P
+		I = f
+		J = Q
+		r = R
+		t = ck
+		goto d
+	}
+	jN = jM + -1
+	*(*int32)(unsafe.Add(a, uint32(F))) = jN
+	if jN != 0 {
+		G = c
+		H = P
+		I = f
+		J = Q
+		r = R
+		t = ck
+		goto d
+	}
+	jO = F
+	jP = c
+	jQ = P
+	jR = f
+	jS = Q
+	jT = R
+	jU = ck
+	goto am
+bR:
+	j6 = m.G1
+	p6 = *(*int32)(unsafe.Add(a, uint32(j6)+uint32(_consts[59])))
+	d4 = *(*int32)(unsafe.Add(a, uint32(j6)+uint32(_consts[89])))
+	p7 = *(*int32)(unsafe.Add(a, uint32(d4)+12))
+	bM = m.Env.X_PyDict_GetItem_KnownHash(m, p6, d4, p7)
+	a = m.M
+	if bM == 0 {
+		goto ey
+	}
+	j7 = *(*int32)(unsafe.Add(a, uint32(bM)))
+	if 1073741823 < j7 {
+		ac = bM
+		goto bw
+	}
+	*(*int32)(unsafe.Add(a, uint32(bM))) = j7 + 1
+	ac = bM
+bw:
+	qb = m.G1
+	ka = *(*int32)(unsafe.Add(a, uint32(qb)+uint32(_consts[90])))
+	qc = *(*int32)(unsafe.Add(a, uint32(ac)+4))
+	kb = *(*int32)(unsafe.Add(a, uint32(qc)+72))
+	if kb == 0 {
+		goto ez
+	}
+	qd = m.T0[kb].(func(*base.Module, int32, int32) int32)(m, ac, ka)
+	a = m.M
+	ad = qd
+eA:
+	if ad != 0 {
+		goto eB
+	}
+	kc = 0
+	a6 = kc
+	a7 = t
+	a8 = G
+	ar = ac
+	a9 = H
+	ba = I
+	bb = J
+	bc = kc
+	bd = 304
+	be = r
+	goto g
+bQ:
+	pW = m.G25
+	if jW == pW {
+		qz = *(*float64)(unsafe.Add(a, uint32(r)+8))
+		d1 = base.F64_eq(qz, float64(0))
+		goto ak
+	}
+	jX = 0
+	pX = m.Env.PyObject_RichCompare(m, r, jV, int32(2))
+	a = m.M
+	jY = Fn8687(m, pX)
+	a = m.M
+	if jX <= jY {
+		d1 = jY
+		goto ak
+	}
+	aF = 302
+	aG = jX
+	goto h
+al:
+	p3 = m.Env.PyUnicode_Format(m, d2, t)
+	a = m.M
+	a2 = p3
+	goto bT
+bU:
+	j0 = 0
+	*(*int32)(unsafe.Add(a, uint32(b)+112)) = j0
+	*(*int32)(unsafe.Add(a, uint32(b)+116)) = a2
+	p4 = m.G74
+	p5 = *(*int32)(unsafe.Add(a, uint32(p4)))
+	bL = Fn8565(m, p5, b+116, -2147483647)
+	a = m.M
+	j1 = *(*int32)(unsafe.Add(a, uint32(a2)))
+	if 1073741823 < j1 {
+		goto bx
+	}
+	j2 = j1 + -1
+	*(*int32)(unsafe.Add(a, uint32(a2))) = j2
+	if j2 != 0 {
+		goto bx
+	}
+	m.Env.X_Py_Dealloc(m, a2)
+	a = m.M
+bx:
+	if bL == 0 {
+		aF = d3
+		aG = j0
+		goto h
+	}
+	cl = 0
+	Fn8611(m, bL, cl, cl)
+	a = m.M
+	j3 = *(*int32)(unsafe.Add(a, uint32(bL)))
+	if 1073741823 < j3 {
+		aF = d3
+		aG = cl
+		goto h
+	}
+	j4 = j3 + -1
+	*(*int32)(unsafe.Add(a, uint32(bL))) = j4
+	j5 = 303
+	if j4 == 0 {
+		cn = bL
+		co = j5
+		cp = t
+		cq = r
+		cr = G
+		cs = H
+		ct = I
+		cu = J
+		goto r
+	}
+	h = j5
+	i = t
+	j = r
+	k = G
+	l = cl
+	n = H
+	o = I
+	p = J
+	goto a
+R:
+	aF = 304
+	aG = 0
+	goto h
+ey:
+	j8 = m.Env.PyErr_Occurred(m)
+	a = m.M
+	if j8 == 0 {
+		goto eC
+	}
+	p8 = m.G20
+	p9 = *(*int32)(unsafe.Add(a, uint32(p8)))
+	qa = m.Env.PyErr_GivenExceptionMatches(m, j8, p9)
+	a = m.M
+	if qa == 0 {
+		goto R
+	}
+	m.Env.PyErr_Clear(m)
+	a = m.M
+eC:
+	j9 = Fn8575(m, d4)
+	a = m.M
+	if j9 == 0 {
+		goto R
+	}
+	ac = j9
+	goto bw
+ez:
+	qe = m.Env.PyObject_GetAttr(m, ac, ka)
+	a = m.M
+	ad = qe
+	goto eA
+eB:
+	kd = *(*int32)(unsafe.Add(a, uint32(ac)))
+	if 1073741823 < kd {
+		goto by
+	}
+	ke = kd + -1
+	*(*int32)(unsafe.Add(a, uint32(ac))) = ke
+	if ke != 0 {
+		goto by
+	}
+	m.Env.X_Py_Dealloc(m, ac)
+	a = m.M
+by:
+	qf = *(*int32)(unsafe.Add(a, uint32(ad)+4))
+	qg = m.G32
+	if qf == qg {
+		goto eD
+	}
+	kj = -2147483646
+	kk = b + 116
+	bN = ad
+	a3 = 0
+eE:
+	*(*int32)(unsafe.Add(a, uint32(b)+120)) = r
+	*(*int32)(unsafe.Add(a, uint32(b)+116)) = t
+	*(*int32)(unsafe.Add(a, uint32(b)+112)) = a3
+	aq = Fn8565(m, bN, kk, kj)
+	a = m.M
+	if a3 == 0 {
+		goto S
+	}
+	kl = *(*int32)(unsafe.Add(a, uint32(a3)))
+	if 1073741823 < kl {
+		goto S
+	}
+	km = kl + -1
+	*(*int32)(unsafe.Add(a, uint32(a3))) = km
+	if km != 0 {
+		goto S
+	}
+	m.Env.X_Py_Dealloc(m, a3)
+	a = m.M
+S:
+	kn = *(*int32)(unsafe.Add(a, uint32(bN)))
+	if 1073741823 < kn {
+		goto bz
+	}
+	ko = kn + -1
+	*(*int32)(unsafe.Add(a, uint32(bN))) = ko
+	if ko != 0 {
+		goto bz
+	}
+	m.Env.X_Py_Dealloc(m, bN)
+	a = m.M
+bz:
+	if aq == 0 {
+		goto R
+	}
+	qh = m.G1
+	qi = *(*int32)(unsafe.Add(a, uint32(qh)+uint32(_consts[58])))
+	kp = Fn8710(m, r, qi)
+	a = m.M
+	if 0 <= kp {
+		goto eF
+	}
+	aF = 305
+	aG = aq
+	goto h
+eD:
+	d5 = *(*int32)(unsafe.Add(a, uint32(ad)+8))
+	d6 = *(*int32)(unsafe.Add(a, uint32(ad)+12))
+	kf = *(*int32)(unsafe.Add(a, uint32(d6)))
+	if 1073741823 < kf {
+		goto eG
+	}
+	*(*int32)(unsafe.Add(a, uint32(d6))) = kf + 1
+eG:
+	kg = *(*int32)(unsafe.Add(a, uint32(d5)))
+	if 1073741823 < kg {
+		goto eH
+	}
+	*(*int32)(unsafe.Add(a, uint32(d5))) = kg + 1
+eH:
+	kh = *(*int32)(unsafe.Add(a, uint32(ad)))
+	if 1073741823 < kh {
+		goto bA
+	}
+	ki = kh + -1
+	*(*int32)(unsafe.Add(a, uint32(ad))) = ki
+	if ki != 0 {
+		goto bA
+	}
+	m.Env.X_Py_Dealloc(m, ad)
+	a = m.M
+bA:
+	kj = 3
+	kk = b + 112
+	bN = d5
+	a3 = d6
+	goto eE
+eF:
+	if kp != 0 {
+		goto eI
+	}
+	ae = aq
+T:
+	aE = m.Env.PyNumber_InPlaceFloorDivide(m, t, ae)
+	a = m.M
+	if aE != 0 {
+		goto eJ
+	}
+	ku = 307
+	kv = t
+eK:
+	h = ku
+	i = kv
+	j = r
+	k = G
+	l = ae
+	n = H
+	o = I
+	p = J
+	goto a
+eI:
+	cm = m.Env.PyNumber_Negative(m, aq)
+	a = m.M
+	if cm == 0 {
+		aF = 306
+		aG = aq
+		goto h
+	}
+	kq = *(*int32)(unsafe.Add(a, uint32(aq)))
+	if 1073741823 < kq {
+		ae = cm
+		goto T
+	}
+	kr = kq + -1
+	*(*int32)(unsafe.Add(a, uint32(aq))) = kr
+	if kr != 0 {
+		ae = cm
+		goto T
+	}
+	m.Env.X_Py_Dealloc(m, aq)
+	a = m.M
+	ae = cm
+	goto T
+eL:
+	kw = *(*int32)(unsafe.Add(a, uint32(r)))
+	if 1073741823 < kw {
+		goto bB
+	}
+	kx = kw + -1
+	*(*int32)(unsafe.Add(a, uint32(r))) = kx
+	if kx != 0 {
+		goto bB
+	}
+	m.Env.X_Py_Dealloc(m, r)
+	a = m.M
+bB:
+	qj = m.G1
+	ky = *(*int32)(unsafe.Add(a, uint32(qj)+uint32(_consts[68])))
+	qk = *(*int32)(unsafe.Add(a, uint32(e)+4))
+	kz = *(*int32)(unsafe.Add(a, uint32(qk)+76))
+	if kz == 0 {
+		goto eM
+	}
+	ql = m.T0[kz].(func(*base.Module, int32, int32, int32) int32)(m, e, ky, aE)
+	a = m.M
+	kA = ql
+eN:
+	if 0 <= kA {
+		goto eO
+	}
+	h = 309
+	i = aE
+	j = a4
+	k = G
+	l = ae
+	n = H
+	o = I
+	p = J
+	goto a
+eJ:
+	ks = *(*int32)(unsafe.Add(a, uint32(t)))
+	if 1073741823 < ks {
+		goto bC
+	}
+	kt = ks + -1
+	*(*int32)(unsafe.Add(a, uint32(t))) = kt
+	if kt != 0 {
+		goto bC
+	}
+	m.Env.X_Py_Dealloc(m, t)
+	a = m.M
+bC:
+	a4 = m.Env.PyNumber_InPlaceFloorDivide(m, r, ae)
+	a = m.M
+	if a4 != 0 {
+		goto eL
+	}
+	ku = 308
+	kv = aE
+	goto eK
+eM:
+	qm = m.Env.PyObject_SetAttr(m, e, ky, aE)
+	a = m.M
+	kA = qm
+	goto eN
+eO:
+	qn = m.G1
+	kB = *(*int32)(unsafe.Add(a, uint32(qn)+uint32(_consts[71])))
+	qo = *(*int32)(unsafe.Add(a, uint32(e)+4))
+	kC = *(*int32)(unsafe.Add(a, uint32(qo)+76))
+	if kC == 0 {
+		goto eP
+	}
+	qp = m.T0[kC].(func(*base.Module, int32, int32, int32) int32)(m, e, kB, a4)
+	a = m.M
+	kD = qp
+eQ:
+	if 0 <= kD {
+		goto eR
+	}
+	h = 310
+	i = aE
+	j = a4
+	k = G
+	l = ae
+	n = H
+	o = I
+	p = J
+	goto a
+eP:
+	qq = m.Env.PyObject_SetAttr(m, e, kB, a4)
+	a = m.M
+	kD = qq
+	goto eQ
+eR:
+	kE = *(*int32)(unsafe.Add(a, uint32(e)))
+	if 1073741823 < kE {
+		goto eS
+	}
+	*(*int32)(unsafe.Add(a, uint32(e))) = kE + 1
+eS:
+	bn = e
+	bo = aE
+	bp = a4
+	bq = G
+	br = ae
+	bs = H
+	bt = I
+	bu = J
+	goto D
+bN:
+	kN = 107070
+	goto bO
+bL:
+	a6 = eh
+	a7 = ej
+	a8 = ek
+	ar = ei
+	a9 = el
+	ba = em
+	bb = en
+	bc = 0
+	bd = eo
+	be = ep
+	goto g
 }
-func Fn9350(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn9381(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	a := m.M
 	var P, ln, b, c, lo, lp, d6, lq, lr, ls, d7, d8, lt, cQ, aG, lu int32
 	var d9, cR, ea, cS, eb, lv, f, g, h, lw, bK, lx, ec, ed, ly, bL int32
@@ -11507,7 +12374,7 @@ s:
 	return cN
 c:
 	*(*int32)(unsafe.Add(a, uint32(as)+56)) = -1
-	Fn9179(m, as)
+	Fn9210(m, as)
 	a = m.M
 	cM = aE
 	cN = aF
@@ -11570,9 +12437,9 @@ v:
 		goto c
 	}
 	lm = m.G1
-	Fn9336(m)
+	Fn9367(m)
 	a = m.M
-	Fn9168(m, lm+40004, bk, lm+3054)
+	Fn9199(m, lm+40147, bk, lm+3054)
 	a = m.M
 	as = a2
 	aE = ac
@@ -11886,7 +12753,7 @@ G:
 	ar = jS
 	dQ = jN
 bP:
-	Fn9342(m, aB, d+32, d+24, d+28)
+	Fn9373(m, aB, d+32, d+24, d+28)
 	a = m.M
 	oG = *(*int32)(unsafe.Add(a, uint32(u)+28))
 	oH = m.G5
@@ -11894,8 +12761,8 @@ bP:
 		goto bQ
 	}
 	jT = m.G1
-	oI = *(*int32)(unsafe.Add(a, uint32(jT)+uint32(_consts[143])))
-	dR = *(*int32)(unsafe.Add(a, uint32(jT)+uint32(_consts[144])))
+	oI = *(*int32)(unsafe.Add(a, uint32(jT)+uint32(_consts[91])))
+	dR = *(*int32)(unsafe.Add(a, uint32(jT)+uint32(_consts[92])))
 	oJ = *(*int32)(unsafe.Add(a, uint32(dR)+12))
 	bH = m.Env.X_PyDict_GetItem_KnownHash(m, oI, dR, oJ)
 	a = m.M
@@ -11912,7 +12779,7 @@ bS:
 	a0 = bH
 bT:
 	oN = m.G1
-	jW = *(*int32)(unsafe.Add(a, uint32(oN)+uint32(_consts[145])))
+	jW = *(*int32)(unsafe.Add(a, uint32(oN)+uint32(_consts[93])))
 	oO = *(*int32)(unsafe.Add(a, uint32(a0)+4))
 	jX = *(*int32)(unsafe.Add(a, uint32(oO)+72))
 	if jX == 0 {
@@ -11953,7 +12820,7 @@ bX:
 	*(*int32)(unsafe.Add(a, uint32(d))) = bg
 	oT = *(*int32)(unsafe.Add(a, uint32(u)+28))
 	*(*int32)(unsafe.Add(a, uint32(d)+4)) = oT
-	bJ = Fn9161(m, bI, j6, j5)
+	bJ = Fn9192(m, bI, j6, j5)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(d)+36)) = bJ
 	if bg == 0 {
@@ -12204,7 +13071,7 @@ j:
 		goto bY
 	}
 	og = m.G1
-	iS = *(*int32)(unsafe.Add(a, uint32(og)+uint32(_consts[146])))
+	iS = *(*int32)(unsafe.Add(a, uint32(og)+uint32(_consts[94])))
 	oh = *(*int32)(unsafe.Add(a, uint32(aY)+4))
 	iT = *(*int32)(unsafe.Add(a, uint32(oh)+64))
 	if iT != 0 {
@@ -12259,8 +13126,8 @@ bY:
 	i0 = 0
 	*(*int32)(unsafe.Add(a, uint32(i)+40)) = i0
 	i1 = m.G1
-	or = *(*int32)(unsafe.Add(a, uint32(i1)+uint32(_consts[143])))
-	dK = *(*int32)(unsafe.Add(a, uint32(i1)+uint32(_consts[144])))
+	or = *(*int32)(unsafe.Add(a, uint32(i1)+uint32(_consts[91])))
+	dK = *(*int32)(unsafe.Add(a, uint32(i1)+uint32(_consts[92])))
 	os = *(*int32)(unsafe.Add(a, uint32(dK)+12))
 	bE = m.Env.X_PyDict_GetItem_KnownHash(m, or, dK, os)
 	a = m.M
@@ -12277,7 +13144,7 @@ b1:
 	aZ = bE
 b2:
 	ow = m.G1
-	i4 = *(*int32)(unsafe.Add(a, uint32(ow)+uint32(_consts[145])))
+	i4 = *(*int32)(unsafe.Add(a, uint32(ow)+uint32(_consts[93])))
 	ox = *(*int32)(unsafe.Add(a, uint32(aZ)+4))
 	i5 = *(*int32)(unsafe.Add(a, uint32(ox)+72))
 	if i5 == 0 {
@@ -12334,9 +13201,9 @@ Q:
 	a = m.M
 R:
 	it = m.G1
-	Fn9168(m, it+39999, bD, it+3054)
+	Fn9199(m, it+40142, bD, it+3054)
 	a = m.M
-	Fn9342(m, Q, e+44, e+40, e+36)
+	Fn9373(m, Q, e+44, e+40, e+36)
 	a = m.M
 	ba = *(*int32)(unsafe.Add(a, uint32(e)+44))
 	*(*int32)(unsafe.Add(a, uint32(e))) = ba
@@ -12423,7 +13290,7 @@ aT:
 	}
 	oe = m.Env.PyThreadState_Get(m)
 	a = m.M
-	Fn9193(m, oe, ba, bb, bc)
+	Fn9224(m, oe, ba, bb, bc)
 	a = m.M
 	dJ = 0
 	*(*int32)(unsafe.Add(a, uint32(e)+40)) = dJ
@@ -12550,8 +13417,8 @@ e:
 	f5 = 0
 	*(*int32)(unsafe.Add(a, uint32(b)+36)) = f5
 	f6 = m.G1
-	mN = *(*int32)(unsafe.Add(a, uint32(f6)+uint32(_consts[143])))
-	dc = *(*int32)(unsafe.Add(a, uint32(f6)+uint32(_consts[144])))
+	mN = *(*int32)(unsafe.Add(a, uint32(f6)+uint32(_consts[91])))
+	dc = *(*int32)(unsafe.Add(a, uint32(f6)+uint32(_consts[92])))
 	mO = *(*int32)(unsafe.Add(a, uint32(dc)+12))
 	bs = m.Env.X_PyDict_GetItem_KnownHash(m, mN, dc, mO)
 	a = m.M
@@ -12568,7 +13435,7 @@ ce:
 	aN = bs
 cf:
 	mS = m.G1
-	f9 = *(*int32)(unsafe.Add(a, uint32(mS)+uint32(_consts[147])))
+	f9 = *(*int32)(unsafe.Add(a, uint32(mS)+uint32(_consts[95])))
 	mT = *(*int32)(unsafe.Add(a, uint32(aN)+4))
 	ga = *(*int32)(unsafe.Add(a, uint32(mT)+72))
 	if ga == 0 {
@@ -12614,7 +13481,7 @@ W:
 	*(*int32)(unsafe.Add(a, uint32(b))) = bT
 	mY = *(*int32)(unsafe.Add(a, uint32(c)+8))
 	*(*int32)(unsafe.Add(a, uint32(b)+4)) = mY
-	mZ = Fn9161(m, aO, bU, bV)
+	mZ = Fn9192(m, aO, bU, bV)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+40)) = mZ
 	bW = *(*int32)(unsafe.Add(a, uint32(b)+36))
@@ -12658,7 +13525,7 @@ aV:
 	}
 	m0 = m.G1
 	gm = *(*int32)(unsafe.Add(a, uint32(au)+4))
-	gn = *(*int32)(unsafe.Add(a, uint32(m0)+uint32(_consts[148])))
+	gn = *(*int32)(unsafe.Add(a, uint32(m0)+uint32(_consts[96])))
 	aP = m.Env.X_PyType_Lookup(m, gm, gn)
 	a = m.M
 	if aP == 0 {
@@ -12682,7 +13549,7 @@ cm:
 	*(*int32)(unsafe.Add(a, uint32(b)+36)) = gr
 	m2 = m.G1
 	gs = *(*int32)(unsafe.Add(a, uint32(au)+4))
-	gt = *(*int32)(unsafe.Add(a, uint32(m2)+uint32(_consts[149])))
+	gt = *(*int32)(unsafe.Add(a, uint32(m2)+uint32(_consts[97])))
 	aQ = m.Env.X_PyType_Lookup(m, gs, gt)
 	a = m.M
 	if aQ == gr {
@@ -12715,7 +13582,7 @@ cs:
 	gE = 0
 	*(*int32)(unsafe.Add(a, uint32(b)+4)) = gE
 	*(*int32)(unsafe.Add(a, uint32(b))) = a4
-	aS = Fn9161(m, bu, gD, gC)
+	aS = Fn9192(m, bu, gD, gC)
 	a = m.M
 	if a4 == gE {
 		goto Y
@@ -12826,8 +13693,8 @@ aY:
 		goto cB
 	}
 	fm = m.G1
-	mh = *(*int32)(unsafe.Add(a, uint32(fm)+uint32(_consts[143])))
-	c0 = *(*int32)(unsafe.Add(a, uint32(fm)+uint32(_consts[144])))
+	mh = *(*int32)(unsafe.Add(a, uint32(fm)+uint32(_consts[91])))
+	c0 = *(*int32)(unsafe.Add(a, uint32(fm)+uint32(_consts[92])))
 	mi = *(*int32)(unsafe.Add(a, uint32(c0)+12))
 	bm = m.Env.X_PyDict_GetItem_KnownHash(m, mh, c0, mi)
 	a = m.M
@@ -12844,7 +13711,7 @@ cD:
 	aJ = bm
 cE:
 	mn = m.G1
-	fs = *(*int32)(unsafe.Add(a, uint32(mn)+uint32(_consts[150])))
+	fs = *(*int32)(unsafe.Add(a, uint32(mn)+uint32(_consts[98])))
 	mo = *(*int32)(unsafe.Add(a, uint32(aJ)+4))
 	ft = *(*int32)(unsafe.Add(a, uint32(mo)+72))
 	if ft == 0 {
@@ -12881,8 +13748,8 @@ cG:
 	a = m.M
 aZ:
 	fw = m.G1
-	mr = *(*int32)(unsafe.Add(a, uint32(fw)+uint32(_consts[143])))
-	c4 = *(*int32)(unsafe.Add(a, uint32(fw)+uint32(_consts[151])))
+	mr = *(*int32)(unsafe.Add(a, uint32(fw)+uint32(_consts[91])))
+	c4 = *(*int32)(unsafe.Add(a, uint32(fw)+uint32(_consts[99])))
 	ms = *(*int32)(unsafe.Add(a, uint32(c4)+12))
 	bo = m.Env.X_PyDict_GetItem_KnownHash(m, mr, c4, ms)
 	a = m.M
@@ -12915,7 +13782,7 @@ cL:
 	mz = *(*int32)(unsafe.Add(a, uint32(c)+12))
 	*(*int32)(unsafe.Add(a, uint32(b)+12)) = mz
 	mA = m.G1
-	aL = *(*int32)(unsafe.Add(a, uint32(mA)+uint32(_consts[152])))
+	aL = *(*int32)(unsafe.Add(a, uint32(mA)+uint32(_consts[100])))
 	if aL == 0 {
 		k = l0
 		l = l1
@@ -13048,8 +13915,8 @@ ab:
 		goto e
 	}
 	fW = m.G1
-	mE = *(*int32)(unsafe.Add(a, uint32(fW)+uint32(_consts[143])))
-	c9 = *(*int32)(unsafe.Add(a, uint32(fW)+uint32(_consts[144])))
+	mE = *(*int32)(unsafe.Add(a, uint32(fW)+uint32(_consts[91])))
+	c9 = *(*int32)(unsafe.Add(a, uint32(fW)+uint32(_consts[92])))
 	mF = *(*int32)(unsafe.Add(a, uint32(c9)+12))
 	br = m.Env.X_PyDict_GetItem_KnownHash(m, mE, c9, mF)
 	a = m.M
@@ -13066,7 +13933,7 @@ cQ:
 	aM = br
 cR:
 	mJ = m.G1
-	fZ = *(*int32)(unsafe.Add(a, uint32(mJ)+uint32(_consts[153])))
+	fZ = *(*int32)(unsafe.Add(a, uint32(mJ)+uint32(_consts[101])))
 	mK = *(*int32)(unsafe.Add(a, uint32(aM)+4))
 	f0 = *(*int32)(unsafe.Add(a, uint32(mK)+72))
 	if f0 == 0 {
@@ -13251,7 +14118,7 @@ bH:
 	lq = m.G1
 	lr = m.G16
 	ls = *(*int32)(unsafe.Add(a, uint32(lr)))
-	m.Env.PyErr_SetString(m, ls, lq+38697)
+	m.Env.PyErr_SetString(m, ls, lq+38840)
 	a = m.M
 	a2 = l0
 	bj = l1
@@ -13391,8 +14258,8 @@ cV:
 	e0 = 0
 	*(*int32)(unsafe.Add(a, uint32(b)+44)) = e0
 	e1 = m.G1
-	lP = *(*int32)(unsafe.Add(a, uint32(e1)+uint32(_consts[143])))
-	cV = *(*int32)(unsafe.Add(a, uint32(e1)+uint32(_consts[144])))
+	lP = *(*int32)(unsafe.Add(a, uint32(e1)+uint32(_consts[91])))
+	cV = *(*int32)(unsafe.Add(a, uint32(e1)+uint32(_consts[92])))
 	lQ = *(*int32)(unsafe.Add(a, uint32(cV)+12))
 	bl = m.Env.X_PyDict_GetItem_KnownHash(m, lP, cV, lQ)
 	a = m.M
@@ -13408,7 +14275,7 @@ cV:
 	T = bl
 a8:
 	lU = m.G1
-	e5 = *(*int32)(unsafe.Add(a, uint32(lU)+uint32(_consts[154])))
+	e5 = *(*int32)(unsafe.Add(a, uint32(lU)+uint32(_consts[102])))
 	lV = *(*int32)(unsafe.Add(a, uint32(T)+4))
 	e6 = *(*int32)(unsafe.Add(a, uint32(lV)+72))
 	if e6 == 0 {
@@ -13437,10 +14304,10 @@ a9:
 	*(*int32)(unsafe.Add(a, uint32(b)+4)) = aI
 	*(*int32)(unsafe.Add(a, uint32(b))) = 0
 	e8 = m.G1
-	lY = *(*int32)(unsafe.Add(a, uint32(e8)+uint32(_consts[155])))
+	lY = *(*int32)(unsafe.Add(a, uint32(e8)+uint32(_consts[103])))
 	*(*int32)(unsafe.Add(a, uint32(b)+8)) = lY
 	e9 = b + 4
-	lZ = *(*int32)(unsafe.Add(a, uint32(e8)+uint32(_consts[156])))
+	lZ = *(*int32)(unsafe.Add(a, uint32(e8)+uint32(_consts[104])))
 	l3 = m.G42
 	cW = *(*int32)(unsafe.Add(a, uint32(l3)+4))
 	if lZ != cW {
@@ -13536,8 +14403,8 @@ dc:
 	goto a
 c8:
 	mb = m.G1
-	mc = *(*int32)(unsafe.Add(a, uint32(mb)+uint32(_consts[144])))
-	at = Fn9160(m, mc)
+	mc = *(*int32)(unsafe.Add(a, uint32(mb)+uint32(_consts[92])))
+	at = Fn9191(m, mc)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+36)) = at
 	ff = 180
@@ -13554,7 +14421,7 @@ c8:
 		goto a
 	}
 	md = m.G1
-	fg = *(*int32)(unsafe.Add(a, uint32(md)+uint32(_consts[154])))
+	fg = *(*int32)(unsafe.Add(a, uint32(md)+uint32(_consts[102])))
 	me = *(*int32)(unsafe.Add(a, uint32(at)+4))
 	fh = *(*int32)(unsafe.Add(a, uint32(me)+72))
 	if fh == 0 {
@@ -13607,7 +14474,7 @@ c9:
 	m.Env.PyErr_Clear(m)
 	a = m.M
 dj:
-	e4 = Fn9175(m, cV)
+	e4 = Fn9206(m, cV)
 	a = m.M
 	if e4 == 0 {
 		goto bc
@@ -13679,7 +14546,7 @@ cC:
 	r = h
 	goto a
 be:
-	c1 = Fn9175(m, c0)
+	c1 = Fn9206(m, c0)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+40)) = c1
 	if c1 != 0 {
@@ -13729,7 +14596,7 @@ cH:
 	r = h
 	goto a
 bf:
-	c5 = Fn9175(m, c4)
+	c5 = Fn9206(m, c4)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+40)) = c5
 	if c5 == 0 {
@@ -13798,7 +14665,7 @@ cP:
 	m.Env.PyErr_Clear(m)
 	a = m.M
 dp:
-	da = Fn9175(m, c9)
+	da = Fn9206(m, c9)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+44)) = da
 	if da == 0 {
@@ -13861,7 +14728,7 @@ cd:
 	x = h
 	goto b
 bi:
-	dd = Fn9175(m, dc)
+	dd = Fn9206(m, dc)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+44)) = dd
 	if dd == 0 {
@@ -14335,7 +15202,7 @@ aj:
 	goto cc
 dC:
 	nL = m.G1
-	hF = *(*int32)(unsafe.Add(a, uint32(nL)+uint32(_consts[157])))
+	hF = *(*int32)(unsafe.Add(a, uint32(nL)+uint32(_consts[105])))
 	dC = *(*int32)(unsafe.Add(a, uint32(c)+24))
 	nM = *(*int32)(unsafe.Add(a, uint32(dC)+4))
 	hG = *(*int32)(unsafe.Add(a, uint32(nM)+72))
@@ -14510,7 +15377,7 @@ dP:
 	hc = 0
 	*(*int32)(unsafe.Add(a, uint32(b)+4)) = hc
 	ns = m.G1
-	nt = *(*int32)(unsafe.Add(a, uint32(ns)+uint32(_consts[158])))
+	nt = *(*int32)(unsafe.Add(a, uint32(ns)+uint32(_consts[106])))
 	*(*int32)(unsafe.Add(a, uint32(b))) = a7
 	Z = m.Env.PyObject_VectorcallMethod(m, nt, b, int32(-2147483647), hc)
 	a = m.M
@@ -14582,7 +15449,7 @@ dO:
 dS:
 	*(*int32)(unsafe.Add(a, uint32(b)+36)) = af
 	nA = m.G1
-	ho = *(*int32)(unsafe.Add(a, uint32(nA)+uint32(_consts[157])))
+	ho = *(*int32)(unsafe.Add(a, uint32(nA)+uint32(_consts[105])))
 	dy = *(*int32)(unsafe.Add(a, uint32(c)+24))
 	nB = *(*int32)(unsafe.Add(a, uint32(dy)+4))
 	hp = *(*int32)(unsafe.Add(a, uint32(nB)+72))
@@ -14609,7 +15476,7 @@ dU:
 an:
 	*(*int32)(unsafe.Add(a, uint32(b)+4)) = a8
 	*(*int32)(unsafe.Add(a, uint32(b))) = ax
-	dA = Fn9161(m, aV, b5, b6)
+	dA = Fn9192(m, aV, b5, b6)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+40)) = dA
 	if ax == 0 {
@@ -14706,7 +15573,7 @@ d0:
 	}
 	nk = m.G15
 	nl = *(*int32)(unsafe.Add(a, uint32(nk)))
-	nm = Fn9192(m, g6, nl)
+	nm = Fn9223(m, g6, nl)
 	a = m.M
 	if nm != 0 {
 		goto dy
@@ -14774,7 +15641,7 @@ dW:
 	*(*int32)(unsafe.Add(a, uint32(c)+72)) = bv
 	nJ = *(*int32)(unsafe.Add(a, uint32(b)+24))
 	*(*int32)(unsafe.Add(a, uint32(c)+68)) = nJ
-	Fn9190(m, l0+16)
+	Fn9221(m, l0+16)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(l0)+56)) = 1
 	cM = b
@@ -14849,7 +15716,7 @@ dA:
 	if hP&67108864 == 0 {
 		goto d3
 	}
-	nT = Fn9328(m, aW, ay)
+	nT = Fn9359(m, aW, ay)
 	a = m.M
 	dH = nT
 bt:
@@ -14927,7 +15794,7 @@ d7:
 	goto bt
 b6:
 	n3 = m.G1
-	n4 = m.Env.Py_EnterRecursiveCall(m, n3+14034)
+	n4 = m.Env.Py_EnterRecursiveCall(m, n3+14230)
 	a = m.M
 	if n4 != 0 {
 		goto bv
@@ -14948,7 +15815,7 @@ b6:
 	n6 = m.G1
 	n7 = m.G24
 	n8 = *(*int32)(unsafe.Add(a, uint32(n7)))
-	m.Env.PyErr_SetString(m, n8, n6+52899)
+	m.Env.PyErr_SetString(m, n8, n6+53042)
 	a = m.M
 bv:
 	R = 0
@@ -15090,7 +15957,7 @@ at:
 	goto j
 bZ:
 	oj = m.G1
-	ok = m.Env.Py_EnterRecursiveCall(m, oj+14034)
+	ok = m.Env.Py_EnterRecursiveCall(m, oj+14230)
 	a = m.M
 	if ok != 0 {
 		goto bw
@@ -15111,7 +15978,7 @@ bZ:
 	om = m.G1
 	on = m.G24
 	oo = *(*int32)(unsafe.Add(a, uint32(on)))
-	m.Env.PyErr_SetString(m, oo, om+52899)
+	m.Env.PyErr_SetString(m, oo, om+53042)
 	a = m.M
 bw:
 	bf = 0
@@ -15198,7 +16065,7 @@ b0:
 	dZ = E
 	goto B
 bx:
-	dL = Fn9175(m, dK)
+	dL = Fn9206(m, dK)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(i)+44)) = dL
 	if dL != 0 {
@@ -15250,7 +16117,7 @@ ea:
 	*(*int32)(unsafe.Add(a, uint32(i))) = jf
 	oC = *(*int32)(unsafe.Add(a, uint32(aX)+28))
 	*(*int32)(unsafe.Add(a, uint32(i)+4)) = oC
-	oD = Fn9161(m, bF, je, jg)
+	oD = Fn9192(m, bF, je, jg)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(i)+36)) = oD
 	ck = *(*int32)(unsafe.Add(a, uint32(i)+40))
@@ -15497,7 +16364,7 @@ bR:
 	*(*int32)(unsafe.Add(a, uint32(d)+40)) = 0
 	goto m
 bD:
-	dS = Fn9175(m, dR)
+	dS = Fn9206(m, dR)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(d)+40)) = dS
 	if dS == 0 {
@@ -15618,7 +16485,7 @@ bK:
 	if kS&67108864 == 0 {
 		goto ei
 	}
-	oY = Fn9328(m, a1, aD)
+	oY = Fn9359(m, a1, aD)
 	a = m.M
 	d4 = oY
 bF:
@@ -15695,7 +16562,7 @@ em:
 	d4 = base.B2i32(aD == o4)
 	goto bF
 }
-func Fn10214(m *base.Module, l0 int32) int32 {
+func Fn10245(m *base.Module, l0 int32) int32 {
 	a := m.M
 	var ad, k8, b, eB, k9, da, la, bl, eC, eD, lb, lc, ld, eE, ae, le int32
 	var eF, lf, eG, lg, lh, P, eH, eI, eJ, li, eK, lj, eL, lk, ll, aS int32
@@ -15773,8 +16640,8 @@ func Fn10214(m *base.Module, l0 int32) int32 {
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = ad
 	*(*int32)(unsafe.Add(a, uint32(b)+72)) = ad
 	eB = m.G1
-	k9 = *(*int32)(unsafe.Add(a, uint32(eB)+uint32(_consts[159])))
-	da = *(*int32)(unsafe.Add(a, uint32(eB)+uint32(_consts[160])))
+	k9 = *(*int32)(unsafe.Add(a, uint32(eB)+uint32(_consts[107])))
+	da = *(*int32)(unsafe.Add(a, uint32(eB)+uint32(_consts[108])))
 	la = *(*int32)(unsafe.Add(a, uint32(da)+12))
 	bl = m.Env.X_PyDict_GetItem_KnownHash(m, k9, da, la)
 	a = m.M
@@ -15790,7 +16657,7 @@ func Fn10214(m *base.Module, l0 int32) int32 {
 	ae = bl
 Y:
 	le = m.G1
-	eF = *(*int32)(unsafe.Add(a, uint32(le)+uint32(_consts[161])))
+	eF = *(*int32)(unsafe.Add(a, uint32(le)+uint32(_consts[109])))
 	lf = *(*int32)(unsafe.Add(a, uint32(ae)+4))
 	eG = *(*int32)(unsafe.Add(a, uint32(lf)+72))
 	if eG == 0 {
@@ -15918,7 +16785,7 @@ q:
 	a = m.M
 r:
 	kN = m.G1
-	Fn9992(m, kN+53070, T, kN+1036)
+	Fn10023(m, kN+53213, T, kN+1036)
 	a = m.M
 	eA = 0
 	bb = S
@@ -16152,7 +17019,7 @@ bx:
 	m.Env.PyErr_Clear(m)
 	a = m.M
 bD:
-	eE = Fn9995(m, da)
+	eE = Fn10026(m, da)
 	a = m.M
 	if eE == 0 {
 		goto ab
@@ -16183,7 +17050,7 @@ ad:
 ae:
 	b0 = 1007
 	pl = m.G1
-	pm = *(*int32)(unsafe.Add(a, uint32(pl)+uint32(_consts[162])))
+	pm = *(*int32)(unsafe.Add(a, uint32(pl)+uint32(_consts[110])))
 	b1 = m.Env.PyUnicode_Concat(m, pm, bZ)
 	a = m.M
 	if b1 == 0 {
@@ -16209,9 +17076,9 @@ af:
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = b1
 	pn = m.G34
 	po = *(*int32)(unsafe.Add(a, uint32(pn)))
-	b2 = Fn9976(m, po, b+100, -2147483647, a9)
+	b2 = Fn10007(m, po, b+100, -2147483647, a9)
 	a = m.M
-	Fn9959(m, a9)
+	Fn9990(m, a9)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+120)) = a9
 	ky = *(*int32)(unsafe.Add(a, uint32(b1)))
@@ -16286,7 +17153,7 @@ i:
 aj:
 	bU = 1018
 	ph = m.G1
-	pi = *(*int32)(unsafe.Add(a, uint32(ph)+uint32(_consts[163])))
+	pi = *(*int32)(unsafe.Add(a, uint32(ph)+uint32(_consts[111])))
 	bV = m.Env.PyUnicode_Concat(m, pi, bT)
 	a = m.M
 	if bV == 0 {
@@ -16312,7 +17179,7 @@ ak:
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = bV
 	pj = m.G34
 	pk = *(*int32)(unsafe.Add(a, uint32(pj)))
-	a4 = Fn9976(m, pk, b+100, -2147483647, cW)
+	a4 = Fn10007(m, pk, b+100, -2147483647, cW)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+120)) = a4
 	kd = *(*int32)(unsafe.Add(a, uint32(bV)))
@@ -16333,7 +17200,7 @@ al:
 		goto h
 	}
 	a5 = 0
-	Fn10029(m, a4, a5, a5, a5)
+	Fn10060(m, a4, a5, a5, a5)
 	a = m.M
 	kf = *(*int32)(unsafe.Add(a, uint32(a4)))
 	if 1073741823 < kf {
@@ -16446,7 +17313,7 @@ bF:
 	*(*int32)(unsafe.Add(a, uint32(l0))) = e9 + 1
 bG:
 	lA = m.G1
-	fa = *(*int32)(unsafe.Add(a, uint32(lA)+uint32(_consts[164])))
+	fa = *(*int32)(unsafe.Add(a, uint32(lA)+uint32(_consts[112])))
 	lB = *(*int32)(unsafe.Add(a, uint32(l0)+4))
 	fb = *(*int32)(unsafe.Add(a, uint32(lB)+72))
 	if fb == 0 {
@@ -16467,9 +17334,9 @@ bI:
 	*(*int32)(unsafe.Add(a, uint32(N))) = fd + 1
 bK:
 	fe = m.G1
-	lE = *(*int32)(unsafe.Add(a, uint32(fe)+uint32(_consts[165])))
+	lE = *(*int32)(unsafe.Add(a, uint32(fe)+uint32(_consts[113])))
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = lE
-	lF = *(*int32)(unsafe.Add(a, uint32(fe)+uint32(_consts[166])))
+	lF = *(*int32)(unsafe.Add(a, uint32(fe)+uint32(_consts[114])))
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = N
 	aU = m.Env.PyObject_VectorcallMethod(m, lF, b+96, int32(-2147483646), int32(0))
 	a = m.M
@@ -16513,7 +17380,7 @@ bA:
 	a = m.M
 aq:
 	li = m.G1
-	eK = *(*int32)(unsafe.Add(a, uint32(li)+uint32(_consts[164])))
+	eK = *(*int32)(unsafe.Add(a, uint32(li)+uint32(_consts[112])))
 	lj = *(*int32)(unsafe.Add(a, uint32(l0)+4))
 	eL = *(*int32)(unsafe.Add(a, uint32(lj)+72))
 	if eL == 0 {
@@ -16539,7 +17406,7 @@ bQ:
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = aS
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = aT
 	eS = 0
-	Q = Fn9976(m, bm, eQ, eR, eS)
+	Q = Fn10007(m, bm, eQ, eR, eS)
 	a = m.M
 	if aT == eS {
 		goto G
@@ -16620,7 +17487,7 @@ au:
 	e5 = 0
 	*(*int32)(unsafe.Add(a, uint32(b)+120)) = e5
 	ls = m.G1
-	e6 = *(*int32)(unsafe.Add(a, uint32(ls)+uint32(_consts[164])))
+	e6 = *(*int32)(unsafe.Add(a, uint32(ls)+uint32(_consts[112])))
 	lt = *(*int32)(unsafe.Add(a, uint32(l0)+4))
 	e7 = *(*int32)(unsafe.Add(a, uint32(lt)+72))
 	if e7 == e5 {
@@ -16711,7 +17578,7 @@ bT:
 	ap = lv
 	goto bU
 bV:
-	lx = *(*int32)(unsafe.Add(a, uint32(lw)+uint32(_consts[167])))
+	lx = *(*int32)(unsafe.Add(a, uint32(lw)+uint32(_consts[115])))
 	ly = *(*int32)(unsafe.Add(a, uint32(bn)+4))
 	lz = m.G33
 	if ly == lz {
@@ -16719,7 +17586,7 @@ bV:
 		bZ = bn
 		goto ad
 	}
-	dc = Fn10095(m, bn, lx)
+	dc = Fn10126(m, bn, lx)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = dc
 	if dc != 0 {
@@ -16738,7 +17605,7 @@ bH:
 bM:
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = aU
 	lG = m.G1
-	lH = *(*int32)(unsafe.Add(a, uint32(lG)+uint32(_consts[168])))
+	lH = *(*int32)(unsafe.Add(a, uint32(lG)+uint32(_consts[116])))
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = l0
 	cf = m.Env.PyObject_VectorcallMethod(m, lH, b+96, int32(-2147483646), int32(0))
 	a = m.M
@@ -16785,7 +17652,7 @@ ax:
 		goto b
 	}
 	lI = m.G1
-	fn = *(*int32)(unsafe.Add(a, uint32(lI)+uint32(_consts[169])))
+	fn = *(*int32)(unsafe.Add(a, uint32(lI)+uint32(_consts[117])))
 	lJ = *(*int32)(unsafe.Add(a, uint32(l0)+4))
 	fo = *(*int32)(unsafe.Add(a, uint32(lJ)+72))
 	if fo == 0 {
@@ -16864,7 +17731,7 @@ b3:
 	goto E
 b0:
 	lM = m.G1
-	fq = *(*int32)(unsafe.Add(a, uint32(lM)+uint32(_consts[170])))
+	fq = *(*int32)(unsafe.Add(a, uint32(lM)+uint32(_consts[118])))
 	lN = *(*int32)(unsafe.Add(a, uint32(l0)+4))
 	fr = *(*int32)(unsafe.Add(a, uint32(lN)+72))
 	if fr == 0 {
@@ -16888,9 +17755,9 @@ b6:
 	*(*int32)(unsafe.Add(a, uint32(K))) = ft + 1
 b7:
 	fu = m.G1
-	lQ = *(*int32)(unsafe.Add(a, uint32(fu)+uint32(_consts[171])))
+	lQ = *(*int32)(unsafe.Add(a, uint32(fu)+uint32(_consts[119])))
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = lQ
-	lR = *(*int32)(unsafe.Add(a, uint32(fu)+uint32(_consts[166])))
+	lR = *(*int32)(unsafe.Add(a, uint32(fu)+uint32(_consts[114])))
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = K
 	dh = 0
 	di = m.Env.PyObject_VectorcallMethod(m, lR, b+96, int32(-2147483646), dh)
@@ -16940,7 +17807,7 @@ b4:
 	fz = 0
 	*(*int32)(unsafe.Add(a, uint32(b)+120)) = fz
 	lS = m.G1
-	lT = *(*int32)(unsafe.Add(a, uint32(lS)+uint32(_consts[172])))
+	lT = *(*int32)(unsafe.Add(a, uint32(lS)+uint32(_consts[120])))
 	e = m.Env.PyNumber_Remainder(m, lT, af)
 	a = m.M
 	if e == 0 {
@@ -16985,7 +17852,7 @@ b9:
 	fF = 0
 	*(*int32)(unsafe.Add(a, uint32(b)+116)) = fF
 	lV = m.G1
-	fG = *(*int32)(unsafe.Add(a, uint32(lV)+uint32(_consts[173])))
+	fG = *(*int32)(unsafe.Add(a, uint32(lV)+uint32(_consts[121])))
 	lW = *(*int32)(unsafe.Add(a, uint32(l0)+4))
 	fH = *(*int32)(unsafe.Add(a, uint32(lW)+72))
 	if fH == fF {
@@ -17010,10 +17877,10 @@ cb:
 		goto cc
 	}
 	fI = m.G1
-	*(*int32)(unsafe.Add(a, uint32(b))) = fI + 21148
+	*(*int32)(unsafe.Add(a, uint32(b))) = fI + 21344
 	l1 = m.G4
 	l2 = *(*int32)(unsafe.Add(a, uint32(l1)))
-	l3 = m.Env.PyErr_Format(m, l2, fI+106304, b)
+	l3 = m.Env.PyErr_Format(m, l2, fI+106710, b)
 	a = m.M
 	ay = d
 	az = bq
@@ -17032,7 +17899,7 @@ cc:
 	if fJ == l4 {
 		goto cd
 	}
-	fK = *(*int32)(unsafe.Add(a, uint32(l5)+uint32(_consts[174])))
+	fK = *(*int32)(unsafe.Add(a, uint32(l5)+uint32(_consts[122])))
 	l6 = m.G10
 	if fJ != l6 {
 		goto ce
@@ -17082,7 +17949,7 @@ aB:
 	x = aD
 ch:
 	cl = 0
-	ma = Fn9975(m, C, fT, b+116, b+120, b+124, fU)
+	ma = Fn10006(m, C, fT, b+116, b+120, b+124, fU)
 	a = m.M
 	switch ma + 1 {
 	case 0:
@@ -17143,9 +18010,9 @@ J:
 	*(*int32)(unsafe.Add(a, uint32(y))) = f1 + 1
 cj:
 	f2 = m.G1
-	mb = *(*int32)(unsafe.Add(a, uint32(f2)+uint32(_consts[175])))
+	mb = *(*int32)(unsafe.Add(a, uint32(f2)+uint32(_consts[123])))
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = mb
-	mc = *(*int32)(unsafe.Add(a, uint32(f2)+uint32(_consts[166])))
+	mc = *(*int32)(unsafe.Add(a, uint32(f2)+uint32(_consts[114])))
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = y
 	A = m.Env.PyObject_VectorcallMethod(m, mc, b+96, int32(-2147483646), int32(0))
 	a = m.M
@@ -17264,7 +18131,7 @@ co:
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = A
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = i4
 	i7 = 0
-	oK = Fn9976(m, bN, i6, i5, i7)
+	oK = Fn10007(m, bN, i6, i5, i7)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+120)) = oK
 	cR = *(*int32)(unsafe.Add(a, uint32(b)+124))
@@ -17322,7 +18189,7 @@ cq:
 	m.Env.PyErr_Clear(m)
 	a = m.M
 cr:
-	iZ = Fn9995(m, d1)
+	iZ = Fn10026(m, d1)
 	a = m.M
 	if iZ == 0 {
 		goto ah
@@ -17379,8 +18246,8 @@ M:
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = d0
 	*(*int32)(unsafe.Add(a, uint32(b)+120)) = d0
 	iW = m.G1
-	oD = *(*int32)(unsafe.Add(a, uint32(iW)+uint32(_consts[159])))
-	d1 = *(*int32)(unsafe.Add(a, uint32(iW)+uint32(_consts[176])))
+	oD = *(*int32)(unsafe.Add(a, uint32(iW)+uint32(_consts[107])))
+	d1 = *(*int32)(unsafe.Add(a, uint32(iW)+uint32(_consts[124])))
 	oE = *(*int32)(unsafe.Add(a, uint32(d1)+12))
 	bM = m.Env.X_PyDict_GetItem_KnownHash(m, oD, d1, oE)
 	a = m.M
@@ -17410,8 +18277,8 @@ ci:
 aI:
 	ga = 0
 	mf = m.G1
-	mg = *(*int32)(unsafe.Add(a, uint32(mf)+uint32(_consts[177])))
-	mh = Fn10111(m, d, mg)
+	mg = *(*int32)(unsafe.Add(a, uint32(mf)+uint32(_consts[125])))
+	mh = Fn10142(m, d, mg)
 	a = m.M
 	if mh != -1 {
 		goto cs
@@ -17473,7 +18340,7 @@ cs:
 	*(*int32)(unsafe.Add(a, uint32(l0))) = gb + 1
 cv:
 	mi = m.G1
-	mj = *(*int32)(unsafe.Add(a, uint32(mi)+uint32(_consts[178])))
+	mj = *(*int32)(unsafe.Add(a, uint32(mi)+uint32(_consts[126])))
 	aV = m.Env.PyBytes_Join(m, mj, d)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+120)) = aV
@@ -17491,12 +18358,12 @@ cv:
 	}
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = l0
 	mk = m.G1
-	ml = *(*int32)(unsafe.Add(a, uint32(mk)+uint32(_consts[179])))
+	ml = *(*int32)(unsafe.Add(a, uint32(mk)+uint32(_consts[127])))
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = aV
 	ds = 0
 	cn = m.Env.PyObject_VectorcallMethod(m, ml, b+96, int32(-2147483646), ds)
 	a = m.M
-	Fn9959(m, l0)
+	Fn9990(m, l0)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = ds
 	gd = *(*int32)(unsafe.Add(a, uint32(aV)))
@@ -17556,7 +18423,7 @@ aL:
 	*(*int32)(unsafe.Add(a, uint32(l0))) = gk + 1
 cw:
 	mm = m.G1
-	gl = *(*int32)(unsafe.Add(a, uint32(mm)+uint32(_consts[180])))
+	gl = *(*int32)(unsafe.Add(a, uint32(mm)+uint32(_consts[128])))
 	mn = *(*int32)(unsafe.Add(a, uint32(l0)+4))
 	gm = *(*int32)(unsafe.Add(a, uint32(mn)+72))
 	if gm == 0 {
@@ -17572,7 +18439,7 @@ cy:
 		goto aM
 	}
 	mq = m.G1
-	gp = *(*int32)(unsafe.Add(a, uint32(mq)+uint32(_consts[181])))
+	gp = *(*int32)(unsafe.Add(a, uint32(mq)+uint32(_consts[129])))
 	mr = *(*int32)(unsafe.Add(a, uint32(l0)+4))
 	gq = *(*int32)(unsafe.Add(a, uint32(mr)+72))
 	if gq == 0 {
@@ -17589,7 +18456,7 @@ cA:
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = aE
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = l0
 	mu = m.G1
-	aG = *(*int32)(unsafe.Add(a, uint32(mu)+uint32(_consts[182])))
+	aG = *(*int32)(unsafe.Add(a, uint32(mu)+uint32(_consts[130])))
 	if aG == 0 {
 		gy = aF
 		goto cB
@@ -17601,10 +18468,10 @@ cA:
 	*(*int32)(unsafe.Add(a, uint32(aG))) = gr + 1
 cC:
 	mv = m.G1
-	mw = *(*int32)(unsafe.Add(a, uint32(mv)+uint32(_consts[183])))
+	mw = *(*int32)(unsafe.Add(a, uint32(mv)+uint32(_consts[131])))
 	j = m.Env.PyObject_VectorcallMethod(m, mw, b+96, int32(-2147483646), aG)
 	a = m.M
-	Fn9959(m, l0)
+	Fn9990(m, l0)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+120)) = 0
 	gs = *(*int32)(unsafe.Add(a, uint32(aE)))
@@ -17688,10 +18555,10 @@ cE:
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = gA
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = j
 	mx = m.G1
-	my = *(*int32)(unsafe.Add(a, uint32(mx)+uint32(_consts[184])))
+	my = *(*int32)(unsafe.Add(a, uint32(mx)+uint32(_consts[132])))
 	h = m.Env.PyObject_VectorcallMethod(m, my, b+96, int32(-2147483647), gA)
 	a = m.M
-	Fn9959(m, j)
+	Fn9990(m, j)
 	a = m.M
 	if h != 0 {
 		goto cF
@@ -17723,23 +18590,23 @@ a:
 	*(*int32)(unsafe.Add(a, uint32(b)+80)) = aw
 	*(*int32)(unsafe.Add(a, uint32(b)+76)) = aw
 	*(*int32)(unsafe.Add(a, uint32(b)+72)) = aw
-	Fn9959(m, t)
+	Fn9990(m, t)
 	a = m.M
 	on = *(*int32)(unsafe.Add(a, uint32(b)+124))
-	Fn9959(m, on)
+	Fn9990(m, on)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = aw
-	Fn9959(m, s)
+	Fn9990(m, s)
 	a = m.M
 	oo = *(*int32)(unsafe.Add(a, uint32(b)+120))
-	Fn9959(m, oo)
+	Fn9990(m, oo)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+120)) = aw
-	Fn9959(m, v)
+	Fn9990(m, v)
 	a = m.M
-	Fn10103(m, bJ, b+80, b+76, b+72)
+	Fn10134(m, bJ, b+80, b+76, b+72)
 	a = m.M
-	Fn10094(m, bJ, b+92, b+88, b+84)
+	Fn10125(m, bJ, b+92, b+88, b+84)
 	a = m.M
 	iK = *(*int32)(unsafe.Add(a, uint32(j)))
 	if 1073741823 < iK {
@@ -17751,10 +18618,10 @@ cH:
 	*(*int32)(unsafe.Add(a, uint32(b)+68)) = bK
 	*(*int32)(unsafe.Add(a, uint32(b)+64)) = j
 	op = m.G1
-	oq = *(*int32)(unsafe.Add(a, uint32(op)+uint32(_consts[185])))
+	oq = *(*int32)(unsafe.Add(a, uint32(op)+uint32(_consts[133])))
 	cP = m.Env.PyObject_VectorcallMethod(m, oq, b+64, int32(-2147483647), bK)
 	a = m.M
-	Fn9959(m, j)
+	Fn9990(m, j)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = bK
 	if cP == bK {
@@ -17775,12 +18642,12 @@ aQ:
 	or = *(*int32)(unsafe.Add(a, uint32(b)+80))
 	os = *(*int32)(unsafe.Add(a, uint32(b)+76))
 	ot = *(*int32)(unsafe.Add(a, uint32(b)+72))
-	Fn9991(m, bJ, or, os, ot)
+	Fn10022(m, bJ, or, os, ot)
 	a = m.M
 	ou = *(*int32)(unsafe.Add(a, uint32(b)+92))
 	ov = *(*int32)(unsafe.Add(a, uint32(b)+88))
 	ow = *(*int32)(unsafe.Add(a, uint32(b)+84))
-	Fn10005(m, bJ, ou, ov, ow)
+	Fn10036(m, bJ, ou, ov, ow)
 	a = m.M
 	aO = 0
 	*(*int32)(unsafe.Add(a, uint32(b)+88)) = aO
@@ -17888,8 +18755,8 @@ O:
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = bw
 	bx = 1033
 	mQ = m.G1
-	mR = *(*int32)(unsafe.Add(a, uint32(mQ)+uint32(_consts[186])))
-	R = Fn9973(m, mR)
+	mR = *(*int32)(unsafe.Add(a, uint32(mQ)+uint32(_consts[134])))
+	R = Fn10004(m, mR)
 	a = m.M
 	if R == bw {
 		dR = bw
@@ -17898,7 +18765,7 @@ O:
 		goto P
 	}
 	mS = m.G1
-	g0 = *(*int32)(unsafe.Add(a, uint32(mS)+uint32(_consts[187])))
+	g0 = *(*int32)(unsafe.Add(a, uint32(mS)+uint32(_consts[135])))
 	mT = *(*int32)(unsafe.Add(a, uint32(j)+4))
 	g1 = *(*int32)(unsafe.Add(a, uint32(mT)+72))
 	if g1 == 0 {
@@ -17940,7 +18807,7 @@ R:
 aV:
 	dW = 0
 	*(*int32)(unsafe.Add(a, uint32(b)+120)) = dW
-	oi = Fn9996(m)
+	oi = Fn10027(m)
 	a = m.M
 	if oi != 0 {
 		dX = dW
@@ -17952,7 +18819,7 @@ aV:
 	oj = m.G1
 	ok = m.G34
 	ol = *(*int32)(unsafe.Add(a, uint32(ok)))
-	om = m.Env.PyErr_Format(m, ol, oj+55209, b+48)
+	om = m.Env.PyErr_Format(m, ol, oj+55352, b+48)
 	a = m.M
 	dX = dW
 	dY = cO
@@ -18009,7 +18876,7 @@ aS:
 	mD = m.G1
 	mE = m.G34
 	mF = *(*int32)(unsafe.Add(a, uint32(mE)))
-	mG = m.Env.PyErr_Format(m, mF, mD+106128, b+16)
+	mG = m.Env.PyErr_Format(m, mF, mD+106534, b+16)
 	a = m.M
 	bH = h
 	bI = 0
@@ -18033,18 +18900,18 @@ cU:
 	if bs == 1 {
 		goto cV
 	}
-	gL = 29040
+	gL = 29262
 cW:
 	*(*int32)(unsafe.Add(a, uint32(b)+36)) = gK + gL
 	mH = m.G34
 	mI = *(*int32)(unsafe.Add(a, uint32(mH)))
-	mJ = m.Env.PyErr_Format(m, mI, gK+55209, b+32)
+	mJ = m.Env.PyErr_Format(m, mI, gK+55352, b+32)
 	a = m.M
 	bH = h
 	bI = dv
 	goto k
 cV:
-	gL = 106664
+	gL = 107070
 	goto cW
 cQ:
 	gU = *(*int32)(unsafe.Add(a, uint32(h)))
@@ -18066,7 +18933,7 @@ aW:
 	a = m.M
 	if dy == 0 {
 		gW = 0
-		dU = mK + 29040
+		dU = mK + 29262
 		dV = gW
 		cO = gW
 		goto R
@@ -18075,7 +18942,7 @@ aW:
 	ct = m.T0[cs].(func(*base.Module, int32) int32)(m, E)
 	a = m.M
 	if ct == 0 {
-		dU = mM + 106664
+		dU = mM + 107070
 		dV = 1
 		cO = 0
 		goto R
@@ -18085,7 +18952,7 @@ aW:
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = dz
 	mN = m.G1
 	if dz == 0 {
-		dU = mN + 29040
+		dU = mN + 29262
 		dV = 2
 		cO = ct
 		goto R
@@ -18093,7 +18960,7 @@ aW:
 	gX = 0
 	mO = m.T0[cs].(func(*base.Module, int32) int32)(m, E)
 	a = m.M
-	mP = Fn10091(m, mO, 3)
+	mP = Fn10122(m, mO, 3)
 	a = m.M
 	if mP < gX {
 		dX = gX
@@ -18135,7 +19002,7 @@ cN:
 	goto cO
 cP:
 	mW = m.G1
-	g2 = *(*int32)(unsafe.Add(a, uint32(mW)+uint32(_consts[188])))
+	g2 = *(*int32)(unsafe.Add(a, uint32(mW)+uint32(_consts[136])))
 	mX = *(*int32)(unsafe.Add(a, uint32(l0)+4))
 	g3 = *(*int32)(unsafe.Add(a, uint32(mX)+72))
 	if g3 == 0 {
@@ -18171,9 +19038,9 @@ S:
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = bz
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = aH
 	g8 = 0
-	aK = Fn9976(m, aJ, cv, cu, g8)
+	aK = Fn10007(m, aJ, cv, cu, g8)
 	a = m.M
-	Fn9959(m, bz)
+	Fn9990(m, bz)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = g8
 	g9 = *(*int32)(unsafe.Add(a, uint32(aH)))
@@ -18221,7 +19088,7 @@ a0:
 		goto d
 	}
 	m2 = m.G1
-	hg = *(*int32)(unsafe.Add(a, uint32(m2)+uint32(_consts[189])))
+	hg = *(*int32)(unsafe.Add(a, uint32(m2)+uint32(_consts[137])))
 	m3 = *(*int32)(unsafe.Add(a, uint32(l0)+4))
 	hh = *(*int32)(unsafe.Add(a, uint32(m3)+76))
 	if hh == 0 {
@@ -18321,7 +19188,7 @@ c2:
 	a = m.M
 a1:
 	m6 = m.G1
-	hm = *(*int32)(unsafe.Add(a, uint32(m6)+uint32(_consts[190])))
+	hm = *(*int32)(unsafe.Add(a, uint32(m6)+uint32(_consts[138])))
 	m7 = *(*int32)(unsafe.Add(a, uint32(l0)+4))
 	hn = *(*int32)(unsafe.Add(a, uint32(m7)+72))
 	if hn == 0 {
@@ -18347,8 +19214,8 @@ c5:
 c7:
 	hp = 0
 	na = m.G1
-	nb = *(*int32)(unsafe.Add(a, uint32(na)+uint32(_consts[191])))
-	hq = Fn10122(m, aL, nb)
+	nb = *(*int32)(unsafe.Add(a, uint32(na)+uint32(_consts[139])))
+	hq = Fn10153(m, aL, nb)
 	a = m.M
 	if !(hp <= hq) {
 		s = aL
@@ -18378,7 +19245,7 @@ a2:
 		goto l
 	}
 	nc = m.G1
-	ht = *(*int32)(unsafe.Add(a, uint32(nc)+uint32(_consts[189])))
+	ht = *(*int32)(unsafe.Add(a, uint32(nc)+uint32(_consts[137])))
 	nd = *(*int32)(unsafe.Add(a, uint32(l0)+4))
 	hu = *(*int32)(unsafe.Add(a, uint32(nd)+72))
 	if hu == 0 {
@@ -18442,7 +19309,7 @@ a4:
 	ah = dG
 	cD = ag + 1
 df:
-	Fn9959(m, aq)
+	Fn9990(m, aq)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+120)) = 0
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = ah
@@ -18459,10 +19326,10 @@ dg:
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = bB
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = dH
 	nr = m.G1
-	ns = *(*int32)(unsafe.Add(a, uint32(nr)+uint32(_consts[192])))
+	ns = *(*int32)(unsafe.Add(a, uint32(nr)+uint32(_consts[140])))
 	bC = m.Env.PyObject_VectorcallMethod(m, ns, b+96, int32(-2147483647), bB)
 	a = m.M
-	Fn9959(m, dH)
+	Fn9990(m, dH)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = bB
 	if bC == bB {
@@ -18471,14 +19338,14 @@ dg:
 	hK = *(*int32)(unsafe.Add(a, uint32(b)+120))
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = hK
 	hL = m.G1
-	nt = *(*int32)(unsafe.Add(a, uint32(hL)+uint32(_consts[193])))
+	nt = *(*int32)(unsafe.Add(a, uint32(hL)+uint32(_consts[141])))
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = nt
-	nu = *(*int32)(unsafe.Add(a, uint32(hL)+uint32(_consts[194])))
+	nu = *(*int32)(unsafe.Add(a, uint32(hL)+uint32(_consts[142])))
 	*(*int32)(unsafe.Add(a, uint32(b)+104)) = bC
 	hM = 0
-	cE = Fn9976(m, nu, b+100, -2147483646, hM)
+	cE = Fn10007(m, nu, b+100, -2147483646, hM)
 	a = m.M
-	Fn9959(m, hK)
+	Fn9990(m, hK)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+120)) = hM
 	hN = *(*int32)(unsafe.Add(a, uint32(bC)))
@@ -18538,8 +19405,8 @@ l:
 	cF = 0
 	cG = 1039
 	nv = m.G1
-	nw = *(*int32)(unsafe.Add(a, uint32(nv)+uint32(_consts[195])))
-	ar = Fn9973(m, nw)
+	nw = *(*int32)(unsafe.Add(a, uint32(nv)+uint32(_consts[143])))
+	ar = Fn10004(m, nw)
 	a = m.M
 	if ar == cF {
 		at = cG
@@ -18548,7 +19415,7 @@ l:
 		goto d
 	}
 	nx = m.G1
-	hR = *(*int32)(unsafe.Add(a, uint32(nx)+uint32(_consts[196])))
+	hR = *(*int32)(unsafe.Add(a, uint32(nx)+uint32(_consts[144])))
 	ny = *(*int32)(unsafe.Add(a, uint32(ar)+4))
 	hS = *(*int32)(unsafe.Add(a, uint32(ny)+72))
 	if hS == 0 {
@@ -18578,7 +19445,7 @@ di:
 	a = m.M
 a7:
 	nB = m.G1
-	hV = *(*int32)(unsafe.Add(a, uint32(nB)+uint32(_consts[197])))
+	hV = *(*int32)(unsafe.Add(a, uint32(nB)+uint32(_consts[145])))
 	nC = *(*int32)(unsafe.Add(a, uint32(ai)+4))
 	hW = *(*int32)(unsafe.Add(a, uint32(nC)+72))
 	if hW == 0 {
@@ -18701,7 +19568,7 @@ dd:
 	}
 	nn = m.G15
 	no = *(*int32)(unsafe.Add(a, uint32(nn)))
-	np = Fn10020(m, hG, no)
+	np = Fn10051(m, hG, no)
 	a = m.M
 	if np != 0 {
 		goto dn
@@ -18756,7 +19623,7 @@ dl:
 	a = m.M
 a9:
 	hZ = 0
-	h0 = Fn10129(m, c, aM)
+	h0 = Fn10160(m, c, aM)
 	a = m.M
 	if h0 < hZ {
 		dN = aM
@@ -18790,10 +19657,10 @@ dp:
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = bD
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = l0
 	nF = m.G1
-	nG = *(*int32)(unsafe.Add(a, uint32(nF)+uint32(_consts[185])))
+	nG = *(*int32)(unsafe.Add(a, uint32(nF)+uint32(_consts[133])))
 	cH = m.Env.PyObject_VectorcallMethod(m, nG, b+96, int32(-2147483647), bD)
 	a = m.M
-	Fn9959(m, l0)
+	Fn9990(m, l0)
 	a = m.M
 	if cH != 0 {
 		goto dq
@@ -18804,7 +19671,7 @@ dp:
 	goto P
 W:
 	nV = m.G1
-	ie = *(*int32)(unsafe.Add(a, uint32(nV)+uint32(_consts[198])))
+	ie = *(*int32)(unsafe.Add(a, uint32(nV)+uint32(_consts[146])))
 	nW = *(*int32)(unsafe.Add(a, uint32(g)+4))
 	ig = *(*int32)(unsafe.Add(a, uint32(nW)+72))
 	if ig == 0 {
@@ -18839,10 +19706,10 @@ du:
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = bE
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = j
 	nT = m.G1
-	nU = *(*int32)(unsafe.Add(a, uint32(nT)+uint32(_consts[185])))
+	nU = *(*int32)(unsafe.Add(a, uint32(nT)+uint32(_consts[133])))
 	cJ = m.Env.PyObject_VectorcallMethod(m, nU, b+96, int32(-2147483647), bE)
 	a = m.M
-	Fn9959(m, j)
+	Fn9990(m, j)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = bE
 	if cJ == bE {
@@ -18952,7 +19819,7 @@ dw:
 		goto bd
 	}
 	nQ = m.G1
-	nR = *(*int32)(unsafe.Add(a, uint32(nQ)+uint32(_consts[167])))
+	nR = *(*int32)(unsafe.Add(a, uint32(nQ)+uint32(_consts[115])))
 	nS = m.Env.PyObject_Format(m, c, nR)
 	a = m.M
 	cI = nS
@@ -18965,7 +19832,7 @@ dr:
 dt:
 	*(*int64)(unsafe.Add(a, uint32(b)+96)) = 0
 	cK = 0
-	H = Fn9976(m, aN, b+96|4, -2147483648, cK)
+	H = Fn10007(m, aN, b+96|4, -2147483648, cK)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = H
 	if H == 0 {
@@ -19021,9 +19888,9 @@ dz:
 	a = m.M
 bf:
 	im = m.G1
-	oc = *(*int32)(unsafe.Add(a, uint32(im)+uint32(_consts[199])))
+	oc = *(*int32)(unsafe.Add(a, uint32(im)+uint32(_consts[147])))
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = oc
-	od = *(*int32)(unsafe.Add(a, uint32(im)+uint32(_consts[200])))
+	od = *(*int32)(unsafe.Add(a, uint32(im)+uint32(_consts[148])))
 	*(*int32)(unsafe.Add(a, uint32(b)+104)) = od
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = L
 	in = *(*int32)(unsafe.Add(a, uint32(L)+16))
@@ -19035,7 +19902,7 @@ bf:
 	iq = 31
 	ir = 2
 	is = 7
-	it = Fn10096(m, b+96, 4, oe+of+27, io<<(uint(ip)%32)>>(uint(iq)%32)+int32(uint32(io)>>(uint(ir)%32))&is|(in<<(uint(ip)%32)>>(uint(iq)%32)+int32(uint32(in)>>(uint(ir)%32))&is))
+	it = Fn10127(m, b+96, 4, oe+of+27, io<<(uint(ip)%32)>>(uint(iq)%32)+int32(uint32(io)>>(uint(ir)%32))&is|(in<<(uint(ip)%32)>>(uint(iq)%32)+int32(uint32(in)>>(uint(ir)%32))&is))
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = it
 	if it != 0 {
@@ -19085,7 +19952,7 @@ dB:
 		goto bg
 	}
 	n8 = m.G1
-	n9 = *(*int32)(unsafe.Add(a, uint32(n8)+uint32(_consts[167])))
+	n9 = *(*int32)(unsafe.Add(a, uint32(n8)+uint32(_consts[115])))
 	oa = m.Env.PyObject_Format(m, H, n9)
 	a = m.M
 	bF = oa
@@ -19128,7 +19995,7 @@ bi:
 	*(*int32)(unsafe.Add(a, uint32(b)+68)) = cN
 	og = m.G71
 	oh = *(*int32)(unsafe.Add(a, uint32(og)))
-	bG = Fn9976(m, oh, b+68, -2147483647, cM)
+	bG = Fn10007(m, oh, b+68, -2147483647, cM)
 	a = m.M
 	iy = *(*int32)(unsafe.Add(a, uint32(cN)))
 	if 1073741823 < iy {
@@ -19151,7 +20018,7 @@ bj:
 		goto d
 	}
 	aX = 0
-	Fn10029(m, bG, aX, aX, aX)
+	Fn10060(m, bG, aX, aX, aX)
 	a = m.M
 	iB = *(*int32)(unsafe.Add(a, uint32(bG)))
 	if 1073741823 < iB {
@@ -19178,19 +20045,19 @@ cI:
 	ox = *(*int32)(unsafe.Add(a, uint32(b)+80))
 	oy = *(*int32)(unsafe.Add(a, uint32(b)+76))
 	oz = *(*int32)(unsafe.Add(a, uint32(b)+72))
-	Fn9991(m, bJ, ox, oy, oz)
+	Fn10022(m, bJ, ox, oy, oz)
 	a = m.M
 	oA = *(*int32)(unsafe.Add(a, uint32(b)+92))
-	Fn9959(m, oA)
+	Fn9990(m, oA)
 	a = m.M
 	aY = 0
 	*(*int32)(unsafe.Add(a, uint32(b)+92)) = aY
 	oB = *(*int32)(unsafe.Add(a, uint32(b)+88))
-	Fn9959(m, oB)
+	Fn9990(m, oB)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+88)) = aY
 	oC = *(*int32)(unsafe.Add(a, uint32(b)+84))
-	Fn9959(m, oC)
+	Fn9990(m, oC)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+80)) = aY
 	*(*int32)(unsafe.Add(a, uint32(b)+84)) = aY
@@ -19294,8 +20161,8 @@ dF:
 	goto ai
 dH:
 	jk = m.G1
-	oT = *(*int32)(unsafe.Add(a, uint32(jk)+uint32(_consts[159])))
-	d4 = *(*int32)(unsafe.Add(a, uint32(jk)+uint32(_consts[201])))
+	oT = *(*int32)(unsafe.Add(a, uint32(jk)+uint32(_consts[107])))
+	d4 = *(*int32)(unsafe.Add(a, uint32(jk)+uint32(_consts[149])))
 	oU = *(*int32)(unsafe.Add(a, uint32(d4)+12))
 	bP = m.Env.X_PyDict_GetItem_KnownHash(m, oT, d4, oU)
 	a = m.M
@@ -19323,7 +20190,7 @@ dL:
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = D
 	*(*int32)(unsafe.Add(a, uint32(b)+96)) = aZ
 	ju = 0
-	o0 = Fn9976(m, bQ, jt, js, ju)
+	o0 = Fn10007(m, bQ, jt, js, ju)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+120)) = o0
 	if aZ == ju {
@@ -19364,7 +20231,7 @@ bo:
 	j9 = jz
 	goto an
 dI:
-	oQ = *(*int32)(unsafe.Add(a, uint32(oP)+uint32(_consts[167])))
+	oQ = *(*int32)(unsafe.Add(a, uint32(oP)+uint32(_consts[115])))
 	oR = *(*int32)(unsafe.Add(a, uint32(bO)+4))
 	oS = m.G33
 	if oR == oS {
@@ -19372,7 +20239,7 @@ dI:
 		bT = bO
 		goto aj
 	}
-	d3 = Fn10095(m, bO, oQ)
+	d3 = Fn10126(m, bO, oQ)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = d3
 	if d3 != 0 {
@@ -19398,7 +20265,7 @@ dJ:
 	m.Env.PyErr_Clear(m)
 	a = m.M
 dN:
-	jn = Fn9995(m, d4)
+	jn = Fn10026(m, d4)
 	a = m.M
 	if jn == 0 {
 		goto am
@@ -19480,14 +20347,14 @@ br:
 		a8 = bR
 		goto f
 	}
-	o6 = *(*int32)(unsafe.Add(a, uint32(o5)+uint32(_consts[167])))
+	o6 = *(*int32)(unsafe.Add(a, uint32(o5)+uint32(_consts[115])))
 	o7 = *(*int32)(unsafe.Add(a, uint32(cT)+4))
 	o8 = m.G33
 	if o7 == o8 {
 		a0 = cT
 		goto dT
 	}
-	jH = Fn10095(m, cT, o6)
+	jH = Fn10126(m, cT, o6)
 	a = m.M
 	if jH == 0 {
 		a7 = aP
@@ -19497,7 +20364,7 @@ br:
 	a0 = jH
 dT:
 	o9 = m.G1
-	pa = *(*int32)(unsafe.Add(a, uint32(o9)+uint32(_consts[202])))
+	pa = *(*int32)(unsafe.Add(a, uint32(o9)+uint32(_consts[150])))
 	a1 = m.Env.PyUnicode_Concat(m, pa, a0)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = a1
@@ -19554,7 +20421,7 @@ dV:
 dW:
 	*(*int32)(unsafe.Add(a, uint32(ax)+20)) = D
 	pd = m.G1
-	pe = *(*int32)(unsafe.Add(a, uint32(pd)+uint32(_consts[203])))
+	pe = *(*int32)(unsafe.Add(a, uint32(pd)+uint32(_consts[151])))
 	an = m.Env.PyNumber_Remainder(m, pe, ax)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+124)) = an
@@ -19628,7 +20495,7 @@ bv:
 	*(*int32)(unsafe.Add(a, uint32(b)+100)) = a1
 	pb = m.G34
 	pc = *(*int32)(unsafe.Add(a, uint32(pb)))
-	a2 = Fn9976(m, pc, b+100, -2147483647, d8)
+	a2 = Fn10007(m, pc, b+100, -2147483647, d8)
 	a = m.M
 	*(*int32)(unsafe.Add(a, uint32(b)+120)) = a2
 	jK = *(*int32)(unsafe.Add(a, uint32(a1)))
@@ -19651,7 +20518,7 @@ bw:
 		goto h
 	}
 	a3 = 0
-	Fn10029(m, a2, a3, a3, a3)
+	Fn10060(m, a2, a3, a3, a3)
 	a = m.M
 	jN = *(*int32)(unsafe.Add(a, uint32(a2)))
 	if 1073741823 < jN {
@@ -19681,7 +20548,7 @@ bt:
 	goto dY
 bE:
 	ba = 0
-	Fn10029(m, b2, ba, ba, ba)
+	Fn10060(m, b2, ba, ba, ba)
 	a = m.M
 	kB = *(*int32)(unsafe.Add(a, uint32(b2)))
 	if 1073741823 < kB {
