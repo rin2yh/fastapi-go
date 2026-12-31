@@ -16,7 +16,7 @@ linters:
       funcname:
         type: module
         settings:
-          verbs: [get, patch, pump, push, put, use]
+          verbs: [depends, get, patch, pump, push, put, use]
       mimicmock:
         type: module
       nocomment:

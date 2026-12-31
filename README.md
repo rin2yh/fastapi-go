@@ -55,6 +55,7 @@ Go 1.27以降が必要です。動く例は `go run ./examples/shop` で起動�
 |---|---|
 | `Path` `Query` `Header` `Cookie` `Body` `Form` | 入力構造体のタグ `path` `query` `header` `cookie` `body` `form` |
 | `Depends` | `app.Depends(name, fn)` と、タグ `depends:"name"` または `fastapi.Require("name")` |
+| `yield` つきの依存性 | `app.DependsCleanup(name, fn)` |
 | `fastapi.security` | `app.Security(name, scheme)` とタグ `security:"name"` |
 | pydanticの `BaseModel` | `json` タグつきの構造体 |
 | `Field(gt=..., min_length=...)` | タグ `gt` `ge` `lt` `le` `multiple_of` `min_length` `max_length` `pattern` `enum` `default` `title` `description` `examples` `deprecated` |
@@ -110,6 +111,22 @@ Starletteに付属するその他のミドルウェアは、次のように扱�
 | `SessionMiddleware` `AuthenticationMiddleware` | 値を読むのがPythonのコードなので、対象外です。`app.Middleware` か `app.Depends` で書けます |
 | `WSGIMiddleware` `OpenTelemetryMiddleware` | Pythonのアプリや設定が前提なので、対象外です。`App` は `http.Handler` なので、Goのもので包めます |
 
+## 後片付けつきの依存性
+
+FastAPIの `yield` つきの依存性にあたります。値と一緒に、応答のあとで実行する関数を返します。
+
+```go
+app.DependsCleanup("timer", func(ctx context.Context, _ fastapi.None) (fastapi.None, func(error), error) {
+	start := time.Now()
+	return fastapi.None{}, func(err error) {
+		slog.Info("done", "path", fastapi.Request(ctx).URL.Path, "took", time.Since(start), "err", err)
+	}, nil
+})
+app.Get("/items", listItems, fastapi.Require("timer"))
+```
+
+細かい決まりは、次の「APIの決まり」の `app.DependsCleanup` にあります。
+
 ## APIの決まり
 
 - **`App`**: `http.Handler` です。`app.Start()` が全ワーカーでアプリを組み立てます。呼ばなければ、最初のリクエストのときに行います。
@@ -117,6 +134,17 @@ Starletteに付属するその他のミドルウェアは、次のように扱�
 - **`fastapi.None`**: 入力のないハンドラーの入力型、または値を返さないハンドラーの出力型です。
 - **ルートの登録**: FastAPIに対応するものがない型を入力や出力に使うと、登録時にpanicします。
 - **`app.Depends`**: 使うルートより先に登録します。1つのリクエストにつき1回だけ実行されます。
+- **`app.DependsCleanup`**: 後片付けつきの依存性です。関数は、値、後片付けの関数 `func(err error)`、エラーを返します。使い方は `app.Depends` と同じです。
+  - 後片付けは、応答を送り終えたあとに1回だけ実行されます。クライアントが切断したときも実行されます。
+  - 順番はFastAPIと同じで、あとに実行された依存性のものが先です。
+  - `err` は、ハンドラーやほかの依存性が返したエラーです。`errors.As` で元の型を取り出せます。成功したときは `nil` です。
+    FastAPIが出した `HTTPException` は `*fastapi.HTTPError`、422は `*fastapi.RequestValidationError` です。
+  - 依存性がエラーを返したときは、その依存性の後片付けは実行されません。後片付けが要らないときは `nil` を返せます。
+  - `ServeHTTP` は後片付けが済むまで戻りません。リクエストの `ctx` は、切断のときを除いて、後片付けの間も取り消されません。
+    ミドルウェアが `next` に渡した `ctx` を自分で取り消すと、その内側の依存性の後片付けでは、取り消されたあとの `ctx` になります。
+  - 値を返せなかったとき(JSONにできない値など)と、依存性が終わる前にリクエストが終わったときは、その場で後片付けを実行します。
+  - 後片付けがpanicしても、応答は変わりません。ほかの後片付けは実行されます。
+  - 値はJSONにしてハンドラーへ渡ります。接続のようにJSONにできないものは、値にできません。
 - **`app.Validator`**: 項目の値を確かめる `func(T) (T, error)` を登録します。使うモデルやルートより先に登録します。
   - `T` は項目の型です。ポインタの項目には、指す先の型の関数も使えます。そのとき `null` では呼ばれません。
   - 返した値が、検証後の値になります。

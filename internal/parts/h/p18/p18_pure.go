@@ -23989,11 +23989,11 @@ func Fn4640(m *base.Module) {
 		} else {
 			k = 1
 			*(*uint8)(unsafe.Add(a, _consts[58])) = uint8(k)
-			*(*int32)(unsafe.Add(a, uint32(b+16))) = 16981958
+			*(*int32)(unsafe.Add(a, uint32(b+16))) = 16980930
 			*(*int32)(unsafe.Add(a, uint32(b))) = 16982798
 			*(*int32)(unsafe.Add(a, uint32(b)+4)) = 16980213
 			*(*int32)(unsafe.Add(a, uint32(b)+8)) = 16939955
-			*(*int32)(unsafe.Add(a, uint32(b)+12)) = 16980965
+			*(*int32)(unsafe.Add(a, uint32(b)+12)) = 16980974
 			l = Fn5146(m, 19926480, 73, 16823214, b)
 			a = m.M
 		}
@@ -29467,7 +29467,7 @@ aF:
 	*(*int32)(unsafe.Add(a, uint32(N)+12)) = cV
 	*(*int32)(unsafe.Add(a, uint32(N)+8)) = 16817289
 	*(*int32)(unsafe.Add(a, uint32(N)+4)) = 17022604
-	*(*int32)(unsafe.Add(a, uint32(N))) = 16981692
+	*(*int32)(unsafe.Add(a, uint32(N))) = 16981701
 	fo = Fn4454(m, fl, 16823403, N)
 	a = m.M
 	m.G0 = N + 16

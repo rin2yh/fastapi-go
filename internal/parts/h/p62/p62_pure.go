@@ -49288,7 +49288,7 @@ func Fn6688(m *base.Module, l0 int32, l1 int32) int32 {
 func Fn6689(m *base.Module, l0 int32, l1 int32) int32 {
 	var a, b int32
 	a = 0
-	b = Fn3308(m, 16981232, 3, 1, a, a)
+	b = Fn3308(m, 16981241, 3, 1, a, a)
 	return b
 }
 func Fn6690(m *base.Module, l0 int32, l1 int32) int32 {
@@ -49469,7 +49469,7 @@ func Fn6720(m *base.Module, l0 int32, l1 int32) int32 {
 	var e, b, c, f, g, h, d int32
 	e = *(*int32)(unsafe.Add(a, uint32(l0+12)))
 	if e == 28 {
-		b = 16981847
+		b = 16981856
 	} else {
 		b = 16980866
 	}
@@ -49507,7 +49507,7 @@ func Fn6728(m *base.Module, l0 int32, l1 int32) int32 {
 	if e == 64 {
 		b = 16982710
 	} else {
-		b = 16981644
+		b = 16981653
 	}
 	if b == 0 {
 		g = 0

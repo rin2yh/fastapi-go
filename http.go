@@ -56,25 +56,30 @@ func (a *App) ServeHTTP(rw http.ResponseWriter, r *http.Request) {
 	ctx, cancel := context.WithCancel(context.WithValue(r.Context(), requestKey{}, r))
 	defer cancel()
 	id := requestIDs.Add(1)
-	x := &exchange{ctx: ctx, out: newQueue()}
+	x := &exchange{ctx: ctx, out: newQueue(), cleaned: make(chan struct{}, 1)}
 	if err := w.add(id, x); err != nil {
 		fail(http.StatusServiceUnavailable, err)
 		return
 	}
 	defer w.remove(id)
+	rc := http.NewResponseController(rw)
+	started := false
+	defer x.settle(w.dead, func() {
+		if started {
+			_ = rc.Flush()
+		}
+	})
 	meta, err := json.Marshal(describe(r, more))
 	if err != nil {
 		http.Error(rw, "Bad Request", http.StatusBadRequest)
 		return
 	}
 	w.in.push(frame{'R', id, meta, first})
-	rc := http.NewResponseController(rw)
 	if more {
 		_ = rc.EnableFullDuplex()
 		go w.pump(id, r.Body)
 	}
 
-	started := false
 	for {
 		f, ok := x.out.pop()
 		if !ok {

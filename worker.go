@@ -77,9 +77,128 @@ type exchange struct {
 
 	onError *function
 
-	mu     sync.Mutex
-	inner  map[uint32]*inner
-	failed map[uint32]error
+	mu       sync.Mutex
+	inner    map[uint32]*inner
+	failed   map[uint32]error
+	cleanups []cleanup
+	cleaning int
+	cleaned  chan struct{}
+	over     bool
+	ended    bool
+}
+
+type cleanup struct {
+	call uint32
+	fn   *function
+	run  func(err error)
+}
+
+type thrown struct {
+	Call       uint32                  `json:"call"`
+	HTTP       *HTTPError              `json:"http"`
+	Validation *RequestValidationError `json:"validation"`
+	Error      string                  `json:"error"`
+}
+
+var errEnded = errors.New("fastapi: the request ended before the cleanup")
+
+func (x *exchange) later(c cleanup) bool {
+	x.mu.Lock()
+	defer x.mu.Unlock()
+	if x.ended {
+		return false
+	}
+	x.cleanups = append(x.cleanups, c)
+	return true
+}
+
+func (x *exchange) take(call uint32) (cleanup, bool) {
+	x.mu.Lock()
+	defer x.mu.Unlock()
+	i := len(x.cleanups) - 1
+	if call != 0 {
+		i = slices.IndexFunc(x.cleanups, func(c cleanup) bool { return c.call == call })
+	}
+	if i < 0 {
+		return cleanup{}, false
+	}
+	c := x.cleanups[i]
+	x.cleanups = slices.Delete(x.cleanups, i, i+1)
+	x.cleaning++
+	return c, true
+}
+
+func (x *exchange) run(c cleanup, err error) {
+	defer func() {
+		if r := recover(); r != nil {
+			slog.Error("fastapi: panic", "func", c.fn.name, "panic", r, "stack", string(debug.Stack()))
+		}
+		x.mu.Lock()
+		x.cleaning--
+		x.mu.Unlock()
+		x.notify()
+	}()
+	c.run(err)
+}
+
+func (x *exchange) notify() {
+	select {
+	case x.cleaned <- struct{}{}:
+	default:
+	}
+}
+
+func (x *exchange) finish() {
+	x.mu.Lock()
+	x.over = true
+	x.mu.Unlock()
+	x.notify()
+}
+
+func (x *exchange) settle(dead <-chan struct{}, flush func()) {
+	for flushed := false; ; {
+		x.mu.Lock()
+		left, over := len(x.cleanups), x.over
+		x.ended = left == 0 && x.cleaning == 0
+		ended := x.ended
+		x.mu.Unlock()
+		switch {
+		case ended:
+			return
+		case over && left > 0:
+			for c, ok := x.take(0); ok; c, ok = x.take(0) {
+				x.run(c, errEnded)
+			}
+			continue
+		case !flushed:
+			flush()
+			flushed = true
+		}
+		select {
+		case <-x.cleaned:
+		case <-dead:
+			dead = nil
+			x.finish()
+		}
+	}
+}
+
+func (x *exchange) resolve(t *thrown) error {
+	if t == nil {
+		return nil
+	}
+	x.mu.Lock()
+	err := x.failed[t.Call]
+	x.mu.Unlock()
+	switch {
+	case err != nil:
+		return err
+	case t.HTTP != nil:
+		return t.HTTP
+	case t.Validation != nil:
+		return t.Validation
+	}
+	return errors.New(t.Error)
 }
 
 type inner struct {
@@ -285,6 +404,10 @@ func (w *worker) Send(m *base.Module, p, n int32) {
 		}
 	case 'K':
 		w.reply = w.check(f).encode()
+	case 'Q':
+		if x := w.find(f.id); x != nil {
+			x.finish()
+		}
 	default:
 		if x := w.find(f.id); x != nil {
 			x.out.push(f)
@@ -294,16 +417,26 @@ func (w *worker) Send(m *base.Module, p, n int32) {
 
 func (w *worker) call(f frame) {
 	var c struct {
-		Fn         string `json:"fn"`
-		RID        uint32 `json:"rid"`
-		Middleware uint32 `json:"middleware"`
+		Fn         string  `json:"fn"`
+		RID        uint32  `json:"rid"`
+		Middleware uint32  `json:"middleware"`
+		Cleanup    uint32  `json:"cleanup"`
+		Thrown     *thrown `json:"thrown"`
 	}
 	if err := json.Unmarshal(f.meta, &c); err != nil {
-		panic(err)
+		w.in.push(answer(f.id, map[string]any{"error": err.Error()}))
+		return
 	}
 	x := w.find(c.RID)
 	if x == nil {
 		w.in.push(answer(f.id, map[string]any{"error": "the request ended"}))
+		return
+	}
+	if c.Cleanup != 0 {
+		if made, ok := x.take(c.Cleanup); ok {
+			x.run(made, x.resolve(c.Thrown))
+		}
+		w.in.push(answer(f.id, map[string]any{}))
 		return
 	}
 	ctx := x.ctx
@@ -322,7 +455,7 @@ func (w *worker) call(f frame) {
 		}
 		return called(f.id, fn, ctx, x, f.body)
 	})
-	if err != nil && c.Middleware != 0 {
+	if err != nil {
 		x.fail(f.id, err)
 	}
 	w.in.push(out)
@@ -435,10 +568,27 @@ func called(id uint32, fn *function, ctx context.Context, x *exchange, args []by
 			for k, v := range he.Header {
 				sent.Header[k] = latin1(v)
 			}
+			x.fail(id, err)
 			return answer(id, map[string]any{"http": sent}), nil
 		}
 		return failed(id, fn, "handler error", err)
 	}
+	made, deferring := v.(deferred)
+	if deferring {
+		v = made.value
+	}
+	out, err := encode(id, fn, v)
+	switch {
+	case made.cleanup == nil:
+	case err != nil:
+		made.cleanup(err)
+	case !x.later(cleanup{id, fn, made.cleanup}):
+		made.cleanup(errEnded)
+	}
+	return out, err
+}
+
+func encode(id uint32, fn *function, v any) (frame, error) {
 	switch v := v.(type) {
 	case None:
 		return frame{kind: 'V', id: id, meta: []byte("{}")}, nil

@@ -5,7 +5,11 @@ Frames: kind (1 byte), request id (u32 LE), JSON length (u32 LE), JSON, raw body
 Host -> guest: A application, R request, B body chunk, X client disconnected, V function result,
 N a middleware calls next.
 Guest -> host: U startup done, S response start, D response data, E response end, F failure,
-C call of a Go function, N what next gave a middleware, K call of a Go validator.
+C call of a Go function, N what next gave a middleware, K call of a Go validator, Q request over.
+
+A C frame with "cleanup" runs what a dependency left for the end of the request: it names the call that made
+it and, in "thrown", the exception that ended the request. Q follows the last of them: the host runs what no
+frame asked for, and only then lets the request go.
 
 pydantic validates synchronously, so a validator cannot await its result as C does: the host runs it inside
 the send of K, and the next poll returns its V before any other frame.
@@ -122,6 +126,8 @@ class Server:
     def on_frame(self, frame):
         if frame is None:
             self.stop.set()
+            for future in _calls.values():
+                future.cancel()  # a cleanup is shielded from the cancellation of its task
             return
         kind, rid, n = _HEAD.unpack_from(frame)
         meta = json.loads(frame[9 : 9 + n]) if n else None
@@ -199,6 +205,9 @@ class Server:
         finally:
             if not done:
                 _emit(b"F", rid, {"started": started})
+            if rid in _cleaning:
+                _cleaning.discard(rid)
+                _emit(b"Q", rid)
             self.requests.pop(rid, None)
 
     async def lifespan(self):
@@ -255,6 +264,7 @@ _middleware = contextvars.ContextVar("middleware", default=0)  # the call id of 
 _ids = itertools.count(1)
 _calls = {}
 _nexts = {}
+_cleaning = set()  # the requests whose end the host waits for
 
 
 def _to_text(headers):
@@ -273,19 +283,24 @@ class GoError(Exception):
         self.call = call
 
 
-async def _call_go(fn, kwargs):
-    call = next(_ids) & 0xFFFFFFFF
+async def _call_go(fn, kwargs, call=None):
+    if call is None:
+        call = next(_ids) & 0xFFFFFFFF
     meta, body = await _exchange(call, fn, pydantic_core.to_json(kwargs, by_alias=True))
     if (http := meta.get("http")) is not None:
-        raise fastapi.HTTPException(http["status"], http.get("detail"), http.get("headers"))
+        exc = fastapi.HTTPException(http["status"], http.get("detail"), http.get("headers"))
+        exc.call = call
+        raise exc
     if (raw := _result(call, meta, body)) is not None:
         return raw
     return pydantic_core.from_json(body) if body else None
 
 
-async def _exchange(call, fn, args=b""):
+async def _exchange(call, fn, args=b"", **more):
     _calls[call] = future = asyncio.get_running_loop().create_future()
-    _emit(b"C", call, {"fn": fn, "rid": _rid.get(), "middleware": _middleware.get()}, args)
+    _emit(b"C", call, {"fn": fn, "rid": _rid.get(), "middleware": _middleware.get(), **more}, args)
+    if _server.stop.is_set():
+        future.cancel()  # the host answers no more
     try:
         return await future
     finally:
@@ -381,6 +396,18 @@ _EXCEPTIONS = {
     "validation": (fastapi.exceptions.RequestValidationError, _validation),
     "go": (GoError, _go),
 }
+
+
+def _thrown(exc):
+    """What a cleanup in Go learns of the exception: the call whose error it is, when Go has the error."""
+    if exc is None:
+        return None
+    call = getattr(exc, "call", 0)
+    for kind in ("http", "validation"):
+        cls, describe = _EXCEPTIONS[kind]
+        if isinstance(exc, cls):
+            return {"call": call, kind: _encodable(describe(exc))}
+    return {"call": call, "error": _encodable(f"{type(exc).__name__}: {exc}")}
 
 
 def _exception_handler(fn, describe):
@@ -511,8 +538,25 @@ class _Builder:
             return self.functions[fn]
         spec = self.spec["functions"][fn]
 
-        async def handler(**kwargs):
-            return await _call_go(fn, kwargs)
+        if spec.get("cleanup"):
+
+            async def handler(**kwargs):
+                _cleaning.add(_rid.get())
+                call = next(_ids) & 0xFFFFFFFF
+                value = await _call_go(fn, kwargs, call)
+                thrown = None
+                try:
+                    yield value
+                except BaseException as exc:
+                    thrown = exc
+                    raise
+                finally:
+                    await _exchange(next(_ids) & 0xFFFFFFFF, fn, cleanup=call, thrown=_thrown(thrown))
+
+        else:
+
+            async def handler(**kwargs):
+                return await _call_go(fn, kwargs)
 
         params = []
         for i, p in enumerate(spec["params"]):

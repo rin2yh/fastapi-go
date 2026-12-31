@@ -2854,7 +2854,7 @@ W:
 aa:
 	*(*int32)(unsafe.Add(a, uint32(i)+12)) = az
 	*(*int32)(unsafe.Add(a, uint32(i)+8)) = 16817289
-	*(*int32)(unsafe.Add(a, uint32(i)+4)) = 16981450
+	*(*int32)(unsafe.Add(a, uint32(i)+4)) = 16981459
 	*(*int32)(unsafe.Add(a, uint32(i))) = 16911565
 	cx = Fn4454(m, cu, 16823403, i)
 	a = m.M
@@ -2883,7 +2883,7 @@ Y:
 ad:
 	*(*int32)(unsafe.Add(a, uint32(j)+12)) = aA
 	*(*int32)(unsafe.Add(a, uint32(j)+8)) = 16817289
-	*(*int32)(unsafe.Add(a, uint32(j)+4)) = 16981063
+	*(*int32)(unsafe.Add(a, uint32(j)+4)) = 16981072
 	*(*int32)(unsafe.Add(a, uint32(j))) = 16911565
 	cE = Fn4454(m, cB, 16823403, j)
 	a = m.M
