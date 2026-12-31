@@ -10,7 +10,7 @@ import (
 	"reflect"
 )
 
-type ValidationError struct {
+type RequestValidationError struct {
 	Errors []ValidationDetail `json:"errors"`
 }
 
@@ -22,7 +22,7 @@ type ValidationDetail struct {
 	Ctx   map[string]any `json:"ctx,omitzero"`
 }
 
-func (e *ValidationError) Error() string {
+func (e *RequestValidationError) Error() string {
 	if len(e.Errors) == 1 {
 		return fmt.Sprintf("validation error: %v: %s", e.Errors[0].Loc, e.Errors[0].Msg)
 	}
@@ -50,8 +50,8 @@ type errorMatch func(err error) *function
 const goErrorFn = "error"
 
 var raised = map[reflect.Type]string{
-	reflect.TypeFor[*HTTPError]():       "http",
-	reflect.TypeFor[*ValidationError](): "validation",
+	reflect.TypeFor[*HTTPError]():              "http",
+	reflect.TypeFor[*RequestValidationError](): "validation",
 }
 
 func (a *App) ExceptionHandler[E error](h func(ctx context.Context, err E) (Response, error)) {

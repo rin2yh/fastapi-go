@@ -1,6 +1,7 @@
 package fastapi
 
 import (
+	"context"
 	jsonv1 "encoding/json"
 	"encoding/json/v2"
 	"errors"
@@ -16,6 +17,7 @@ type typeSpec struct {
 	Elem *typeSpec `json:"e,omitempty"`
 	Name string    `json:"n,omitempty"`
 	Enum []any     `json:"v,omitempty"`
+	With []string  `json:"w,omitempty"`
 }
 type fieldSpec struct {
 	Name string         `json:"name"`
@@ -24,6 +26,7 @@ type fieldSpec struct {
 }
 type modelSpec struct {
 	Fields []fieldSpec `json:"fields"`
+	Check  string      `json:"check,omitempty"`
 }
 type paramSpec struct {
 	In     string         `json:"in"`
@@ -66,10 +69,24 @@ type appSpec struct {
 type schema struct {
 	models map[string]*modelSpec
 	names  map[reflect.Type]string
+	checks map[string]*function
+	named  map[string]*check
+}
+
+type check struct {
+	fn *function
+	on reflect.Type
 }
 
 func newSchema() schema {
-	return schema{map[string]*modelSpec{}, map[reflect.Type]string{}}
+	return schema{map[string]*modelSpec{}, map[reflect.Type]string{}, map[string]*function{}, map[string]*check{}}
+}
+
+func (s schema) add(prefix, name string, call func([]byte) (any, error)) *function {
+	f := &function{id: fmt.Sprintf("%s%d", prefix, len(s.checks)+1), name: name}
+	f.call = func(_ context.Context, args []byte) (any, error) { return call(args) }
+	s.checks[f.id] = f
+	return f
 }
 
 func (s schema) of(t reflect.Type) (*typeSpec, error) {
@@ -130,6 +147,15 @@ func (s schema) model(t reflect.Type) (*typeSpec, error) {
 	}
 	m := &modelSpec{Fields: []fieldSpec{}}
 	s.names[t], s.models[name] = name, m
+	if reflect.PointerTo(t).Implements(reflect.TypeFor[interface{ Validate() error }]()) {
+		m.Check = s.add("m", name, func(args []byte) (any, error) {
+			v := reflect.New(t)
+			if err := json.Unmarshal(args, v.Interface()); err != nil {
+				return nil, err
+			}
+			return unchanged{}, v.Interface().(interface{ Validate() error }).Validate()
+		}).id
+	}
 	for _, f := range reflect.VisibleFields(t) {
 		tag, tail, _ := strings.Cut(f.Tag.Get("json"), ",")
 		if !f.IsExported() || tag == "-" || f.Anonymous && tag == "" && f.Type.Kind() == reflect.Struct {
@@ -203,6 +229,22 @@ func (s schema) field(f reflect.StructField) (*typeSpec, map[string]any, error) 
 			e = &typeSpec{Kind: "opt", Elem: e}
 		}
 		t = e
+	}
+	if v, ok := f.Tag.Lookup("validate"); ok {
+		for _, name := range strings.Split(v, ",") {
+			c, ok := s.named[name]
+			if !ok {
+				return nil, nil, fmt.Errorf("no validator named %q", name)
+			}
+			switch {
+			case c.on == f.Type:
+				t.With = append(t.With, c.fn.id)
+			case f.Type.Kind() == reflect.Pointer && c.on == f.Type.Elem():
+				t.Elem.With = append(t.Elem.With, c.fn.id)
+			default:
+				return nil, nil, fmt.Errorf("validator %q takes %s, not %s", name, c.on, f.Type)
+			}
+		}
 	}
 	if v, ok := f.Tag.Lookup("default"); ok {
 		x, err := value(v)
@@ -297,7 +339,7 @@ func decodeInput(in reflect.Value, fields [][]int, locs [][]any, args []byte) er
 				return answer
 			}
 			return errors.Join(
-				&ValidationError{[]ValidationDetail{{Type: "value_error", Loc: locs[i], Msg: err.Error(), Input: v}}}, answer)
+				&RequestValidationError{[]ValidationDetail{{Type: "value_error", Loc: locs[i], Msg: err.Error(), Input: v}}}, answer)
 		}
 	}
 	return nil

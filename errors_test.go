@@ -85,7 +85,7 @@ func handled() *App {
 	app.ExceptionHandler(answerOutOfStock)
 	app.ExceptionHandler(answerPlainError)
 	app.ExceptionHandler(answerHTTPError)
-	app.ExceptionHandler(func(_ context.Context, err *ValidationError) (Response, error) {
+	app.ExceptionHandler(func(_ context.Context, err *RequestValidationError) (Response, error) {
 		return JSONResponse(400, err.Errors)
 	})
 	return app
@@ -123,7 +123,7 @@ func rejecting() *App {
 	}) (None, error) {
 		return None{}, nil
 	})
-	app.ExceptionHandler(func(_ context.Context, err *ValidationError) (Response, error) {
+	app.ExceptionHandler(func(_ context.Context, err *RequestValidationError) (Response, error) {
 		return JSONResponse(400, []any{err.Errors[0].Loc, err.Errors[0].Input})
 	})
 	return app
@@ -250,7 +250,7 @@ func TestJSONResponse(t *testing.T) {
 	})
 }
 
-func TestValidationError_Error(t *testing.T) {
+func TestRequestValidationError_Error(t *testing.T) {
 	one := ValidationDetail{Type: "missing", Loc: []any{"query", "q"}, Msg: "Field required"}
 	for _, c := range []struct {
 		name string
@@ -261,7 +261,7 @@ func TestValidationError_Error(t *testing.T) {
 		{"several", []ValidationDetail{one, one}, "2 validation errors"},
 	} {
 		t.Run(c.name, func(t *testing.T) {
-			if got := (&ValidationError{c.errs}).Error(); got != c.want {
+			if got := (&RequestValidationError{c.errs}).Error(); got != c.want {
 				t.Errorf("got %s, want %s", got, c.want)
 			}
 		})

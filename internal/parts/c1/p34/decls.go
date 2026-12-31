@@ -18,7 +18,7 @@ func Fn1081(m *base.Module, l0 int32) (r0 int32)
 func Fn1098(m *base.Module, l0 int32) (r0 int32)
 func Fn1145(m *base.Module, l0 int32) (r0 int32)
 func Fn1166(m *base.Module, l0 int32, l1 int32) (r0 int32)
-//go:linkname gcasmLNgcasmFwdFn1016 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p153.Fn1016
+//go:linkname gcasmLNgcasmFwdFn1016 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p154.Fn1016
 func gcasmLNgcasmFwdFn1016(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
 
 func gcasmFwdFn1016(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
@@ -32,14 +32,14 @@ func gcasmFwdFn1026(a0 *base.Module, a1 int32, a2 int32) int32 {
 	return gcasmLNgcasmFwdFn1026(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn1035 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p178.Fn1035
+//go:linkname gcasmLNgcasmFwdFn1035 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p179.Fn1035
 func gcasmLNgcasmFwdFn1035(a0 *base.Module) int32
 
 func gcasmFwdFn1035(a0 *base.Module) int32 {
 	return gcasmLNgcasmFwdFn1035(a0)
 }
 
-//go:linkname gcasmLNgcasmFwdFn1038 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p170.Fn1038
+//go:linkname gcasmLNgcasmFwdFn1038 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p171.Fn1038
 func gcasmLNgcasmFwdFn1038(a0 *base.Module, a1 int32, a2 int32) int32
 
 func gcasmFwdFn1038(a0 *base.Module, a1 int32, a2 int32) int32 {
@@ -53,14 +53,14 @@ func gcasmFwdFn746(a0 *base.Module, a1 int32) {
 	gcasmLNgcasmFwdFn746(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn769 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p178.Fn769
+//go:linkname gcasmLNgcasmFwdFn769 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p179.Fn769
 func gcasmLNgcasmFwdFn769(a0 *base.Module, a1 int32) int32
 
 func gcasmFwdFn769(a0 *base.Module, a1 int32) int32 {
 	return gcasmLNgcasmFwdFn769(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn772 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p142.Fn772
+//go:linkname gcasmLNgcasmFwdFn772 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p143.Fn772
 func gcasmLNgcasmFwdFn772(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
 func gcasmFwdFn772(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
@@ -74,7 +74,7 @@ func gcasmFwdFn780(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
 	gcasmLNgcasmFwdFn780(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn783 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p178.Fn783
+//go:linkname gcasmLNgcasmFwdFn783 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p179.Fn783
 func gcasmLNgcasmFwdFn783(a0 *base.Module, a1 int32) int32
 
 func gcasmFwdFn783(a0 *base.Module, a1 int32) int32 {
@@ -88,7 +88,7 @@ func gcasmFwdFn804(a0 *base.Module, a1 int32, a2 int32) int32 {
 	return gcasmLNgcasmFwdFn804(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn805 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p174.Fn805
+//go:linkname gcasmLNgcasmFwdFn805 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p175.Fn805
 func gcasmLNgcasmFwdFn805(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
 
 func gcasmFwdFn805(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
@@ -116,7 +116,7 @@ func gcasmFwdFn948(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
 	return gcasmLNgcasmFwdFn948(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn962 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p171.Fn962
+//go:linkname gcasmLNgcasmFwdFn962 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p172.Fn962
 func gcasmLNgcasmFwdFn962(a0 *base.Module, a1 int32, a2 int32) int32
 
 func gcasmFwdFn962(a0 *base.Module, a1 int32, a2 int32) int32 {
@@ -151,16 +151,16 @@ var _ = gcasmTrapIndirectSig
 //go:linkname Fn5701 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p182.Fn5701
 func Fn5701(m *base.Module, l0 int32)
 
-//go:linkname Fn5715 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p178.Fn5715
+//go:linkname Fn5715 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p179.Fn5715
 func Fn5715(m *base.Module, l0 int32) (r0 int32)
 
 //go:linkname Fn5718 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p143.Fn5718
 func Fn5718(m *base.Module, l0 int32, l1 int32, l2 int32) (r0 int32)
 
-//go:linkname Fn5720 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p127.Fn5720
+//go:linkname Fn5720 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p128.Fn5720
 func Fn5720(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5723 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p178.Fn5723
+//go:linkname Fn5723 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p179.Fn5723
 func Fn5723(m *base.Module, l0 int32) (r0 int32)
 
 //go:linkname Fn5742 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p179.Fn5742
@@ -172,10 +172,10 @@ func Fn5754(m *base.Module, l0 int32, l1 int32, l2 int32) (r0 int32)
 //go:linkname Fn5819 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p171.Fn5819
 func Fn5819(m *base.Module, l0 int32, l1 int32) (r0 int32)
 
-//go:linkname Fn5822 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p178.Fn5822
+//go:linkname Fn5822 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p179.Fn5822
 func Fn5822(m *base.Module) (r0 int32)
 
-//go:linkname Fn5857 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p180.Fn5857
+//go:linkname Fn5857 github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1/p181.Fn5857
 func Fn5857(m *base.Module, l0 int32, l1 int32) (r0 int32)
 
 func Fn5856(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32, l13 int32) int32 {
@@ -310,7 +310,7 @@ func Fn5856(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5
 	P = Y
 a:
 	sF = m.G1
-	Fn5720(m, sF+55772, D, sF+1906)
+	Fn5720(m, sF+56201, D, sF+1906)
 	a = m.M
 	gc = u
 	gd = v
@@ -2481,12 +2481,12 @@ aW:
 	if cO != 0 {
 		goto c6
 	}
-	rC = 29040
+	rC = 29060
 c7:
 	*(*int32)(unsafe.Add(a, uint32(b)+132)) = rB + rC
 	ye = m.G34
 	yf = *(*int32)(unsafe.Add(a, uint32(ye)))
-	yg = m.Env.PyErr_Format(m, yf, rB+55460, b+128)
+	yg = m.Env.PyErr_Format(m, yf, rB+55889, b+128)
 	a = m.M
 c5:
 	rJ = 0
@@ -3220,7 +3220,7 @@ bd:
 	uQ = m.G1
 	uR = m.G34
 	uS = *(*int32)(unsafe.Add(a, uint32(uR)))
-	uT = m.Env.PyErr_Format(m, uS, uQ+106415, b+96)
+	uT = m.Env.PyErr_Format(m, uS, uQ+106887, b+96)
 	a = m.M
 	goto bi
 dF:
@@ -3243,18 +3243,18 @@ dO:
 	if e2 == 1 {
 		goto dP
 	}
-	lf = 29040
+	lf = 29060
 dQ:
 	*(*int32)(unsafe.Add(a, uint32(b)+116)) = le + lf
 	uU = m.G34
 	uV = *(*int32)(unsafe.Add(a, uint32(uU)))
-	uW = m.Env.PyErr_Format(m, uV, le+55460, b+112)
+	uW = m.Env.PyErr_Format(m, uV, le+55889, b+112)
 	a = m.M
 	iQ = ld
 	iR = hQ
 	goto Z
 dP:
-	lf = 106951
+	lf = 107423
 	goto dQ
 dL:
 	e5 = m.T0[hT].(func(*base.Module, int32) int32)(m, aB)
@@ -3493,7 +3493,7 @@ bn:
 	x9 = m.G1
 	ya = m.G34
 	yb = *(*int32)(unsafe.Add(a, uint32(ya)))
-	yc = m.Env.PyErr_Format(m, yb, x9+55460, b+32)
+	yc = m.Env.PyErr_Format(m, yb, x9+55889, b+32)
 	a = m.M
 dU:
 	iM = 0
@@ -4280,7 +4280,7 @@ bI:
 	xd = m.G1
 	xe = m.G34
 	xf = *(*int32)(unsafe.Add(a, uint32(xe)))
-	xg = m.Env.PyErr_Format(m, xf, xd+55460, b+80)
+	xg = m.Env.PyErr_Format(m, xf, xd+55889, b+80)
 	a = m.M
 ek:
 	cZ = T
@@ -5614,7 +5614,7 @@ cb:
 		goto e3
 	}
 	oa = 0
-	iu = wG + 29040
+	iu = wG + 29060
 	iv = oa
 	iw = oa
 	goto ah
@@ -5693,7 +5693,7 @@ b5:
 	wz = m.G1
 	wA = m.G34
 	wB = *(*int32)(unsafe.Add(a, uint32(wA)))
-	wC = m.Env.PyErr_Format(m, wB, wz+106415, b+48)
+	wC = m.Env.PyErr_Format(m, wB, wz+106887, b+48)
 	a = m.M
 	goto cc
 eR:
@@ -5713,23 +5713,23 @@ e7:
 	if fh == 1 {
 		goto e8
 	}
-	nZ = 29040
+	nZ = 29060
 e9:
 	*(*int32)(unsafe.Add(a, uint32(b)+68)) = nY + nZ
 	wD = m.G34
 	wE = *(*int32)(unsafe.Add(a, uint32(wD)))
-	wF = m.Env.PyErr_Format(m, wE, nY+55460, b+64)
+	wF = m.Env.PyErr_Format(m, wE, nY+55889, b+64)
 	a = m.M
 	goto bH
 e8:
-	nZ = 106951
+	nZ = 107423
 	goto e9
 e3:
 	wI = m.G1
 	dY = m.T0[gS].(func(*base.Module, int32) int32)(m, au)
 	a = m.M
 	if dY == 0 {
-		iu = wI + 106951
+		iu = wI + 107423
 		iv = 1
 		iw = 0
 		goto ah
@@ -5738,7 +5738,7 @@ e3:
 	fl = m.T0[gS].(func(*base.Module, int32) int32)(m, au)
 	a = m.M
 	if fl == 0 {
-		iu = wJ + 29040
+		iu = wJ + 29060
 		iv = 2
 		iw = dY
 		goto ah
@@ -6456,7 +6456,7 @@ cs:
 	if d3 != 0 {
 		goto fE
 	}
-	iJ = xC + 29040
+	iJ = xC + 29060
 	iK = pU
 	iL = 0
 	goto af
@@ -6513,7 +6513,7 @@ cn:
 	xv = m.G1
 	xw = m.G34
 	xx = *(*int32)(unsafe.Add(a, uint32(xw)))
-	xy = m.Env.PyErr_Format(m, xx, xv+106415, b)
+	xy = m.Env.PyErr_Format(m, xx, xv+106887, b)
 	a = m.M
 	goto ct
 fy:
@@ -6536,25 +6536,25 @@ fI:
 	if fn == 1 {
 		goto fJ
 	}
-	pJ = 29040
+	pJ = 29060
 fK:
 	*(*int32)(unsafe.Add(a, uint32(b)+20)) = pI + pJ
 	xz = m.G34
 	xA = *(*int32)(unsafe.Add(a, uint32(xz)))
-	xB = m.Env.PyErr_Format(m, xA, pI+55460, b+16)
+	xB = m.Env.PyErr_Format(m, xA, pI+55889, b+16)
 	a = m.M
 	iN = iE
 	iO = pH
 	goto ae
 fJ:
-	pJ = 106951
+	pJ = 107423
 	goto fK
 fE:
 	xE = m.G1
 	d4 = m.T0[g1].(func(*base.Module, int32) int32)(m, av)
 	a = m.M
 	if d4 == 0 {
-		iJ = xE + 106951
+		iJ = xE + 107423
 		iK = pU
 		iL = 1
 		goto af
@@ -6563,7 +6563,7 @@ fE:
 	fr = m.T0[g1].(func(*base.Module, int32) int32)(m, av)
 	a = m.M
 	if fr == 0 {
-		iJ = xF + 29040
+		iJ = xF + 29060
 		iK = d4
 		iL = 2
 		goto af
@@ -6903,7 +6903,7 @@ fR:
 	ai = ad
 	goto n
 c6:
-	rC = 106951
+	rC = 107423
 	goto c7
 }
 
