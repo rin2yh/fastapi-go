@@ -54,6 +54,7 @@ type schemeSpec struct {
 type middlewareSpec struct {
 	Name string         `json:"name"`
 	Args map[string]any `json:"args"`
+	Fn   string         `json:"fn,omitempty"`
 }
 type appSpec struct {
 	App        map[string]any        `json:"app"`

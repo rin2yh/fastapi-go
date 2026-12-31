@@ -40,12 +40,16 @@ type Response struct {
 	Status int
 	Header http.Header
 	Body   []byte
+
+	from     uint32
+	encoding string
 }
 
 type function struct {
 	id   string
 	name string
 	call func(ctx context.Context, args []byte) (any, error)
+	wrap Middleware
 	spec funcSpec
 }
 
@@ -209,8 +213,7 @@ func register[In, Out any](a *App, h Handler[In, Out], label string) *function {
 	if err != nil {
 		panic(fmt.Sprintf("fastapi: %s: %v", label, err))
 	}
-	f := &function{id: fmt.Sprintf("f%d", len(a.funcs)+1), name: funcName(h, label)}
-	f.spec = funcSpec{Name: f.name, Params: params}
+	f := a.add(funcName(h, label), params)
 	f.call = func(ctx context.Context, args []byte) (any, error) {
 		var in In
 		if err := decodeInput(reflect.ValueOf(&in).Elem(), fields, args); err != nil {
@@ -218,6 +221,12 @@ func register[In, Out any](a *App, h Handler[In, Out], label string) *function {
 		}
 		return h(ctx, in)
 	}
+	return f
+}
+
+func (a *App) add(name string, params []paramSpec) *function {
+	f := &function{id: fmt.Sprintf("f%d", len(a.funcs)+1), name: name}
+	f.spec = funcSpec{Name: name, Params: params}
 	a.funcs[f.id] = f
 	return f
 }
@@ -256,12 +265,26 @@ func Request(ctx context.Context) *http.Request {
 	return r
 }
 
+type Next func(ctx context.Context) (*Response, error)
+
+type Middleware func(ctx context.Context, next Next) (*Response, error)
+
+func (a *App) Middleware(m Middleware) {
+	f := a.add(funcName(m, "middleware"), []paramSpec{})
+	f.wrap = m
+	a.middle = append(a.middle, middlewareSpec{Name: "http", Args: map[string]any{}, Fn: f.id})
+}
+
 func (a *App) CORS(args map[string]any) { a.use("cors", args) }
 
 func (a *App) GZip(args map[string]any) { a.use("gzip", args) }
 
+func (a *App) TrustedHost(args map[string]any) { a.use("trustedhost", args) }
+
+func (a *App) HTTPSRedirect() { a.use("httpsredirect", nil) }
+
 func (a *App) use(name string, args map[string]any) {
-	a.middle = append(a.middle, middlewareSpec{name, maps.Clone(orEmpty(args))})
+	a.middle = append(a.middle, middlewareSpec{Name: name, Args: maps.Clone(orEmpty(args))})
 }
 
 func orEmpty(m map[string]any) map[string]any {
