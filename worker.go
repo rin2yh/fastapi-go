@@ -3,6 +3,7 @@ package fastapi
 import (
 	"context"
 	"encoding/binary"
+	"encoding/json/jsontext"
 	"encoding/json/v2"
 	"errors"
 	"fmt"
@@ -150,6 +151,7 @@ type worker struct {
 	built   chan error
 	load    atomic.Int64
 	current []byte
+	reply   []byte
 
 	mu     sync.Mutex
 	open   map[uint32]*exchange
@@ -221,6 +223,10 @@ func (w *worker) Poll(_ *base.Module, ms int64) int32 {
 		defer t.Stop()
 		timeout = t.C
 	}
+	if w.reply != nil {
+		w.current, w.reply = w.reply, nil
+		return int32(len(w.current))
+	}
 	for {
 		if f, ok := w.in.pop(); ok {
 			w.current = f.encode()
@@ -275,6 +281,8 @@ func (w *worker) Send(m *base.Module, p, n int32) {
 				in.reply <- f
 			}
 		}
+	case 'K':
+		w.reply = w.check(f).encode()
 	default:
 		if x := w.find(f.id); x != nil {
 			x.out.push(f)
@@ -313,6 +321,49 @@ func (w *worker) call(f frame) {
 		x.fail(f.id, err)
 	}
 	w.in.push(out)
+}
+
+func (w *worker) check(f frame) (out frame) {
+	var c struct {
+		Fn string `json:"fn"`
+	}
+	if err := json.Unmarshal(f.meta, &c); err != nil || w.funcs[c.Fn] == nil {
+		return answer(0, map[string]any{"error": "no validator " + c.Fn})
+	}
+	fn := w.funcs[c.Fn]
+	defer func() {
+		if r := recover(); r != nil {
+			slog.Error("fastapi: panic", "func", fn.name, "panic", r, "stack", string(debug.Stack()))
+			out = answer(0, map[string]any{"error": "panic"})
+		}
+	}()
+	v, err := fn.call(context.Background(), f.body)
+	if err != nil {
+		return answer(0, map[string]any{"errors": lineErrors(err)})
+	}
+	if _, ok := v.(unchanged); ok {
+		return frame{kind: 'V', meta: []byte(`{"same":true}`)}
+	}
+	return frame{kind: 'V', meta: []byte("{}"), body: v.(jsontext.Value)}
+}
+
+func lineErrors(err error) []*ValidationError {
+	if j, ok := err.(interface{ Unwrap() []error }); ok {
+		var all []*ValidationError
+		for _, e := range j.Unwrap() {
+			all = append(all, lineErrors(e)...)
+		}
+		return all
+	}
+	e, ok := errors.AsType[*ValidationError](err)
+	if !ok {
+		e = &ValidationError{Msg: err.Error()}
+	}
+	loc := e.Loc
+	if loc == nil {
+		loc = []any{}
+	}
+	return []*ValidationError{{loc, e.Msg, e.Type}}
 }
 
 func answer(id uint32, meta any) frame {

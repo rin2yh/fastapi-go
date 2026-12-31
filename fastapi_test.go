@@ -473,6 +473,95 @@ func TestApp_HTTPSRedirect(t *testing.T) {
 	}
 }
 
+type tSpan struct {
+	Start time.Time `json:"start"`
+	End   time.Time `json:"end"`
+	Note  string    `json:"note" default:"" validate:"trimmed"`
+}
+
+func (s *tSpan) Validate() error {
+	if !s.End.After(s.Start) {
+		return &ValidationError{Loc: []any{"end"}, Msg: "end must be after {start}", Type: "span_order"}
+	}
+	if s.Note == "both" {
+		return errors.Join(errors.New("first"), &ValidationError{Loc: []any{"note"}, Msg: "second"})
+	}
+	if s.Note == "panic" {
+		panic("oh")
+	}
+	return nil
+}
+
+type tPlan struct {
+	Name  string  `json:"name" validate:"trimmed,no_admin"`
+	Spans []tSpan `json:"spans"`
+	Nick  *string `json:"nick" validate:"trimmed"`
+}
+
+func validatedApp() *App {
+	app := oneWorker()
+	app.Validator("trimmed", func(s string) (string, error) { return strings.TrimSpace(s), nil })
+	app.Validator("no_admin", func(s string) (string, error) {
+		if s == "admin" {
+			return "", errors.New("reserved")
+		}
+		return s, nil
+	})
+	app.Validator("even", func(n int) (int, error) {
+		if n%2 != 0 {
+			return 0, errors.New("odd")
+		}
+		return n, nil
+	})
+	app.Post("/spans", func(_ context.Context, in struct {
+		Span tSpan `body:""`
+	}) (tSpan, error) {
+		return in.Span, nil
+	})
+	app.Post("/plans", func(_ context.Context, in struct {
+		Plan tPlan `body:""`
+	}) (tPlan, error) {
+		return in.Plan, nil
+	})
+	app.Get("/even", func(_ context.Context, in struct {
+		N int `query:"n" validate:"even"`
+	}) (int, error) {
+		return in.N, nil
+	})
+	return app
+}
+
+func TestApp_Validator(t *testing.T) {
+	srv := startApp(t, validatedApp())
+	span := `{"start":"2026-01-01T00:00:00Z","end":"2026-01-02T00:00:00Z"}`
+	for _, c := range []struct {
+		name, method, path, body string
+		status                   int
+		want                     string
+	}{
+		{"model passes", "POST", "/spans", span, 200, `"end":"2026-01-02T00:00:00Z"`},
+		{"model fails at a field", "POST", "/spans", `{"start":"2026-01-02T00:00:00Z","end":"2026-01-01T00:00:00Z"}`, 422, `{"type":"span_order","loc":["body","end"],"msg":"end must be after {start}","input":"2026-01-01T00:00:00+00:00"}`},
+		{"joined errors", "POST", "/spans", span[:len(span)-1] + `,"note":"both"}`, 422, `"loc":["body"],"msg":"Value error, first"`},
+		{"joined errors, second", "POST", "/spans", span[:len(span)-1] + `,"note":"both"}`, 422, `"loc":["body","note"],"msg":"Value error, second","input":"both"`},
+		{"model panics", "POST", "/spans", span[:len(span)-1] + `,"note":"panic"}`, 500, `Internal Server Error`},
+		{"field rewrites", "POST", "/plans", `{"name":" a ","spans":[],"nick":" n "}`, 200, `{"name":"a","spans":[],"nick":"n"}`},
+		{"field fails", "POST", "/plans", `{"name":"admin","spans":[]}`, 422, `{"type":"value_error","loc":["body","name"],"msg":"Value error, reserved","input":"admin"`},
+		{"nested model fails", "POST", "/plans", `{"name":"a","spans":[` + span + `,{"start":"2026-01-02T00:00:00Z","end":"2026-01-01T00:00:00Z"}]}`, 422, `"loc":["body","spans",1,"end"]`},
+		{"null skips the validator", "POST", "/plans", `{"name":"a","spans":[],"nick":null}`, 200, `"nick":null`},
+		{"parameter passes", "GET", "/even?n=4", "", 200, `4`},
+		{"parameter fails", "GET", "/even?n=3", "", 422, `"loc":["query","n"],"msg":"Value error, odd","input":3`},
+		{"openapi", "GET", "/openapi.json", "", 200, `"tSpan"`},
+		{"still serves", "POST", "/spans", span, 200, `"note":""`},
+	} {
+		t.Run(c.name, func(t *testing.T) {
+			status, body, _ := do(t, c.method, srv.URL+c.path, c.body)
+			if status != c.status || !strings.Contains(body, c.want) {
+				t.Errorf("got %d %s\nwant %d ...%s...", status, body, c.status, c.want)
+			}
+		})
+	}
+}
+
 func BenchmarkStart(b *testing.B) {
 	for b.Loop() {
 		app := New()
