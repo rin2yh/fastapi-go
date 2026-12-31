@@ -8,7 +8,7 @@
 ## 決定
 
 - 入り口は `app.ExceptionHandler(fn)` です。関数の引数のエラー型で対象を決めます。
-- FastAPIにつなぐコードは `errors.py` に書き、Goに埋め込みます。ワーカーは、アプリを組み立てる前にこれを実行します。
+- FastAPIにつなぐコードは `errors.py` に書き、Goに埋め込みます。プロセスは、ワーカーが始まるメモリを保存する前に、これを1回実行します。
   `build/fastapigo_guest.py` に入れると `internal/parts` の作り直し(約90分)が要るためです。
 - Goの関数が返したエラーも、FastAPIの例外ハンドラーを通します。`worker.go` は合う関数をリクエストに覚えさせ、
   FastAPIには処理済みの印だけを返します。`errors.py` が `GoError` の例外ハンドラーからその関数を呼びます。

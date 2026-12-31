@@ -11,5 +11,5 @@ var booted = sync.OnceValues(func() (*py.Image, error) {
 	if err != nil {
 		return nil, err
 	}
-	return py.NewImage(fsys, &worker{})
+	return py.NewImage(fsys, &worker{}, errorsPy)
 })

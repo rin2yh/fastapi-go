@@ -133,11 +133,17 @@ type tAnswer struct {
 	name, path string
 	status     int
 	want       string
+	body       string
+	headers    []string
 }
 
 func (c tAnswer) check(t *testing.T, url string) {
 	t.Helper()
-	status, body, _ := do(t, "GET", url+c.path, "")
+	method := "GET"
+	if c.body != "" {
+		method = "POST"
+	}
+	status, body, _ := do(t, method, url+c.path, c.body, c.headers...)
 	body = strings.ReplaceAll(strings.TrimSpace(body), "unable to unmarshal", "cannot unmarshal")
 	if status != c.status || body != c.want {
 		t.Errorf("got %d %s\nwant %d %s", status, body, c.status, c.want)
@@ -149,22 +155,22 @@ func TestApp_ExceptionHandler(t *testing.T) {
 	const notInt = `{"type":"int_parsing","loc":["path","n"],"msg":"Input should be a valid integer, unable to parse string as an integer","input":"x"}`
 	srv := startApp(t, handled())
 	for _, c := range []tAnswer{
-		{"own type", "/stock", 409, `{"path":"/stock","sku":"a1"}`},
-		{"own type, wrapped", "/wrapped", 409, `{"path":"/wrapped","sku":"a2"}`},
-		{"own type, from a dependency", "/dep/stock", 409, `{"path":"/dep/stock","sku":"a1"}`},
-		{"own type, empty answer", "/not-utf8", 409, ""},
-		{"HTTPError", "/http", 403, `{"message":"no","why":"z"}`},
-		{"HTTPError, wrapped", "/wrapped-http", 403, `{"message":"no","why":""}`},
-		{"HTTPError, from a dependency", "/dep/http", 403, `{"message":"no","why":"z"}`},
-		{"HTTPError keeps the Go value of its detail", "/typed", 403, `{"id":9007199254740993}`},
-		{"404 of FastAPI", "/no/such/path", 404, `{"message":"Not Found","why":""}`},
-		{"422 of FastAPI", "/int/x", 400, "[" + notInt + "]"},
-		{"422 of Go", "/int/99999999999999999999", 400, `[{"type":"value_error","loc":["path","n"],"msg":"` + tooLarge + `","input":99999999999999999999}]`},
-		{"interface, after the concrete types", "/other", 503, `"any: other"`},
-		{"handler returns an HTTPError", "/to-http", 410, `{"detail":"gone"}`},
-		{"handler returns an error", "/to-error", 500, "Internal Server Error"},
-		{"handler returns a handled type", "/to-stock", 500, "Internal Server Error"},
-		{"handler panics", "/to-panic", 500, "Internal Server Error"},
+		{"own type", "/stock", 409, `{"path":"/stock","sku":"a1"}`, "", nil},
+		{"own type, wrapped", "/wrapped", 409, `{"path":"/wrapped","sku":"a2"}`, "", nil},
+		{"own type, from a dependency", "/dep/stock", 409, `{"path":"/dep/stock","sku":"a1"}`, "", nil},
+		{"own type, empty answer", "/not-utf8", 409, "", "", nil},
+		{"HTTPError", "/http", 403, `{"message":"no","why":"z"}`, "", nil},
+		{"HTTPError, wrapped", "/wrapped-http", 403, `{"message":"no","why":""}`, "", nil},
+		{"HTTPError, from a dependency", "/dep/http", 403, `{"message":"no","why":"z"}`, "", nil},
+		{"HTTPError keeps the Go value of its detail", "/typed", 403, `{"id":9007199254740993}`, "", nil},
+		{"404 of FastAPI", "/no/such/path", 404, `{"message":"Not Found","why":""}`, "", nil},
+		{"422 of FastAPI", "/int/x", 400, "[" + notInt + "]", "", nil},
+		{"422 of Go", "/int/99999999999999999999", 400, `[{"type":"value_error","loc":["path","n"],"msg":"` + tooLarge + `","input":99999999999999999999}]`, "", nil},
+		{"interface, after the concrete types", "/other", 503, `"any: other"`, "", nil},
+		{"handler returns an HTTPError", "/to-http", 410, `{"detail":"gone"}`, "", nil},
+		{"handler returns an error", "/to-error", 500, "Internal Server Error", "", nil},
+		{"handler returns a handled type", "/to-stock", 500, "Internal Server Error", "", nil},
+		{"handler panics", "/to-panic", 500, "Internal Server Error", "", nil},
 	} {
 		t.Run(c.name, func(t *testing.T) { c.check(t, srv.URL) })
 	}
@@ -177,32 +183,27 @@ func TestApp_ExceptionHandler(t *testing.T) {
 
 	plain := startApp(t, unhandled())
 	for _, c := range []tAnswer{
-		{"unhandled HTTPError", "/http", 403, `{"detail":"no"}`},
-		{"unhandled error", "/other", 500, "Internal Server Error"},
-		{"unhandled 404", "/no/such/path", 404, `{"detail":"Not Found"}`},
-		{"unhandled 422 of FastAPI", "/int/x", 422, `{"detail":[` + notInt + `]}`},
-		{"unhandled 422 of Go", "/int/99999999999999999999", 422, `{"detail":"` + tooLarge + `"}`},
+		{"unhandled HTTPError", "/http", 403, `{"detail":"no"}`, "", nil},
+		{"unhandled error", "/other", 500, "Internal Server Error", "", nil},
+		{"unhandled 404", "/no/such/path", 404, `{"detail":"Not Found"}`, "", nil},
+		{"unhandled 422 of FastAPI", "/int/x", 422, `{"detail":[` + notInt + `]}`, "", nil},
+		{"unhandled 422 of Go", "/int/99999999999999999999", 422, `{"detail":"` + tooLarge + `"}`, "", nil},
 	} {
 		t.Run(c.name, func(t *testing.T) { c.check(t, plain.URL) })
 	}
 
 	inputs := startApp(t, rejecting())
-	const form = "application/x-www-form-urlencoded"
-	for _, c := range []struct{ name, path, contentType, body, want string }{
-		{"input NaN", "/body", "application/json", `{"name":"a","price":NaN,"tags":[]}`, `[["body","price"],"nan"]`},
-		{"input lone surrogate", "/body", "application/json", `{"name":["\ud800"],"price":1,"tags":[]}`, `[["body","name"],["?"]]`},
-		{"input not UTF-8", "/body", "text/plain", "\xff", `[["body"],"` + "\ufffd" + `"]`},
-		{"input past 64 bits", "/int", "application/json", "99999999999999999999", `[["body"],99999999999999999999]`},
-		{"input of two bodies", "/two", "application/json", `{"a":1,"b":99999999999999999999}`, `[["body","b"],99999999999999999999]`},
-		{"input form", "/form", form, "n=x", `[["body","n"],"x"]`},
-		{"input form past 64 bits", "/form", form, "n=99999999999999999999", `[["body","n"],99999999999999999999]`},
+	form, text := []string{"Content-Type", "application/x-www-form-urlencoded"}, []string{"Content-Type", "text/plain"}
+	for _, c := range []tAnswer{
+		{"input NaN", "/body", 400, `[["body","price"],"nan"]`, `{"name":"a","price":NaN,"tags":[]}`, nil},
+		{"input lone surrogate", "/body", 400, `[["body","name"],["?"]]`, `{"name":["\ud800"],"price":1,"tags":[]}`, nil},
+		{"input not UTF-8", "/body", 400, `[["body"],"` + "\ufffd" + `"]`, "\xff", text},
+		{"input past 64 bits", "/int", 400, `[["body"],99999999999999999999]`, "99999999999999999999", nil},
+		{"input of two bodies", "/two", 400, `[["body","b"],99999999999999999999]`, `{"a":1,"b":99999999999999999999}`, nil},
+		{"input form", "/form", 400, `[["body","n"],"x"]`, "n=x", form},
+		{"input form past 64 bits", "/form", 400, `[["body","n"],99999999999999999999]`, "n=99999999999999999999", form},
 	} {
-		t.Run(c.name, func(t *testing.T) {
-			status, body, _ := do(t, "POST", inputs.URL+c.path, c.body, "Content-Type", c.contentType)
-			if status != 400 || body != c.want {
-				t.Errorf("got %d %s\nwant 400 %s", status, body, c.want)
-			}
-		})
+		t.Run(c.name, func(t *testing.T) { c.check(t, inputs.URL) })
 	}
 
 	t.Run("registered twice", func(t *testing.T) {

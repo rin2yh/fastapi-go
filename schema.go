@@ -218,10 +218,10 @@ func (s schema) field(f reflect.StructField) (*typeSpec, map[string]any, error) 
 
 var sources = []string{"path", "query", "header", "cookie", "body", "form", "depends", "security"}
 
-func (a *App) inputs(t reflect.Type) ([]paramSpec, [][]int, error) {
-	params, fields := []paramSpec{}, [][]int{}
+func (a *App) inputs(t reflect.Type) ([]paramSpec, [][]int, [][]any, error) {
+	params, fields, bodies := []paramSpec{}, [][]int{}, 0
 	if t.Kind() != reflect.Struct {
-		return nil, nil, fmt.Errorf("the input is %s; use a struct, or fastapi.None", t)
+		return nil, nil, nil, fmt.Errorf("the input is %s; use a struct, or fastapi.None", t)
 	}
 	for _, f := range reflect.VisibleFields(t) {
 		if f.Anonymous && f.Type.Kind() == reflect.Struct {
@@ -235,19 +235,19 @@ func (a *App) inputs(t reflect.Type) ([]paramSpec, [][]int, error) {
 			}
 		}
 		if in == "" || !f.IsExported() {
-			return nil, nil, fmt.Errorf("field %s needs to be exported and tagged with one of %s", f.Name, strings.Join(sources, ", "))
+			return nil, nil, nil, fmt.Errorf("field %s needs to be exported and tagged with one of %s", f.Name, strings.Join(sources, ", "))
 		}
 		p := paramSpec{In: in, Opts: map[string]any{}}
 		switch in {
 		case "depends":
 			dep, ok := a.deps[name]
 			if !ok {
-				return nil, nil, fmt.Errorf("field %s: no dependency named %q", f.Name, name)
+				return nil, nil, nil, fmt.Errorf("field %s: no dependency named %q", f.Name, name)
 			}
 			p.Fn = dep.id
 		case "security":
 			if _, ok := a.schemes[name]; !ok {
-				return nil, nil, fmt.Errorf("field %s: no security scheme named %q", f.Name, name)
+				return nil, nil, nil, fmt.Errorf("field %s: no security scheme named %q", f.Name, name)
 			}
 			p.Scheme = name
 		default:
@@ -256,26 +256,33 @@ func (a *App) inputs(t reflect.Type) ([]paramSpec, [][]int, error) {
 			}
 			ts, opts, err := a.types.field(f)
 			if err != nil {
-				return nil, nil, fmt.Errorf("field %s: %w", f.Name, err)
+				return nil, nil, nil, fmt.Errorf("field %s: %w", f.Name, err)
 			}
 			p.Name, p.Type, p.Opts = name, ts, opts
 		}
+		if in == "body" {
+			bodies++
+		}
 		params, fields = append(params, p), append(fields, f.Index)
 	}
-	return params, fields, nil
-}
-
-func embedded(params []paramSpec) bool {
-	n := 0
-	for _, p := range params {
-		if p.In == "body" {
-			n++
+	locs := make([][]any, len(params))
+	for i, p := range params {
+		switch p.In {
+		case "depends", "security":
+		case "form":
+			locs[i] = []any{"body", p.Name}
+		case "body":
+			if locs[i] = []any{"body"}; bodies > 1 {
+				locs[i] = []any{"body", p.Name}
+			}
+		default:
+			locs[i] = []any{p.In, p.Name}
 		}
 	}
-	return n > 1
+	return params, fields, locs, nil
 }
 
-func decodeInput(in reflect.Value, params []paramSpec, fields [][]int, args []byte) error {
+func decodeInput(in reflect.Value, fields [][]int, locs [][]any, args []byte) error {
 	var raw map[string]jsonv1.RawMessage
 	if err := json.Unmarshal(args, &raw); err != nil {
 		return err
@@ -288,20 +295,11 @@ func decodeInput(in reflect.Value, params []paramSpec, fields [][]int, args []by
 		field := in.FieldByIndex(index)
 		if err := json.Unmarshal(v, field.Addr().Interface()); err != nil {
 			answer := &HTTPError{Status: http.StatusUnprocessableEntity, Detail: err.Error()}
-			p := params[i]
-			loc := []any{p.In, p.Name}
-			switch p.In {
-			case "depends", "security":
+			if locs[i] == nil {
 				return answer
-			case "form":
-				loc[0] = "body"
-			case "body":
-				if !embedded(params) {
-					loc = loc[:1]
-				}
 			}
 			return errors.Join(
-				&ValidationError{[]ValidationDetail{{Type: "value_error", Loc: loc, Msg: err.Error(), Input: v}}}, answer)
+				&ValidationError{[]ValidationDetail{{Type: "value_error", Loc: locs[i], Msg: err.Error(), Input: v}}}, answer)
 		}
 	}
 	return nil

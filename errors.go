@@ -53,6 +53,11 @@ type errorMatch func(err error) *function
 
 const goErrorFn = "error"
 
+var raised = map[reflect.Type]string{
+	reflect.TypeFor[*HTTPError]():       "http",
+	reflect.TypeFor[*ValidationError](): "validation",
+}
+
 func (a *App) ExceptionHandler[E error](h func(ctx context.Context, err E) (Response, error)) {
 	t, hs := reflect.TypeFor[E](), a.errors
 	if hs.seen[t] {
@@ -60,17 +65,15 @@ func (a *App) ExceptionHandler[E error](h func(ctx context.Context, err E) (Resp
 	}
 	hs.seen[t] = true
 	name := "exception handler for " + t.String()
-	fromPython := func(kind string) {
-		f := &function{id: fmt.Sprintf("f%d", len(a.funcs)+1), name: name, spec: funcSpec{Name: kind, Params: []paramSpec{}}}
-		f.call = func(ctx context.Context, args []byte) (any, error) {
+	kind := raised[t]
+	if kind != "" {
+		hs.spec[kind] = a.add(&function{name: name, call: func(ctx context.Context, args []byte) (any, error) {
 			var e E
 			if err := json.Unmarshal(args, &e); err != nil {
 				return nil, err
 			}
 			return h(ctx, e)
-		}
-		a.funcs[f.id] = f
-		hs.spec[kind] = f.id
+		}}).id
 	}
 	hs.spec["go"] = goErrorFn
 	match := func(err error) *function {
@@ -81,15 +84,11 @@ func (a *App) ExceptionHandler[E error](h func(ctx context.Context, err E) (Resp
 		return &function{name: name, call: func(ctx context.Context, _ []byte) (any, error) { return h(ctx, e) }}
 	}
 	switch {
-	case t == reflect.TypeFor[*HTTPError]():
-		fromPython("http")
+	case kind == "http":
 		hs.http = match
 	case t.Kind() == reflect.Interface:
 		hs.interfaces = append(hs.interfaces, match)
 	default:
-		if t == reflect.TypeFor[*ValidationError]() {
-			fromPython("validation")
-		}
 		hs.concrete = append(hs.concrete, match)
 	}
 }

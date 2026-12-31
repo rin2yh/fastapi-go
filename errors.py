@@ -1,5 +1,5 @@
-"""Exception handlers written in Go. Every worker runs this before it builds the application,
-so a change here takes effect without rebuilding the wasm."""
+"""Exception handlers written in Go. The process runs this once, while it makes the image its workers
+start from, so a change here takes effect without rebuilding the wasm."""
 
 import math
 
@@ -45,24 +45,23 @@ _KINDS = {"http": (HTTPException, _http), "validation": (RequestValidationError,
 
 def _handler(fn, describe):
     async def handler(request, exc):
-        args = describe(exc)
         try:
-            return await guest._call_go(fn, args)
+            return await guest._call_go(fn, describe(exc))
         except fastapi.HTTPException as answer:
             return await http_exception_handler(request, answer)
 
     return handler
 
 
-def _patch(build):
-    def patched(self):
-        app = build(self)
-        for kind, fn in self.spec["errors"].items():
-            cls, describe = _KINDS[kind]
-            app.add_exception_handler(cls, _handler(fn, describe))
-        return app
-
-    return patched
+_build = guest._Builder.build
 
 
-guest._Builder.build = _patch(guest._Builder.build)
+def build(self):
+    app = _build(self)
+    for kind, fn in self.spec["errors"].items():
+        cls, describe = _KINDS[kind]
+        app.add_exception_handler(cls, _handler(fn, describe))
+    return app
+
+
+guest._Builder.build = build

@@ -140,7 +140,7 @@ func (w *worker) run(fsys base.FS) {
 	if mod, err = image.Start(wasi, w); err != nil {
 		panic(err)
 	}
-	if exec(mod, errorsPy) == 0 && exec(mod, "fastapigo_guest.build()") == 0 {
+	if exec(mod, "fastapigo_guest.build()") == 0 {
 		exec(mod, "fastapigo_guest.serve()")
 	}
 }
