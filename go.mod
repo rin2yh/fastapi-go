@@ -6,12 +6,12 @@ go 1.27
 // Inside this repository the replace lines below make the build use the folders; a module that requires this
 // one does not read them and gets these versions.
 require (
-	github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c0 v0.0.0-20261231071503-36669f5a85dc
-	github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1 v0.0.0-20261231071503-36669f5a85dc
-	github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2 v0.0.0-20261231071503-36669f5a85dc
-	github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3 v0.0.0-20261231071503-36669f5a85dc
-	github.com/rin2yh/go-fastapi-wasm2go/internal/parts/h v0.0.0-20261231071503-36669f5a85dc
-	github.com/rin2yh/go-fastapi-wasm2go/internal/parts/p v0.0.0-20261231071503-36669f5a85dc
+	github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c0 v0.0.0-20261231074344-aa0d42f48ce5
+	github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c1 v0.0.0-20261231074344-aa0d42f48ce5
+	github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c2 v0.0.0-20261231074344-aa0d42f48ce5
+	github.com/rin2yh/go-fastapi-wasm2go/internal/parts/c3 v0.0.0-20261231074344-aa0d42f48ce5
+	github.com/rin2yh/go-fastapi-wasm2go/internal/parts/h v0.0.0-20261231074344-aa0d42f48ce5
+	github.com/rin2yh/go-fastapi-wasm2go/internal/parts/p v0.0.0-20261231074344-aa0d42f48ce5
 )
 
 replace (
