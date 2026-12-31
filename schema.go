@@ -267,14 +267,12 @@ func (a *App) inputs(t reflect.Type) ([]paramSpec, [][]int, [][]any, error) {
 	}
 	locs := make([][]any, len(params))
 	for i, p := range params {
-		switch p.In {
-		case "depends", "security":
-		case "form":
+		switch {
+		case p.In == "depends" || p.In == "security":
+		case p.In == "body" && bodies == 1:
+			locs[i] = []any{"body"}
+		case p.In == "body" || p.In == "form":
 			locs[i] = []any{"body", p.Name}
-		case "body":
-			if locs[i] = []any{"body"}; bodies > 1 {
-				locs[i] = []any{"body", p.Name}
-			}
 		default:
 			locs[i] = []any{p.In, p.Name}
 		}

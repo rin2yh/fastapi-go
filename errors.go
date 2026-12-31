@@ -8,7 +8,6 @@ import (
 	"fmt"
 	"net/http"
 	"reflect"
-	"sync/atomic"
 )
 
 type ValidationError struct {
@@ -44,7 +43,6 @@ type errorHandlers struct {
 	concrete   []errorMatch
 	http       errorMatch
 	interfaces []errorMatch
-	started    atomic.Bool
 }
 
 type errorMatch func(err error) *function
@@ -58,7 +56,7 @@ var raised = map[reflect.Type]string{
 
 func (a *App) ExceptionHandler[E error](h func(ctx context.Context, err E) (Response, error)) {
 	t, hs := reflect.TypeFor[E](), a.errors
-	if hs.started.Load() {
+	if a.started.Load() {
 		panic(fmt.Sprintf("fastapi: exception handler for %s registered after the app started", t))
 	}
 	if hs.seen[t] {
