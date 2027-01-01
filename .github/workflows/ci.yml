@@ -4,14 +4,13 @@ on:
   push:
     branches: [main]
   pull_request:
-  workflow_dispatch: # require-parts.ymlが、自分で作ったPRのブランチで動かす
 
 permissions:
   contents: read
 
 concurrency:
   group: ci-${{ github.ref }}
-  cancel-in-progress: ${{ github.event_name != 'push' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   test:

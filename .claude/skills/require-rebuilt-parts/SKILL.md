@@ -18,7 +18,9 @@ description: internal/partsを作り直したPRがmainに入ったあと、go.mo
 
 ## 仕組み
 
-`internal/parts` を変えるコミットがmainに入ると、ワークフローが `build/require.sh` で `require` の6行を書き直し、ブランチ `require-parts` から「作り直した部品の版をrequireに書く」というPRを作って、そのブランチでCIを動かす。
+`internal/parts` を変えるコミットがmainに入ると、ワークフローが `build/require.sh` で `require` の6行を書き直し、ブランチ `require-parts` から「作り直した部品の版をrequireに書く」というPRを作る。
+
+このPRではCIが動かない。変わるのは `require` の版だけで、CIは `replace` でフォルダの部品を使うので、利用者が必須のチェックを迂回してマージする。
 
 ## 部品を作り直すPRを出すとき
 
@@ -31,7 +33,7 @@ description: internal/partsを作り直したPRがmainに入ったあと、go.mo
 
 聞かれるのを待たずに、次を確かめる。
 
-1. ワークフローが成功し、`require` を書き直すPRができたこと。CIが通ったら、利用者にマージを頼む。マージされるまで、外からの利用でずれが続くことも伝える。
+1. ワークフローが成功し、`require` を書き直すPRができたこと。下の2と3を確かめてから、利用者にマージを頼む。マージされるまで、外からの利用でずれが続くことも伝える。
 
 2. PRのブランチの `require` が、部品を最後に変えたコミットを指していること。
 
