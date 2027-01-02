@@ -37,19 +37,32 @@ jobs:
             /go.mod
             /build/require.sh
           sparse-checkout-cone-mode: false
-      - name: requireの版を書き直してPRを作る
+      - name: requireの版を書き直す
+        id: require
         run: |
           version=$(build/require.sh)
           if git diff --quiet; then
             echo "requireの版は最新です" >> "$GITHUB_STEP_SUMMARY"
-            exit 0
+          else
+            echo "version=$version" >> "$GITHUB_OUTPUT"
           fi
+      - name: コミットする
+        if: steps.require.outputs.version
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -am "Require the rebuilt parts"
-          # 前のPRが残っていれば、ブランチごと消して作り直す。古いブランチを動かすと、その間にmainでワークフローが
-          # 変わっていたときに、GITHUB_TOKENでのプッシュが拒まれる
-          git push origin --delete require-parts || true
-          git push origin HEAD:refs/heads/require-parts
+      # 古いブランチを動かすと、その間にmainでワークフローが変わっていたときに、GITHUB_TOKENでのプッシュが拒まれる
+      - name: 前のPRが残っていれば、ブランチごと消す
+        if: steps.require.outputs.version
+        run: git push origin --delete require-parts || true
+      - name: ブランチをプッシュする
+        if: steps.require.outputs.version
+        run: git push origin HEAD:refs/heads/require-parts
+      - name: PRを作る
+        if: steps.require.outputs.version
+        env:
+          VERSION: ${{ steps.require.outputs.version }}
+        run: |
           gh pr create --base main --head require-parts --title "作り直した部品の版をrequireに書く" \
-            --body "\`go.mod\` の \`require\` にある部品の版を \`$version\` に書き直します。マージするまで、外から \`go get\` した人には古い部品が渡ります。このPRではCIが動かないので、必須のチェックを迂回してマージしてください。"
+            --body "\`go.mod\` の \`require\` にある部品の版を \`$VERSION\` に書き直します。マージするまで、外から \`go get\` した人には古い部品が渡ります。このPRではCIが動かないので、必須のチェックを迂回してマージしてください。"
