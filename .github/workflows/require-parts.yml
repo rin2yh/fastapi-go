@@ -1,0 +1,75 @@
+name: Require rebuilt parts
+
+# internal/partsがmainに入ったら、go.modのrequireにある部品の版をそのコミットに書き直すPRを作る。
+# 版はmainのコミットを指すので、部品を作り直したPRの中では書けない。
+# リポジトリの設定で「Allow GitHub Actions to create and approve pull requests」を有効にしておく。
+# GITHUB_TOKENで作ったPRではCIが動かない。変わるのはrequireの版だけで、CIはreplaceでフォルダの部品を使うので、
+# 必須のチェックは迂回してマージする。
+on:
+  push:
+    branches: [main]
+    paths: [internal/parts/**]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: require-parts
+
+jobs:
+  require:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: write # ブランチをプッシュする
+      pull-requests: write # PRを作る
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          # 部品を最後に変えたコミットを探すので履歴は全部取り、1GBを超える中身は取らない
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: /go.mod
+          sparse-checkout-cone-mode: false
+      - name: 部品を最後に変えたmainのコミットから、版を作る
+        id: parts
+        run: |
+          version=$(TZ=UTC git log -1 --first-parent --date=format-local:%Y%m%d%H%M%S --abbrev=12 --format=v0.0.0-%cd-%h -- internal/parts)
+          [[ $version =~ ^v0\.0\.0-[0-9]{14}-[0-9a-f]{12}$ ]]
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - name: requireの6行を書き直す
+        id: require
+        env:
+          VERSION: ${{ steps.parts.outputs.version }}
+        run: |
+          sed -i -E "s#(/internal/parts/[a-z0-9]+) v[^ ]+\$#\1 $VERSION#" go.mod
+          test "$(grep -c "/internal/parts/[a-z0-9]* $VERSION\$" go.mod)" = 6
+          if git diff --quiet; then
+            echo "requireの版は最新です" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          fi
+      - name: コミットする
+        if: steps.require.outputs.version
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Require the rebuilt parts"
+      # 古いブランチを動かすと、その間にmainでワークフローが変わっていたときに、GITHUB_TOKENでのプッシュが拒まれる
+      - name: 前のPRが残っていれば、ブランチごと消す
+        if: steps.require.outputs.version
+        run: git push origin --delete require-parts || true
+      - name: ブランチをプッシュする
+        if: steps.require.outputs.version
+        run: git push origin HEAD:refs/heads/require-parts
+      - name: PRを作る
+        if: steps.require.outputs.version
+        env:
+          VERSION: ${{ steps.require.outputs.version }}
+        run: |
+          gh pr create --base main --head require-parts --title "作り直した部品の版をrequireに書く" \
+            --body "\`go.mod\` の \`require\` にある部品の版を \`$VERSION\` に書き直します。マージするまで、外から \`go get\` した人には古い部品が渡ります。このPRではCIが動かないので、必須のチェックを迂回してマージしてください。"
