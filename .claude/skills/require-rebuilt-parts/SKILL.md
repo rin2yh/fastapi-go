@@ -18,7 +18,7 @@ description: internal/partsを作り直したPRがmainに入ったあと、go.mo
 
 ## 仕組み
 
-`internal/parts` を変えるコミットがmainに入ると、ワークフローが `build/require.sh` で `require` の6行を書き直し、ブランチ `require-parts` から「作り直した部品の版をrequireに書く」というPRを作る。
+`internal/parts` を変えるコミットがmainに入ると、ワークフローが `require` の6行を、部品を最後に変えたmainのコミットの版に書き直し、ブランチ `require-parts` から「作り直した部品の版をrequireに書く」というPRを作る。
 
 このPRではCIが動かない。変わるのは `require` の版だけで、CIは `replace` でフォルダの部品を使うので、利用者が必須のチェックを迂回してマージする。
 
@@ -39,11 +39,11 @@ description: internal/partsを作り直したPRがmainに入ったあと、go.mo
 
    ```sh
    git fetch origin main require-parts
-   git checkout --detach origin/require-parts
-   build/require.sh origin/main && git diff --exit-code go.mod
+   git log -1 --first-parent --abbrev=12 --format=%h origin/main -- internal/parts
+   git show origin/require-parts:go.mod | grep parts/c1
    ```
 
-   差分が出なければ合っている。
+   版の末尾の12文字が、上のコミットと同じになる。履歴が途中までの取得では違うコミットが出るので、先に `git fetch --unshallow` する。
 
 3. 外から使って、作り直しで変わった動作が出ること。リポジトリの外のモジュールで行う。中で行うと `replace` が効いてしまう。
 
@@ -61,4 +61,4 @@ description: internal/partsを作り直したPRがmainに入ったあと、go.mo
 ## ワークフローが失敗したとき
 
 - PRの作成が拒まれたときは、リポジトリの設定「Allow GitHub Actions to create and approve pull requests」を利用者に確かめてもらう。
-- 手で書き直すときは、mainの最新から切ったブランチで `build/require.sh origin/main` を動かし、`go vet .` を通してPRにする。履歴が途中までの取得では動かないので、先に `git fetch --unshallow` する。
+- 直したら、Actionsの画面からワークフローを手動で動かし直してもらう。

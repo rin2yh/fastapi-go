@@ -33,18 +33,25 @@ jobs:
           # 部品を最後に変えたコミットを探すので履歴は全部取り、1GBを超える中身は取らない
           fetch-depth: 0
           filter: blob:none
-          sparse-checkout: |
-            /go.mod
-            /build/require.sh
+          sparse-checkout: /go.mod
           sparse-checkout-cone-mode: false
-      - name: requireの版を書き直す
-        id: require
+      - name: 部品を最後に変えたmainのコミットから、版を作る
+        id: parts
         run: |
-          version=$(build/require.sh)
+          version=$(TZ=UTC git log -1 --first-parent --date=format-local:%Y%m%d%H%M%S --abbrev=12 --format=v0.0.0-%cd-%h -- internal/parts)
+          [[ $version =~ ^v0\.0\.0-[0-9]{14}-[0-9a-f]{12}$ ]]
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - name: requireの6行を書き直す
+        id: require
+        env:
+          VERSION: ${{ steps.parts.outputs.version }}
+        run: |
+          sed -i -E "s#(/internal/parts/[a-z0-9]+) v[^ ]+\$#\1 $VERSION#" go.mod
+          test "$(grep -c "/internal/parts/[a-z0-9]* $VERSION\$" go.mod)" = 6
           if git diff --quiet; then
             echo "requireの版は最新です" >> "$GITHUB_STEP_SUMMARY"
           else
-            echo "version=$version" >> "$GITHUB_OUTPUT"
+            echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           fi
       - name: コミットする
         if: steps.require.outputs.version
